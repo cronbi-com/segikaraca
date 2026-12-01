@@ -27,7 +27,7 @@ const { bolumler, sss = [], kaynaklar, ad } = Astro.props;
   <section class="ig__kaynak" aria-labelledby="bolum-kaynak">
     <h2 id="bolum-kaynak">Kaynaklar</h2>
     <ul>
-      {kaynaklar.map((k) => <li><a href={k.url} rel="noopener" target="_blank">{k.ad}<Ikon ad="ok-cikis" boyut={16} /></a></li>)}
+      {kaynaklar.map((k) => <li><a href={k.url} rel="noopener" target="_blank">{k.ad}<span class="gizli"> (yeni sekmede açılır)</span><Ikon ad="ok-cikis" boyut={16} /></a></li>)}
     </ul>
   </section>
 

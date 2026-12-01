@@ -21,7 +21,7 @@ const adres = new URL(yazi.yol.slice(1), site).href;
 const veri = [
   {
     '@context': 'https://schema.org', '@type': 'Article', headline: yazi.baslik, description: yazi.ozet,
-    image: new URL(`gorsel/stok/${gorselDosyasi(yazi.kategori, yazi.gorselNo)}.jpg`, site).href, dateModified: guncelleme.iso, inLanguage: 'tr-TR',
+    image: new URL(`gorsel/stok/${gorselDosyasi(yazi.kategori, yazi.gorselNo)}.jpg`, site).href, datePublished: guncelleme.iso, dateModified: guncelleme.iso, inLanguage: 'tr-TR',
     author: { '@type': 'Organization', name: 'Segika' }, publisher: { '@type': 'Organization', name: 'Segika' }, mainEntityOfPage: adres,
     articleSection: katAdi, keywords: yazi.etiketler.join(', '), wordCount: yazi.kelime,
   },
@@ -36,7 +36,7 @@ const veri = [
   ...(yazi.sss?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: yazi.sss.map((q) => ({ '@type': 'Question', name: q.s, acceptedAnswer: { '@type': 'Answer', text: q.c } })) }] : []),
 ];
 ---
-<Taban baslik={yazi.baslik} aciklama={yazi.ozet}>
+<Taban baslik={yazi.baslik} aciklama={yazi.ozet} ogTur="article" ogGorsel={stokGorsel(yazi.kategori, false, yazi.gorselNo)}>
   <article class="tb">
     <header class="tb__bas">
       <div class="kap">
@@ -56,7 +56,7 @@ const veri = [
         </ul>
         <figure class="tb__gorsel">
           <img src={stokGorsel(yazi.kategori, false, yazi.gorselNo)} alt="" width="1200" height="675" fetchpriority="high" />
-          {gorselBilgi && <figcaption>Görsel: {gorselBilgi.yazar ?? gorselBilgi.kaynak}, <a href={gorselBilgi.sayfa} rel="noopener" target="_blank">{gorselBilgi.kaynak}</a>, CC0.</figcaption>}
+          {gorselBilgi && <figcaption>Görsel: {gorselBilgi.yazar ? `${gorselBilgi.yazar}, ` : ''}<a href={gorselBilgi.sayfa} rel="noopener" target="_blank">StockSnap<span class="gizli"> (yeni sekmede açılır)</span></a>, CC0 lisansı.</figcaption>}
         </figure>
       </div>
     </header>
@@ -104,14 +104,14 @@ const veri = [
           ))}
         </ul>
         <nav class="tb__kategoriler" aria-label="Blog kategorileri">
-          {blogKategoriListesi().map((k) => <a href={y(k.yol)} aria-current={k.kod === yazi.kategori ? 'page' : undefined}>{k.ad}</a>)}
+          {blogKategoriListesi().map((k) => <a href={y(k.yol)} aria-current={k.kod === yazi.kategori ? 'true' : undefined}>{k.ad}</a>)}
         </nav>
       </div>
     </section>
   )}
 
   <section class="bolum bolum--sik"><div class="kap"><CtaBandi baslik="SGK işlerini Segika kendiliğinden yapsın." metin="Teşvik hesabı, sağlık raporu onayı ve bildirimler tek panelde. Ücretsiz deneyin." /></div></section>
-  <script type="application/ld+json" set:html={JSON.stringify(veri)} />
+  <script type="application/ld+json" set:html={JSON.stringify(veri).replace(/</g, '\\u003c')} />
 </Taban>
 
 <style>
@@ -158,5 +158,5 @@ const veri = [
   .tb__kategoriler { display: flex; flex-wrap: wrap; gap: var(--b-2); margin-top: var(--b-6); }
   .tb__kategoriler a { display: inline-flex; align-items: center; min-height: var(--dokunma); padding: var(--b-2) var(--b-4); border-radius: var(--r-control); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: inset 0 0 0 1px var(--renk-cizgi); transition: box-shadow var(--sure-kisa) var(--egri), background-color var(--sure-kisa) var(--egri); }
   .tb__kategoriler a:hover { box-shadow: inset 0 0 0 1px var(--renk-turkuaz); }
-  .tb__kategoriler a[aria-current='page'] { background: var(--renk-gece); color: var(--renk-gece-yazi); box-shadow: none; }
+  .tb__kategoriler a[aria-current='true'] { background: var(--renk-gece); color: var(--renk-gece-yazi); box-shadow: none; }
 </style>

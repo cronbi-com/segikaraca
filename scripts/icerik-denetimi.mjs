@@ -4,12 +4,13 @@
 // Hata varsa çıkış kodu 1 olur.
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { blogKategorileri, wikiKategorileri, kitleler as kitleAdlari, ayrilmisSluglar } from '../src/data/icerik-kategorileri.mjs';
 export { blogKategorileri, wikiKategorileri };
 export const kitleler = Object.keys(kitleAdlari);
 
-const kok = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const kok = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const sayKelime = (s) => (s.match(/[\p{L}\p{N}’']+/gu) || []).length;
 const govdeMetni = (m) => [
   ...(m.kisa ? [m.kisa] : []),
@@ -23,6 +24,7 @@ export function denetle(dosyalar) {
   const sluglar = new Map();
   const wikiSluglar = new Set();
   const ilgililer = [];
+  const basliklar = new Map();
   let toplam = 0;
   for (const d of dosyalar) {
     const tur = d.includes(`${path.sep}wiki${path.sep}`) ? 'wiki' : 'blog';
@@ -41,6 +43,9 @@ export function denetle(dosyalar) {
       sluglar.set(`${tur}:${m.slug}`, d);
       if (tur === 'wiki') wikiSluglar.add(m.slug);
       const baslik = tur === 'wiki' ? m.terim : m.baslik;
+      const anahtar = `${tur}:${(baslik || '').toLocaleLowerCase('tr-TR')}`;
+      if (basliklar.has(anahtar)) hatalar.push(`${ad}: aynı başlık başka maddede de var (${basliklar.get(anahtar)}). Sayfa başlıkları tekrar etmemeli.`);
+      basliklar.set(anahtar, ad);
       if (!baslik || baslik.length > 90) hatalar.push(`${ad}: ${tur === 'wiki' ? 'terim' : 'baslik'} zorunlu ve en çok 90 karakter`);
       if (tur === 'blog') {
         if (!m.ozet || m.ozet.length > 170) hatalar.push(`${ad}: ozet zorunlu ve en çok 170 karakter`);
@@ -57,7 +62,9 @@ export function denetle(dosyalar) {
       }
       if (!Array.isArray(m.kaynaklar) || !m.kaynaklar.length) hatalar.push(`${ad}: en az 1 resmî kaynak gerekli`);
       for (const k of m.kaynaklar || []) if (!k.ad || !izinliKaynak(k.url || '')) hatalar.push(`${ad}: kaynak resmî olmalı (gov.tr): ${k.url}`);
-      const metin = [baslik, m.ozet || '', ...govdeMetni(m)].join(' ');
+      const metin = [baslik, m.ozet || '', ...govdeMetni(m), ...(m.bolumler || []).map((b) => b.baslik || ''), ...(m.etiketler || []), ...(m.kaynaklar || []).map((k) => k.ad || '')].join(' ');
+      // SSS cevabı HTML olarak çizilir. İçerikte HTML yazılmaz.
+      if ((m.sss || []).some((x) => /[<>]/.test(`${x.s} ${x.c}`)) || /[<>]/.test(metin)) hatalar.push(`${ad}: metinde HTML işareti (< ya da >) kullanılmaz`);
       const kelime = sayKelime(govdeMetni(m).join(' '));
       if (kelime < 100) hatalar.push(`${ad}: gövde ${kelime} kelime, en az 100 olmalı`);
       if (/[;—–]/.test(metin)) hatalar.push(`${ad}: noktalı virgül veya uzun çizgi kullanılmaz`);
@@ -71,7 +78,7 @@ export function denetle(dosyalar) {
   return { hatalar, toplam };
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const verilen = process.argv.slice(2);
   const tumu = ['blog', 'wiki'].flatMap((t) => {
     const k = path.join(kok, 'src/icerik', t);

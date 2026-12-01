@@ -39,7 +39,7 @@ const veri = [
   },
 ];
 ---
-<Taban baslik={`${madde.terim}: nedir?`} aciklama={madde.kisa}>
+<Taban baslik={madde.kod ? madde.terim : `${madde.terim} nedir?`} aciklama={madde.kisa} ogTur="article" ogGorsel={stokGorsel(madde.kategori)}>
   <article class="wm">
     <header class="wm__bas">
       <div class="kap">
@@ -85,13 +85,13 @@ const veri = [
         )}
         <section class="wm__kutu" aria-labelledby="wiki-kategoriler">
           <h2 id="wiki-kategoriler">Wiki kategorileri</h2>
-          <ul>{wikiKategoriListesi().map((k) => <li><a href={y(k.yol)} aria-current={k.kod === madde.kategori ? 'page' : undefined}>{k.ad}</a></li>)}</ul>
+          <ul>{wikiKategoriListesi().map((k) => <li><a href={y(k.yol)} aria-current={k.kod === madde.kategori ? 'true' : undefined}>{k.ad}</a></li>)}</ul>
         </section>
       </aside>
     </div>
   </article>
   <section class="bolum bolum--sik"><div class="kap"><CtaBandi baslik="SGK işlerini Segika kendiliğinden yapsın." metin="Teşvik hesabı, sağlık raporu onayı ve bildirimler tek panelde. Ücretsiz deneyin." /></div></section>
-  <script type="application/ld+json" set:html={JSON.stringify(veri)} />
+  <script type="application/ld+json" set:html={JSON.stringify(veri).replace(/</g, '\\u003c')} />
 </Taban>
 
 <style>
@@ -115,7 +115,7 @@ const veri = [
   .wm__kutu ul { margin: 0; padding-left: 1.25rem; display: grid; gap: var(--b-2); }
   .wm__kutu a { color: var(--renk-murekkep); }
   .wm__kutu a:hover { color: var(--renk-yesil-koyu); }
-  .wm__kutu a[aria-current='page'] { font-weight: 700; }
+  .wm__kutu a[aria-current='true'] { font-weight: 700; }
   .wm__gezin { display: grid; gap: var(--b-3); margin-top: var(--b-7); max-width: 46rem; }
   @media (min-width: 40rem) { .wm__gezin { grid-template-columns: 1fr 1fr; } }
   .wm__gezin a { display: grid; gap: var(--b-1); padding: var(--b-4) var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); color: var(--renk-murekkep); text-decoration: none; transition: box-shadow var(--sure-orta) var(--egri); }

@@ -36,7 +36,7 @@ test('blog listesi kategoriye ve aramaya göre süzülür, seçim adrese yazıl�
   await page.locator('input[name="q"]').fill('zzzz-olmayan-kelime');
   await expect(page.locator('[data-lf-bos]')).toBeVisible();
   await page.locator('[data-lf-temizle]').click();
-  await expect(durum).toHaveText(`${toplam} yazı`);
+  await expect(durum).toHaveText(new RegExp(`^${toplam} yazı`));
 });
 
 test('daha fazla düğmesi yeni kartları açar ve odağı ilk yeni karta taşır', async ({ page }) => {
@@ -87,4 +87,50 @@ test('site haritası blog ve wiki sayfalarını içerir', async ({ request }) =>
   expect(xml).toContain('/blog/tum-yazilar/');
   expect(xml).toContain('/wiki/isten-cikis-kodu-03/');
   expect((xml.match(/<loc>/g) ?? []).length).toBeGreaterThan(400);
+});
+
+test('arama Türkçe harf olmadan ve farklı kelime sırasıyla da bulur', async ({ page }) => {
+  await page.goto('blog/tum-yazilar/?q=isten%20cikis');
+  const sayi = parseInt((await page.locator('[data-lf-durum]').textContent())!, 10);
+  expect(sayi).toBeGreaterThan(0);
+  await page.goto('blog/tum-yazilar/?q=izin%20yillik');
+  expect(parseInt((await page.locator('[data-lf-durum]').textContent())!, 10)).toBeGreaterThan(0);
+});
+
+test('baş harf süzgecine kodlu maddeler karışmaz', async ({ page }) => {
+  await page.goto('wiki/tum-maddeler/?harf=%C4%B0');
+  for (const k of await page.locator('.lf__kart:not([hidden])').all()) await expect(k.locator('.lf__kod')).toHaveCount(0);
+  await page.goto('wiki/kategori/isten-cikis-kodlari/');
+  await expect(page.locator('input[name="harf"]')).toHaveCount(0);
+});
+
+test('telefonda süzgeç uygulanınca panel kapanır ve sonuç başlığı odak alır', async ({ page }, info) => {
+  test.skip(!info.project.name.includes('telefon'), 'Telefon görünümü gerekir.');
+  await page.goto('blog/tum-yazilar/');
+  await page.locator('[data-lf-panel] summary').click();
+  await page.locator('input[name="q"]').fill('izin');
+  await page.locator('input[name="q"]').press('Enter');
+  await expect(page.locator('[data-lf-panel]')).not.toHaveAttribute('open', '');
+  await expect(page.locator('[data-lf-durum]')).toBeFocused();
+  await expect(page.locator('[data-lf-durum]')).toBeInViewport();
+});
+
+test('kategori kutusunda klavye odağı alt çizgiyle görünür, halka yoktur', async ({ page }, info) => {
+  test.skip(!info.project.name.includes('masaustu'), 'Masaüstü klavye gerekir.');
+  await page.goto('blog/tum-yazilar/');
+  await page.keyboard.press('Tab');
+  const kutu = page.locator('input[name="kategori"]').first();
+  await kutu.focus();
+  const stil = await page.locator('.lf__kutu').first().evaluate((e) => {
+    const s = getComputedStyle(e);
+    return { golge: s.boxShadow, cizgi: s.outlineStyle };
+  });
+  expect(stil.golge).not.toBe('none');
+  expect(stil.cizgi).toBe('none');
+});
+
+test('wiki terim başlığı doğal soru biçimindedir', async ({ page }) => {
+  await page.goto('wiki/ihbar-suresi/');
+  await expect(page).toHaveTitle(/ nedir\? \| Segika$/);
+  await expect(page).not.toHaveTitle(/: nedir/);
 });

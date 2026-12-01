@@ -10,7 +10,7 @@ export const blogKarti = (b: BlogYazisi): Kart => ({
   kitle: b.kitle, dakika: b.dakika, gorsel: stokGorsel(b.kategori, true, b.gorselNo), etiketler: b.etiketler,
 });
 export const wikiKarti = (w: WikiMaddesi): Kart => ({
-  yol: w.yol, baslik: w.terim, ozet: w.kisa, kategori: w.kategori, kategoriAdi: wikiKategoriAdi(w.kategori), harf: w.harf, kod: w.kod,
+  yol: w.yol, baslik: w.terim, ozet: w.kisa, kategori: w.kategori, kategoriAdi: wikiKategoriAdi(w.kategori), harf: w.kod ? undefined : w.harf, kod: w.kod,
 });
 
 export const blogKategoriListesi = () =>
@@ -19,4 +19,5 @@ export const wikiKategoriListesi = () =>
   Object.entries(wikiKategorileri).map(([kod, k]) => ({ kod, ad: k.ad, aciklama: k.aciklama, sayi: wikiMaddeleri.filter((w) => w.kategori === kod).length, yol: `/wiki/kategori/${kod}/` })).filter((k) => k.sayi > 0);
 export const kitleListesi = (yazilar = blogYazilari) =>
   Object.entries(kitleler).map(([kod, ad]) => ({ kod, ad, sayi: yazilar.filter((b) => b.kitle.includes(kod)).length })).filter((k) => k.sayi > 0);
-export const harfListesi = (maddeler = wikiMaddeleri) => [...new Set(maddeler.map((w) => w.harf))].sort((a, b) => a.localeCompare(b, 'tr'));
+// Kodlu maddeler baş harf süzgecine girmez. Kod maddesinin baş harfi anlam taşımaz.
+export const harfListesi = (maddeler = wikiMaddeleri) => [...new Set(maddeler.filter((w) => !w.kod).map((w) => w.harf))].sort((a, b) => a.localeCompare(b, 'tr'));
