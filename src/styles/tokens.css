@@ -11,6 +11,17 @@
   --renk-gece-2: #183538;
   --renk-kum: #e8ebe6;
 
+  /* Sektör panelleri: pastel, mat, doygunluğu düşük sekiz renk. Kullanıcı kararı, 1 Aralık 2026 Salı.
+     Sıra: camgöbeği, magenta, sarı, kırmızı, yeşil, mavi, turuncu, mor. Koyu yazı en az 11,5:1 kontrast verir. */
+  --pastel-c: #d4e8ea;
+  --pastel-m: #ead6e2;
+  --pastel-y: #ece5c9;
+  --pastel-r: #ead4d1;
+  --pastel-g: #d6e6d4;
+  --pastel-b: #d4dcea;
+  --pastel-turuncu: #ecdcca;
+  --pastel-mor: #ddd6e9;
+
   /* Bölüm tonları: renksiz, çok açık soğuk gri. Ardışık bölümler farklı ton alır. Koyu ton --renk-gece'dir ve elle verilir.
      Kullanıcı kararı, 1 Aralık 2026 Salı. Ölçüm: küçük yazının en düşük oranı 4,91:1 (turkuaz yazı, en koyu gri). */
   --ton-acik: #f6f7f9;

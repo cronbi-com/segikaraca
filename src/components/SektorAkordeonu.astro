@@ -5,7 +5,7 @@
 import CizgiSekil from './CizgiSekil.astro';
 import { sektorler } from '../data/icerik';
 import { y } from '../lib/yol';
-const renkler = ['gece', 'nane', 'turkuaz', 'kum', 'mavi', 'gece', 'nane', 'turkuaz'];
+const renkler = ['c', 'm', 'y', 'r', 'g', 'b', 'turuncu', 'mor'];
 ---
 <div class="ya" data-yatay-akordeon>
   {sektorler.map((s, i) => (
@@ -27,11 +27,15 @@ const renkler = ['gece', 'nane', 'turkuaz', 'kum', 'mavi', 'gece', 'nane', 'turk
 
 <style>
   .ya { display: grid; gap: var(--b-2); margin-bottom: var(--b-4); }
-  .ya__panel { --p-zemin: var(--renk-gece); --p-yazi: var(--renk-gece-yazi); position: relative; overflow: hidden; border-radius: var(--r-panel); background: var(--p-zemin); color: var(--p-yazi); }
-  .ya__panel--nane { --p-zemin: var(--renk-nane); --p-yazi: var(--renk-murekkep); }
-  .ya__panel--turkuaz { --p-zemin: var(--renk-turkuaz-koyu); --p-yazi: var(--renk-yuzey); }
-  .ya__panel--kum { --p-zemin: var(--renk-kum); --p-yazi: var(--renk-murekkep); }
-  .ya__panel--mavi { --p-zemin: var(--renk-mavi-koyu); --p-yazi: var(--renk-yuzey); }
+  .ya__panel { --p-zemin: var(--pastel-c); --p-yazi: var(--renk-murekkep); position: relative; overflow: hidden; border-radius: var(--r-panel); background: var(--p-zemin); color: var(--p-yazi); }
+  .ya__panel--c { --p-zemin: var(--pastel-c); }
+  .ya__panel--m { --p-zemin: var(--pastel-m); }
+  .ya__panel--y { --p-zemin: var(--pastel-y); }
+  .ya__panel--r { --p-zemin: var(--pastel-r); }
+  .ya__panel--g { --p-zemin: var(--pastel-g); }
+  .ya__panel--b { --p-zemin: var(--pastel-b); }
+  .ya__panel--turuncu { --p-zemin: var(--pastel-turuncu); }
+  .ya__panel--mor { --p-zemin: var(--pastel-mor); }
   .ya__dugme { display: flex; align-items: center; gap: var(--b-3); width: 100%; min-height: 3.5rem; padding: var(--b-3) var(--b-4); border: 0; background: none; color: inherit; font: inherit; font-weight: 600; font-size: var(--boy-orta); text-align: left; cursor: pointer; }
   .ya__no { font-family: var(--yazi-es); font-size: var(--boy-kucuk); opacity: 0.8; }
   .ya__icerik { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--sure-orta) var(--egri); }

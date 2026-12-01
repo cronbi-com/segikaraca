@@ -47,7 +47,7 @@ html[data-klavye] :focus-visible:not([tabindex='-1']) {
   border-bottom-right-radius: 0;
 }
 html[data-klavye] a:focus-visible:not([class]) { text-decoration: underline; text-decoration-color: var(--renk-odak); text-decoration-thickness: 2px; }
-.bolum--gece, .fh__kart--oneri, .yan-cta, .ya__panel--gece, .ya__panel--turkuaz, .ya__panel--mavi, .io-yol--gece, .ab__oge--gece { --renk-odak: var(--renk-odak-gece); }
+.bolum--gece, .fh__kart--oneri, .yan-cta, .io-yol--gece, .ab__oge--gece { --renk-odak: var(--renk-odak-gece); }
 @media (forced-colors: active) {
   html[data-klavye] :focus-visible { outline: 2px solid CanvasText; box-shadow: none; }
 }
