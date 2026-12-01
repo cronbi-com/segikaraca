@@ -4,7 +4,7 @@ import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 const DIST = 'dist';
-const TABAN = process.env.SITE_BASE ?? '/segika';
+const TABAN = process.env.SITE_BASE ?? '/segikaraca';
 const dosyalar = [];
 const gez = (d) => readdirSync(d).forEach((f) => { const p = join(d, f); statSync(p).isDirectory() ? gez(p) : p.endsWith('.html') && dosyalar.push(p); });
 gez(DIST);

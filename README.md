@@ -2,7 +2,7 @@
 
 Bu depo Segika’nın web sitesidir. Segika, SGK teşvik hesabını ve SGK bildirimlerini otomatik yapan bir programdır.
 
-Site şu adreste yayındadır: https://cronbi-com.github.io/segika/
+Site şu adreste yayındadır: https://cronbi-com.github.io/segikaraca/
 
 ## Site neyle yapıldı
 
@@ -23,7 +23,7 @@ npm ci
 npm run dev
 ```
 
-Geliştirme adresi `http://localhost:4321/segika/` olur.
+Geliştirme adresi `http://localhost:4321/segikaraca/` olur.
 
 ## Denetimler
 
