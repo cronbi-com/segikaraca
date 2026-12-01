@@ -1,0 +1,124 @@
+---
+// Ürün grubu sayfaları: teşvik, vizite, kimlik, İŞKUR, araçlar ve İK.
+import Taban from '../layouts/Taban.astro';
+import SayfaBasi from '../components/SayfaBasi.astro';
+import YoneticiPaneli from '../components/YoneticiPaneli.astro';
+import Ikon from '../components/Ikon.astro';
+import OlcekBandi from '../components/OlcekBandi.astro';
+import CtaBandi from '../components/CtaBandi.astro';
+import Sss from '../components/Sss.astro';
+import LogoSeridi from '../components/LogoSeridi.astro';
+import { urunler, type UrunGrubu } from '../data/urunler';
+import { otomasyonOlcek, olcekKaynagi, uygulama } from '../data/site';
+import { yururluktekiTesvikler } from '../data/icerik';
+import { genelSss } from '../data/sss';
+import { y, gorsel } from '../lib/yol';
+
+export function getStaticPaths() {
+  return urunler.filter((u) => u.kod !== 'myk').map((u) => ({ params: { grup: u.yol.replace(/\//g, '') }, props: { u } }));
+}
+const { u } = Astro.props as { u: UrunGrubu };
+const menuAdi: Record<string, string> = { tesvik: 'Teşvik', vizite: 'Vizite', kimlik: 'Kimlik', iskur: 'İŞKUR', araclar: 'Araçlar', ik: 'İK' };
+const digerleri = urunler.filter((x) => x.kod !== u.kod);
+const otomasyonSayilari = u.kod === 'vizite' ? otomasyonOlcek.slice(0, 4) : u.kod === 'kimlik' ? otomasyonOlcek.slice(4) : [];
+---
+<Taban baslik={u.ad} aciklama={`${u.ad}. ${u.ozet}`.slice(0, 155)}>
+  <SayfaBasi baslik={u.ad} giris={u.ozet} etiket={u.slogan}>
+    <div class="dugme-sira ug-cta">
+      <a class="dugme dugme--ana dugme--buyuk" href={uygulama.kayit}>Ücretsiz deneyin<Ikon ad="ok" /></a>
+      <a class="dugme dugme--ikincil dugme--buyuk" href={y('/iletisim/#form')}>Sizi arayalım</a>
+    </div>
+  </SayfaBasi>
+
+  <section class="bolum bolum--sik">
+    <div class="kap ug-ust">
+      <div class="kenar-canli ug-panel"><YoneticiPaneli baslik={u.panel.baslik} satirlar={u.panel.satirlar} etkin={menuAdi[u.kod]} /></div>
+      <figure class="ug-ekran belir">
+        <img src={gorsel(u.gorsel)} alt={`${u.ad} ekranından bir görünüm`} loading="lazy" decoding="async" />
+        <figcaption class="kaynak">Programdan gerçek ekran görüntüsü.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="bolum bolum--beyaz" aria-labelledby="ozellik-baslik">
+    <div class="kap">
+      <div class="bolum-baslik"><p class="ust-etiket">Özellikler</p><h2 id="ozellik-baslik">{u.ad} neler yapar?</h2></div>
+      <ul class="ug-ozellikler">
+        {u.ozellikler.map((o, i) => (
+          <li class="belir">
+            <a href={y(o.yol)}>
+              <span class="ug-no">{String(i + 1).padStart(2, '0')}</span>
+              <h3>{o.ad}</h3>
+              <p>{o.ozet}</p>
+              <ul class="tik-liste">{o.maddeler.slice(0, 3).map((m) => <li>{m}</li>)}</ul>
+              <span class="ug-bag">Ayrıntılar<Ikon ad="ok" boyut={18} /></span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  {u.kod === 'tesvik' && (
+    <>
+      <section class="bolum" aria-labelledby="tesvik-baslik">
+        <div class="kap">
+          <div class="bolum-baslik"><p class="ust-etiket">Yürürlükteki teşvikler</p><h2 id="tesvik-baslik">Yedi teşvik, her çalışan için ayrı kontrol.</h2></div>
+          <ul class="ug-tesvik">{yururluktekiTesvikler.map((t) => <li><a href={y(t.yol)}><code>{t.kod}</code><span>{t.ad}</span><Ikon ad="ok" boyut={18} /></a></li>)}</ul>
+          <p class="kaynak">Kaynak: segika.com teşvik hesaplama sayfası.</p>
+        </div>
+      </section>
+      <section class="bolum bolum--sik"><div class="kap"><div class="bolum-baslik"><p class="ust-etiket">Entegrasyon</p><h2>Bordronuzla bütünleşin.</h2></div></div><LogoSeridi /></section>
+      <section class="bolum bolum--sik"><div class="kap"><OlcekBandi /></div></section>
+    </>
+  )}
+
+  {otomasyonSayilari.length > 0 && (
+    <section class="bolum bolum--sik" aria-label="Segika’nın ölçeği">
+      <div class="kap">
+        <dl class="ug-sayilar">{otomasyonSayilari.map((o) => <div><dt>{o.aciklama}</dt><dd>{o.deger}</dd></div>)}</dl>
+        <p class="kaynak">Her ay yapılan işlem. Kaynak: {olcekKaynagi}</p>
+      </div>
+    </section>
+  )}
+
+  <section class="bolum bolum--beyaz" aria-labelledby="diger-baslik">
+    <div class="kap">
+      <h2 id="diger-baslik">Diğer Segika ürünleri</h2>
+      <ul class="ug-diger">{digerleri.map((d) => <li><a href={y(d.yol)}><strong>{d.ad}</strong><span>{d.slogan}</span></a></li>)}</ul>
+    </div>
+  </section>
+
+  <section class="bolum" aria-labelledby="sss-baslik"><div class="kap ug-sss"><h2 id="sss-baslik">Sık sorulan sorular</h2><Sss sorular={genelSss.slice(2, 7)} /></div></section>
+  <section class="bolum bolum--sik"><div class="kap"><CtaBandi /></div></section>
+</Taban>
+
+<style>
+  .ug-cta { margin-top: var(--b-5); }
+  .ug-ust { display: grid; gap: var(--b-5); align-items: center; }
+  .ug-panel { --kenar-ic: var(--renk-yuzey); border-radius: var(--kose-3); }
+  @media (min-width: 64rem) { .ug-ust { grid-template-columns: 1fr 1fr; } }
+  .ug-ekran { margin: 0; padding: var(--b-3); border-radius: var(--kose-3); background: var(--renk-yuzey); box-shadow: var(--golge-2); }
+  .ug-ekran img { width: 100%; border-radius: var(--kose-2); }
+  .ug-ekran figcaption { margin-top: var(--b-2); }
+  .ug-ozellikler { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+  .ug-ozellikler > li > a { display: flex; flex-direction: column; gap: var(--b-3); height: 100%; padding: var(--b-5); border-radius: var(--kose-3); background: var(--renk-zemin); color: var(--renk-murekkep); text-decoration: none; transition: background-color var(--sure-orta) var(--egri), box-shadow var(--sure-orta) var(--egri), transform var(--sure-orta) var(--egri); }
+  .ug-ozellikler > li > a:hover { background: var(--renk-yuzey); box-shadow: var(--golge-2); transform: translateY(-2px); }
+  .ug-ozellikler h3 { margin: 0; font-size: var(--boy-buyuk); }
+  .ug-ozellikler p { margin: 0; color: var(--renk-soluk); }
+  .ug-no { font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-turkuaz-koyu); }
+  .ug-bag { display: inline-flex; align-items: center; gap: var(--b-1); margin-top: auto; font-weight: 600; color: var(--renk-yesil-koyu); }
+  .ug-tesvik { list-style: none; margin: 0 0 var(--b-4); padding: 0; display: grid; gap: var(--b-2); grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
+  .ug-tesvik a { display: grid; grid-template-columns: 7.5rem 1fr auto; gap: var(--b-3); align-items: center; min-height: 3.5rem; padding: var(--b-3) var(--b-4); border-radius: var(--kose-2); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); transition: box-shadow var(--sure-kisa) var(--egri); }
+  .ug-tesvik a:hover { box-shadow: var(--golge-2); }
+  .ug-tesvik code { font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-turkuaz-koyu); }
+  .ug-sayilar { display: grid; gap: var(--b-3); grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); margin: 0 0 var(--b-3); }
+  .ug-sayilar div { display: flex; flex-direction: column-reverse; padding: var(--b-5); border-radius: var(--kose-2); background: var(--renk-gece); color: var(--renk-gece-yazi); }
+  .ug-sayilar dd { margin: 0; font-size: var(--boy-baslik-2); font-weight: 700; letter-spacing: -0.03em; }
+  .ug-sayilar dt { color: var(--renk-gece-soluk); }
+  .ug-diger { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
+  .ug-diger a { display: grid; gap: 2px; padding: var(--b-4); border-radius: var(--kose-2); background: var(--renk-zemin); color: var(--renk-murekkep); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
+  .ug-diger a:hover { background: var(--renk-nane); }
+  .ug-diger span { color: var(--renk-soluk); font-size: var(--boy-kucuk); }
+  .ug-sss { display: grid; gap: var(--b-5); max-width: 52rem; }
+</style>

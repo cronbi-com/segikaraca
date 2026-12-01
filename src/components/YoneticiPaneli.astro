@@ -1,0 +1,60 @@
+---
+// Yönetici paneli görünümü. Ürün ekranını örnek veriyle canlandırır.
+// Kişi adları maskelidir. Veriler gerçek değildir.
+import type { PanelSatiri } from '../data/urunler';
+interface Props {
+  baslik: string;
+  satirlar: PanelSatiri[];
+  menu?: string[];
+  etkin?: string;
+}
+const { baslik, satirlar, menu = ['Teşvik', 'Vizite', 'Kimlik', 'İŞKUR', 'Araçlar', 'İK'], etkin } = Astro.props;
+---
+<figure class="panel" aria-label={`${baslik}. Örnek veriyle hazırlanmış ekran görünümü.`}>
+  <div class="panel__cubuk" aria-hidden="true">
+    <span></span><span></span><span></span>
+    <p>app.segika.com</p>
+  </div>
+  <div class="panel__govde">
+    <ul class="panel__menu" aria-hidden="true">
+      {menu.map((m) => <li class:list={{ etkin: m === etkin }}>{m}</li>)}
+    </ul>
+    <div class="panel__icerik">
+      <p class="panel__baslik">{baslik}</p>
+      <ul class="panel__satirlar">
+        {satirlar.map((s, i) => (
+          <li class="panel__satir" style={`--sira:${i}`}>
+            <span class="panel__bas" aria-hidden="true">{s.bas}</span>
+            <span class="panel__metin"><strong>{s.ad}</strong><small>{s.alt}</small></span>
+            <span class={`rozet rozet--${s.tur}`}>{s.durum}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</figure>
+
+<style>
+  .panel { margin: 0; background: var(--renk-yuzey); border-radius: var(--kose-3); box-shadow: var(--golge-3); overflow: hidden; color: var(--renk-murekkep); }
+  .panel__cubuk { display: flex; align-items: center; gap: 6px; padding: var(--b-3) var(--b-4); background: var(--renk-yuzey-2); }
+  .panel__cubuk span { width: 10px; height: 10px; border-radius: 50%; background: var(--renk-cizgi); }
+  .panel__cubuk p { margin: 0 0 0 var(--b-3); font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+  .panel__govde { display: grid; grid-template-columns: 1fr; }
+  .panel__menu { display: none; list-style: none; margin: 0; padding: var(--b-4) var(--b-3); background: var(--renk-gece); color: var(--renk-gece-soluk); font-size: var(--boy-kucuk); }
+  .panel__menu li { padding: var(--b-2) var(--b-3); border-radius: var(--kose-1); }
+  .panel__menu li.etkin { background: var(--renk-gece-2); color: var(--renk-gece-yazi); }
+  .panel__icerik { padding: var(--b-4); min-width: 0; }
+  .panel__baslik { font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-soluk); margin-bottom: var(--b-3); }
+  .panel__satirlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
+  .panel__satir { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr) auto; gap: var(--b-3); align-items: center; padding: var(--b-3); background: var(--renk-zemin); border-radius: var(--kose-2); }
+  .panel__bas { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: var(--kose-1); background: var(--renk-gece); color: var(--renk-gece-yazi); font-family: var(--yazi-es); font-size: var(--boy-kucuk); font-weight: 600; }
+  .panel__metin { display: grid; min-width: 0; }
+  .panel__metin strong { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .panel__metin small { color: var(--renk-soluk); font-size: var(--boy-kucuk); }
+  @media (min-width: 40rem) { .panel__govde { grid-template-columns: 8.5rem 1fr; } .panel__menu { display: block; } }
+
+  /* Satırlar panel göründüğünde sırayla gelir. */
+  :global(html[data-js]) .panel__satir { transition: opacity var(--sure-uzun) var(--egri), transform var(--sure-uzun) var(--egri); transition-delay: calc(var(--sira) * var(--sure-sira)); }
+  :global(html[data-js] .belir:not(.belir--gorundu)) .panel__satir,
+  :global(html[data-js] [data-sekme-panel]:not([data-etkin])) .panel__satir { opacity: 0; transform: translateX(12px); }
+</style>

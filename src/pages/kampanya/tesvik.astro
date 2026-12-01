@@ -1,0 +1,26 @@
+---
+import Karsilama from '../../components/Karsilama.astro';
+import { urunler } from '../../data/urunler';
+const t = urunler.find((u) => u.kod === 'tesvik')!;
+---
+<Karsilama
+  kod="tesvik"
+  baslik="SGK teşvik hesabı · Segika"
+  ust="SGK teşvik programı"
+  vurgu="Teşvik fırsatlarını |kazanca| çevirin."
+  giris="Segika yürürlükteki teşvikleri her çalışan için ayrı hesaplar. Bildirilen ve hesaplanan teşvik arasındaki farkı gösterir."
+  maddeler={['Teşvik hesabı dakikalar içinde hazır', 'Bordro dosyası ya da programınızdan veri', 'Geçmiş dönem karşılaştırması ve kayıp tespiti', 'İşe almadan önce adayın teşvikini sorgulama']}
+  panelBaslik={t.panel.baslik}
+  satirlar={t.panel.satirlar}
+  faydalar={[
+    { baslik: 'Hiçbir çalışan atlanmaz.', metin: 'Yedi yürürlükteki teşvik her çalışan için ayrı kontrol edilir.', sekil: 'gunes' },
+    { baslik: 'Fark görünür olur.', metin: 'Rapor, bildirilen teşvikle hesaplanan teşvik arasındaki farkı gösterir.', sekil: 'kare' },
+    { baslik: 'İşe alım planlanır.', metin: 'Simülasyon yeni işe alımın ve çıkışın teşvike etkisini gösterir.', sekil: 'cicek' },
+  ]}
+  sorular={[
+    { s: 'Hangi teşvikler hesaplanır?', c: '05510, 06111, 14857, 05746, 03294, 02828 ve yatırım belgesi teşviki (16322 ve 26322) hesaplanır.' },
+    { s: 'Veriyi nasıl yüklerim?', c: 'XML, TXT veya XLS dosyası yüklersiniz. Ya da Luca, Zirve, Orca, Mikro, Logo, ETA, SAP ve Canias’tan veri alınır.' },
+    { s: 'Teşvik tutarı garanti mi?', c: 'Hayır. Tutar işyerinin durumuna göre değişir. Segika kazanç sözü vermez.' },
+    { s: 'Fiyatı nedir?', c: 'SGK Teşvik paketi 25 çalışana kadar aylık 1.850 TL’dir. Fiyat çalışan sayısına göre değişir. 500’den fazla çalışan için teklif verilir.' },
+  ]}
+/>

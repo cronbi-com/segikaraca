@@ -1,0 +1,34 @@
+---
+import Taban from '../../layouts/Taban.astro';
+import SayfaBasi from '../../components/SayfaBasi.astro';
+import Ikon from '../../components/Ikon.astro';
+import CtaBandi from '../../components/CtaBandi.astro';
+import { rehber } from '../../data/icerik';
+import { y } from '../../lib/yol';
+---
+<Taban baslik="SGK işveren rehberi" aciklama="İşverenin SGK yükümlülükleri, iş yeri denetimi, itiraz süreleri, idari para cezaları ve kontrol listesi.">
+  <SayfaBasi baslik="SGK işveren rehberi" giris="Bildirim süreleri, denetim ve cezalar tek yerde. Her yazı bir konuyu anlatır." etiket="Rehber" />
+  <section class="bolum bolum--sik">
+    <div class="kap rg">
+      {rehber.map((g) => (
+        <div class="rg__grup">
+          <h2>{g.grup}</h2>
+          <ul>{g.sayfalar.map((s) => <li><a href={y(s.yol)}>{s.ad}<Ikon ad="ok" boyut={18} /></a></li>)}</ul>
+        </div>
+      ))}
+      <div class="rg__grup">
+        <h2>SGK teşvikleri</h2>
+        <ul><li><a href={y('/kategori/sgk-tesvikleri/')}>Yürürlükteki teşvikler<Ikon ad="ok" boyut={18} /></a></li></ul>
+      </div>
+    </div>
+  </section>
+  <section class="bolum bolum--sik"><div class="kap"><CtaBandi baslik="Süreleri Segika takip etsin." metin="İş kazası, işgücü çizelgesi ve deneme süresi gibi tarihleri Segika kendiliğinden izler." /></div></section>
+</Taban>
+<style>
+  .rg { display: grid; gap: var(--b-6); }
+  @media (min-width: 64rem) { .rg { grid-template-columns: repeat(2, 1fr); } }
+  .rg h2 { font-size: var(--boy-baslik-3); }
+  .rg ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
+  .rg a { display: flex; justify-content: space-between; align-items: center; gap: var(--b-3); min-height: 3.5rem; padding: var(--b-3) var(--b-4); border-radius: var(--kose-2); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); transition: box-shadow var(--sure-kisa) var(--egri), background-color var(--sure-kisa) var(--egri); }
+  .rg a:hover { box-shadow: var(--golge-2); background: var(--renk-nane); }
+</style>

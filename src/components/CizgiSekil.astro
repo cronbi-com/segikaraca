@@ -1,0 +1,112 @@
+---
+// Hareketli çizgi çizimleri. İkon değildir. Bölümleri süsler.
+// Hareket simetrik eğriyle ileri geri gider. Hareketi azalt tercihinde durur.
+interface Props { tur: 'gunes' | 'kare' | 'cicek' | 'dalga' | 'grafik' | 'disli' | 'iplik' | 'vinc' | 'magaza' | 'kalp' | 'kalkan'; boyut?: number }
+const { tur, boyut = 104 } = Astro.props;
+const isinlar = Array.from({ length: 16 }, (_, i) => {
+  const a = (i * Math.PI * 2) / 16;
+  const ic = 26, dis = i % 2 ? 40 : 48;
+  return `M${(50 + Math.cos(a) * ic).toFixed(1)} ${(50 + Math.sin(a) * ic).toFixed(1)}L${(50 + Math.cos(a) * dis).toFixed(1)} ${(50 + Math.sin(a) * dis).toFixed(1)}`;
+});
+const yapraklar = Array.from({ length: 6 }, (_, i) => {
+  const a = (i * Math.PI * 2) / 6;
+  return { cx: (50 + Math.cos(a) * 12).toFixed(1), cy: (50 + Math.sin(a) * 12).toFixed(1) };
+});
+---
+<svg class={`cs cs--${tur}`} width={boyut} height={boyut} viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+  {tur === 'gunes' && (
+    <g>
+      <g class="cs__don">{isinlar.map((d) => <path d={d} />)}</g>
+      <circle cx="50" cy="50" r="18" class="cs__nefes" />
+      <circle cx="50" cy="50" r="12" />
+    </g>
+  )}
+  {tur === 'kare' && (
+    <g>
+      <rect x="8" y="8" width="84" height="84" rx="6" />
+      {[0, 1, 2, 3, 4].map((i) => (
+        <rect class="cs__kat" style={`--k:${i}`} x={18 + i * 7} y={18 + i * 7} width={64 - i * 14} height={64 - i * 14} rx={6 - i} />
+      ))}
+    </g>
+  )}
+  {tur === 'cicek' && (
+    <g>
+      <circle cx="50" cy="50" r="44" />
+      <g class="cs__don cs__don--yavas">
+        {yapraklar.map((p) => <circle cx={p.cx} cy={p.cy} r="12" />)}
+        <circle cx="50" cy="50" r="12" />
+        <circle cx="50" cy="50" r="24" />
+      </g>
+    </g>
+  )}
+  {tur === 'dalga' && (
+    <g>
+      {[0, 1, 2, 3].map((i) => <path class="cs__kat" style={`--k:${i}`} d={`M6 ${38 + i * 9}C24 ${24 + i * 9} 38 ${52 + i * 9} 50 ${38 + i * 9}S76 ${24 + i * 9} 94 ${38 + i * 9}`} />)}
+    </g>
+  )}
+  {tur === 'grafik' && (
+    <g>
+      <path d="M12 86h76M12 86V14" />
+      {[0, 1, 2, 3, 4].map((i) => <rect class="cs__cubuk" style={`--k:${i}`} x={20 + i * 14} y={70 - i * 10} width="8" height={16 + i * 10} rx="1.5" />)}
+      <path class="cs__ciz" d="M20 62L34 54 48 46 62 34 76 22" />
+    </g>
+  )}
+  {tur === 'disli' && (
+    <g class="cs__don cs__don--yavas">
+      <circle cx="50" cy="50" r="14" />
+      <path d="M50 18v8M50 74v8M18 50h8M74 50h8M27.4 27.4l5.7 5.7M66.9 66.9l5.7 5.7M27.4 72.6l5.7-5.7M66.9 33.1l5.7-5.7" />
+      <circle cx="50" cy="50" r="26" />
+    </g>
+  )}
+  {tur === 'iplik' && (
+    <g>
+      <ellipse cx="50" cy="24" rx="24" ry="7" />
+      <ellipse cx="50" cy="76" rx="24" ry="7" />
+      {[0, 1, 2, 3, 4, 5].map((i) => <path class="cs__kat" style={`--k:${i}`} d={`M27 ${32 + i * 7}Q50 ${40 + i * 7} 73 ${32 + i * 7}`} />)}
+    </g>
+  )}
+  {tur === 'vinc' && (
+    <g>
+      <path d="M30 90V14M30 14h56M30 26l12-12M86 14v8" />
+      <path class="cs__sallan" d="M74 14v34M68 48h12v10H68z" />
+      <path d="M18 90h28" />
+    </g>
+  )}
+  {tur === 'magaza' && (
+    <g>
+      <path d="M14 40l8-22h56l8 22M14 40h72M18 40v46h64V40M40 86V60h20v26" />
+      <path class="cs__kat" style="--k:1" d="M14 40c0 6 6 9 12 9s12-3 12-9c0 6 6 9 12 9s12-3 12-9c0 6 6 9 12 9s12-3 12-9" />
+    </g>
+  )}
+  {tur === 'kalp' && (
+    <g>
+      <path class="cs__nefes" d="M50 82S18 62 18 38a16 16 0 0132-6 16 16 0 0132 6c0 24-32 44-32 44z" />
+      <path class="cs__ciz" d="M22 52h18l6-12 8 22 6-10h18" />
+    </g>
+  )}
+  {tur === 'kalkan' && (
+    <g>
+      <path d="M50 10l32 12v24c0 20-14 36-32 44-18-8-32-24-32-44V22z" />
+      <path class="cs__ciz" d="M36 50l10 10 18-20" />
+    </g>
+  )}
+</svg>
+
+<style>
+  .cs { display: block; }
+  @media (prefers-reduced-motion: no-preference) {
+    .cs__don { transform-origin: 50px 50px; animation: cs-don var(--sure-dongu) var(--egri) infinite alternate; }
+    .cs__don--yavas { animation-duration: calc(var(--sure-dongu) * 1.6); }
+    .cs__nefes { transform-origin: 50px 50px; animation: cs-nefes calc(var(--sure-dongu) / 2) var(--egri) infinite alternate; }
+    .cs__kat { transform-origin: 50px 50px; animation: cs-kat calc(var(--sure-dongu) / 1.5) var(--egri) infinite alternate; animation-delay: calc(var(--k) * var(--sure-sira) * 2); }
+    .cs__cubuk { transform-box: fill-box; transform-origin: bottom; animation: cs-cubuk calc(var(--sure-dongu) / 2) var(--egri) infinite alternate; animation-delay: calc(var(--k) * var(--sure-sira) * 2); }
+    .cs__ciz { stroke-dasharray: 120; animation: cs-ciz calc(var(--sure-dongu) / 1.5) var(--egri) infinite alternate; }
+    .cs__sallan { transform-origin: 74px 14px; animation: cs-sallan calc(var(--sure-dongu) / 2) var(--egri) infinite alternate; }
+  }
+  @keyframes cs-don { from { transform: rotate(-18deg); } to { transform: rotate(18deg); } }
+  @keyframes cs-nefes { from { transform: scale(0.92); } to { transform: scale(1.06); } }
+  @keyframes cs-kat { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+  @keyframes cs-cubuk { from { transform: scaleY(0.7); } to { transform: scaleY(1); } }
+  @keyframes cs-ciz { from { stroke-dashoffset: 120; } to { stroke-dashoffset: 0; } }
+  @keyframes cs-sallan { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+</style>

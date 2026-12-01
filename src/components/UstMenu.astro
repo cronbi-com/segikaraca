@@ -1,0 +1,229 @@
+---
+import Logo from './Logo.astro';
+import Ikon from './Ikon.astro';
+import { y } from '../lib/yol';
+import { urunler } from '../data/urunler';
+import { uygulama } from '../data/site';
+
+const menuler = [
+  {
+    ad: 'Ürünler',
+    kolonlar: [
+      { baslik: 'SGK otomasyonu', ogeler: urunler.map((u) => ({ ad: u.ad, alt: u.slogan, yol: u.yol })) },
+      {
+        baslik: 'Daha fazlası',
+        ogeler: [
+          { ad: 'Tanıtım videoları ve broşür', alt: '7 kısa video ve PDF broşür', yol: '/program-ozellikleri/tanitim-videolari-ve-brosur/' },
+          { ad: 'SGK entegrasyonu', alt: 'Luca, Logo, Mikro, ETA ve Web API', yol: '/program-ozellikleri/sgk-entegrasyonu/' },
+          { ad: 'Sektörel faydalar', alt: 'Hangi sektör ne kazanır', yol: '/program-ozellikleri/sektorler/' },
+        ],
+      },
+    ],
+  },
+  {
+    ad: 'Rehber',
+    kolonlar: [
+      {
+        baslik: 'Bilgi',
+        ogeler: [
+          { ad: 'SGK işveren rehberi', alt: 'Yükümlülükler, denetim ve cezalar', yol: '/kategori/sgk-isveren-rehberi/' },
+          { ad: 'SGK teşvikleri', alt: 'Yürürlükteki teşvikler ve şartları', yol: '/kategori/sgk-tesvikleri/' },
+          { ad: 'SGK kontrol listesi', alt: 'Her yükümlülük ve süresi', yol: '/sgk-isveren-rehberi/sgk-kontrol-listesi/' },
+          { ad: 'İdari para cezaları', alt: 'Hangi ihlale hangi ceza', yol: '/sgk-isveren-rehberi/sgk-idari-para-cezalari/' },
+        ],
+      },
+    ],
+  },
+  { ad: 'Danışmanlık', yol: '/danismanlik-hizmetleri/' },
+  { ad: 'Fiyatlar', yol: '/program-ozellikleri/fiyatlandirma/' },
+  {
+    ad: 'Kurumsal',
+    kolonlar: [
+      {
+        baslik: 'Segika',
+        ogeler: [
+          { ad: 'Hakkımızda', alt: 'Segika’yı tanıyın', yol: '/hakkimizda/' },
+          { ad: 'İş ortaklığı', alt: 'Mali müşavir ve danışmanlar için', yol: '/is-ortakligi/' },
+          { ad: 'Duyurular', alt: 'Yeni özellikler', yol: '/duyurular/' },
+          { ad: 'İletişim', alt: 'Adres, telefon ve form', yol: '/iletisim/' },
+        ],
+      },
+    ],
+  },
+];
+const simdi = Astro.url.pathname;
+---
+<header class="ust" data-ust>
+  <div class="ust__ic kap">
+    <a class="ust__logo" href={y('/')} aria-label="Segika ana sayfa"><Logo /></a>
+
+    <nav class="ust__nav" aria-label="Ana menü" data-nav>
+      <ul class="ust__liste">
+        {menuler.map((m, i) => (
+          <li class="ust__oge" data-menu-oge>
+            {m.yol ? (
+              <a class="ust__bag" href={y(m.yol)} aria-current={simdi === y(m.yol) ? 'page' : undefined}>{m.ad}</a>
+            ) : (
+              <>
+                <button class="ust__bag" type="button" aria-expanded="false" aria-controls={`menu-${i}`} data-menu-dugme>
+                  {m.ad}<Ikon ad="asagi" boyut={16} />
+                </button>
+                <div class="ust__panel" id={`menu-${i}`} data-menu-panel>
+                  <div class="ust__panel-ic">
+                    {m.kolonlar!.map((k) => (
+                      <div class="ust__kolon">
+                        <p class="ust__kolon-baslik">{k.baslik}</p>
+                        <ul>
+                          {k.ogeler.map((o) => (
+                            <li><a href={y(o.yol)}><span class="ust__ad">{o.ad}</span><span class="ust__alt">{o.alt}</span></a></li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </>
+            )}
+          </li>
+        ))}
+      </ul>
+      <div class="ust__mobil-cta">
+        <a class="dugme dugme--ana dugme--tam" href={uygulama.kayit}>Ücretsiz deneyin</a>
+        <a class="dugme dugme--ikincil dugme--tam" href={uygulama.giris}>Üye girişi</a>
+      </div>
+    </nav>
+
+    <div class="ust__cta">
+      <a class="ust__giris" href={uygulama.giris}>Üye girişi</a>
+      <a class="dugme dugme--ana" href={uygulama.kayit}>Ücretsiz deneyin</a>
+    </div>
+
+    <button class="ust__mobil" type="button" aria-expanded="false" aria-controls="mobil-menu" data-mobil-dugme>
+      <span class="gizli" data-mobil-etiket>Menüyü aç</span>
+      <span class="ust__mobil-ikon" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<style>
+  .ust { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--renk-zemin) 88%, transparent); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); transition: box-shadow var(--sure-orta) var(--egri); }
+  .ust[data-kaydi] { box-shadow: 0 1px 0 var(--renk-cizgi); }
+  .ust__ic { display: flex; align-items: center; gap: var(--b-4); min-height: 4.25rem; }
+  .ust__logo { display: inline-flex; padding-block: var(--b-2); margin-right: auto; text-decoration: none; }
+  .ust__nav { display: none; }
+  .ust__cta { display: none; }
+  .ust__giris { color: var(--renk-murekkep); font-weight: 500; text-decoration: none; padding: var(--b-2); }
+  .ust__giris:hover { color: var(--renk-turkuaz-koyu); }
+
+  .ust__mobil { display: inline-grid; place-items: center; width: var(--dokunma); height: var(--dokunma); border: 0; border-radius: var(--kose-tam); background: var(--renk-yuzey); box-shadow: var(--golge-1); cursor: pointer; }
+  .ust__mobil-ikon { display: grid; gap: 4px; width: 18px; }
+  .ust__mobil-ikon span { display: block; height: 2px; background: var(--renk-murekkep); border-radius: 2px; transition: transform var(--sure-orta) var(--egri), opacity var(--sure-orta) var(--egri); }
+  .ust__mobil[aria-expanded='true'] .ust__mobil-ikon span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .ust__mobil[aria-expanded='true'] .ust__mobil-ikon span:nth-child(2) { opacity: 0; }
+  .ust__mobil[aria-expanded='true'] .ust__mobil-ikon span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+  .ust__liste { list-style: none; margin: 0; padding: 0; }
+  .ust__bag { display: inline-flex; align-items: center; gap: var(--b-1); min-height: var(--dokunma); padding: var(--b-2) var(--b-3); border: 0; background: none; font: inherit; font-weight: 500; color: var(--renk-murekkep); text-decoration: none; cursor: pointer; border-radius: var(--kose-1); }
+  .ust__bag :global(.ikon) { transition: transform var(--sure-orta) var(--egri); }
+  .ust__bag[aria-expanded='true'] :global(.ikon) { transform: rotate(180deg); }
+  .ust__bag[aria-current='page'] { color: var(--renk-yesil-koyu); }
+
+  .ust__kolon-baslik { font-family: var(--yazi-es); font-size: var(--boy-kucuk); letter-spacing: 0.08em; text-transform: uppercase; color: var(--renk-soluk); margin-bottom: var(--b-2); }
+  .ust__kolon ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-1); }
+  .ust__kolon a { display: grid; gap: 2px; padding: var(--b-2) var(--b-3); border-radius: var(--kose-1); text-decoration: none; color: var(--renk-murekkep); transition: background-color var(--sure-kisa) var(--egri); }
+  .ust__kolon a:hover { background: var(--renk-yuzey-2); }
+  .ust__ad { font-weight: 600; }
+  .ust__alt { font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+
+  /* Mobil menü: 64rem altında tam ekran panel */
+  @media (max-width: 63.99rem) {
+    .ust__nav { position: fixed; inset: 4.25rem 0 0; display: flex; flex-direction: column; gap: var(--b-5); padding: var(--b-4) var(--kenar-bosluk) var(--b-7); background: var(--renk-zemin); overflow-y: auto; overscroll-behavior: contain; visibility: hidden; opacity: 0; transform: translateY(-8px); transition: opacity var(--sure-orta) var(--egri), transform var(--sure-orta) var(--egri), visibility var(--sure-orta) var(--egri); }
+    .ust__nav[data-acik] { visibility: visible; opacity: 1; transform: none; transition: opacity var(--sure-orta) var(--egri), transform var(--sure-orta) var(--egri), visibility var(--sure-orta) var(--egri); }
+    .ust__liste { display: grid; gap: var(--b-1); }
+    .ust__oge { border-bottom: var(--cizgi); }
+    .ust__bag { width: 100%; justify-content: space-between; font-size: var(--boy-orta); padding-inline: 0; }
+    .ust__panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--sure-orta) var(--egri); }
+    .ust__panel[data-acik] { grid-template-rows: 1fr; }
+    .ust__panel-ic { overflow: hidden; display: grid; gap: var(--b-4); }
+    .ust__panel[data-acik] .ust__panel-ic { padding-bottom: var(--b-4); }
+    .ust__kolon a { padding-inline: 0; }
+    .ust__mobil-cta { display: grid; gap: var(--b-3); }
+  }
+
+  @media (min-width: 64rem) {
+    .ust__mobil { display: none; }
+    .ust__nav { display: block; }
+    .ust__cta { display: flex; align-items: center; gap: var(--b-3); }
+    .ust__liste { display: flex; gap: var(--b-1); }
+    .ust__oge { position: relative; }
+    .ust__mobil-cta { display: none; }
+    .ust__panel { position: absolute; top: calc(100% + 8px); left: -1rem; min-width: 20rem; padding: var(--b-4); background: var(--renk-yuzey); border-radius: var(--kose-2); box-shadow: var(--golge-3); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity var(--sure-orta) var(--egri), transform var(--sure-orta) var(--egri), visibility var(--sure-orta) var(--egri); }
+    .ust__panel[data-acik] { opacity: 1; visibility: visible; transform: none; transition: opacity var(--sure-orta) var(--egri), transform var(--sure-orta) var(--egri), visibility var(--sure-orta) var(--egri); }
+    .ust__panel-ic { display: flex; gap: var(--b-5); }
+    .ust__kolon { min-width: 17rem; }
+    .ust__oge:first-child .ust__panel-ic { width: 40rem; }
+  }
+</style>
+
+<script>
+  const ust = document.querySelector<HTMLElement>('[data-ust]')!;
+  const nav = ust.querySelector<HTMLElement>('[data-nav]')!;
+  const mobilDugme = ust.querySelector<HTMLButtonElement>('[data-mobil-dugme]')!;
+  const mobilEtiket = ust.querySelector<HTMLElement>('[data-mobil-etiket]')!;
+  const genis = window.matchMedia('(min-width: 64rem)');
+  const ince = window.matchMedia('(hover: hover) and (pointer: fine)');
+
+  const panelAyarla = (dugme: HTMLButtonElement, acik: boolean) => {
+    dugme.setAttribute('aria-expanded', String(acik));
+    const panel = document.getElementById(dugme.getAttribute('aria-controls')!);
+    panel?.toggleAttribute('data-acik', acik);
+  };
+  const hepsiniKapat = (haric?: HTMLButtonElement) => {
+    ust.querySelectorAll<HTMLButtonElement>('[data-menu-dugme]').forEach((d) => d !== haric && panelAyarla(d, false));
+  };
+
+  ust.querySelectorAll<HTMLButtonElement>('[data-menu-dugme]').forEach((dugme) => {
+    const oge = dugme.closest<HTMLElement>('[data-menu-oge]')!;
+    dugme.addEventListener('click', () => {
+      const acik = dugme.getAttribute('aria-expanded') !== 'true';
+      hepsiniKapat(dugme);
+      panelAyarla(dugme, acik);
+    });
+    let zaman = 0;
+    oge.addEventListener('pointerenter', () => {
+      if (!genis.matches || !ince.matches) return;
+      clearTimeout(zaman);
+      hepsiniKapat(dugme);
+      panelAyarla(dugme, true);
+    });
+    oge.addEventListener('pointerleave', () => {
+      if (!genis.matches || !ince.matches) return;
+      zaman = window.setTimeout(() => panelAyarla(dugme, false), 160);
+    });
+    oge.addEventListener('focusout', (e) => {
+      if (genis.matches && !oge.contains(e.relatedTarget as Node)) panelAyarla(dugme, false);
+    });
+  });
+
+  const mobilAyarla = (acik: boolean) => {
+    mobilDugme.setAttribute('aria-expanded', String(acik));
+    mobilEtiket.textContent = acik ? 'Menüyü kapat' : 'Menüyü aç';
+    nav.toggleAttribute('data-acik', acik);
+    document.documentElement.style.overflow = acik ? 'hidden' : '';
+    if (!acik) hepsiniKapat();
+  };
+  mobilDugme.addEventListener('click', () => mobilAyarla(mobilDugme.getAttribute('aria-expanded') !== 'true'));
+  genis.addEventListener('change', () => mobilAyarla(false));
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const acikDugme = ust.querySelector<HTMLButtonElement>('[data-menu-dugme][aria-expanded="true"]');
+    if (acikDugme) { panelAyarla(acikDugme, false); acikDugme.focus(); return; }
+    if (mobilDugme.getAttribute('aria-expanded') === 'true') { mobilAyarla(false); mobilDugme.focus(); }
+  });
+  document.addEventListener('click', (e) => { if (!ust.contains(e.target as Node)) hepsiniKapat(); });
+
+  const kaydir = () => ust.toggleAttribute('data-kaydi', window.scrollY > 8);
+  kaydir();
+  window.addEventListener('scroll', kaydir, { passive: true });
+</script>

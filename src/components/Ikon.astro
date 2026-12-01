@@ -1,0 +1,31 @@
+---
+// Çizgisel ikonlar. Hepsi aynı çizgi kalınlığını kullanır.
+interface Props { ad: string; boyut?: number }
+const { ad, boyut = 20 } = Astro.props;
+const yollar: Record<string, string> = {
+  ok: 'M5 12h14M13 6l6 6-6 6',
+  'ok-cikis': 'M7 17L17 7M9 7h8v8',
+  asagi: 'M6 9l6 6 6-6',
+  menu: 'M4 7h16M4 12h16M4 17h16',
+  kapat: 'M6 6l12 12M18 6L6 18',
+  tik: 'M5 12.5l4.5 4.5L19 7.5',
+  tire: 'M6 12h12',
+  arti: 'M12 6v12M6 12h12',
+  telefon: 'M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z',
+  posta: 'M4 6h16v12H4zM4 7l8 6 8-6',
+  konum: 'M12 21s-7-6.2-7-11.5A7 7 0 0112 3a7 7 0 017 6.5C19 14.8 12 21 12 21zM12 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z',
+  oynat: 'M8 5v14l11-7z',
+  indir: 'M12 4v11M7 10l5 5 5-5M5 20h14',
+  hesap: 'M6 3h12v18H6zM9 7h6M9 11h2M13 11h2M9 15h2M13 15h2',
+  kalp: 'M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z',
+  kimlik: 'M4 6h16v12H4zM8 10.5a1.8 1.8 0 103.6 0 1.8 1.8 0 00-3.6 0M7 15c.6-1.4 1.7-2 2.8-2s2.2.6 2.8 2M14 10h4M14 13h3',
+  cizelge: 'M4 5h16v14H4zM4 10h16M10 10v9',
+  rapor: 'M5 20V10M10 20V4M15 20v-7M20 20V8',
+  insan: 'M9 11a3 3 0 100-6 3 3 0 000 6zM3 20c.8-3.4 3.2-5 6-5s5.2 1.6 6 5M16 5.5a3 3 0 010 5.6M18 15c1.6.6 2.6 2.2 3 5',
+  belge: 'M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6',
+  kalkan: 'M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z',
+  whatsapp: 'M4 20l1.3-3.9A8 8 0 1112 20a8 8 0 01-3.8-1zM9 8.5c0 3.3 3.2 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2.4-1.8-2.8-2.8l.8-1-1-2z',
+};
+const d = yollar[ad] ?? yollar.ok;
+---
+<svg class="ikon" width={boyut} height={boyut} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d={d} /></svg>

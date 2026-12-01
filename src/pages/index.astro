@@ -1,0 +1,208 @@
+---
+import Taban from '../layouts/Taban.astro';
+import Ikon from '../components/Ikon.astro';
+import CizgiSekil from '../components/CizgiSekil.astro';
+import YoneticiPaneli from '../components/YoneticiPaneli.astro';
+import OlcekBandi from '../components/OlcekBandi.astro';
+import UrunSekmeleri from '../components/UrunSekmeleri.astro';
+import AdimBantlari from '../components/AdimBantlari.astro';
+import ModulMatrisi from '../components/ModulMatrisi.astro';
+import SektorAkordeonu from '../components/SektorAkordeonu.astro';
+import LogoSeridi from '../components/LogoSeridi.astro';
+import FiyatHesabi from '../components/FiyatHesabi.astro';
+import DanismanlikKartlari from '../components/DanismanlikKartlari.astro';
+import Sss from '../components/Sss.astro';
+import CtaBandi from '../components/CtaBandi.astro';
+import { urunler } from '../data/urunler';
+import { uygulama, iletisim } from '../data/site';
+import { genelSss } from '../data/sss';
+import { rehber } from '../data/icerik';
+import { y } from '../lib/yol';
+
+const vizite = urunler.find((u) => u.kod === 'vizite')!;
+---
+<Taban baslik="Segika · SGK teşvik ve otomasyon yazılımı" aciklama="Segika SGK teşvik hesabını yapar. Sağlık raporu, kimlik ve İŞKUR bildirimlerini kendiliğinden yürütür.">
+  <section class="kh">
+    <div class="kh__cizim kh__cizim--1" aria-hidden="true"><CizgiSekil tur="cicek" boyut={220} /></div>
+    <div class="kh__cizim kh__cizim--2" aria-hidden="true"><CizgiSekil tur="kare" boyut={140} /></div>
+    <div class="kap kh__ic">
+      <div class="kh__metin">
+        <p class="ust-etiket">SGK teşvik ve otomasyon yazılımı</p>
+        <h1>SGK işleri <span class="kh__vurgu">kendiliğinden</span> yürür.</h1>
+        <p class="kh__giris">Segika teşvik hesabını dakikalar içinde yapar. Sağlık raporu, kimlik ve İŞKUR bildirimlerini sizin yerinize yürütür.</p>
+        <div class="dugme-sira">
+          <a class="dugme dugme--ana dugme--buyuk" href={uygulama.kayit}>Ücretsiz deneyin<Ikon ad="ok" /></a>
+          <a class="dugme dugme--ikincil dugme--buyuk" href={y('/iletisim/#form')}>Sizi arayalım</a>
+        </div>
+        <p class="kh__alt"><Ikon ad="telefon" boyut={18} /><a href={iletisim.telefonHref}>{iletisim.telefon}</a><span aria-hidden="true">·</span><a href={iletisim.whatsapp}>WhatsApp</a></p>
+      </div>
+      <div class="kh__gorsel">
+        <div class="kh__panel kenar-canli">
+          <YoneticiPaneli baslik={vizite.panel.baslik} satirlar={vizite.panel.satirlar} etkin="Vizite" />
+        </div>
+        <div class="kh__rozet" aria-hidden="true">
+          <span class="kh__rozet-ikon"><Ikon ad="hesap" /></span>
+          <span><strong>Teşvik hesabı hazır</strong><small>7 teşvik · çalışan bazında</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum bolum--sik" aria-labelledby="olcek-baslik">
+    <div class="kap">
+      <h2 id="olcek-baslik" class="gizli">Segika’nın ölçeği</h2>
+      <OlcekBandi />
+    </div>
+  </section>
+
+  <section class="bolum bolum--beyaz" id="urunler" aria-labelledby="urun-baslik">
+    <div class="kap">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">Tek panel, yedi ürün</p>
+        <h2 id="urun-baslik">Hangi işi kolaylaştırmak istiyorsunuz?</h2>
+        <p>Bir ürün seçin. Ekranda örnek veriyle nasıl çalıştığını görün.</p>
+      </div>
+      <UrunSekmeleri />
+    </div>
+  </section>
+
+  <section class="bolum" aria-labelledby="nasil-baslik">
+    <div class="kap">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">Nasıl çalışır</p>
+        <h2 id="nasil-baslik">Üç adımda sonuç.</h2>
+      </div>
+      <AdimBantlari adimlar={[
+        { baslik: 'Verileriniz bir araya gelir.', metin: 'Segika SGK’ya ve bordro programınıza bağlanır. İşyeri, sicil ve çalışan bilgisi tek yerde toplanır.', sekil: 'gunes' },
+        { baslik: 'Segika kontrol eder.', metin: 'Teşvikler çalışan bazında hesaplanır. Yeni rapor, giriş ve çıkış kendiliğinden fark edilir.', sekil: 'kare' },
+        { baslik: 'Sonuç hazır olur.', metin: 'Raporlar indirilir. Bildirimler kurala göre gönderilir. Siz yalnız onay verirsiniz.', sekil: 'cicek' },
+      ]} />
+    </div>
+  </section>
+
+  <section class="bolum bolum--beyaz" aria-labelledby="matris-baslik">
+    <div class="kap belir">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">Karşılaştırma</p>
+        <h2 id="matris-baslik">Hangi modül hangi işi yapıyor?</h2>
+        <p>Soldaki sütunda sizi uğraştıran işi bulun. Satırı takip edin.</p>
+      </div>
+      <ModulMatrisi />
+    </div>
+  </section>
+
+  <section class="bolum" aria-labelledby="sektor-baslik">
+    <div class="kap">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">Sektörler</p>
+        <h2 id="sektor-baslik">Mali müşavirlikten çok şubeli üreticiye.</h2>
+        <p>Şartları sağlayan her özel sektör işletmesi teşvik alabilir. Her sektörün ihtiyacı farklıdır.</p>
+      </div>
+      <SektorAkordeonu />
+    </div>
+  </section>
+
+  <section class="bolum bolum--sik" aria-labelledby="entegrasyon-baslik">
+    <div class="kap">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">Entegrasyon</p>
+        <h2 id="entegrasyon-baslik">Bordro programınızı değiştirmeyin.</h2>
+        <p>Segika kullandığınız programla birlikte çalışır.</p>
+      </div>
+    </div>
+    <LogoSeridi />
+  </section>
+
+  <section class="bolum bolum--beyaz" aria-labelledby="fiyat-baslik">
+    <div class="kap">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">Fiyatlar</p>
+        <h2 id="fiyat-baslik">Çalışan sayınızı seçin, fiyatı görün.</h2>
+        <p>Kaydırıcıyı çekin. Fiyatlar her pakette hemen değişir.</p>
+      </div>
+      <FiyatHesabi />
+      <p class="tum-bag"><a class="dugme dugme--ikincil" href={y('/program-ozellikleri/fiyatlandirma/')}>Paketleri karşılaştırın<Ikon ad="ok" /></a></p>
+    </div>
+  </section>
+
+  <section class="bolum" aria-labelledby="danisman-baslik">
+    <div class="kap">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">Danışmanlık</p>
+        <h2 id="danisman-baslik">Yazılımın yanında uzman desteği.</h2>
+        <p>İş hukuku, insan kaynakları ve işe alımda kurumunuza özel destek verilir.</p>
+      </div>
+      <DanismanlikKartlari />
+    </div>
+  </section>
+
+  <section class="bolum bolum--gece" aria-labelledby="rehber-baslik">
+    <div class="kap rh">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">SGK işveren rehberi</p>
+        <h2 id="rehber-baslik">Yükümlülüğü bilmek cezadan ucuzdur.</h2>
+        <p>Bildirim süreleri, denetim ve idari para cezaları tek rehberde.</p>
+        <a class="dugme dugme--gece" href={y('/kategori/sgk-isveren-rehberi/')}>Rehberi açın<Ikon ad="ok" /></a>
+      </div>
+      <ul class="rh__liste">
+        {rehber.flatMap((g) => g.sayfalar).slice(0, 8).map((s) => (
+          <li><a href={y(s.yol)}>{s.ad}<Ikon ad="ok" boyut={18} /></a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="bolum" aria-labelledby="sss-baslik">
+    <div class="kap sss-duzen">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">Sık sorulan sorular</p>
+        <h2 id="sss-baslik">Başlamadan önce.</h2>
+        <p>Cevabını bulamadığınız soruyu bize yazın.</p>
+        <a class="dugme dugme--ikincil" href={iletisim.whatsapp}><Ikon ad="whatsapp" />WhatsApp ile sorun</a>
+      </div>
+      <Sss sorular={genelSss} />
+    </div>
+  </section>
+
+  <section class="bolum bolum--sik">
+    <div class="kap"><CtaBandi /></div>
+  </section>
+</Taban>
+
+<style>
+  .kh { position: relative; overflow: hidden; padding-block: var(--b-6) var(--b-8); background: radial-gradient(120% 80% at 85% 10%, var(--renk-nane) 0%, transparent 60%), var(--renk-zemin); }
+  .kh__cizim { position: absolute; color: var(--renk-turkuaz); opacity: 0.35; pointer-events: none; }
+  .kh__cizim--1 { right: -60px; bottom: -40px; }
+  .kh__cizim--2 { left: -30px; top: 30%; color: var(--renk-yesil); opacity: 0.25; }
+  .kh__ic { position: relative; display: grid; gap: var(--b-7); align-items: center; }
+  .kh h1 { font-size: clamp(2.6rem, 1.4rem + 6vw, 6rem); line-height: 0.98; margin-bottom: var(--b-5); }
+  .kh__vurgu { background: linear-gradient(90deg, var(--renk-yesil-koyu), var(--renk-turkuaz-koyu), var(--renk-mavi-koyu)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .kh__giris { font-size: var(--boy-buyuk); color: var(--renk-soluk); max-width: 34rem; }
+  .kh__metin .dugme-sira { margin-top: var(--b-5); }
+  .kh__alt { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b-2); margin-top: var(--b-4); color: var(--renk-soluk); }
+  .kh__alt a { color: var(--renk-murekkep); font-weight: 600; }
+  .kh__gorsel { position: relative; }
+  .kh__panel { --kenar-ic: var(--renk-yuzey); border-radius: var(--kose-3); }
+  .kh__rozet { position: absolute; left: -0.5rem; bottom: -1.5rem; display: flex; gap: var(--b-3); align-items: center; padding: var(--b-3) var(--b-4); border-radius: var(--kose-2); background: var(--renk-gece); color: var(--renk-gece-yazi); box-shadow: var(--golge-3); }
+  .kh__rozet small { display: block; color: var(--renk-gece-soluk); font-size: var(--boy-kucuk); }
+  .kh__rozet-ikon { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: var(--kose-1); background: var(--renk-yesil); color: var(--renk-gece); }
+  @media (prefers-reduced-motion: no-preference) {
+    .kh__rozet { animation: kh-yuz calc(var(--sure-dongu) / 1.5) var(--egri) infinite alternate; }
+  }
+  @keyframes kh-yuz { from { transform: translateY(0); } to { transform: translateY(-8px); } }
+  @media (min-width: 64rem) {
+    .kh { padding-block: var(--b-8) var(--b-9); }
+    .kh__ic { grid-template-columns: 1.1fr 1fr; }
+    .kh__rozet { left: -2.5rem; }
+  }
+  .tum-bag { margin-top: var(--b-5); text-align: center; }
+  .rh { display: grid; gap: var(--b-6); }
+  .rh .bolum-baslik { margin-bottom: 0; }
+  .rh__liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
+  .rh__liste a { display: flex; justify-content: space-between; align-items: center; gap: var(--b-3); min-height: 3.5rem; padding: var(--b-3) var(--b-4); border-radius: var(--kose-2); background: var(--renk-gece-2); color: var(--renk-gece-yazi); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
+  .rh__liste a:hover { background: var(--renk-turkuaz-koyu); color: var(--renk-yuzey); }
+  @media (min-width: 64rem) { .rh { grid-template-columns: 1fr 1.2fr; align-items: start; } .rh__liste { grid-template-columns: 1fr 1fr; } }
+  .sss-duzen { display: grid; gap: var(--b-5); }
+  .sss-duzen .bolum-baslik { margin-bottom: 0; }
+  @media (min-width: 64rem) { .sss-duzen { grid-template-columns: 1fr 1.6fr; align-items: start; } .sss-duzen .bolum-baslik { position: sticky; top: 6rem; } }
+</style>

@@ -1,0 +1,127 @@
+---
+// Reklam karşılama sayfası şablonu.
+// Tek hedef vardır: başvuru. Menü yoktur. Her bölüm aynı hedefe götürür.
+import Taban from '../layouts/Taban.astro';
+import Logo from './Logo.astro';
+import Ikon from './Ikon.astro';
+import BasvuruFormu from './BasvuruFormu.astro';
+import YoneticiPaneli from './YoneticiPaneli.astro';
+import CizgiSekil from './CizgiSekil.astro';
+import OlcekBandi from './OlcekBandi.astro';
+import LogoSeridi from './LogoSeridi.astro';
+import Sss from './Sss.astro';
+import type { PanelSatiri } from '../data/urunler';
+import { iletisim, uygulama } from '../data/site';
+import { y } from '../lib/yol';
+
+interface Props {
+  kod: 'tesvik' | 'otomasyon';
+  baslik: string;
+  ust: string;
+  vurgu: string;
+  giris: string;
+  maddeler: string[];
+  panelBaslik: string;
+  satirlar: PanelSatiri[];
+  faydalar: { baslik: string; metin: string; sekil: 'gunes' | 'kare' | 'cicek' }[];
+  sorular: { s: string; c: string }[];
+}
+const p = Astro.props;
+---
+<Taban baslik={p.baslik} aciklama={p.giris} dizine={false} sade>
+  <header slot="ust" class="ks-ust">
+    <div class="kap ks-ust__ic">
+      <a href={y('/')} aria-label="Segika ana sayfa"><Logo /></a>
+      <a class="ks-tel" href={iletisim.telefonHref}><Ikon ad="telefon" boyut={18} /><span>{iletisim.telefon}</span></a>
+    </div>
+  </header>
+
+  <section class="ks">
+    <div class="ks__cizim" aria-hidden="true"><CizgiSekil tur="gunes" boyut={260} /></div>
+    <div class="kap ks__ic">
+      <div class="ks__metin">
+        <p class="ust-etiket">{p.ust}</p>
+        <h1>{p.vurgu.split('|')[0]}<span class="ks__vurgu">{p.vurgu.split('|')[1]}</span>{p.vurgu.split('|')[2]}</h1>
+        <p class="ks__giris">{p.giris}</p>
+        <ul class="tik-liste ks__maddeler">{p.maddeler.map((m) => <li>{m}</li>)}</ul>
+        <div class="ks__panel"><YoneticiPaneli baslik={p.panelBaslik} satirlar={p.satirlar} /></div>
+      </div>
+      <div class="ks__form" id="form"><BasvuruFormu kaynak={`kampanya-${p.kod}`} urun={p.kod} baslik="Ücretsiz görüşme isteyin." aciklama="Bilgilerinizi bırakın. Segika ekibi sizi arar ve ekranı birlikte inceleriz." /></div>
+    </div>
+  </section>
+
+  <section class="bolum bolum--sik"><div class="kap"><OlcekBandi /></div></section>
+
+  <section class="bolum bolum--beyaz" aria-labelledby="fayda-baslik">
+    <div class="kap">
+      <h2 id="fayda-baslik" class="ks-orta">Segika ile ne değişir?</h2>
+      <ul class="ks-fayda">
+        {p.faydalar.map((f, i) => (
+          <li class="belir"><CizgiSekil tur={f.sekil} boyut={84} /><span class="ust-etiket">{String(i + 1).padStart(2, '0')}.</span><h3>{f.baslik}</h3><p>{f.metin}</p></li>
+        ))}
+      </ul>
+      <p class="ks-orta"><a class="dugme dugme--ana dugme--buyuk" href="#form">Sizi arayalım<Ikon ad="ok" /></a></p>
+    </div>
+  </section>
+
+  <section class="bolum bolum--sik"><div class="kap"><h2 class="ks-orta">Bordro programınızla çalışır.</h2></div><LogoSeridi /></section>
+
+  <section class="bolum" aria-labelledby="sss-baslik"><div class="kap ks-sss"><h2 id="sss-baslik">Sık sorulan sorular</h2><Sss sorular={p.sorular} ad={`ks-${p.kod}`} /></div></section>
+
+  <section class="ks-son bolum--gece">
+    <div class="kap ks-son__ic">
+      <h2>Bu ay başlayın.</h2>
+      <div class="dugme-sira">
+        <a class="dugme dugme--gece dugme--buyuk" href="#form">Sizi arayalım</a>
+        <a class="dugme dugme--buyuk ks-wa" href={iletisim.whatsapp}><Ikon ad="whatsapp" />WhatsApp</a>
+        <a class="ks-son__bag" href={uygulama.kayit}>Hemen hesap açın</a>
+      </div>
+    </div>
+  </section>
+
+  <footer slot="alt" class="ks-alt">
+    <div class="kap"><p>© 2026 Segika · <a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik politikası</a> · <a href={y('/')}>segika.com</a></p></div>
+  </footer>
+
+  <div class="ks-yapisik" data-yapisik>
+    <a class="dugme dugme--ana dugme--tam" href="#form">Ücretsiz görüşme isteyin</a>
+  </div>
+</Taban>
+
+<style>
+  .ks-ust { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--renk-zemin) 90%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+  .ks-ust__ic { display: flex; justify-content: space-between; align-items: center; min-height: 4rem; }
+  .ks-tel { display: inline-flex; align-items: center; gap: var(--b-2); min-height: var(--dokunma); font-weight: 600; color: var(--renk-murekkep); text-decoration: none; }
+  .ks { position: relative; overflow: hidden; padding-block: var(--b-5) var(--b-8); background: radial-gradient(100% 70% at 0% 0%, var(--renk-nane) 0%, transparent 60%), var(--renk-zemin); }
+  .ks__cizim { position: absolute; right: -80px; top: -60px; color: var(--renk-turkuaz); opacity: 0.25; }
+  .ks__ic { position: relative; display: grid; gap: var(--b-7); }
+  .ks h1 { font-size: clamp(2.5rem, 1.4rem + 5vw, 5rem); line-height: 1; }
+  .ks__vurgu { color: var(--renk-yesil-koyu); }
+  .ks__giris { font-size: var(--boy-buyuk); color: var(--renk-soluk); max-width: 36rem; }
+  .ks__maddeler { margin-block: var(--b-5); font-size: var(--boy-orta); }
+  .ks__panel { display: none; }
+  @media (min-width: 64rem) { .ks__ic { grid-template-columns: 1.1fr 1fr; align-items: start; } .ks__panel { display: block; max-width: 34rem; } .ks__form { position: sticky; top: 5rem; } }
+  .ks-orta { text-align: center; margin-inline: auto; }
+  .ks-fayda { list-style: none; margin: var(--b-6) 0; padding: 0; display: grid; gap: var(--b-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+  .ks-fayda li { display: flex; flex-direction: column; gap: var(--b-2); padding: var(--b-5); border-radius: var(--kose-3); background: var(--renk-zemin); color: var(--renk-turkuaz-koyu); }
+  .ks-fayda h3 { margin: 0; color: var(--renk-murekkep); font-size: var(--boy-buyuk); }
+  .ks-fayda p { margin: 0; color: var(--renk-soluk); }
+  .ks-sss { max-width: 52rem; display: grid; gap: var(--b-4); }
+  .ks-son { padding-block: var(--b-8); }
+  .ks-son__ic { display: grid; gap: var(--b-4); justify-items: start; }
+  .ks-wa { --d-zemin: var(--renk-yuzey); --d-yazi: var(--renk-murekkep); }
+  .ks-son__bag { color: var(--renk-nane); min-height: var(--dokunma); display: inline-flex; align-items: center; }
+  .ks-alt { padding: var(--b-5) 0 6rem; font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+  .ks-yapisik { position: fixed; left: var(--b-3); right: 5rem; bottom: calc(var(--b-3) + env(safe-area-inset-bottom)); z-index: 35; transform: translateY(0); transition: transform var(--sure-orta) var(--egri), opacity var(--sure-orta) var(--egri); }
+  .ks-yapisik[data-gizli] { transform: translateY(150%); opacity: 0; }
+  @media (min-width: 64rem) { .ks-yapisik { display: none; } }
+</style>
+
+<script>
+  // Telefonda alttaki sabit düğme, form görünürken gizlenir.
+  const yapisik = document.querySelector<HTMLElement>('[data-yapisik]');
+  const form = document.getElementById('form');
+  if (yapisik && form && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([g]) => yapisik.toggleAttribute('data-gizli', g.isIntersecting), { threshold: 0.15 }).observe(form);
+  }
+</script>

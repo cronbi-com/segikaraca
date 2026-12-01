@@ -1,0 +1,15 @@
+/* Uzun metin sayfaları: rehber, teşvik ve yasal metinler. */
+.yazi { font-size: var(--boy-orta); max-width: 46rem; }
+.yazi > * + * { margin-top: var(--b-4); }
+.yazi h2 { font-size: var(--boy-baslik-3); margin-top: var(--b-7); scroll-margin-top: 6rem; }
+.yazi h3, .yazi h4 { font-size: var(--boy-buyuk); margin-top: var(--b-6); }
+.yazi p, .yazi li { color: color-mix(in srgb, var(--renk-murekkep) 88%, transparent); }
+.yazi ul, .yazi ol { padding-left: 1.25rem; display: grid; gap: var(--b-2); }
+.yazi li::marker { color: var(--renk-yesil-koyu); }
+.yazi strong, .yazi b { color: var(--renk-murekkep); font-weight: 650; }
+.yazi blockquote { margin: var(--b-5) 0; padding: var(--b-5); border-radius: var(--kose-2); background: var(--renk-nane); }
+.yazi .tablo-kap { position: relative; overflow-x: auto; overscroll-behavior-x: contain; margin-block: var(--b-5); border-radius: var(--kose-2); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+.yazi table { width: 100%; min-width: 32rem; border-collapse: collapse; font-size: var(--boy-govde); }
+.yazi td, .yazi th { padding: var(--b-3) var(--b-4); text-align: left; vertical-align: top; border-bottom: var(--cizgi); }
+.yazi tr:first-child td { font-weight: 600; background: var(--renk-zemin); }
+.yazi tr:last-child td { border-bottom: 0; }

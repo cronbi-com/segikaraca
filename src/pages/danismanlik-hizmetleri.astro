@@ -1,0 +1,47 @@
+---
+import Taban from '../layouts/Taban.astro';
+import SayfaBasi from '../components/SayfaBasi.astro';
+import DanismanlikKartlari from '../components/DanismanlikKartlari.astro';
+import Adimlar from '../components/Adimlar.astro';
+import BasvuruFormu from '../components/BasvuruFormu.astro';
+import { danismanlik } from '../data/icerik';
+import { y, gorsel } from '../lib/yol';
+---
+<Taban baslik="Danışmanlık hizmetleri" aciklama="İş ve sosyal güvenlik hukuku, insan kaynakları yönetimi ve personel bulma danışmanlığı.">
+  <SayfaBasi baslik="İş hukuku ve insan kaynaklarında uzman desteği." giris="Üç hizmet birlikte çalışır. Hukuki riskleri önceden bulur. İK yapınızı kurumsallaştırır. Doğru adayı bulur." etiket="Danışmanlık">
+    <a class="dugme dugme--ana dugme--buyuk" href="#form">Görüşme isteyin</a>
+  </SayfaBasi>
+  <section class="bolum bolum--sik"><div class="kap"><DanismanlikKartlari tam /></div></section>
+  <section class="bolum bolum--beyaz">
+    <div class="kap dh-gorsel">
+      {danismanlik.map((d) => (
+        <a class="dh-kart belir" href={y(d.yol)}>
+          <img src={gorsel(d.gorsel)} alt="" loading="lazy" decoding="async" />
+          <span>{d.ad}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+  <section class="bolum" aria-labelledby="surec-baslik">
+    <div class="kap dh-surec">
+      <div class="bolum-baslik"><p class="ust-etiket">Süreç</p><h2 id="surec-baslik">İhtiyacınızı konuşarak başlarız.</h2></div>
+      <Adimlar adimlar={[
+        { baslik: 'Görüşme isteyin.', metin: 'Formu doldurun ya da bizi arayın. Danışmanlık ekibi sizi arar.' },
+        { baslik: 'Konuyu birlikte belirleriz.', metin: 'İşyerinizin yapısını ve sorunu konuşuruz. Gerekirse belgeleri inceleriz.' },
+        { baslik: 'Süreci birlikte yönetiriz.', metin: 'Denetimden uyuşmazlığa, işe alımdan İK düzenine kadar yanınızda oluruz.' },
+      ]} />
+    </div>
+  </section>
+  <section class="bolum bolum--sik" id="form"><div class="kap form-dar"><BasvuruFormu kaynak="danismanlik" baslik="Görüşme talebinizi bırakın." aciklama="Bilgilerinizi bırakın. Danışmanlık ekibi sizi arar." /></div></section>
+</Taban>
+<style>
+  .dh-gorsel { display: grid; gap: var(--b-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+  .dh-kart { position: relative; display: block; overflow: hidden; border-radius: var(--kose-3); color: var(--renk-yuzey); text-decoration: none; }
+  .dh-kart img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform var(--sure-uzun) var(--egri); }
+  .dh-kart:hover img { transform: scale(1.04); }
+  .dh-kart span { position: absolute; inset: auto 0 0; padding: var(--b-6) var(--b-5) var(--b-5); background: linear-gradient(transparent, color-mix(in srgb, var(--renk-gece) 90%, transparent)); font-weight: 600; font-size: var(--boy-buyuk); }
+  .dh-kart:hover { color: var(--renk-yuzey); }
+  .dh-surec { display: grid; gap: var(--b-5); }
+  @media (min-width: 64rem) { .dh-surec { grid-template-columns: 1fr 1.4fr; } }
+  .form-dar { max-width: 44rem; }
+</style>

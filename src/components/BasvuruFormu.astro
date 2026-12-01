@@ -1,0 +1,109 @@
+---
+// Başvuru ve teklif formu.
+// Form veriyi formAdresi'ne JSON olarak gönderir. Adres src/data/site.ts dosyasındadır.
+// Adres boşsa veri hiçbir yere gitmez. Form WhatsApp ve e-posta seçeneği sunar.
+import Ikon from './Ikon.astro';
+import { formAdresi, iletisim } from '../data/site';
+import { y } from '../lib/yol';
+interface Props { baslik?: string; aciklama?: string; kaynak: string; urun?: 'tesvik' | 'otomasyon' | 'genel' }
+const { baslik = 'Birlikte başlayalım.', aciklama = 'Bilgilerinizi bırakın. Segika ekibi sizi arar.', kaynak, urun = 'genel' } = Astro.props;
+const calisan = ['1–24', '25–99', '100–499', '500 ve üstü'];
+const ilgi = [
+  { kod: 'tesvik', ad: 'Teşvik hesabı' },
+  { kod: 'otomasyon', ad: 'SGK otomasyonu' },
+  { kod: 'danismanlik', ad: 'Danışmanlık' },
+];
+const id = `form-${kaynak}`;
+---
+<form class="bf kenar-canli" id={id} data-form data-adres={formAdresi} data-wa={iletisim.whatsapp} data-eposta={iletisim.eposta} data-kaynak={kaynak} novalidate>
+  <h2 class="bf__baslik">{baslik}</h2>
+  <p class="bf__aciklama">{aciklama}</p>
+
+  <div class="bf__alan">
+    <label for={`${id}-ad`}>Adınız ve soyadınız</label>
+    <input id={`${id}-ad`} name="ad" type="text" autocomplete="name" required aria-describedby={`${id}-ad-hata`} />
+    <p class="bf__hata" id={`${id}-ad-hata`} data-hata-icin="ad"></p>
+  </div>
+  <div class="bf__iki">
+    <div class="bf__alan">
+      <label for={`${id}-tel`}>Telefon numaranız</label>
+      <input id={`${id}-tel`} name="telefon" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required aria-describedby={`${id}-tel-hata`} />
+      <p class="bf__hata" id={`${id}-tel-hata`} data-hata-icin="telefon"></p>
+    </div>
+    <div class="bf__alan">
+      <label for={`${id}-eposta`}>İş e-posta adresiniz</label>
+      <input id={`${id}-eposta`} name="eposta" type="email" autocomplete="email" placeholder="adiniz@firma.com" aria-describedby={`${id}-eposta-hata`} />
+      <p class="bf__hata" id={`${id}-eposta-hata`} data-hata-icin="eposta"></p>
+    </div>
+  </div>
+  <div class="bf__alan">
+    <label for={`${id}-firma`}>Firma adı</label>
+    <input id={`${id}-firma`} name="firma" type="text" autocomplete="organization" />
+  </div>
+
+  <fieldset class="bf__secim">
+    <legend>Çalışan sayısı</legend>
+    <div class="bf__cipler">
+      {calisan.map((c, i) => (
+        <label class="bf__cip"><input type="radio" name="calisan" value={c} checked={i === 0} /><span>{c}</span></label>
+      ))}
+    </div>
+  </fieldset>
+
+  <fieldset class="bf__secim">
+    <legend>İlgilendiğiniz konu</legend>
+    <div class="bf__cipler">
+      {ilgi.map((g) => (
+        <label class="bf__cip"><input type="checkbox" name="ilgi" value={g.kod} checked={g.kod === urun} /><span>{g.ad}</span></label>
+      ))}
+    </div>
+  </fieldset>
+
+  <label class="bf__onay">
+    <input type="checkbox" name="onay" required aria-describedby={`${id}-onay-hata`} />
+    <span>Bilgilerimin beni aramak için kullanılmasını kabul ediyorum. <a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik politikasını</a> okudum.</span>
+  </label>
+  <p class="bf__hata" id={`${id}-onay-hata`} data-hata-icin="onay"></p>
+
+  <button class="dugme dugme--ana dugme--buyuk dugme--tam" type="submit">Beni arayın<Ikon ad="ok" /></button>
+
+  <div class="bf__sonuc" role="status" aria-live="polite" data-sonuc></div>
+</form>
+
+<style>
+  .bf { --kenar-ic: var(--renk-yuzey); display: grid; gap: var(--b-4); padding: var(--b-5); border-radius: var(--kose-3); background: var(--renk-yuzey); box-shadow: var(--golge-3); color: var(--renk-murekkep); }
+  @media (min-width: 40rem) { .bf { padding: var(--b-6); } }
+  .bf__baslik { font-size: var(--boy-baslik-3); margin: 0; }
+  .bf__aciklama { color: var(--renk-soluk); margin: 0; }
+  .bf__alan { display: grid; gap: var(--b-1); }
+  .bf__iki { display: grid; gap: var(--b-4); }
+  @media (min-width: 40rem) { .bf__iki { grid-template-columns: 1fr 1fr; } }
+  .bf label, .bf legend { font-weight: 600; font-size: var(--boy-kucuk); }
+  .bf input[type='text'], .bf input[type='tel'], .bf input[type='email'] { width: 100%; min-height: 3rem; padding: var(--b-3) var(--b-4); border: 1px solid var(--renk-cizgi); border-radius: var(--kose-1); background: var(--renk-zemin); color: var(--renk-murekkep); font: inherit; font-size: var(--boy-govde); transition: border-color var(--sure-kisa) var(--egri), background-color var(--sure-kisa) var(--egri); }
+  .bf input::placeholder { color: var(--renk-soluk); }
+  .bf input:hover { border-color: var(--renk-turkuaz); }
+  .bf input:focus { background: var(--renk-yuzey); border-color: var(--renk-turkuaz-koyu); }
+  .bf input[aria-invalid='true'] { border-color: var(--renk-hata); }
+  .bf__hata { margin: 0; min-height: 0; color: var(--renk-hata); font-size: var(--boy-kucuk); }
+  .bf__hata:empty { display: none; }
+  .bf__secim { border: 0; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
+  .bf__secim legend { padding: 0; margin-bottom: var(--b-2); }
+  .bf__cipler { display: flex; flex-wrap: wrap; gap: var(--b-2); }
+  .bf__cip { position: relative; cursor: pointer; }
+  .bf__cip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .bf__cip span { display: inline-flex; align-items: center; min-height: var(--dokunma); padding: var(--b-2) var(--b-4); border-radius: var(--kose-tam); background: var(--renk-zemin); box-shadow: inset 0 0 0 1px var(--renk-cizgi); font-weight: 500; font-size: var(--boy-govde); transition: background-color var(--sure-kisa) var(--egri), color var(--sure-kisa) var(--egri), box-shadow var(--sure-kisa) var(--egri); }
+  .bf__cip:hover span { box-shadow: inset 0 0 0 1px var(--renk-turkuaz); }
+  .bf__cip input:checked + span { background: var(--renk-gece); color: var(--renk-gece-yazi); box-shadow: none; }
+  :global(html[data-klavye]) .bf__cip input:focus-visible + span { box-shadow: 0 var(--odak-kalinlik) 0 0 var(--renk-odak); }
+  .bf__onay { display: grid; grid-template-columns: 1.5rem 1fr; gap: var(--b-2); align-items: start; font-weight: 400 !important; font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+  .bf__onay input { width: 1.25rem; height: 1.25rem; margin-top: 0.1rem; accent-color: var(--renk-yesil-koyu); }
+  .bf__sonuc:empty { display: none; }
+  .bf__sonuc { padding: var(--b-4); border-radius: var(--kose-2); background: var(--renk-nane); }
+  .bf__sonuc p { margin: 0 0 var(--b-3); }
+  .bf__sonuc .dugme-sira { margin: 0; }
+</style>
+
+<script>
+  import { formuBagla } from '../scripts/form';
+  document.querySelectorAll<HTMLFormElement>('[data-form]').forEach(formuBagla);
+</script>

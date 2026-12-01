@@ -1,0 +1,174 @@
+@import '@fontsource-variable/outfit';
+@import './tokens.css';
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  background: var(--renk-zemin);
+  color: var(--renk-murekkep);
+  font-family: var(--yazi-govde);
+  font-size: var(--boy-govde);
+  line-height: var(--satir);
+  overflow-x: clip;
+}
+
+img, video, svg { max-width: 100%; height: auto; }
+img, video { display: block; }
+
+h1, h2, h3, h4 { line-height: var(--satir-baslik); margin: 0 0 var(--b-4); font-weight: 650; letter-spacing: -0.02em; text-wrap: balance; }
+h1 { font-size: var(--boy-baslik-1); font-weight: 700; letter-spacing: -0.035em; }
+h2 { font-size: var(--boy-baslik-2); }
+h3 { font-size: var(--boy-baslik-3); }
+h4 { font-size: var(--boy-orta); }
+p { margin: 0 0 var(--b-4); text-wrap: pretty; }
+small { font-size: var(--boy-kucuk); }
+
+a { color: var(--renk-turkuaz-koyu); text-underline-offset: 0.2em; text-decoration-thickness: 1px; transition: color var(--sure-kisa) var(--egri); }
+a:hover { color: var(--renk-murekkep); }
+
+/* Odak: normal temada çevreleyen halka yok. Klavye modu açıkken alt çizgi görünür. */
+:focus { outline: none; }
+:focus-visible { outline: none; }
+html[data-klavye] :focus-visible {
+  box-shadow: 0 var(--odak-kalinlik) 0 0 var(--renk-odak);
+  text-decoration: underline;
+  text-decoration-color: var(--renk-odak);
+  text-decoration-thickness: 2px;
+}
+@media (forced-colors: active) {
+  html[data-klavye] :focus-visible { outline: 2px solid CanvasText; box-shadow: none; }
+}
+
+.gizli {
+  position: absolute !important;
+  width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+.icerige-gec {
+  position: absolute; left: var(--b-4); top: -4rem; z-index: 100;
+  background: var(--renk-gece); color: var(--renk-gece-yazi);
+  padding: var(--b-3) var(--b-4); border-radius: var(--kose-1);
+  transition: top var(--sure-kisa) var(--egri);
+}
+.icerige-gec:focus { top: var(--b-4); }
+
+.kap { min-width: 0; width: 100%; max-width: var(--icerik-genislik); margin-inline: auto; padding-inline: var(--kenar-bosluk); }
+.bolum { padding-block: var(--b-8); }
+.bolum--sik { padding-block: var(--b-7); }
+@media (min-width: 64rem) { .bolum { padding-block: var(--b-9); } }
+.bolum--gece { background: var(--renk-gece); color: var(--renk-gece-yazi); }
+.bolum--gece a { color: var(--renk-nane); }
+.bolum--nane { background: var(--renk-nane); }
+.bolum--beyaz { background: var(--renk-yuzey); }
+
+.ust-etiket {
+  display: inline-block;
+  font-family: var(--yazi-es);
+  font-size: var(--boy-kucuk);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--renk-turkuaz-koyu);
+  margin-bottom: var(--b-3);
+}
+.bolum--gece .ust-etiket { color: var(--renk-yesil-acik); }
+
+.bolum-baslik { max-width: 44rem; margin-bottom: var(--b-7); }
+.bolum-baslik p { color: var(--renk-soluk); font-size: var(--boy-orta); }
+.bolum--gece .bolum-baslik p { color: var(--renk-gece-soluk); }
+
+.vurgu { color: var(--renk-yesil-koyu); }
+.bolum--gece .vurgu { color: var(--renk-yesil-acik); }
+
+/* Düğmeler */
+.dugme {
+  --d-zemin: var(--renk-murekkep);
+  --d-yazi: var(--renk-yuzey);
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--b-2);
+  min-height: var(--dokunma);
+  padding: var(--b-3) var(--b-5);
+  border: 0; border-radius: var(--kose-tam);
+  background: var(--d-zemin); color: var(--d-yazi);
+  font: inherit; font-weight: 600; font-size: var(--boy-govde);
+  text-decoration: none; cursor: pointer;
+  transition: background-color var(--sure-kisa) var(--egri), color var(--sure-kisa) var(--egri), transform var(--sure-kisa) var(--egri), box-shadow var(--sure-kisa) var(--egri);
+}
+.dugme:hover { color: var(--d-yazi); transform: translateY(-1px); box-shadow: var(--golge-2); }
+.dugme:active { transform: translateY(0); box-shadow: none; }
+.dugme svg { width: 1.1em; height: 1.1em; transition: transform var(--sure-kisa) var(--egri); }
+.dugme:hover svg { transform: translateX(3px); }
+.dugme--ana { --d-zemin: var(--renk-yesil-koyu); }
+.dugme--ana:hover { --d-zemin: var(--renk-murekkep); }
+.dugme--ikincil { --d-zemin: var(--renk-yuzey); --d-yazi: var(--renk-murekkep); box-shadow: inset 0 0 0 1px var(--renk-cizgi); }
+.dugme--ikincil:hover { --d-zemin: var(--renk-yuzey-2); box-shadow: inset 0 0 0 1px var(--renk-cizgi), var(--golge-1); }
+.dugme--gece { --d-zemin: var(--renk-yesil); --d-yazi: var(--renk-gece); }
+.dugme--gece:hover { --d-zemin: var(--renk-nane); }
+.dugme--buyuk { min-height: 3.25rem; padding-inline: var(--b-6); font-size: var(--boy-orta); }
+.dugme--tam { width: 100%; }
+.dugme-sira { display: flex; flex-wrap: wrap; gap: var(--b-3); align-items: center; }
+
+/* Rozetler */
+.rozet {
+  display: inline-flex; align-items: center; gap: var(--b-1);
+  padding: 0.125rem var(--b-2);
+  border-radius: var(--kose-tam);
+  font-size: var(--boy-kucuk); font-weight: 600; line-height: 1.5;
+  white-space: nowrap;
+}
+.rozet--iyi { background: var(--renk-iyi-zemin); color: var(--renk-iyi-yazi); }
+.rozet--bekliyor { background: var(--renk-bekliyor-zemin); color: var(--renk-bekliyor-yazi); }
+.rozet--uyari { background: var(--renk-uyari-zemin); color: var(--renk-uyari-yazi); }
+.rozet--bilgi { background: var(--renk-bilgi-zemin); color: var(--renk-bilgi-yazi); }
+
+/* Görünür olunca belirme */
+.belir { opacity: 1; transform: none; }
+html[data-js] .belir:not(.belir--gorundu) { opacity: 0; transform: translateY(16px); }
+html[data-js] .belir { transition: opacity var(--sure-uzun) var(--egri), transform var(--sure-uzun) var(--egri); }
+
+/* Kaynak notu */
+.kaynak { font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+.bolum--gece .kaynak { color: var(--renk-gece-soluk); }
+
+/* Liste işareti */
+.tik-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
+.tik-liste li { display: grid; grid-template-columns: 1.25rem 1fr; gap: var(--b-2); align-items: start; }
+.tik-liste li::before {
+  content: ''; width: 1.25rem; height: 1.25rem; margin-top: 0.15rem;
+  background: var(--renk-yesil-koyu);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.bolum--gece .tik-liste li::before { background: var(--renk-yesil-acik); }
+
+.tire-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
+.tire-liste li { display: grid; grid-template-columns: 1rem 1fr; gap: var(--b-2); color: var(--renk-soluk); }
+.tire-liste li::before { content: '—'; color: var(--renk-yesil); }
+
+/* Hareketli marka kenarı: kullanıcının açık isteğiyle eklendi (1 Aralık 2026 Salı).
+   Kenar kutunun bütün çevresini döner. Tek kenara vurgu çizgisi değildir. */
+@property --kenar-aci { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.kenar-canli { position: relative; isolation: isolate; }
+.kenar-canli::before {
+  content: ''; position: absolute; inset: -1.5px; z-index: -1; border-radius: inherit;
+  background: conic-gradient(from var(--kenar-aci), var(--renk-yesil) 0deg, var(--renk-turkuaz) 90deg, var(--renk-mavi) 160deg, transparent 220deg, transparent 300deg, var(--renk-yesil) 360deg);
+  animation: kenar-don var(--sure-dongu) var(--egri) infinite;
+}
+.kenar-canli::after {
+  content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit;
+  background: var(--kenar-ic, var(--renk-yuzey));
+}
+@keyframes kenar-don { to { --kenar-aci: 360deg; } }
+@media (prefers-reduced-motion: reduce) {
+  .kenar-canli::before { animation: none; }
+}

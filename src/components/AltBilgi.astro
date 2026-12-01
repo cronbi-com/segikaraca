@@ -1,0 +1,83 @@
+---
+import Logo from './Logo.astro';
+import Ikon from './Ikon.astro';
+import { y } from '../lib/yol';
+import { iletisim, sosyal } from '../data/site';
+import { urunler } from '../data/urunler';
+import { danismanlik } from '../data/icerik';
+
+const yil = 2026;
+---
+<footer class="alt bolum--gece">
+  <div class="kap alt__ic">
+    <div class="alt__marka">
+      <Logo acik />
+      <p>SGK teşvik, vizite, kimlik ve İŞKUR işlerini tek panelden yürüten SGK otomasyon yazılımı.</p>
+      <ul class="alt__iletisim">
+        <li><Ikon ad="telefon" /><a href={iletisim.telefonHref}>{iletisim.telefon}</a></li>
+        <li><Ikon ad="telefon" /><a href={iletisim.gsmHref}>{iletisim.gsm}</a></li>
+        <li><Ikon ad="posta" /><a href={`mailto:${iletisim.eposta}`}>{iletisim.eposta}</a></li>
+        <li><Ikon ad="konum" /><span>{iletisim.adres.join(', ')}</span></li>
+      </ul>
+      <a class="dugme dugme--gece" href={iletisim.whatsapp}><Ikon ad="whatsapp" />WhatsApp ile yazın</a>
+    </div>
+
+    <nav class="alt__kolonlar" aria-label="Alt menü">
+      <div>
+        <p class="alt__baslik">Ürünler</p>
+        <ul>{urunler.map((u) => <li><a href={y(u.yol)}>{u.ad}</a></li>)}</ul>
+      </div>
+      <div>
+        <p class="alt__baslik">Danışmanlık</p>
+        <ul>{danismanlik.map((d) => <li><a href={y(d.yol)}>{d.ad}</a></li>)}</ul>
+        <p class="alt__baslik alt__baslik--ara">Rehber</p>
+        <ul>
+          <li><a href={y('/kategori/sgk-isveren-rehberi/')}>SGK işveren rehberi</a></li>
+          <li><a href={y('/kategori/sgk-tesvikleri/')}>SGK teşvikleri</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="alt__baslik">Segika</p>
+        <ul>
+          <li><a href={y('/program-ozellikleri/fiyatlandirma/')}>Fiyatlar</a></li>
+          <li><a href={y('/hakkimizda/')}>Hakkımızda</a></li>
+          <li><a href={y('/is-ortakligi/')}>İş ortaklığı</a></li>
+          <li><a href={y('/duyurular/')}>Duyurular</a></li>
+          <li><a href={y('/program-ozellikleri/tanitim-videolari-ve-brosur/')}>Videolar ve broşür</a></li>
+          <li><a href={y('/iletisim/')}>İletişim</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <div class="kap alt__dip">
+    <p>© {yil} Segika. Tüm hakları saklıdır.</p>
+    <ul>
+      <li><a href={y('/kurallar/kullanim-kosullari/')}>Kullanım koşulları</a></li>
+      <li><a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik politikası</a></li>
+      <li><a href={y('/kurallar/cerez-ayarlari/')}>Çerezler</a></li>
+    </ul>
+    <ul>{sosyal.map((s) => <li><a href={s.href} rel="noopener">{s.ad}</a></li>)}</ul>
+  </div>
+</footer>
+
+<style>
+  .alt { padding-block: var(--b-8) var(--b-5); }
+  .alt__ic { display: grid; gap: var(--b-7); }
+  .alt__marka p { color: var(--renk-gece-soluk); max-width: 22rem; margin-top: var(--b-4); }
+  .alt__iletisim { list-style: none; padding: 0; margin: 0 0 var(--b-5); display: grid; gap: var(--b-2); }
+  .alt__iletisim li { display: grid; grid-template-columns: 1.5rem 1fr; gap: var(--b-2); align-items: start; color: var(--renk-gece-soluk); }
+  .alt__iletisim :global(.ikon) { margin-top: 0.2rem; color: var(--renk-yesil-acik); }
+  .alt a { color: var(--renk-gece-yazi); text-decoration: none; }
+  .alt a:hover { color: var(--renk-yesil-acik); }
+  .alt .dugme { color: var(--renk-gece); }
+  .alt__kolonlar { display: grid; gap: var(--b-6); grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
+  .alt__kolonlar ul, .alt__dip ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
+  .alt__kolonlar a { display: inline-block; padding-block: 0.125rem; }
+  .alt__baslik { font-family: var(--yazi-es); font-size: var(--boy-kucuk); letter-spacing: 0.08em; text-transform: uppercase; color: var(--renk-yesil-acik); margin-bottom: var(--b-3); }
+  .alt__baslik--ara { margin-top: var(--b-5); }
+  .alt__dip { display: flex; flex-wrap: wrap; gap: var(--b-4) var(--b-6); justify-content: space-between; margin-top: var(--b-7); padding-top: var(--b-5); border-top: 1px solid var(--renk-cizgi-gece); color: var(--renk-gece-soluk); font-size: var(--boy-kucuk); }
+  .alt__dip p { margin: 0; }
+  .alt__dip ul { display: flex; flex-wrap: wrap; gap: var(--b-4); }
+  @media (min-width: 64rem) { .alt__ic { grid-template-columns: 1fr 2fr; } }
+</style>

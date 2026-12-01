@@ -1,0 +1,31 @@
+---
+import Ikon from './Ikon.astro';
+import CizgiSekil from './CizgiSekil.astro';
+import { uygulama, iletisim } from '../data/site';
+import { y } from '../lib/yol';
+interface Props { baslik?: string; metin?: string }
+const { baslik = 'SGK işlerinizi bu ay Segika’ya bırakın.', metin = 'Hesabınızı açın ve programı deneyin. Kapsam ve fiyat için ekibimizle görüşün.' } = Astro.props;
+---
+<section class="cta bolum--gece kenar-canli" aria-labelledby="cta-baslik">
+  <div class="cta__cizim" aria-hidden="true"><CizgiSekil tur="gunes" boyut={160} /></div>
+  <div class="cta__metin">
+    <h2 id="cta-baslik">{baslik}</h2>
+    <p>{metin}</p>
+  </div>
+  <div class="dugme-sira">
+    <a class="dugme dugme--gece dugme--buyuk" href={uygulama.kayit}>Ücretsiz deneyin<Ikon ad="ok" /></a>
+    <a class="dugme dugme--ikincil dugme--buyuk" href={y('/iletisim/#form')}>Teklif isteyin</a>
+    <a class="cta__tel" href={iletisim.telefonHref}><Ikon ad="telefon" />{iletisim.telefon}</a>
+  </div>
+</section>
+
+<style>
+  .cta { --kenar-ic: var(--renk-gece); position: relative; display: grid; gap: var(--b-5); padding: var(--b-7) var(--b-5); border-radius: var(--kose-3); overflow: visible; }
+  .cta__cizim { position: absolute; right: var(--b-5); top: var(--b-5); color: var(--renk-yesil-acik); opacity: 0.35; }
+  .cta h2 { max-width: 34rem; }
+  .cta p { color: var(--renk-gece-soluk); font-size: var(--boy-orta); max-width: 34rem; margin: 0; }
+  .cta .dugme--ikincil { --d-zemin: transparent; --d-yazi: var(--renk-gece-yazi); box-shadow: inset 0 0 0 1px var(--renk-cizgi-gece); }
+  .cta .dugme--ikincil:hover { --d-zemin: var(--renk-gece-2); }
+  .cta__tel { display: inline-flex; align-items: center; gap: var(--b-2); min-height: var(--dokunma); color: var(--renk-gece-yazi); text-decoration: none; font-weight: 600; padding-inline: var(--b-2); }
+  @media (min-width: 64rem) { .cta { padding: var(--b-8); } .cta__cizim { opacity: 0.6; } }
+</style>

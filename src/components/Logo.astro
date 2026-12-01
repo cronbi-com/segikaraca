@@ -1,0 +1,11 @@
+---
+// Segika yazı logosu. segika.com logosundaki koyu yazı ve yeşil noktayı izler.
+interface Props { acik?: boolean }
+const { acik = false } = Astro.props;
+---
+<span class:list={['logo', { 'logo--acik': acik }]}>Segika<span class="logo__nokta" aria-hidden="true"></span></span>
+<style>
+  .logo { display: inline-flex; align-items: baseline; font-family: var(--yazi-govde); font-weight: 700; font-size: 1.75rem; letter-spacing: -0.04em; line-height: 1; color: var(--renk-murekkep); }
+  .logo__nokta { width: 0.26em; height: 0.26em; margin-left: 0.06em; border-radius: 50%; background: var(--renk-yesil); }
+  .logo--acik { color: var(--renk-gece-yazi); }
+</style>

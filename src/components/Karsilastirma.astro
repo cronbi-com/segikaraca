@@ -1,0 +1,74 @@
+---
+// Paket karşılaştırma tablosu. Fiyat kartlarının hemen altında durur.
+// Dar ekranda tablo kendi kutusu içinde yatay kayar.
+import Ikon from './Ikon.astro';
+import { paketler, karsilastirma, fiyatlar, tl } from '../data/fiyat';
+import { uygulama } from '../data/site';
+---
+<div class="kt">
+  <div class="kt__kaydir" tabindex="0" role="region" aria-label="Paket karşılaştırma tablosu. Yatay kaydırılabilir.">
+    <table>
+      <caption class="gizli">Segika paketlerinin içerik karşılaştırması</caption>
+      <thead>
+        <tr>
+          <th scope="col" class="kt__ilk"><span class="ust-etiket">Paketler</span><span class="kt__baslik">Size uyan paketi seçin</span></th>
+          {paketler.map((p) => (
+            <th scope="col" class:list={{ 'kt__oneri': p.oneri }}>
+              {p.oneri && <span class="rozet rozet--iyi">En kapsamlı</span>}
+              <span class="kt__paket">{p.ad}</span>
+              <span class="kt__fiyat">{tl(fiyatlar[p.kod][0])}</span>
+              <span class="kt__alt">25 çalışana kadar · aylık</span>
+              <a class:list={['dugme', p.oneri ? 'dugme--ana' : 'dugme--ikincil']} href={uygulama.kayit}>Ücretsiz deneyin</a>
+            </th>
+          ))}
+        </tr>
+      </thead>
+      {karsilastirma.map((g) => (
+        <tbody>
+          <tr class="kt__grup"><th scope="rowgroup" colspan={paketler.length + 1}>{g.grup}</th></tr>
+          {g.satirlar.map((s) => (
+            <tr>
+              <th scope="row">{s.ad}{s.alt && <small>{s.alt}</small>}</th>
+              {paketler.map((p) => {
+                const var_ = s.var.includes(p.kod);
+                return (
+                  <td class:list={{ 'kt__oneri': p.oneri }}>
+                    <span class:list={['kt__durum', var_ ? 'kt__durum--var' : 'kt__durum--yok']}>
+                      <Ikon ad={var_ ? 'tik' : 'tire'} boyut={16} />{var_ ? 'Var' : 'Yok'}
+                    </span>
+                  </td>
+                );
+              })}
+            </tr>
+          ))}
+        </tbody>
+      ))}
+    </table>
+  </div>
+</div>
+
+<style>
+  .kt { border-radius: var(--kose-3); background: var(--renk-yuzey); box-shadow: var(--golge-1); overflow: hidden; }
+  .kt__kaydir { position: relative; overflow-x: auto; overscroll-behavior-x: contain; }
+  table { width: 100%; min-width: 46rem; border-collapse: collapse; }
+  th, td { padding: var(--b-4); text-align: left; vertical-align: middle; }
+  thead th { vertical-align: bottom; border-bottom: var(--cizgi); }
+  thead th:not(.kt__ilk) { display: table-cell; }
+  thead th > * { display: block; }
+  thead th > * + * { margin-top: var(--b-1); }
+  thead .dugme { display: inline-flex; margin-top: var(--b-3); width: 100%; }
+  .kt__ilk { min-width: 15rem; }
+  .kt__baslik { font-size: var(--boy-buyuk); font-weight: 600; }
+  .kt__paket { font-weight: 600; }
+  .kt__fiyat { font-size: var(--boy-baslik-3); font-weight: 700; letter-spacing: -0.02em; }
+  .kt__alt { font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+  thead .rozet { display: inline-flex; width: max-content; }
+  tbody th { font-weight: 500; }
+  tbody th small { display: block; font-size: var(--boy-kucuk); color: var(--renk-soluk); font-weight: 400; max-width: 26rem; }
+  tbody tr:not(.kt__grup) { border-bottom: var(--cizgi); }
+  .kt__grup th { padding-block: var(--b-3); background: var(--renk-zemin); font-family: var(--yazi-es); font-size: var(--boy-kucuk); letter-spacing: 0.08em; text-transform: uppercase; color: var(--renk-soluk); }
+  .kt__oneri { background: color-mix(in srgb, var(--renk-nane) 45%, transparent); }
+  .kt__durum { display: inline-flex; align-items: center; gap: var(--b-1); padding: 0.125rem var(--b-2); border-radius: var(--kose-1); font-family: var(--yazi-es); font-size: var(--boy-kucuk); text-transform: uppercase; }
+  .kt__durum--var { background: var(--renk-iyi-zemin); color: var(--renk-iyi-yazi); }
+  .kt__durum--yok { background: var(--renk-zemin); color: var(--renk-soluk); }
+</style>

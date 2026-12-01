@@ -1,0 +1,211 @@
+---
+// Aktarılan sayfalar ve özellik sayfaları.
+// Yollar eski segika.com yollarıyla aynıdır. Böylece eski bağlantılar çalışır.
+import Taban from '../layouts/Taban.astro';
+import SayfaBasi from '../components/SayfaBasi.astro';
+import Ikon from '../components/Ikon.astro';
+import CtaBandi from '../components/CtaBandi.astro';
+import BasvuruFormu from '../components/BasvuruFormu.astro';
+import '../styles/yazi.css';
+import aktarilan from '../icerik/aktarilan.json';
+import { urunler, tumOzellikler, type Ozellik } from '../data/urunler';
+import { yururluktekiTesvikler, rehber, danismanlik, hesaplamaYollari, gecmisTesvikler } from '../data/icerik';
+import { uyarilar } from '../data/uyarilar';
+import { uygulama } from '../data/site';
+import { y, gorsel, icBaglantilar } from '../lib/yol';
+
+type Aktarilan = { baslik: string; html: string; gorseller: { dosya: string; alt: string }[] };
+const kayitlar = aktarilan as Record<string, Aktarilan>;
+const ozelSayfalar = ['/program-ozellikleri/fiyatlandirma/', '/program-ozellikleri/tanitim-videolari-ve-brosur/', '/program-ozellikleri/sektorler/', '/kurallar/cerez-ayarlari/', '/cerez-politikasi-ab/'];
+
+export function getStaticPaths() {
+  const kayit = aktarilan as Record<string, Aktarilan>;
+  const ozel = ['/program-ozellikleri/fiyatlandirma/', '/program-ozellikleri/tanitim-videolari-ve-brosur/', '/program-ozellikleri/sektorler/', '/kurallar/cerez-ayarlari/', '/cerez-politikasi-ab/'];
+  return Object.keys(kayit)
+    .filter((k) => !ozel.includes(k))
+    .map((k) => ({ params: { yol: k.replace(/^\/|\/$/g, '') } }));
+}
+
+const yol = `/${Astro.params.yol}/`;
+const k = kayitlar[yol];
+if (!k || ozelSayfalar.includes(yol)) throw new Error(`Bilinmeyen yol: ${yol}`);
+
+const tur = yol.startsWith('/program-ozellikleri/') ? 'ozellik'
+  : yol.startsWith('/danismanlik/') ? 'danismanlik'
+  : yol.startsWith('/sgk-tesvikleri/') ? 'tesvik'
+  : yol.startsWith('/sgk-isveren-rehberi/') ? 'rehber' : 'yasal';
+
+const ozellik: Ozellik | undefined = tumOzellikler().find((o) => o.yol === yol);
+const grup = urunler.find((u) => u.ozellikler.some((o) => o.yol === yol) || u.yol === yol);
+const tesvik = yururluktekiTesvikler.find((t) => t.yol === yol);
+const dan = danismanlik.find((d) => d.yol === yol);
+
+const html = icBaglantilar(k.html)
+  .replace(/<table>/g, '<div class="tablo-kap"><table>')
+  .replace(/<\/table>/g, '</table></div>')
+  .replace(/sgk@ex\.comturksab\.com/g, 'sgk@turksab.com');
+const basliklar = [...k.html.matchAll(/<h2>(.*?)<\/h2>/g)].map((m) => m[1].replace(/<[^>]+>/g, ''));
+let sayac = 0;
+const htmlKimlikli = html.replace(/<h2>/g, () => `<h2 id="b-${++sayac}">`);
+
+const yollar = tur === 'ozellik' && grup ? [{ ad: grup.ad, yol: grup.yol }]
+  : tur === 'danismanlik' ? [{ ad: 'Danışmanlık', yol: '/danismanlik-hizmetleri/' }]
+  : tur === 'tesvik' ? [{ ad: 'SGK teşvikleri', yol: '/kategori/sgk-tesvikleri/' }]
+  : tur === 'rehber' ? [{ ad: 'SGK işveren rehberi', yol: '/kategori/sgk-isveren-rehberi/' }] : [];
+
+const baslik = ozellik?.ad ?? dan?.ad ?? (tesvik ? `${tesvik.kod} · ${tesvik.ad}` : k.baslik);
+const giris = ozellik?.ozet ?? dan?.ozet;
+const aciklama = (giris ?? `${k.baslik}. Segika SGK işveren bilgisi.`).slice(0, 155);
+const uyari = uyarilar[yol];
+const urunGorselleri = k.gorseller.filter((g) => !/-800\.jpg$|i0\d-800/.test(g.dosya)).slice(0, 4);
+const kardesler = (grup?.ozellikler ?? []).filter((o) => o.yol !== yol);
+const rehberKardes = rehber.flatMap((g) => g.sayfalar).filter((s) => s.yol !== yol).slice(0, 6);
+---
+<Taban baslik={baslik} aciklama={aciklama}>
+  <SayfaBasi baslik={baslik} giris={giris} yollar={yollar} etiket={tur === 'ozellik' ? grup?.ad : tur === 'tesvik' ? 'SGK teşviki' : tur === 'rehber' ? 'SGK işveren rehberi' : tur === 'danismanlik' ? 'Danışmanlık' : 'Kurallar'}>
+    {ozellik && (
+      <>
+        <ul class="tik-liste ozellik-maddeler">{ozellik.maddeler.map((m) => <li>{m}</li>)}</ul>
+        <div class="dugme-sira">
+          <a class="dugme dugme--ana dugme--buyuk" href={uygulama.kayit}>Ücretsiz deneyin<Ikon ad="ok" /></a>
+          <a class="dugme dugme--ikincil dugme--buyuk" href={y('/iletisim/#form')}>Sizi arayalım</a>
+        </div>
+      </>
+    )}
+    {tesvik && <p><span class="rozet rozet--iyi">Segika bu teşviki hesaplar</span></p>}
+  </SayfaBasi>
+
+  {ozellik?.video && (
+    <section class="bolum bolum--sik bolum--beyaz" aria-labelledby="video-baslik">
+      <div class="kap">
+        <h2 id="video-baslik" class="ust-etiket">Tanıtım videosu</h2>
+        <video class="video" controls preload="none" playsinline poster={gorsel(urunGorselleri[0]?.dosya ?? 'sgk-otomasyon-programi-tanitim-videosu-740x416-1.jpg')}>
+          <source src={y(`/video/${ozellik.video}`)} type="video/webm" />
+          <a href={y(`/video/${ozellik.video}`)}>Videoyu indirin</a>
+        </video>
+      </div>
+    </section>
+  )}
+
+  {tur === 'ozellik' && urunGorselleri.length > 0 && (
+    <section class="bolum bolum--sik" aria-labelledby="ekran-baslik">
+      <div class="kap">
+        <h2 id="ekran-baslik" class="ust-etiket">Programdan ekranlar</h2>
+        <div class="ekranlar">
+          {urunGorselleri.map((g) => (
+            <figure class="ekran belir"><img src={gorsel(g.dosya)} alt={g.alt || `${baslik} ekranı`} loading="lazy" decoding="async" /></figure>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {yol === '/program-ozellikleri/sgk-tesvik-hesaplama/' && (
+    <section class="bolum bolum--sik bolum--beyaz" aria-labelledby="yontem-baslik">
+      <div class="kap">
+        <h2 id="yontem-baslik">Teşvik dört yolla hesaplanır.</h2>
+        <ol class="yontem">{hesaplamaYollari.map((h, i) => <li class="belir"><span>{String(i + 1).padStart(2, '0')}</span><h3>{h.ad}</h3><p>{h.metin}</p></li>)}</ol>
+        <div class="tesvik-listesi">
+          <div><h3>Yürürlükteki teşvikler</h3><ul>{yururluktekiTesvikler.map((t) => <li><a href={y(t.yol)}><code>{t.kod}</code>{t.ad}</a></li>)}</ul></div>
+          <div><h3>Geçmiş dönem teşvikleri</h3><ul>{gecmisTesvikler.map((t) => <li><span><code>{t.kod}</code>{t.ad}</span></li>)}</ul></div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="bolum" aria-label="Ayrıntılı anlatım">
+    <div class="kap metin-duzen">
+      <aside class="metin-yan">
+        {basliklar.length > 2 && (
+          <nav aria-label="Bu sayfada">
+            <p class="ust-etiket">Bu sayfada</p>
+            <ol class="icindekiler">{basliklar.map((b, i) => <li><a href={`#b-${i + 1}`}>{b}</a></li>)}</ol>
+          </nav>
+        )}
+        {tur !== 'yasal' && (
+          <div class="yan-cta">
+            <p><strong>Bu işi Segika yapsın.</strong></p>
+            <p>Hesabınızı açın. Ekibimiz kurulumda yardım eder.</p>
+            <a class="dugme dugme--ana dugme--tam" href={uygulama.kayit}>Ücretsiz deneyin</a>
+          </div>
+        )}
+      </aside>
+      <div>
+        {uyari && <div class="uyari" role="note"><p><strong>Doğrulama notu.</strong> {uyari}</p></div>}
+        {dan && (
+          <div class="dan-liste">
+            <h2>Hizmet başlıkları</h2>
+            <ul class="tire-liste">{dan.maddeler.map((m) => <li>{m}</li>)}</ul>
+          </div>
+        )}
+        <article class="yazi" set:html={htmlKimlikli} />
+        <p class="kaynak kaynak--alt">Bu metin segika.com sayfasından aktarıldı. Bilgi vermek içindir. Hukuki görüş yerine geçmez.</p>
+      </div>
+    </div>
+  </section>
+
+  {kardesler.length > 0 && (
+    <section class="bolum bolum--sik bolum--beyaz" aria-labelledby="kardes-baslik">
+      <div class="kap">
+        <h2 id="kardes-baslik">{grup!.ad} içinde ayrıca</h2>
+        <ul class="kartlar">{kardesler.map((o) => <li><a href={y(o.yol)}><strong>{o.ad}</strong><span>{o.ozet}</span><Ikon ad="ok" /></a></li>)}</ul>
+      </div>
+    </section>
+  )}
+  {tur === 'rehber' && (
+    <section class="bolum bolum--sik bolum--beyaz" aria-labelledby="kardes-baslik">
+      <div class="kap">
+        <h2 id="kardes-baslik">Rehberde ayrıca</h2>
+        <ul class="kartlar">{rehberKardes.map((o) => <li><a href={y(o.yol)}><strong>{o.ad}</strong><Ikon ad="ok" /></a></li>)}</ul>
+      </div>
+    </section>
+  )}
+
+  {tur === 'danismanlik' ? (
+    <section class="bolum" id="form" aria-label="Görüşme talebi">
+      <div class="kap form-dar"><BasvuruFormu kaynak={`danismanlik-${Astro.params.yol?.split('/').pop()}`} baslik="İhtiyacınızı konuşalım." aciklama="Bilgilerinizi bırakın. Danışmanlık ekibi sizi arar." /></div>
+    </section>
+  ) : tur !== 'yasal' && (
+    <section class="bolum bolum--sik"><div class="kap"><CtaBandi /></div></section>
+  )}
+</Taban>
+
+<style>
+  .ozellik-maddeler { margin-block: var(--b-5); max-width: 40rem; }
+  .video { width: 100%; max-width: 60rem; border-radius: var(--kose-3); box-shadow: var(--golge-3); background: var(--renk-gece); aspect-ratio: 16 / 9; }
+  .ekranlar { display: grid; gap: var(--b-4); }
+  @media (min-width: 48rem) { .ekranlar { grid-template-columns: repeat(2, 1fr); } }
+  .ekran { margin: 0; padding: var(--b-3); border-radius: var(--kose-3); background: var(--renk-yuzey); box-shadow: var(--golge-2); }
+  .ekran img { width: 100%; border-radius: var(--kose-2); }
+  .metin-duzen { display: grid; gap: var(--b-6); }
+  .metin-duzen > * { min-width: 0; }
+  @media (min-width: 64rem) { .metin-duzen { grid-template-columns: 16rem 1fr; gap: var(--b-8); } .metin-yan { position: sticky; top: 6rem; align-self: start; } }
+  .metin-yan { display: grid; gap: var(--b-5); }
+  .icindekiler { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); font-size: var(--boy-govde); }
+  .icindekiler a { color: var(--renk-soluk); text-decoration: none; }
+  .icindekiler a:hover { color: var(--renk-yesil-koyu); }
+  .yan-cta { padding: var(--b-5); border-radius: var(--kose-2); background: var(--renk-gece); color: var(--renk-gece-yazi); }
+  .yan-cta p { color: var(--renk-gece-soluk); font-size: var(--boy-govde); }
+  .yan-cta strong { color: var(--renk-gece-yazi); }
+  .uyari { margin-bottom: var(--b-5); padding: var(--b-4) var(--b-5); border-radius: var(--kose-2); background: var(--renk-bekliyor-zemin); color: var(--renk-bekliyor-yazi); max-width: 46rem; }
+  .uyari p { margin: 0; }
+  .dan-liste { margin-bottom: var(--b-6); }
+  .kaynak--alt { margin-top: var(--b-6); }
+  .kartlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
+  .kartlar a { display: grid; grid-template-columns: 1fr auto; gap: var(--b-1) var(--b-3); align-items: start; height: 100%; padding: var(--b-5); border-radius: var(--kose-2); background: var(--renk-zemin); color: var(--renk-murekkep); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri), box-shadow var(--sure-kisa) var(--egri); }
+  .kartlar a:hover { background: var(--renk-yuzey); box-shadow: var(--golge-2); }
+  .kartlar span { grid-column: 1; color: var(--renk-soluk); }
+  .kartlar :global(.ikon) { grid-column: 2; grid-row: 1; color: var(--renk-yesil-koyu); }
+  .yontem { list-style: none; margin: var(--b-5) 0 var(--b-7); padding: 0; display: grid; gap: var(--b-3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+  .yontem li { padding: var(--b-5); border-radius: var(--kose-2); background: var(--renk-zemin); }
+  .yontem span { font-family: var(--yazi-es); color: var(--renk-turkuaz-koyu); }
+  .yontem h3 { font-size: var(--boy-orta); margin: var(--b-2) 0; }
+  .yontem p { margin: 0; color: var(--renk-soluk); }
+  .tesvik-listesi { display: grid; gap: var(--b-5); }
+  @media (min-width: 48rem) { .tesvik-listesi { grid-template-columns: 1fr 1fr; } }
+  .tesvik-listesi ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
+  .tesvik-listesi a, .tesvik-listesi span { display: flex; gap: var(--b-3); align-items: baseline; padding: var(--b-3); border-radius: var(--kose-1); background: var(--renk-zemin); color: var(--renk-murekkep); text-decoration: none; }
+  .tesvik-listesi a:hover { background: var(--renk-nane); }
+  .tesvik-listesi code { font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-turkuaz-koyu); min-width: 7.5rem; }
+  .form-dar { max-width: 44rem; }
+</style>

@@ -1,0 +1,111 @@
+---
+// Kaynak: 19ekim deposu, brosur/segika/metin.md (25 Kasım 2026 Çarşamba günkü sürüm).
+// Oranlar ve eşikler bugünkü plandır. Kazanç sözü değildir.
+import Taban from '../layouts/Taban.astro';
+import SayfaBasi from '../components/SayfaBasi.astro';
+import Adimlar from '../components/Adimlar.astro';
+import BasvuruFormu from '../components/BasvuruFormu.astro';
+import CizgiSekil from '../components/CizgiSekil.astro';
+
+const kapatan = [
+  { esik: '30.000 TL altı', oran: '%15', seviye: '1. seviye' },
+  { esik: '30.000 TL ve üstü', oran: '%20', seviye: '2. seviye' },
+  { esik: '70.000 TL ve üstü', oran: '%25', seviye: '3. seviye' },
+  { esik: '120.000 TL ve üstü', oran: '%30', seviye: '4. seviye' },
+];
+const tanistiran = [
+  { esik: '30.000 TL altı', oran: 'Pay yok' },
+  { esik: '30.000 TL ve üstü', oran: '%7' },
+  { esik: '70.000 TL ve üstü', oran: '%10' },
+  { esik: '100.000 TL ve üstü', oran: '%15' },
+];
+---
+<Taban baslik="İş ortaklığı" aciklama="Segika iş ortaklığı programı. Mali müşavir, danışman ve içerik üreticileri için iki ortaklık yolu ve kazanç oranları.">
+  <SayfaBasi baslik="Segika’yı müşterinize siz tanıtın." giris="Satışını kapattığınız müşteri size 48 aya kadar kazanç getirir. İki ortaklık yolu var. Size uyan yolu birlikte seçeriz." etiket="İş ortaklığı programı">
+    <a class="dugme dugme--ana dugme--buyuk" href="#form">Ortaklık sorumlusuyla görüşün</a>
+  </SayfaBasi>
+
+  <section class="bolum bolum--sik" aria-labelledby="yol-baslik">
+    <div class="kap">
+      <h2 id="yol-baslik" class="gizli">İki ortaklık yolu</h2>
+      <div class="io-yollar">
+        <article class="io-yol io-yol--nane belir">
+          <CizgiSekil tur="kare" boyut={88} />
+          <p class="ust-etiket">01. Çözüm ortağı</p>
+          <h3>Mali müşavir, danışman ve bordro bürosu</h3>
+          <p>Siz işverene bordro, danışmanlık ya da iş güvenliği hizmeti verirsiniz. Segika’yı müşterinize gösterirsiniz. Satışı kapatırsınız. Kurulumu ve desteği siz verirsiniz.</p>
+          <p><strong>Kazancınız satışı kapatma oranından gelir. Oran %15 ile %30 arasıdır.</strong></p>
+        </article>
+        <article class="io-yol io-yol--gece belir">
+          <CizgiSekil tur="cicek" boyut={88} />
+          <p class="ust-etiket">02. Marka elçisi</p>
+          <h3>Bordro ve çalışma hayatı içerik üreticisi</h3>
+          <p>Siz Segika’yı kitlenize anlatırsınız. Her ticari paylaşımın başına “reklam” yazarsınız. İlgilenen işveren size özel bağlantıyla başvurur.</p>
+          <p><strong>Kazancınız tanıştırma oranından gelir. Oran %7 ile %15 arasıdır. Pay 1 yıl sürer.</strong></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum bolum--beyaz" aria-labelledby="oran-baslik">
+    <div class="kap">
+      <div class="bolum-baslik"><p class="ust-etiket">Oranlar</p><h2 id="oran-baslik">Oranınızı aylık cironuz belirler.</h2><p>Ciro, getirdiğiniz müşterilerin ödediği paket bedelidir. Ciro KDV hariç sayılır. Ulaştığınız oran cironun tamamına uygulanır.</p></div>
+      <div class="io-tablolar">
+        <div class="io-tablo">
+          <h3>Satışı kapatırsanız</h3>
+          <table><thead><tr><th scope="col">Aylık ciro</th><th scope="col">Oran</th><th scope="col">Seviye</th></tr></thead>
+          <tbody>{kapatan.map((s) => <tr><td>{s.esik}</td><td><strong>{s.oran}</strong></td><td>{s.seviye}</td></tr>)}</tbody></table>
+        </div>
+        <div class="io-tablo">
+          <h3>Yalnız tanıştırırsanız</h3>
+          <table><thead><tr><th scope="col">Aylık ciro</th><th scope="col">Oran</th></tr></thead>
+          <tbody>{tanistiran.map((s) => <tr><td>{s.esik}</td><td><strong>{s.oran}</strong></td></tr>)}</tbody></table>
+        </div>
+      </div>
+      <ul class="tik-liste io-kurallar">
+        <li>Müşteri sonraki yıllarda da öderse pay sürer. Satışı kapatanın payı 2. yılda %10, 3. yılda %7, 4. yılda %5 olur.</li>
+        <li>Tanıştıranın payı 2. yılda %5, 3. yılda %2,5 olur. Marka elçisinin payı 1 yıl sürer.</li>
+        <li>Satışı kapattıysanız müşteriye destek vermeyi sürdürmelisiniz. Destek vermediğiniz ay için pay oluşmaz.</li>
+        <li>İlk 12 ayda 2. seviyeye ulaşmazsanız 13. aydan sonra pay almazsınız.</li>
+        <li>Fiyat herkes için aynıdır. Ortak fiyatı değiştiremez ve teşvik tutarı için söz veremez.</li>
+      </ul>
+      <p class="kaynak">Oranlar ve eşikler bugünkü plandır. Bu sayfa kazanç sözü değildir. Güncel koşulları ortaklık sorumlusundan yazılı isteyin.</p>
+    </div>
+  </section>
+
+  <section class="bolum" aria-labelledby="adim-baslik">
+    <div class="kap io-adim">
+      <div class="bolum-baslik"><p class="ust-etiket">Nasıl işler</p><h2 id="adim-baslik">İlk görüşmeden ilk ödemeye 5 adım.</h2></div>
+      <Adimlar adimlar={[
+        { baslik: 'Programı seçin.', metin: 'Ortaklık sorumlusu yapacağınız işi sizinle belirler.' },
+        { baslik: 'İhtiyacı sorun.', metin: 'Bunu aylık bordro kapanışında yapabilirsiniz.' },
+        { baslik: 'Kaydı açtırın.', metin: 'Segika her firmayı yalnız bir ortağın kaydına yazar. Kayıt 6 ay geçerlidir.' },
+        { baslik: 'Gösterin ve satışı kapatın.', metin: 'Örnek veri kullanın. Gerçek çalışan bilgisi kullanmayın.' },
+        { baslik: 'Kurulumu yapın ve destek verin.', metin: 'Kazancınız için Segika’ya fatura kesin.' },
+      ]} />
+    </div>
+  </section>
+
+  <section class="bolum bolum--sik" id="form"><div class="kap form-dar"><BasvuruFormu kaynak="is-ortakligi" baslik="Ortaklık sorumlusuyla görüşün." aciklama="Bilgilerinizi bırakın. Ortaklık sorumlusu sizi arar ve size uyan yolu birlikte seçersiniz." /></div></section>
+</Taban>
+<style>
+  .io-yollar { display: grid; gap: var(--b-4); }
+  @media (min-width: 64rem) { .io-yollar { grid-template-columns: 1fr 1fr; } }
+  .io-yol { display: flex; flex-direction: column; gap: var(--b-3); padding: var(--b-6); border-radius: var(--kose-3); }
+  .io-yol h3 { margin: 0; }
+  .io-yol p { margin: 0; }
+  .io-yol--nane { background: var(--renk-nane); }
+  .io-yol--gece { background: var(--renk-gece); color: var(--renk-gece-yazi); }
+  .io-yol--gece .ust-etiket { color: var(--renk-yesil-acik); }
+  .io-tablolar { display: grid; gap: var(--b-5); margin-bottom: var(--b-6); }
+  @media (min-width: 64rem) { .io-tablolar { grid-template-columns: 1fr 1fr; } }
+  .io-tablo { padding: var(--b-5); border-radius: var(--kose-3); background: var(--renk-zemin); overflow-x: auto; }
+  .io-tablo h3 { font-size: var(--boy-buyuk); }
+  .io-tablo table { width: 100%; border-collapse: collapse; }
+  .io-tablo th, .io-tablo td { padding: var(--b-3); text-align: left; border-bottom: var(--cizgi); }
+  .io-tablo th { font-family: var(--yazi-es); font-size: var(--boy-kucuk); font-weight: 500; color: var(--renk-soluk); text-transform: uppercase; }
+  .io-kurallar { max-width: 50rem; margin-bottom: var(--b-5); }
+  .io-adim { display: grid; gap: var(--b-5); }
+  @media (min-width: 64rem) { .io-adim { grid-template-columns: 1fr 1.4fr; } }
+  .form-dar { max-width: 44rem; }
+</style>

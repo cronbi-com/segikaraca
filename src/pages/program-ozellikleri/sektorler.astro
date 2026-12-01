@@ -1,0 +1,21 @@
+---
+import Taban from '../../layouts/Taban.astro';
+import SayfaBasi from '../../components/SayfaBasi.astro';
+import SektorAkordeonu from '../../components/SektorAkordeonu.astro';
+import CtaBandi from '../../components/CtaBandi.astro';
+import '../../styles/yazi.css';
+import aktarilan from '../../icerik/aktarilan.json';
+import { icBaglantilar } from '../../lib/yol';
+const k = (aktarilan as Record<string, { html: string }>)['/program-ozellikleri/sektorler/'];
+---
+<Taban baslik="Sektörel faydalar" aciklama="Segika hangi sektöre ne kazandırır? İmalat, tekstil, inşaat, perakende, sağlık, konaklama ve mali müşavirler için teşvik ve otomasyon.">
+  <SayfaBasi baslik="Her sektöre uygun SGK otomasyonu." giris="Şartları sağlayan her özel sektör işletmesi teşvik alabilir. Prim belgesi zamanında verilmelidir. SGK’ya borç olmamalıdır. Kayıt dışı personel çalıştırılmamalıdır." etiket="Sektörler" yollar={[{ ad: 'SGK Teşvik Programı', yol: '/sgk-tesvik-programi/' }]} />
+  <section class="bolum bolum--sik"><div class="kap"><SektorAkordeonu /></div></section>
+  <section class="bolum bolum--beyaz">
+    <div class="kap">
+      <article class="yazi" set:html={icBaglantilar(k.html)} />
+      <p class="kaynak">Bu metin segika.com sektörler sayfasından aktarıldı. Sektör sayıları sayfanın kendi beyanıdır.</p>
+    </div>
+  </section>
+  <section class="bolum bolum--sik"><div class="kap"><CtaBandi /></div></section>
+</Taban>

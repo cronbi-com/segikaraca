@@ -1,0 +1,110 @@
+/* Segika tasarım tokenları. Bütün görsel değerler buradan gelir.
+   Marka: siyah yazı ve yeşil nokta (segika.com logosu, #65bc7b ve #2cbc63).
+   Destek renkleri turkuaz ve mavidir. Kırmızı yalnız hata durumunda kullanılır. */
+:root {
+  /* Renk: yüzeyler */
+  --renk-zemin: #f5f7f5;
+  --renk-yuzey: #ffffff;
+  --renk-yuzey-2: #eef3f1;
+  --renk-nane: #d7f2e1;
+  --renk-gece: #10272a;
+  --renk-gece-2: #183538;
+  --renk-kum: #e8ebe6;
+
+  /* Renk: yazı */
+  --renk-murekkep: #0f2326;
+  --renk-soluk: #4a5a5c;
+  --renk-gece-yazi: #e9f4f0;
+  --renk-gece-soluk: #a9c2bd;
+
+  /* Renk: marka */
+  --renk-yesil: #2cbc63;
+  --renk-yesil-koyu: #157a3e;
+  --renk-yesil-acik: #65bc7b;
+  --renk-turkuaz: #12a5a0;
+  --renk-turkuaz-koyu: #0b6f6c;
+  --renk-mavi: #2470d8;
+  --renk-mavi-koyu: #1a55a8;
+
+  /* Renk: durum */
+  --renk-iyi-zemin: #dcf5e5;
+  --renk-iyi-yazi: #11663a;
+  --renk-bekliyor-zemin: #fff1d6;
+  --renk-bekliyor-yazi: #7a4b00;
+  --renk-uyari-zemin: #ffe3dc;
+  --renk-uyari-yazi: #9a2a12;
+  --renk-bilgi-zemin: #dcecff;
+  --renk-bilgi-yazi: #1a4d94;
+  --renk-hata: #b3261e;
+
+  /* Çizgi */
+  --renk-cizgi: #d9e2df;
+  --renk-cizgi-gece: #2c4a4d;
+  --cizgi: 1px solid var(--renk-cizgi);
+
+  /* Odak: çevrelemeyen alt çizgi */
+  --renk-odak: #0b6f6c;
+  --odak-kalinlik: 3px;
+
+  /* Yazı */
+  --yazi-govde: 'Outfit Variable', 'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --yazi-es: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --boy-kucuk: 0.875rem; /* 14 px alt sınır */
+  --boy-govde: 1rem;
+  --boy-orta: 1.125rem;
+  --boy-buyuk: 1.375rem;
+  --boy-baslik-3: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --boy-baslik-2: clamp(1.75rem, 1.35rem + 1.8vw, 2.75rem);
+  --boy-baslik-1: clamp(2.25rem, 1.5rem + 3.6vw, 4.5rem);
+  --satir: 1.6;
+  --satir-baslik: 1.08;
+
+  /* Boşluk */
+  --b-1: 0.25rem;
+  --b-2: 0.5rem;
+  --b-3: 0.75rem;
+  --b-4: 1rem;
+  --b-5: 1.5rem;
+  --b-6: 2rem;
+  --b-7: 3rem;
+  --b-8: 4.5rem;
+  --b-9: 7rem;
+  --kenar-bosluk: 16px;
+  --icerik-genislik: 76rem;
+
+  /* Köşe */
+  --kose-1: 8px;
+  --kose-2: 14px;
+  --kose-3: 22px;
+  --kose-tam: 999px;
+
+  /* Gölge */
+  --golge-1: 0 1px 2px rgb(15 35 38 / 0.06), 0 2px 8px rgb(15 35 38 / 0.05);
+  --golge-2: 0 6px 24px rgb(15 35 38 / 0.10);
+  --golge-3: 0 18px 48px rgb(15 35 38 / 0.16);
+
+  /* Dokunma alanı */
+  --dokunma: 44px;
+
+  /* Hareket: zorunlu sözleşme. Varsayılan simetrik easeInOut Cubic. */
+  --egri: cubic-bezier(.65, 0, .35, 1);
+  --egri-quart: cubic-bezier(.76, 0, .24, 1); /* yalnız sayfa geçişi profili */
+  --sure-kisa: 180ms;
+  --sure-orta: 320ms;
+  --sure-uzun: 560ms;
+  --sure-sira: 90ms; /* sıralı girişte her öğenin gecikmesi */
+  --sure-dongu: 6s;
+  --sure-kayan: 48s;
+}
+
+@media (min-width: 48rem) {
+  :root { --kenar-bosluk: 32px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --sure-kisa: 1ms;
+    --sure-orta: 1ms;
+    --sure-uzun: 1ms;
+  }
+}

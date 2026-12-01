@@ -1,0 +1,26 @@
+---
+import Karsilama from '../../components/Karsilama.astro';
+import { urunler } from '../../data/urunler';
+const v = urunler.find((u) => u.kod === 'vizite')!;
+---
+<Karsilama
+  kod="otomasyon"
+  baslik="SGK otomasyonu · Segika"
+  ust="SGK otomasyon programı"
+  vurgu="Sağlık raporu, kimlik ve İŞKUR |kendiliğinden| gider."
+  giris="Segika sağlık raporlarını SMS onayı beklemeden onaylar. Kimlik ve İŞKUR bildirimlerini SGK verisinden hazırlar."
+  maddeler={['Sağlık raporu otomatik onayı', 'Emniyet ve Jandarma kimlik bildirimi', 'İŞKUR işgücü çizelgesi ve bildirimi', 'İş kazası kaydı çıkınca e-posta uyarısı']}
+  panelBaslik={v.panel.baslik}
+  satirlar={v.panel.satirlar}
+  faydalar={[
+    { baslik: 'SMS kodu beklenmez.', metin: 'Segika yeni raporu fark eder ve sizin kuralınıza göre onaylar.', sekil: 'gunes' },
+    { baslik: 'Bildirim süresi kaçmaz.', metin: 'İş kazası SGK’ya en geç 3 iş günü içinde bildirilir. Segika yeni kaydı hemen haber verir.', sekil: 'kare' },
+    { baslik: 'Bütün şubeler tek panelde.', metin: 'Birden fazla işyeri ve sicil aynı ekrandan yönetilir.', sekil: 'cicek' },
+  ]}
+  sorular={[
+    { s: 'Raporları elle de onaylayabilir miyim?', c: 'Evet. İsterseniz raporları tek tek inceler ve onaylarsınız.' },
+    { s: 'Kimlik bildirimi nereye gider?', c: 'Kentsel bölgedeki işyerinde Emniyete, kırsal bölgedeki işyerinde Jandarmaya gider.' },
+    { s: 'İŞKUR çizelgesi kendiliğinden mi gider?', c: 'Segika çizelgeyi SGK verisinden hazırlar. Siz onay verirsiniz. Bütün işyerleri tek seferde gönderilir.' },
+    { s: 'Fiyatı nedir?', c: 'SGK Otomasyon paketi 25 çalışana kadar aylık 1.600 TL’dir. Fiyat çalışan sayısına göre değişir. 500’den fazla çalışan için teklif verilir.' },
+  ]}
+/>

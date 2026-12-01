@@ -1,0 +1,17 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+const { dogrula, mesajMetni, telefonGecerli } = await import('../src/scripts/form.ts');
+
+test('eksik alanlar hata verir', () => {
+  const h = dogrula({ ad: '', telefon: '12', eposta: 'yanlis', firma: '', calisan: '1–24', ilgi: [], kaynak: 'x', onay: false });
+  assert.deepEqual(Object.keys(h).sort(), ['ad', 'eposta', 'onay', 'telefon']);
+});
+test('geçerli form hata vermez', () => {
+  assert.deepEqual(dogrula({ ad: 'Ayşe Yılmaz', telefon: '0555 142 71 71', eposta: '', firma: '', calisan: '1–24', ilgi: [], kaynak: 'x', onay: true }), {});
+});
+test('telefon 10 ile 13 hane arasındadır', () => { assert.ok(telefonGecerli('+90 555 142 71 71')); assert.ok(!telefonGecerli('555 14')); });
+test('mesaj metni boş alanları atlar', () => {
+  const m = mesajMetni({ ad: 'A B', telefon: '05551427171', eposta: '', firma: '', calisan: '25–99', ilgi: ['Teşvik hesabı'], kaynak: 'x' });
+  assert.ok(m.includes('Çalışan sayısı: 25–99'));
+  assert.ok(!m.includes('E-posta'));
+});

@@ -1,0 +1,154 @@
+---
+// Fiyat kaydırıcısı ve paket kartları.
+// Kaydırıcı 25'ten 10.000 çalışana kadar gider. Aralar büyüdükçe genişler.
+// 500 çalışana kadar segika.com fiyatı yazar. Üstünde Segika teklif verir.
+import Ikon from './Ikon.astro';
+import { paketler, fiyatlar, fiyatBasamaklari, kaydiriciDuraklari, fiyatBul, tl } from '../data/fiyat';
+import { uygulama } from '../data/site';
+import { y } from '../lib/yol';
+const baslangic = 2; // 100 çalışan
+const ilkCalisan = kaydiriciDuraklari[baslangic];
+const veri = JSON.stringify({ duraklar: kaydiriciDuraklari, basamaklar: fiyatBasamaklari, fiyatlar });
+const etiketler = [25, 100, 500, 2000, 10000];
+---
+<div class="fh" data-fiyat={veri} data-kayit={uygulama.kayit} data-teklif={y('/iletisim/#form')}>
+  <div class="fh__secici">
+    <div class="fh__sayi">
+      <button class="fh__adim" type="button" data-azalt aria-label="Çalışan sayısını azalt"><Ikon ad="tire" /></button>
+      <p class="fh__deger" aria-hidden="true"><strong data-calisan-yazi>{ilkCalisan.toLocaleString('tr-TR')}</strong> çalışana kadar</p>
+      <button class="fh__adim" type="button" data-arttir aria-label="Çalışan sayısını arttır"><Ikon ad="arti" /></button>
+    </div>
+    <div class="fh__ray">
+      <label class="gizli" for="fh-kaydirici">Çalışan sayısı</label>
+      <input id="fh-kaydirici" class="fh__kaydirici" type="range" min="0" max={kaydiriciDuraklari.length - 1} step="1" value={baslangic} aria-valuetext={`${ilkCalisan} çalışan`} data-kaydirici style={`--yuzde:${(baslangic / (kaydiriciDuraklari.length - 1)) * 100}%`} />
+      <ul class="fh__etiketler" aria-hidden="true">
+        {etiketler.map((e) => {
+          const i = kaydiriciDuraklari.indexOf(e as any);
+          return <li style={`--konum:${(i / (kaydiriciDuraklari.length - 1)) * 100}%`}>{e.toLocaleString('tr-TR')}</li>;
+        })}
+      </ul>
+    </div>
+    <p class="fh__not" data-teklif-notu hidden>500’den fazla çalışan için Segika yazılı teklif verir. <a href={y('/iletisim/#form')}>Teklif isteyin</a>.</p>
+  </div>
+
+  <div class="fh__kartlar">
+    {paketler.map((p) => {
+      const f = fiyatBul(p.kod, ilkCalisan);
+      return (
+        <article class:list={['fh__kart', { 'fh__kart--oneri kenar-canli': p.oneri }]} data-paket={p.kod}>
+          <p class="fh__ust">{p.oneri && <span class="rozet rozet--iyi">En kapsamlı</span>}<span data-kart-calisan>{ilkCalisan.toLocaleString('tr-TR')} çalışana kadar</span> · aylık</p>
+          <h3>{p.ad}</h3>
+          <p class="fh__fiyat" aria-live="polite"><span data-tutar>{f ? tl(f) : 'Teklif'}</span><small data-ay>{f ? ' / ay' : ''}</small></p>
+          <p class="fh__ozet">{p.ozet}</p>
+          <ul class="tik-liste">{p.maddeler.map((m) => <li>{m}</li>)}</ul>
+          <a class:list={['dugme dugme--tam', p.oneri ? 'dugme--ana' : 'dugme--ikincil']} href={uygulama.kayit} data-kart-dugme>Ücretsiz deneyin<Ikon ad="ok" /></a>
+        </article>
+      );
+    })}
+    <article class="fh__kart fh__kart--kurumsal">
+      <p class="fh__ust">500’den fazla çalışan</p>
+      <h3>Kurumsal</h3>
+      <p class="fh__fiyat">Teklif</p>
+      <p class="fh__ozet">Çalışan sayınıza ve işyeri yapınıza uygun kapsamı birlikte belirleriz.</p>
+      <ul class="tik-liste"><li>Çok sayıda işyeri ve sicil</li><li>İhtiyaca göre fiyat</li><li>Sınırsız sistem desteği</li></ul>
+      <a class="dugme dugme--ikincil dugme--tam" href={y('/iletisim/#form')}>Teklif isteyin<Ikon ad="ok" /></a>
+    </article>
+  </div>
+  <p class="kaynak">Fiyatlar aylıktır. Kaynak: segika.com fiyat sayfası, 1 Aralık 2026 Salı günü okundu. KDV durumunu ve güncel fiyatı Segika’dan yazılı isteyin.</p>
+</div>
+
+<style>
+  .fh { display: grid; gap: var(--b-5); }
+  .fh__secici { display: grid; gap: var(--b-5); padding: var(--b-4); min-width: 0; border-radius: var(--kose-3); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  @media (min-width: 64rem) { .fh__secici { grid-template-columns: auto 1fr; align-items: center; column-gap: var(--b-7); } .fh__not { grid-column: 1 / -1; } }
+  .fh__sayi { display: flex; align-items: center; gap: var(--b-3); justify-content: space-between; padding: var(--b-2); border-radius: var(--kose-tam); background: var(--renk-zemin); }
+  .fh__adim { display: grid; place-items: center; width: 3rem; height: 3rem; flex: none; border: 0; border-radius: var(--kose-tam); background: var(--renk-gece); color: var(--renk-gece-yazi); cursor: pointer; transition: background-color var(--sure-kisa) var(--egri), transform var(--sure-kisa) var(--egri); }
+  .fh__adim:hover { background: var(--renk-yesil-koyu); }
+  .fh__adim:active { transform: scale(0.94); }
+  .fh__adim:disabled { background: var(--renk-cizgi); color: var(--renk-soluk); cursor: default; }
+  .fh__deger { margin: 0; text-align: center; color: var(--renk-soluk); line-height: 1.2; }
+  .fh__deger strong { display: block; font-size: var(--boy-baslik-3); color: var(--renk-murekkep); font-variant-numeric: tabular-nums; }
+
+  .fh__ray { position: relative; padding-bottom: 2rem; }
+  .fh__kaydirici { --yuzde: 0%; width: 100%; height: 2.75rem; margin: 0; background: transparent; cursor: pointer; -webkit-appearance: none; appearance: none; }
+  .fh__kaydirici::-webkit-slider-runnable-track { height: 8px; border-radius: var(--kose-tam); background: linear-gradient(90deg, var(--renk-yesil-koyu) var(--yuzde), var(--renk-kum) var(--yuzde)); }
+  .fh__kaydirici::-moz-range-track { height: 8px; border-radius: var(--kose-tam); background: var(--renk-kum); }
+  .fh__kaydirici::-moz-range-progress { height: 8px; border-radius: var(--kose-tam); background: var(--renk-yesil-koyu); }
+  .fh__kaydirici::-webkit-slider-thumb { -webkit-appearance: none; width: 2rem; height: 2rem; margin-top: -12px; border-radius: 50%; background: var(--renk-yuzey); box-shadow: 0 0 0 6px var(--renk-yesil-koyu), var(--golge-2); transition: transform var(--sure-kisa) var(--egri); }
+  .fh__kaydirici::-moz-range-thumb { width: 2rem; height: 2rem; border: 0; border-radius: 50%; background: var(--renk-yuzey); box-shadow: 0 0 0 6px var(--renk-yesil-koyu), var(--golge-2); }
+  .fh__kaydirici:active::-webkit-slider-thumb { transform: scale(1.1); }
+  :global(html[data-klavye]) .fh__kaydirici:focus-visible { box-shadow: 0 var(--odak-kalinlik) 0 0 var(--renk-odak); }
+  .fh__etiketler { list-style: none; margin: 0; padding: 0; position: absolute; left: 1rem; right: 1rem; bottom: 0; height: 1.5rem; font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+  .fh__etiketler li { position: absolute; left: var(--konum); transform: translateX(-50%); }
+  .fh__etiketler li:first-child { transform: translateX(-0.5rem); }
+  .fh__etiketler li:last-child { transform: translateX(calc(-100% + 0.5rem)); }
+  .fh__not { margin: 0; color: var(--renk-soluk); }
+
+  .fh__kartlar { display: grid; gap: var(--b-4); }
+  @media (min-width: 48rem) { .fh__kartlar { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 80rem) { .fh__kartlar { grid-template-columns: repeat(4, 1fr); } }
+  .fh__kart { --kenar-ic: var(--renk-yuzey); min-width: 0; display: flex; flex-direction: column; gap: var(--b-3); padding: var(--b-5); border-radius: var(--kose-3); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  .fh__kart--oneri { --kenar-ic: var(--renk-gece); background: var(--renk-gece); color: var(--renk-gece-yazi); box-shadow: var(--golge-3); }
+  .fh__kart--oneri .fh__ozet, .fh__kart--oneri .fh__ust { color: var(--renk-gece-soluk); }
+  .fh__kart--oneri .tik-liste li::before { background: var(--renk-yesil-acik); }
+  .fh__kart h3 { margin: 0; font-size: var(--boy-buyuk); }
+  .fh__ust { display: flex; flex-wrap: wrap; gap: var(--b-2); align-items: center; margin: 0; font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-soluk); text-transform: uppercase; letter-spacing: 0.04em; }
+  .fh__fiyat { margin: 0; font-size: var(--boy-baslik-2); font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .fh__fiyat small { font-size: var(--boy-govde); font-weight: 500; letter-spacing: 0; color: var(--renk-soluk); }
+  .fh__kart--oneri .fh__fiyat small { color: var(--renk-gece-soluk); }
+  .fh__ozet { margin: 0; color: var(--renk-soluk); }
+  .fh__kart .tik-liste { margin-bottom: var(--b-3); }
+  .fh__kart .dugme { margin-top: auto; }
+  [data-tutar] { display: inline-block; transition: opacity var(--sure-kisa) var(--egri), transform var(--sure-kisa) var(--egri); }
+  [data-tutar][data-degisiyor] { opacity: 0.25; transform: translateY(4px); }
+</style>
+
+<script>
+  import { tl } from '../data/fiyat';
+  document.querySelectorAll<HTMLElement>('[data-fiyat]').forEach((kok) => {
+    const v = JSON.parse(kok.dataset.fiyat!) as { duraklar: number[]; basamaklar: number[]; fiyatlar: Record<string, number[]> };
+    const kaydirici = kok.querySelector<HTMLInputElement>('[data-kaydirici]')!;
+    const azalt = kok.querySelector<HTMLButtonElement>('[data-azalt]')!;
+    const arttir = kok.querySelector<HTMLButtonElement>('[data-arttir]')!;
+    const yazi = kok.querySelector<HTMLElement>('[data-calisan-yazi]')!;
+    const teklifNotu = kok.querySelector<HTMLElement>('[data-teklif-notu]')!;
+    const enSon = v.duraklar.length - 1;
+
+    const fiyat = (paket: string, n: number) => {
+      const i = v.basamaklar.findIndex((b) => n <= b);
+      return i === -1 ? null : v.fiyatlar[paket][i];
+    };
+
+    const guncelle = (i: number) => {
+      const n = v.duraklar[i];
+      const metin = n.toLocaleString('tr-TR');
+      kaydirici.value = String(i);
+      kaydirici.style.setProperty('--yuzde', `${(i / enSon) * 100}%`);
+      kaydirici.setAttribute('aria-valuetext', `${metin} çalışan`);
+      yazi.textContent = metin;
+      azalt.disabled = i === 0;
+      arttir.disabled = i === enSon;
+      teklifNotu.hidden = n <= v.basamaklar[v.basamaklar.length - 1];
+      kok.querySelectorAll<HTMLElement>('[data-paket]').forEach((kart) => {
+        const f = fiyat(kart.dataset.paket!, n);
+        const tutar = kart.querySelector<HTMLElement>('[data-tutar]')!;
+        const yeni = f ? tl(f) : 'Teklif';
+        if (tutar.textContent !== yeni) {
+          tutar.setAttribute('data-degisiyor', '');
+          requestAnimationFrame(() => requestAnimationFrame(() => tutar.removeAttribute('data-degisiyor')));
+        }
+        tutar.textContent = yeni;
+        kart.querySelector<HTMLElement>('[data-ay]')!.textContent = f ? ' / ay' : '';
+        kart.querySelector<HTMLElement>('[data-kart-calisan]')!.textContent = `${metin} çalışana kadar`;
+        const dugme = kart.querySelector<HTMLAnchorElement>('[data-kart-dugme]')!;
+        dugme.firstChild!.textContent = f ? 'Ücretsiz deneyin' : 'Teklif isteyin';
+        dugme.href = f ? kok.dataset.kayit! : kok.dataset.teklif!;
+      });
+    };
+
+    kaydirici.addEventListener('input', () => guncelle(Number(kaydirici.value)));
+    azalt.addEventListener('click', () => guncelle(Math.max(0, Number(kaydirici.value) - 1)));
+    arttir.addEventListener('click', () => guncelle(Math.min(enSon, Number(kaydirici.value) + 1)));
+    guncelle(Number(kaydirici.value));
+  });
+</script>
