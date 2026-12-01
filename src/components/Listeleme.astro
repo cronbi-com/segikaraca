@@ -139,6 +139,7 @@ const katla = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/ç/g, 'c').re
   .lf__panel[open] .lf__ok { transform: rotate(-135deg); }
   .lf__panel::details-content { block-size: 0; overflow: hidden; transition: block-size var(--sure-orta) var(--egri), content-visibility var(--sure-orta) var(--egri); transition-behavior: allow-discrete; }
   .lf__panel[open]::details-content { block-size: auto; }
+  .lf__panel--aninda::details-content { transition: none; }
 
   .lf__form { display: grid; gap: var(--b-5); padding: 0 var(--b-5) var(--b-5); }
   .lf__grup { margin: 0; padding: 0; border: 0; min-width: 0; display: grid; gap: var(--b-2); }
@@ -290,7 +291,13 @@ const katla = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/ç/g, 'c').re
       e.preventDefault();
       window.clearTimeout(bekle);
       uygula();
-      if (!masaustu.matches) panel.open = false;
+      // Panel animasyonsuz kapanır. Kaydırma, panelin son boyuna göre yapılmalıdır.
+      if (!masaustu.matches) {
+        panel.classList.add('lf__panel--aninda');
+        panel.open = false;
+        void panel.offsetHeight;
+        requestAnimationFrame(() => panel.classList.remove('lf__panel--aninda'));
+      }
       durumYazi.focus({ preventScroll: true });
       durumYazi.scrollIntoView({ block: 'start' });
     });
