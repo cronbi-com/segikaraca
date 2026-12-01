@@ -57,6 +57,22 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     </div>
   </section>
 
+  <section class="bolum" aria-labelledby="en-cok-baslik">
+    <div class="kap" data-en-cok>
+      <div class="bolum-baslik">
+        <p class="ust-etiket">En çok kullanılanlar</p>
+        <h2 id="en-cok-baslik">Müşterilerimiz en çok bu üç işi <span class="gecis-yazi">Segika’ya</span> bırakıyor.</h2>
+        <p>Üç iş de her ay tekrar eder. Üçü de gecikirse sorun çıkarır.</p>
+      </div>
+      <AdimBantlari adimlar={[
+        { baslik: 'Sağlık raporu onayı', metin: 'Elle onayda SMS kodu yöneticinize gider. Segika ile yöneticinizin SMS kodunu beklemezsiniz. Rapor gece de onaylanır.', sekil: 'gunes' },
+        { baslik: 'İŞKUR işgücü çizelgesi', metin: 'Çizelge tek tuşla hazırlanır ve tek tuşla gönderilir. İŞKUR sitesine girip şifre yazmazsınız.', sekil: 'kare' },
+        { baslik: 'Kimlik bildirimi', metin: 'İşe giren ve çıkan çalışan her gece Emniyete ya da Jandarmaya bildirilir. Otel ve fabrikalarda çok zaman kazandırır.', sekil: 'cicek' },
+      ]} />
+      <p class="en-cok__not">Segika iş kazasını sizin yerinize onaylamaz. SGK buna izin vermez. Segika yeni kaydı görünce yetkiliye e-posta gönderir. <a href={y('/program-ozellikleri/sgk-is-kazasi-takibi/')}>İş kazası takibini okuyun</a>.</p>
+    </div>
+  </section>
+
   <section class="bolum bolum--beyaz" id="urunler" aria-labelledby="urun-baslik">
     <div class="kap">
       <div class="bolum-baslik">
@@ -196,6 +212,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     .kh__ic { grid-template-columns: 1.1fr 1fr; }
     .kh__rozet { left: -2.5rem; }
   }
+  .en-cok__not { margin-top: var(--b-5); max-width: 46rem; color: var(--renk-soluk); }
   .tum-bag { margin-top: var(--b-5); text-align: center; }
   .rh { display: grid; gap: var(--b-6); }
   .rh .bolum-baslik { margin-bottom: 0; }

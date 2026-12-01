@@ -3,7 +3,7 @@ import { test, expect, type Page } from '@playwright/test';
 const sayfalar = [
   '', 'sgk-tesvik-programi/', 'sgk-vizite-programi/', 'fiyatlar/',
   'program-ozellikleri/sgk-tesvik-hesaplama/', 'sgk-isveren-rehberi/sgk-kontrol-listesi/',
-  'kategori/sgk-tesvikleri/', 'iletisim/', 'is-ortakligi/', 'kampanya/tesvik/', 'kampanya/otomasyon/',
+  'kategori/sgk-tesvikleri/', 'iletisim/', 'is-ortakligi/', 'kampanya/tesvik/', 'kampanya/otomasyon/', 'kampanya/saglik-raporu/',
   'danismanlik-hizmetleri/', 'hakkimizda/', 'program-ozellikleri/tanitim-videolari-ve-brosur/',
   'is-ortakligi/cozum-ortagi/', 'is-ortakligi/arkadasini-getir/', 'is-ortakligi/marka-elcisi/', 'kariyer/',
 ];

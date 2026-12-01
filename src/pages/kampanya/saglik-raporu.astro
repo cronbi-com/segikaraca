@@ -1,0 +1,30 @@
+---
+// Reklam karşılama sayfası: sağlık raporu otomatik onayı.
+// Müşterilerin en çok kullandığı özellik budur. Kaynak: Segika destek ekibi toplantısı.
+import Karsilama from '../../components/Karsilama.astro';
+import { urunler } from '../../data/urunler';
+const v = urunler.find((u) => u.kod === 'vizite')!;
+---
+<Karsilama
+  kod="saglik-raporu"
+  urun="otomasyon"
+  baslik="Sağlık raporu otomatik onayı | Segika"
+  ust="Sağlık raporu otomatik onayı"
+  vurgu="Yöneticinizin SMS kodunu |beklemeyin|."
+  giris="Elle onayda SMS kodu yöneticinin telefonuna gider. Kod gelmeden rapor onaylanmaz. Segika raporu sizin kuralınıza göre kendiliğinden onaylar."
+  maddeler={['SMS kodu gerekmez', 'Onay gece de yapılır', 'Her onay kayıt altına alınır', 'İsterseniz raporu elle onaylarsınız']}
+  panelBaslik={v.panel.baslik}
+  satirlar={v.panel.satirlar}
+  faydalar={[
+    { baslik: 'Kimseyi beklemezsiniz.', metin: 'Segika SGK web servisleriyle çalışır. Onay için SMS kodu gerekmez.', sekil: 'gunes' },
+    { baslik: 'Rapor gözden kaçmaz.', metin: 'Segika yeni raporu fark eder. Onay gece de kendiliğinden yapılır.', sekil: 'kare' },
+    { baslik: 'Kural sizindir.', metin: 'Firmanıza özel onay kuralı tanımlanır. İsterseniz raporları tek tek elle onaylarsınız.', sekil: 'cicek' },
+  ]}
+  sorular={[
+    { s: 'Elle onayda neden beklerim?', c: 'Elle onayda SMS kodu yetkili kişinin telefonuna gider. O kişi kodu vermeden rapor onaylanmaz.' },
+    { s: 'Segika’da SMS kodu gerekir mi?', c: 'Hayır. Segika SGK web servisleriyle çalışır. Onay için SMS kodu gerekmez.' },
+    { s: 'Raporları elle de onaylayabilir miyim?', c: 'Evet. İsterseniz raporları tek tek inceler ve onaylarsınız.' },
+    { s: 'İş kazasını da Segika mı onaylar?', c: 'Hayır. SGK buna izin vermez. Segika yeni iş kazası kaydını görünce yetkiliye e-posta gönderir. Onayı yetkili kişi verir.' },
+    { s: 'Fiyatı nedir?', c: 'SGK Otomasyon paketi 100 çalışana kadar aylık 4.150 TL’dir. Fiyat çalışan sayısına göre değişir. 500’den fazla çalışan için teklif verilir.' },
+  ]}
+/>

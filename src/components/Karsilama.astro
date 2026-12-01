@@ -15,7 +15,8 @@ import { iletisim, uygulama } from '../data/site';
 import { y } from '../lib/yol';
 
 interface Props {
-  kod: 'tesvik' | 'otomasyon';
+  kod: 'tesvik' | 'otomasyon' | 'saglik-raporu';
+  urun?: 'tesvik' | 'otomasyon'; // formda işaretli gelen paket. Verilmezse kod kullanılır.
   baslik: string;
   ust: string;
   vurgu: string;
@@ -46,7 +47,7 @@ const p = Astro.props;
         <ul class="tik-liste ks__maddeler">{p.maddeler.map((m) => <li>{m}</li>)}</ul>
         <div class="ks__panel"><YoneticiPaneli baslik={p.panelBaslik} satirlar={p.satirlar} /></div>
       </div>
-      <div class="ks__form" id="form"><BasvuruFormu kaynak={`kampanya-${p.kod}`} urun={p.kod} baslik="Ücretsiz görüşme isteyin." aciklama="Bilgilerinizi bırakın. Segika ekibi sizi arar ve ekranı birlikte inceleriz." /></div>
+      <div class="ks__form" id="form"><BasvuruFormu kaynak={`kampanya-${p.kod}`} urun={p.urun ?? (p.kod === 'tesvik' ? 'tesvik' : 'otomasyon')} baslik="Ücretsiz görüşme isteyin." aciklama="Bilgilerinizi bırakın. Segika ekibi sizi arar ve ekranı birlikte inceleriz." /></div>
     </div>
   </section>
 

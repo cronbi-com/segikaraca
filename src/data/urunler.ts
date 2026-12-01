@@ -1,5 +1,7 @@
 // Ürün grupları ve özellik sayfaları.
 // Kaynak: segika.com ürün sayfaları, 1 Aralık 2026 Salı günü okundu.
+// Ek bilgiler Segika destek ekibiyle yapılan toplantıdan alındı. Ayrıntı: docs/kaynaklar-ve-dogrulama.md, 16. bölüm.
+// Ürün sırası müşterilerin kullanım sırasını izler: sağlık raporu, İŞKUR, kimlik bildirimi.
 // Ayrıntılı eski metin src/icerik/aktarilan.json dosyasındadır.
 
 export type Durum = 'iyi' | 'bekliyor' | 'uyari' | 'bilgi';
@@ -148,7 +150,9 @@ export const urunler: UrunGrubu[] = [
         ad: 'Sağlık raporu otomatik onaylama',
         ozet: 'Segika yeni raporu fark eder ve kurala göre onaylar.',
         maddeler: [
-          'SMS kodu beklemek gerekmez.',
+          'Elle onayda SMS kodu yetkilinin telefonuna gider. Çalışan bu kodu bekler.',
+          'Segika SGK web servisleriyle çalışır. SMS kodunu beklemezsiniz.',
+          'Onay gece de kendiliğinden yapılır.',
           'Her onay kayıt altına alınır.',
           'Firmaya özel kural tanımlanabilir.',
           'İsterseniz raporları tek tek elle onaylarsınız.',
@@ -163,40 +167,10 @@ export const urunler: UrunGrubu[] = [
           'İş kazası SGK’ya en geç 3 iş günü içinde bildirilir.',
           'Segika sicilleri düzenli tarar.',
           'Uyarı İK, iş güvenliği veya hukuk birimine gider.',
+          'Segika iş kazasını sizin yerinize onaylamaz. SGK buna izin vermez.',
+          'Onayı yetkili kişi kendisi verir. Segika bu onayın unutulmamasını sağlar.',
         ],
         video: 'segika-sgk-otomatik-is-kazasi-bildirimi.webm',
-      },
-    ],
-  },
-  {
-    kod: 'kimlik',
-    kisa: 'KML',
-    ad: 'Kimlik Bildirimi Programı',
-    yol: '/kimlik-bildirimi-programi/',
-    slogan: 'Kimlik bildirimi kendiliğinden gider.',
-    ozet: 'Segika işe giriş ve çıkışları SGK verisinden izler. Bildirimi Emniyete veya Jandarmaya gönderir.',
-    maddeler: ['Emniyet kimlik bildirimi', 'Jandarma kimlik bildirimi', 'Personel hareketi takibi'],
-    gorsel: 'sgk-otomatik-kimlik-bildirimi-1000x528-1.jpg',
-    paket: 'otomasyon',
-    panel: {
-      baslik: 'Kimlik bildirimleri (örnek veri)',
-      satirlar: [
-        { bas: 'G', ad: 'İşe giriş, Kadıköy', alt: 'Kentsel bölge', durum: 'Emniyet', tur: 'bilgi' },
-        { bas: 'Ç', ad: 'İşten çıkış, Gebze', alt: 'Kırsal bölge', durum: 'Jandarma', tur: 'bilgi' },
-        { bas: 'G', ad: 'İşe giriş, Bağcılar', alt: 'Kentsel bölge', durum: 'Gönderildi', tur: 'iyi' },
-      ],
-    },
-    ozellikler: [
-      {
-        yol: '/program-ozellikleri/otomatik-kimlik-bildirimi/',
-        ad: 'Otomatik kimlik bildirimi',
-        ozet: 'Kentsel bölgede bildirim Emniyete gider. Kırsal bölgede Jandarmaya gider.',
-        maddeler: [
-          'Segika SGK verisini anlık çeker.',
-          'Birden fazla şube tek panelden yönetilir.',
-          'Rapor PDF veya Excel olarak alınır.',
-        ],
-        video: 'segika-otomatik-kimlik-bildirimi.webm',
       },
     ],
   },
@@ -226,6 +200,9 @@ export const urunler: UrunGrubu[] = [
         maddeler: [
           'Dayanak 4857 sayılı İş Kanunu 30. maddedir.',
           'Diğer dayanak 4904 sayılı Kanun 21. maddedir.',
+          'Aynı ilde en az 10 işçi çalıştıran özel sektör işvereni çizelgeyi her ay verir.',
+          'Kamu kurumu en az 1 işçi çalıştırıyorsa çizelgeyi verir.',
+          'Çizelge, takip eden ayın sonuna kadar İŞKUR’a girilir.',
           'Çizelge sicil bazında ve aylık hazırlanır.',
           'Veri Excel olarak alınır.',
         ],
@@ -236,10 +213,47 @@ export const urunler: UrunGrubu[] = [
         ozet: 'Segika çizelgeyi hazırlar ve İŞKUR’a gönderir.',
         maddeler: [
           'Siz yalnız onay verirsiniz.',
+          'Çizelge tek tuşla hazırlanır. Tek tuşla gönderilir.',
+          'İŞKUR sitesine girip şifre yazmazsınız.',
           'Bütün işyerleri tek seferde gönderilir.',
           'Her işyeri için ayrı form gerekmez.',
         ],
         video: 'segika-otomatik-iskur-is-gucu-cizelgesi-bildirimi.webm',
+      },
+    ],
+  },
+  {
+    kod: 'kimlik',
+    kisa: 'KML',
+    ad: 'Kimlik Bildirimi Programı',
+    yol: '/kimlik-bildirimi-programi/',
+    slogan: 'Kimlik bildirimi kendiliğinden gider.',
+    ozet: 'Segika işe giriş ve çıkışları SGK verisinden izler. Bildirimi Emniyete veya Jandarmaya gönderir.',
+    maddeler: ['Emniyet kimlik bildirimi', 'Jandarma kimlik bildirimi', 'Personel hareketi takibi'],
+    gorsel: 'sgk-otomatik-kimlik-bildirimi-1000x528-1.jpg',
+    paket: 'otomasyon',
+    panel: {
+      baslik: 'Kimlik bildirimleri (örnek veri)',
+      satirlar: [
+        { bas: 'G', ad: 'İşe giriş, Kadıköy', alt: 'Kentsel bölge', durum: 'Emniyet', tur: 'bilgi' },
+        { bas: 'Ç', ad: 'İşten çıkış, Gebze', alt: 'Kırsal bölge', durum: 'Jandarma', tur: 'bilgi' },
+        { bas: 'G', ad: 'İşe giriş, Bağcılar', alt: 'Kentsel bölge', durum: 'Gönderildi', tur: 'iyi' },
+      ],
+    },
+    ozellikler: [
+      {
+        yol: '/program-ozellikleri/otomatik-kimlik-bildirimi/',
+        ad: 'Otomatik kimlik bildirimi',
+        ozet: 'Kentsel bölgede bildirim Emniyete gider. Kırsal bölgede Jandarmaya gider.',
+        maddeler: [
+          'Segika SGK verisini anlık çeker.',
+          'İşe giren ve çıkan çalışan her gece kendiliğinden bildirilir.',
+          'Bildirim için SMS kodu beklemezsiniz.',
+          'Çalışanı sık değişen otel ve fabrikalarda çok zaman kazandırır.',
+          'Birden fazla şube tek panelden yönetilir.',
+          'Rapor PDF veya Excel olarak alınır.',
+        ],
+        video: 'segika-otomatik-kimlik-bildirimi.webm',
       },
     ],
   },
@@ -249,7 +263,7 @@ export const urunler: UrunGrubu[] = [
     ad: 'SGK Araçları ve Raporlar',
     yol: '/sgk-araclari-ve-raporlar/',
     slogan: 'Bütün siciller tek panelde.',
-    ozet: 'Borç, emanet, tahakkuk ve hizmet listesi tek yerden alınır.',
+    ozet: 'Borç, emanet, tahakkuk ve hizmet listesi tek yerden alınır. SGK ekranlarının çoğu Segika’dan açılır.',
     maddeler: ['İşe giriş çıkış listesi', 'Hizmet listesi', 'Tahakkuk raporu', 'Borç ve emanet raporu'],
     gorsel: 'sgk-ise-giris-cikis-listesi-1000x897-1.jpg',
     paket: 'otomasyon',
@@ -291,6 +305,7 @@ export const urunler: UrunGrubu[] = [
           'Asgari ücret desteği raporu',
           'Müfredat kartı',
           'Hatalı teşvik sorgulama',
+          'SGK ekranlarına kısa bağlantıyla, şifre yazmadan geçersiniz.',
         ],
       },
     ],
@@ -351,7 +366,7 @@ export const urunler: UrunGrubu[] = [
     ad: 'MYK Analizi ve Takibi',
     yol: '/program-ozellikleri/myk-analizi-ve-takibi/',
     slogan: 'Süresi dolan MYK belgesini önceden görün.',
-    ozet: 'Segika çalışanların MYK belgesini sorgular. Süresi dolan belgeyi raporlar.',
+    ozet: 'Segika çalışanların MYK belgesini sorgular. Belge, teşvik süresini 6 aya kadar uzatabilir.',
     maddeler: ['MYK belge sorgulama', 'İşyeri bazlı MYK analizi'],
     gorsel: 'segika-mesleki-yeterlilik-kurumu-belge-sorgulama-1403x848-1.jpg',
     paket: 'otomasyon',
@@ -375,6 +390,8 @@ export const mykOzellik: Ozellik = {
     'Belge numarası ve bitiş tarihi görünür.',
     'Belgesi olmayan çalışan raporlanır.',
     'İşe alım adayının belgesi de sorgulanır.',
+    'Çalışanın MYK belgesi varsa teşvik süresi 6 aya kadar uzayabilir.',
+    'Segika belgeyi TC kimlik numarasıyla sorgular. Uzayan süreyi kaçırmazsınız.',
   ],
   video: 'segika-mesleki-yeterlilik-kurumu-analizi-ve-takibi.webm',
 };

@@ -210,3 +210,26 @@ Kullanıcı 1 Aralık 2026 Salı günü bölüm zeminlerinin renksiz olmasını 
 | Parlament mavisi | `#1F3A68` | `#9DB7E6` | En küçük bulut |
 
 Ham Spotify ve Segika yeşili açık zeminde 2,0 ile 2,6:1 kontrast verir. Bu yüzden açık zeminde koyu karşılıkları kullanılır. Bütün renkler ve karışımları ölçüldü. Açık zeminde en düşük oran 4,81:1, koyu zeminde 5,06:1’dir.
+
+## 16. Segika destek ekibi toplantısı (1 Aralık 2026 Salı)
+
+Segika destek ekibinden bir çalışanla toplantı yapıldı. Toplantı kaydı otomatik yazıya döküldü. Kayıttaki bazı kelimeler bozuk. Örneğin "MKY" MYK demektir. "Micron" Mikro muhasebe yazılımıdır. Kayıttan doğrudan alıntı yapılmadı.
+
+Siteye şu bilgiler eklendi:
+
+1. Müşterilerin en çok kullandığı iş sağlık raporu onayıdır. İkinci sırada İŞKUR çizelgesi, üçüncü sırada kimlik bildirimi gelir. Ürün sırası buna göre değişti.
+2. Elle onayda SMS kodu yetkilinin telefonuna gider. Segika ile bu kod beklenmez. Onay gece de yapılır.
+3. Kimlik bildirimi her gece kendiliğinden gider.
+4. İŞKUR çizelgesi tek tuşla hazırlanır ve gönderilir. İŞKUR sitesine şifre yazılmaz.
+5. Segika iş kazasını onaylamaz. SGK buna izin vermez. Segika yalnız yetkiliyi e-postayla uyarır.
+6. SGK ekranlarının çoğu Segika'dan kısa bağlantıyla, şifre yazmadan açılır. Çalışan bu oranı yaklaşık yüzde 95 diye verdi. Sitede oran yazılmadı.
+7. MYK belgesi teşvik süresini 6 aya kadar uzatabilir. Bu bilgiyi kullanıcı 1 Aralık 2026 Salı günü doğruladı.
+
+Şu bilgiler siteye eklenmedi:
+
+- "3 çalışan yerine 1 çalışan" sözü ölçülmemiş bir tahmindir.
+- "10 kişinin kimlik bildirimi elle 1 saat sürer" sözü de tahmindir. Zaman hesaplayıcı için ölçüm gerekir.
+- Entegrasyon güncellemesinin dolarla ücretlendirilmesi bir iş kararıdır. Yayın için Segika onayı gerekir.
+- Kullanıcı bordro listesinin ve logoların aynen kalmasına karar verdi. ETA listede kalır.
+
+İŞKUR çizelgesi sınırı İŞKUR'un kendi sayfasından doğrulandı: https://www.iskur.gov.tr/isveren/isgucu-cizelgesi/ (1 Aralık 2026 Salı günü okundu). Aynı ilde en az 10 işçi çalıştıran özel sektör işvereni çizelgeyi her ay verir. En az 1 işçi çalıştıran kamu kurumu da verir. Çizelge, takip eden ayın sonuna kadar girilir. Dayanak 4904 sayılı Kanunun 21. maddesidir.

@@ -18,6 +18,18 @@ export const genelSss = [
     c: 'Segika SGK web servisleriyle çalışır. Yeni raporu fark eder ve sizin kuralınıza göre onaylar. SMS kodu beklemek gerekmez. İsterseniz raporları tek tek elle de onaylarsınız.',
   },
   {
+    s: 'Segika iş kazasını onaylar mı?',
+    c: 'Hayır. SGK buna izin vermez. Segika yeni iş kazası kaydını görünce yetkiliye e-posta gönderir. Onayı yetkili kişi kendisi verir. İş kazası SGK’ya en geç 3 iş günü içinde bildirilir.',
+  },
+  {
+    s: 'İŞKUR işgücü çizelgesini kimler verir?',
+    c: 'Aynı ilde en az 10 işçi çalıştıran özel sektör işvereni çizelgeyi her ay verir. Kamu kurumu en az 1 işçi çalıştırıyorsa çizelgeyi verir. Çizelge, takip eden ayın sonuna kadar İŞKUR’a girilir. Kaynak: İŞKUR işgücü çizelgesi sayfası.',
+  },
+  {
+    s: 'Kimlik bildirimi ne zaman gider?',
+    c: 'İşe giren ve çıkan çalışan her gece kendiliğinden bildirilir. Bildirim kentsel bölgede Emniyete, kırsal bölgede Jandarmaya gider.',
+  },
+  {
     s: 'Fiyat nasıl belirlenir?',
     c: 'Fiyat paketinize ve çalışan sayınıza göre belirlenir. 500’den fazla çalışan için Segika yazılı teklif verir. <a href="/fiyatlar/">Fiyatları görün</a>.',
   },
