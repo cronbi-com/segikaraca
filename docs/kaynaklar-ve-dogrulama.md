@@ -8,7 +8,11 @@ Bu not 1 Aralık 2026 Salı günü yazıldı.
 2. **segika.com fiyat betiği.** Fiyat sayfasındaki betik 25 ile 500 çalışan arası 7 basamak içerir. Fiyatlar bu betikten alındı.
 3. **segika.com görselleri.** Program ekran görüntüleri, 7 tanıtım videosu ve PDF broşür segika.com’dan alındı.
 4. **Ekip taslakları.** Dört çevrimiçi taslak ve bir HTML dosyası incelendi. Taslaklardaki sayı ve iddia siteye alınmadı. Yalnız tasarım fikirleri kullanıldı.
-5. **19ekim deposu.** İş ortaklığı sayfasındaki oranlar `brosur/segika/metin.md` dosyasından geldi. Bu dosya 25 Kasım 2026 Çarşamba günkü sürümdür.
+5. **19ekim deposu.** İş ortaklığı ve kariyer sayfaları bu depodan gelir. Kullanılan dosyalar şunlardır:
+   - `src/data/satisOrtakligi.ts`: rol kartları
+   - `src/data/politikalar/segika/` klasöründeki `cozum.ts`, `tavsiye.ts`, `elci.ts`, `kadrolu.ts` ve `oncu.ts`: görev, sınır ve adımlar
+   - `brosur/segika/metin.md`: Segika’nın taahhütleri
+   Bütün veriler `src/data/ortaklik.ts` dosyasında toplanır.
 
 ## 2. Kullanıcı kararları
 
@@ -18,7 +22,11 @@ Bu kararlar 1 Aralık 2026 Salı günü verildi.
 2. Fiyat kaydırıcısı 25 çalışandan 10.000 çalışana kadar gider. Aralar büyüdükçe genişler. Fiyatlar segika.com’dan gelir.
 3. Form veriyi ileride uzak bir PHP sunucusuna gönderecek. Sunucu adresi şimdilik boştur.
 4. Reklamlar için iki ayrı karşılama sayfası var: teşvik ve otomasyon.
-5. İş ortaklığı için kısa bir sayfa var.
+5. İş ortaklığı için bir ana sayfa ve üç yol sayfası var: çözüm ortağı, arkadaşını getir ve marka elçisi. Ayrıca kariyer sayfası var.
+6. Mali müşavir ve İK ortaklarına komisyon ya da kazanç sözü yazılmaz. `cozum.ts` bunu hukuki inceleme bitene kadar yasaklar. Sayfada bunun yerine şu cümle yazar: “Ortaklık modeli meslek kurallarınıza uygunluk incelendikten sonra yazılı bildirilir.” Bu kuralı `tests/erisim.spec.ts` denetler.
+7. Marka elçisi sayfasında “Reklam” etiketinin zorunlu olduğu yazar. Elçinin komisyon oranı sayfada yazmaz. Oranı pazarlama sorumlusu yazılı bildirir.
+8. Ortaklık el kitapçığı ve sunumu siteye konmadı. Bu belgeler çözüm ortağına oran yazar.
+9. CRM masası siteye konmadı. Bu rol ekip içi bir çalışma yöntemidir.
 
 ## 3. Taslaklardan alınan tasarım fikirleri
 

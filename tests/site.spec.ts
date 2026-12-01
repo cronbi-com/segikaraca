@@ -5,6 +5,7 @@ const sayfalar = [
   'program-ozellikleri/sgk-tesvik-hesaplama/', 'sgk-isveren-rehberi/sgk-kontrol-listesi/',
   'kategori/sgk-tesvikleri/', 'iletisim/', 'is-ortakligi/', 'kampanya/tesvik/', 'kampanya/otomasyon/',
   'danismanlik-hizmetleri/', 'hakkimizda/', 'program-ozellikleri/tanitim-videolari-ve-brosur/',
+  'is-ortakligi/cozum-ortagi/', 'is-ortakligi/arkadasini-getir/', 'is-ortakligi/marka-elcisi/', 'kariyer/',
 ];
 
 const tasmaVeYazi = async (page: Page) =>

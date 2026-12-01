@@ -86,3 +86,18 @@ test('hareketi durdur düğmesi döngülü hareketi durdurur', async ({ page }) 
   const durum = await page.locator('.ls__iz').first().evaluate((e) => getComputedStyle(e).animationPlayState);
   expect(durum).toBe('paused');
 });
+
+// Mali müşavir ve İK ortaklarına komisyon ya da kazanç sözü yazılmaz (19ekim, cozum.ts).
+test('çözüm ortağı sayfası komisyon oranı ve kazanç sözü içermez', async ({ page }) => {
+  for (const yol of ['is-ortakligi/', 'is-ortakligi/cozum-ortagi/']) {
+    await page.goto(yol);
+    const metin = await page.locator('main').innerText();
+    expect(metin).toContain('Ortaklık modeli meslek kurallarınıza uygunluk incelendikten sonra yazılı bildirilir.');
+    expect(metin).not.toMatch(/%\s?\d|\d\s?%|48 aya|kazanç getirir/);
+  }
+});
+
+test('marka elçisi sayfası Reklam etiketini zorunlu tutar', async ({ page }) => {
+  await page.goto('is-ortakligi/marka-elcisi/');
+  await expect(page.locator('main')).toContainText('“Reklam” etiketi zorunludur.');
+});
