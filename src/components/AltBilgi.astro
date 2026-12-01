@@ -15,6 +15,7 @@ const altGruplar = [
   { ad: 'Rehber', ogeler: [{ ad: 'SGK işveren rehberi', yol: '/kategori/sgk-isveren-rehberi/' }, { ad: 'SGK teşvikleri', yol: '/kategori/sgk-tesvikleri/' }, { ad: 'SGK kontrol listesi', yol: '/sgk-isveren-rehberi/sgk-kontrol-listesi/' }, { ad: 'İdari para cezaları', yol: '/sgk-isveren-rehberi/sgk-idari-para-cezalari/' }] },
   { ad: 'Kurumsal', ogeler: [{ ad: 'Fiyatlar', yol: '/fiyatlar/' }, { ad: 'İş ortaklığı', yol: '/is-ortakligi/' }, { ad: 'Hakkımızda', yol: '/hakkimizda/' }, { ad: 'Duyurular', yol: '/duyurular/' }, { ad: 'Tanıtım videoları ve broşür', yol: '/program-ozellikleri/tanitim-videolari-ve-brosur/' }, { ad: 'Kariyer', yol: '/kariyer/' }, { ad: 'İletişim', yol: '/iletisim/' }] },
 ];
+const harita = 'https://www.openstreetmap.org/search?query=' + encodeURIComponent('İstoç Ticaret Merkezi Bağcılar İstanbul');
 // Telif yılı derlemede yazılır. Tarayıcı açılışta güncel yılı koyar.
 const yil = new Date().getFullYear();
 // Değer önerisi karoları. Kaynak: src/data/site.ts (ölçek), segika.com teşvik, vizite ve iş kazası sayfaları.
@@ -67,17 +68,22 @@ const degerler = [
     <p class="kaynak">Firma ve sicil sayıları Segika’nın kendi beyanıdır. Kaynak: Segika tanıtım broşürü, Temmuz 2025 verileri.</p>
   </section>
 
+  <!-- İletişim: ayrı bölüm. Karolar değer karolarıyla aynı dili kullanır. -->
+  <section class="kap alt-iletisim" aria-labelledby="alt-iletisim-baslik">
+    <h2 id="alt-iletisim-baslik" class="alt-iletisim__baslik">Bize <span class="gecis-yazi">ulaşın</span>.</h2>
+    <ul class="alt-iletisim__liste">
+      <li><a class="alt-iletisim__karo" href={iletisim.telefonHref}><span class="alt-deger__ikon" aria-hidden="true"><Ikon ad="telefon" boyut={22} /></span><span class="alt-iletisim__etiket">Telefon</span><strong>{iletisim.telefon}</strong></a></li>
+      <li><a class="alt-iletisim__karo" href={iletisim.gsmHref}><span class="alt-deger__ikon" aria-hidden="true"><Ikon ad="telefon" boyut={22} /></span><span class="alt-iletisim__etiket">GSM</span><strong>{iletisim.gsm}</strong></a></li>
+      <li><a class="alt-iletisim__karo" href={`mailto:${iletisim.eposta}`}><span class="alt-deger__ikon" aria-hidden="true"><Ikon ad="posta" boyut={22} /></span><span class="alt-iletisim__etiket">E-posta</span><strong>{iletisim.eposta}</strong></a></li>
+      <li><a class="alt-iletisim__karo" href={harita} rel="noopener"><span class="alt-deger__ikon" aria-hidden="true"><Ikon ad="konum" boyut={22} /></span><span class="alt-iletisim__etiket">{iletisim.ofisAdi}</span><strong>{iletisim.adres.join(', ')}</strong></a></li>
+    </ul>
+  </section>
+
   <!-- 3. katman: menü -->
   <div class="kap alt__ic">
     <div class="alt__marka">
       <Logo acik />
       <p>SGK teşvik, vizite, kimlik ve İŞKUR işlerini tek panelden yürüten SGK otomasyon yazılımı.</p>
-      <ul class="alt__iletisim">
-        <li><Ikon ad="telefon" /><a href={iletisim.telefonHref}>{iletisim.telefon}</a></li>
-        <li><Ikon ad="telefon" /><a href={iletisim.gsmHref}>{iletisim.gsm}</a></li>
-        <li><Ikon ad="posta" /><a href={`mailto:${iletisim.eposta}`}>{iletisim.eposta}</a></li>
-        <li><Ikon ad="konum" /><span>{iletisim.adres.join(', ')}</span></li>
-      </ul>
     </div>
 
     <nav class="alt__kolonlar" aria-label="Alt menü" data-alt-menu>
@@ -166,9 +172,15 @@ const degerler = [
   .alt__sosyal a:hover { background: var(--renk-turkuaz-koyu); }
   .alt__ic { display: grid; gap: var(--b-7); }
   .alt__marka p { color: var(--renk-gece-soluk); max-width: 22rem; margin-top: var(--b-4); }
-  .alt__iletisim { list-style: none; padding: 0; margin: 0 0 var(--b-5); display: grid; gap: var(--b-2); }
-  .alt__iletisim li { display: grid; grid-template-columns: 1.5rem 1fr; gap: var(--b-2); align-items: start; color: var(--renk-gece-soluk); }
-  .alt__iletisim :global(.ikon) { margin-top: 0.2rem; color: var(--renk-yesil-acik); }
+  .alt-iletisim { display: grid; gap: var(--b-5); padding-bottom: var(--b-7); margin-bottom: var(--b-7); border-bottom: 1px solid var(--renk-cizgi-gece); }
+  .alt-iletisim__baslik { font-size: var(--boy-baslik-2); margin: 0; }
+  .alt-iletisim__liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-3); }
+  @media (min-width: 40rem) { .alt-iletisim__liste { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 80rem) { .alt-iletisim__liste { grid-template-columns: repeat(4, 1fr); } }
+  .alt .alt-iletisim__karo { display: flex; flex-direction: column; gap: var(--b-1); height: 100%; padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-gece-2); color: var(--renk-gece-yazi); transition: transform var(--sure-orta) var(--egri), background-color var(--sure-orta) var(--egri); }
+  .alt .alt-iletisim__karo:hover { transform: translateY(-3px); background: var(--renk-cizgi-gece); color: var(--renk-gece-yazi); }
+  .alt-iletisim__etiket { font-family: var(--yazi-es); font-size: var(--boy-kucuk); text-transform: uppercase; letter-spacing: 0.06em; color: var(--renk-yesil-acik); }
+  .alt-iletisim__karo strong { font-size: var(--boy-orta); font-weight: 600; overflow-wrap: anywhere; }
   .alt a { color: var(--renk-gece-yazi); text-decoration: none; }
   .alt a:hover { color: var(--renk-yesil-acik); }
   /* Telefonda gruplar kapalı akordeondur. Geniş ekranda açık sütunlardır. */
