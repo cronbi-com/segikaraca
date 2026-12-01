@@ -13,7 +13,7 @@ const harita = 'https://www.openstreetmap.org/search?query=' + encodeURIComponen
       <div class="il__bilgi">
         <ul class="il__liste">
           <li><span class="il__ikon"><Ikon ad="telefon" /></span><div><p class="il__etiket">Telefon</p><a href={iletisim.telefonHref}>{iletisim.telefon}</a></div></li>
-          <li><span class="il__ikon"><Ikon ad="whatsapp" /></span><div><p class="il__etiket">GSM ve WhatsApp</p><a href={iletisim.gsmHref}>{iletisim.gsm}</a> · <a href={iletisim.whatsapp}>WhatsApp ile yazın</a></div></li>
+          <li><span class="il__ikon"><Ikon ad="whatsapp" /></span><div><p class="il__etiket">GSM ve WhatsApp</p><a href={iletisim.gsmHref}>{iletisim.gsm}</a>. <a href={iletisim.whatsapp}>WhatsApp ile yazın</a></div></li>
           <li><span class="il__ikon"><Ikon ad="posta" /></span><div><p class="il__etiket">E-posta</p><a href={`mailto:${iletisim.eposta}`}>{iletisim.eposta}</a></div></li>
           <li><span class="il__ikon"><Ikon ad="konum" /></span><div><p class="il__etiket">{iletisim.ofisAdi}</p><address>{iletisim.adres.map((s) => <>{s}<br /></>)}</address><a href={harita} rel="noopener">Haritada açın</a></div></li>
         </ul>

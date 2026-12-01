@@ -17,7 +17,7 @@ import { uygulama } from '../data/site';
               {p.oneri && <span class="rozet rozet--iyi">En kapsamlı</span>}
               <span class="kt__paket">{p.ad}</span>
               <span class="kt__fiyat">{tl(fiyatlar[p.kod][0])}</span>
-              <span class="kt__alt">25 çalışana kadar · aylık</span>
+              <span class="kt__alt">25 çalışana kadar, aylık</span>
               <a class:list={['dugme', p.oneri ? 'dugme--ana' : 'dugme--ikincil']} href={uygulama.kayit}>Ücretsiz deneyin</a>
             </th>
           ))}

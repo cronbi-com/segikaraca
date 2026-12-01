@@ -36,7 +36,7 @@ const etiketler = [25, 100, 500, 2000, 10000];
       const f = fiyatBul(p.kod, ilkCalisan);
       return (
         <article class:list={['fh__kart', { 'fh__kart--oneri kenar-canli': p.oneri }]} data-paket={p.kod}>
-          <p class="fh__ust">{p.oneri && <span class="rozet rozet--iyi">En kapsamlı</span>}<span data-kart-calisan>{ilkCalisan.toLocaleString('tr-TR')} çalışana kadar</span> · aylık</p>
+          <p class="fh__ust">{p.oneri && <span class="rozet rozet--iyi">En kapsamlı</span>}<span data-kart-calisan>{ilkCalisan.toLocaleString('tr-TR')} çalışana kadar</span>, aylık</p>
           <h3>{p.ad}</h3>
           <p class="fh__fiyat" aria-live="polite"><span data-tutar>{f ? tl(f) : 'Teklif'}</span><small data-ay>{f ? ' / ay' : ''}</small></p>
           <p class="fh__ozet">{p.ozet}</p>

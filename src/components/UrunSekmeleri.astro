@@ -26,7 +26,7 @@ const menuAdi: Record<string, string> = { tesvik: 'Teşvik', vizite: 'Vizite', k
     {urunler.map((u, i) => (
       <section class="sk__panel" id={`panel-${u.kod}`} data-sekme-panel={u.kod} aria-labelledby={`baslik-${u.kod}`} data-etkin={i === 0 ? '' : undefined}>
         <div class="sk__metin">
-          <p class="ust-etiket">{String(i + 1).padStart(2, '0')} · {u.ad}</p>
+          <p class="ust-etiket">{String(i + 1).padStart(2, '0')}. {u.ad}</p>
           <h3 id={`baslik-${u.kod}`}>{u.slogan}</h3>
           <p>{u.ozet}</p>
           <ul class="tik-liste">{u.maddeler.map((m) => <li>{m}</li>)}</ul>

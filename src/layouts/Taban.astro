@@ -12,7 +12,7 @@ interface Props {
   sade?: boolean; // karşılama sayfaları: menü yerine yalın üst bar
 }
 const { baslik, aciklama, dizine = true, sade = false } = Astro.props;
-const tamBaslik = baslik.includes('Segika') ? baslik : `${baslik} · Segika`;
+const tamBaslik = baslik.includes('Segika') ? baslik : `${baslik} | Segika`;
 const kanonik = new URL(Astro.url.pathname, Astro.site);
 ---
 <!doctype html>

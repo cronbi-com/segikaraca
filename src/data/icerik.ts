@@ -9,7 +9,7 @@ export const yururluktekiTesvikler = [
   { kod: '05746', ad: 'Ar-Ge ve tasarım teşviki', yol: '/sgk-tesvikleri/5746-sgk-tesvik/' },
   { kod: '03294', ad: 'Sosyal yardım alanların istihdamı teşviki', yol: '/sgk-tesvikleri/3294-sgk-tesvik/' },
   { kod: '02828', ad: 'Sosyal hizmetlerden yararlanan çocuklar teşviki', yol: '/sgk-tesvikleri/2828-sgk-tesvik/' },
-  { kod: '16322 · 26322', ad: 'Yatırım belgesi teşviki', yol: '/sgk-tesvikleri/6322-sgk-tesvik/' },
+  { kod: '16322 ve 26322', ad: 'Yatırım belgesi teşviki', yol: '/sgk-tesvikleri/6322-sgk-tesvik/' },
 ] as const;
 
 // Aynı sayfadaki "yürürlükte olmayan" liste. Bunlar geçmiş dönem hesabında kullanılır.
@@ -21,7 +21,7 @@ export const gecmisTesvikler = [
   { kod: '07252', ad: 'Pandemide normalleşme' },
   { kod: '17256', ad: 'İstihdama dönüş' },
   { kod: '27256', ad: 'İlave istihdam' },
-  { kod: '46486 · 56486 · 66486', ad: 'Bölgesel ilave 6 puanlık indirim' },
+  { kod: '46486, 56486 ve 66486', ad: 'Bölgesel ilave 6 puanlık indirim' },
 ] as const;
 
 export const hesaplamaYollari = [

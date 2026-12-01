@@ -39,7 +39,7 @@ export const urunler: UrunGrubu[] = [
     gorsel: 'sgk-tesvik-hesaplama-ozeti-1000x983-1.jpg',
     paket: 'tesvik',
     panel: {
-      baslik: 'Teşvik özeti · örnek veri',
+      baslik: 'Teşvik özeti (örnek veri)',
       satirlar: [
         { bas: '05510', ad: '5 puanlık prim indirimi', alt: 'Çalışan bazında kontrol', durum: 'Uygun', tur: 'iyi' },
         { bas: '06111', ad: 'Genç ve kadın istihdamı', alt: 'Çalışan bazında kontrol', durum: 'Uygun', tur: 'iyi' },
@@ -124,10 +124,10 @@ export const urunler: UrunGrubu[] = [
     gorsel: 'sgk-saglik-raporu-otomatik-onaylama-824x639-1.jpg',
     paket: 'otomasyon',
     panel: {
-      baslik: 'Sağlık raporları · örnek veri',
+      baslik: 'Sağlık raporları (örnek veri)',
       satirlar: [
-        { bas: 'MK', ad: 'M*** K***', alt: 'İstirahat raporu · 3 gün', durum: 'Onaylandı', tur: 'iyi' },
-        { bas: 'AY', ad: 'A*** Y***', alt: 'İstirahat raporu · 2 gün', durum: 'Onaylandı', tur: 'iyi' },
+        { bas: 'MK', ad: 'M*** K***', alt: 'İstirahat raporu, 3 gün', durum: 'Onaylandı', tur: 'iyi' },
+        { bas: 'AY', ad: 'A*** Y***', alt: 'İstirahat raporu, 2 gün', durum: 'Onaylandı', tur: 'iyi' },
         { bas: 'SD', ad: 'S*** D***', alt: 'Mahsuplaşma', durum: 'Onay bekliyor', tur: 'bekliyor' },
         { bas: 'İK', ad: 'İş kazası kaydı', alt: 'Bildirim süresi: 3 iş günü', durum: 'İnceleme', tur: 'uyari' },
       ],
@@ -179,11 +179,11 @@ export const urunler: UrunGrubu[] = [
     gorsel: 'sgk-otomatik-kimlik-bildirimi-1000x528-1.jpg',
     paket: 'otomasyon',
     panel: {
-      baslik: 'Kimlik bildirimleri · örnek veri',
+      baslik: 'Kimlik bildirimleri (örnek veri)',
       satirlar: [
-        { bas: 'G', ad: 'İşe giriş · Kadıköy', alt: 'Kentsel bölge', durum: 'Emniyet', tur: 'bilgi' },
-        { bas: 'Ç', ad: 'İşten çıkış · Gebze', alt: 'Kırsal bölge', durum: 'Jandarma', tur: 'bilgi' },
-        { bas: 'G', ad: 'İşe giriş · Bağcılar', alt: 'Kentsel bölge', durum: 'Gönderildi', tur: 'iyi' },
+        { bas: 'G', ad: 'İşe giriş, Kadıköy', alt: 'Kentsel bölge', durum: 'Emniyet', tur: 'bilgi' },
+        { bas: 'Ç', ad: 'İşten çıkış, Gebze', alt: 'Kırsal bölge', durum: 'Jandarma', tur: 'bilgi' },
+        { bas: 'G', ad: 'İşe giriş, Bağcılar', alt: 'Kentsel bölge', durum: 'Gönderildi', tur: 'iyi' },
       ],
     },
     ozellikler: [
@@ -211,7 +211,7 @@ export const urunler: UrunGrubu[] = [
     gorsel: 'sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1.jpg',
     paket: 'otomasyon',
     panel: {
-      baslik: 'İşgücü çizelgesi · örnek veri',
+      baslik: 'İşgücü çizelgesi (örnek veri)',
       satirlar: [
         { bas: '01', ad: 'Merkez işyeri', alt: 'Aylık çizelge hazır', durum: 'Onay bekliyor', tur: 'bekliyor' },
         { bas: '02', ad: 'Depo işyeri', alt: 'Aylık çizelge hazır', durum: 'Gönderildi', tur: 'iyi' },
@@ -254,7 +254,7 @@ export const urunler: UrunGrubu[] = [
     gorsel: 'sgk-ise-giris-cikis-listesi-1000x897-1.jpg',
     paket: 'otomasyon',
     panel: {
-      baslik: 'Sicil durumu · örnek veri',
+      baslik: 'Sicil durumu (örnek veri)',
       satirlar: [
         { bas: '01', ad: 'Borç sorgulama', alt: 'Bütün siciller', durum: 'Borç yok', tur: 'iyi' },
         { bas: '02', ad: 'Emanet raporu', alt: 'Geçmiş dönem alacakları', durum: 'Hazır', tur: 'iyi' },
@@ -306,10 +306,10 @@ export const urunler: UrunGrubu[] = [
     gorsel: 'sgk-tazminat-hesaplama-1000x782-1.jpg',
     paket: 'otomasyon',
     panel: {
-      baslik: 'Süre takibi · örnek veri',
+      baslik: 'Süre takibi (örnek veri)',
       satirlar: [
-        { bas: 'EK', ad: 'E*** K***', alt: 'Deneme süresi · 8 gün kaldı', durum: 'Uyarı', tur: 'uyari' },
-        { bas: 'NB', ad: 'N*** B***', alt: 'İş güvencesi · 6. ay', durum: 'Takipte', tur: 'bekliyor' },
+        { bas: 'EK', ad: 'E*** K***', alt: 'Deneme süresine 8 gün kaldı', durum: 'Uyarı', tur: 'uyari' },
+        { bas: 'NB', ad: 'N*** B***', alt: 'İş güvencesi, 6. ay', durum: 'Takipte', tur: 'bekliyor' },
         { bas: 'OT', ad: 'O*** T***', alt: 'Tazminat tablosu', durum: 'Hazır', tur: 'iyi' },
       ],
     },
@@ -356,7 +356,7 @@ export const urunler: UrunGrubu[] = [
     gorsel: 'segika-mesleki-yeterlilik-kurumu-belge-sorgulama-1403x848-1.jpg',
     paket: 'otomasyon',
     panel: {
-      baslik: 'MYK belgeleri · örnek veri',
+      baslik: 'MYK belgeleri (örnek veri)',
       satirlar: [
         { bas: 'HA', ad: 'H*** A***', alt: 'Kaynakçı', durum: 'Geçerli', tur: 'iyi' },
         { bas: 'BS', ad: 'B*** S***', alt: 'Forklift operatörü', durum: 'Süre doluyor', tur: 'uyari' },

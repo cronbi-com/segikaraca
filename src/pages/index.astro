@@ -21,7 +21,7 @@ import { y } from '../lib/yol';
 
 const vizite = urunler.find((u) => u.kod === 'vizite')!;
 ---
-<Taban baslik="Segika · SGK teşvik ve otomasyon yazılımı" aciklama="Segika SGK teşvik hesabını yapar. Sağlık raporu, kimlik ve İŞKUR bildirimlerini kendiliğinden yürütür.">
+<Taban baslik="Segika | SGK teşvik ve otomasyon yazılımı" aciklama="Segika SGK teşvik hesabını yapar. Sağlık raporu, kimlik ve İŞKUR bildirimlerini kendiliğinden yürütür.">
   <section class="kh">
     <div class="kh__cizim kh__cizim--1" aria-hidden="true"><CizgiSekil tur="cicek" boyut={220} /></div>
     <div class="kh__cizim kh__cizim--2" aria-hidden="true"><CizgiSekil tur="kare" boyut={140} /></div>
@@ -34,7 +34,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
           <a class="dugme dugme--ana dugme--buyuk" href={uygulama.kayit}>Ücretsiz deneyin<Ikon ad="ok" /></a>
           <a class="dugme dugme--ikincil dugme--buyuk" href={y('/iletisim/#form')}>Sizi arayalım</a>
         </div>
-        <p class="kh__alt"><Ikon ad="telefon" boyut={18} /><a href={iletisim.telefonHref}>{iletisim.telefon}</a><span aria-hidden="true">·</span><a href={iletisim.whatsapp}>WhatsApp</a></p>
+        <p class="kh__alt"><Ikon ad="telefon" boyut={18} /><a href={iletisim.telefonHref}>{iletisim.telefon}</a><span aria-hidden="true">|</span><a href={iletisim.whatsapp}>WhatsApp</a></p>
       </div>
       <div class="kh__gorsel">
         <div class="kh__panel kenar-canli">
@@ -42,7 +42,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
         </div>
         <div class="kh__rozet" aria-hidden="true">
           <span class="kh__rozet-ikon"><Ikon ad="hesap" /></span>
-          <span><strong>Teşvik hesabı hazır</strong><small>7 teşvik · çalışan bazında</small></span>
+          <span><strong>Teşvik hesabı hazır</strong><small>7 teşvik, çalışan bazında</small></span>
         </div>
       </div>
     </div>
