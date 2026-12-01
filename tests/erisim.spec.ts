@@ -217,3 +217,40 @@ test('telif yılı güncel yıldır ve çalışma saatleri en alt katmandadır',
   await expect(page.locator('.alt__dip .alt__saat')).toContainText('08:30 ile 18:30 arası');
   await expect(page.locator('.alt-kurum')).not.toContainText('İstoç');
 });
+
+test('ardışık iki bölüm aynı zemini almaz', async ({ page }, info) => {
+  test.skip(!info.project.name.startsWith('chromium-masaustu'), 'Bir tarayıcıda ölçmek yeter.');
+  for (const s of ['', 'sgk-tesvik-programi/', 'program-ozellikleri/fiyatlandirma/', 'is-ortakligi/', 'kampanya/tesvik/', 'danismanlik-hizmetleri/', 'hakkimizda/', 'program-ozellikleri/sgk-tesvik-hesaplama/']) {
+    await page.goto(s);
+    const zeminler = await page.locator('main > section').evaluateAll((es) => es.map((e) => getComputedStyle(e).backgroundColor + getComputedStyle(e).backgroundImage));
+    for (let i = 1; i < zeminler.length; i++) expect(zeminler[i], `/${s} ${i}. bölüm`).not.toBe(zeminler[i - 1]);
+  }
+});
+
+// Yazı kutusuna sığar ve kenara yapışmaz. Ölçülü boşluk: en az 4 px.
+test('kutulardaki yazı sığar ve kenara yapışmaz', async ({ page }, info) => {
+  test.skip(!info.project.name.startsWith('chromium'), 'Chromium’da ölçülür.');
+  for (const s of ['', 'sgk-tesvik-programi/', 'program-ozellikleri/fiyatlandirma/', 'is-ortakligi/', 'iletisim/']) {
+    await page.goto(s);
+    await page.evaluate(() => document.querySelectorAll('.belir').forEach((e) => e.classList.add('belir--gorundu')));
+    const sorunlar = await page.evaluate(() => {
+      const out: string[] = [];
+      for (const e of document.querySelectorAll<HTMLElement>('main *, footer *')) {
+        const c = getComputedStyle(e);
+        const zeminli = c.backgroundColor !== 'rgba(0, 0, 0, 0)' && c.backgroundColor !== 'transparent';
+        if (c.backgroundClip.includes('text') || (c as any).webkitBackgroundClip?.includes('text') || e.classList.contains('gecis-yazi')) continue;
+        if (!zeminli || !e.getClientRects().length || e.closest('[aria-hidden="true"]') || c.overflowX === 'auto') continue;
+        const metinli = [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim());
+        if (!metinli) continue;
+        const kutu = e.getBoundingClientRect();
+        const r = document.createRange();
+        for (const n of e.childNodes) if (n.nodeType === 3 && n.textContent!.trim()) { r.selectNodeContents(n); break; }
+        const m = r.getBoundingClientRect();
+        const sol = m.left - kutu.left, sag = kutu.right - m.right;
+        if (e.scrollWidth > e.clientWidth + 1 || sol < 3.5 || sag < 3.5) out.push(`${e.tagName}.${[...e.classList].join('.')} "${e.textContent!.trim().slice(0, 20)}" sol=${sol.toFixed(1)} sağ=${sag.toFixed(1)}`);
+      }
+      return [...new Set(out)];
+    });
+    expect(sorunlar, `/${s}`).toEqual([]);
+  }
+});

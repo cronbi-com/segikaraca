@@ -71,6 +71,12 @@ html[data-klavye] a:focus-visible:not([class]) { text-decoration: underline; tex
 .bolum--sik { padding-block: var(--b-7); }
 @media (min-width: 64rem) { .bolum { padding-block: var(--b-9); } }
 .bolum--gece { background: var(--renk-gece); color: var(--renk-gece-yazi); }
+/* Bölüm tonları sırayla döner: açık, serin, sıcak, orta. Koyu bölüm (--gece) elle verilir.
+   Böylece ardışık iki bölüm aynı zemini almaz. Kahraman ve sayfa başı kendi zeminini korur. */
+main > section.bolum:not(.bolum--gece):nth-child(4n + 1) { background: var(--ton-acik); }
+main > section.bolum:not(.bolum--gece):nth-child(4n + 2) { background: var(--ton-serin); }
+main > section.bolum:not(.bolum--gece):nth-child(4n + 3) { background: var(--ton-sicak); }
+main > section.bolum:not(.bolum--gece):nth-child(4n + 4) { background: var(--ton-orta); }
 .bolum--gece a { color: var(--renk-nane); }
 .bolum--nane { background: var(--renk-nane); }
 .bolum--beyaz { background: var(--renk-yuzey); }
@@ -145,7 +151,7 @@ html[data-klavye] a:focus-visible:not([class]) { text-decoration: underline; tex
 /* Rozetler */
 .rozet {
   display: inline-flex; align-items: center; gap: var(--b-1);
-  padding: 0.125rem var(--b-2);
+  padding: var(--b-1) var(--b-3);
   border-radius: var(--r-control);
   font-size: var(--boy-kucuk); font-weight: 600; line-height: 1.5;
   white-space: nowrap;
