@@ -80,7 +80,7 @@ const p = Astro.props;
   </section>
 
   <footer slot="alt" class="ks-alt">
-    <div class="kap"><p>© 2026 Segika. <a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik politikası</a>. <a href={y("/")}>segika.com</a></p></div>
+    <div class="kap"><p>© <span data-yil>{new Date().getFullYear()}</span> Segika. <a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik politikası</a>. <a href={y("/")}>segika.com</a></p></div>
   </footer>
 
   <div class="ks-yapisik" data-yapisik>
@@ -117,6 +117,7 @@ const p = Astro.props;
 </style>
 
 <script>
+  document.querySelectorAll('[data-yil]').forEach((e) => { e.textContent = String(new Date().getFullYear()); });
   // Telefonda alttaki sabit düğme, form görünürken gizlenir.
   const yapisik = document.querySelector<HTMLElement>('[data-yapisik]');
   const form = document.getElementById('form');

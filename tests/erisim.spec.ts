@@ -155,7 +155,7 @@ test('metin sayfası bölümleri akordeondur ve #b-5 adresi bölümü açar', as
 test('alt bilgi dört katmandır, yasal bağlantılar siyah kapta yeşil yazılıdır', async ({ page }) => {
   await page.goto('');
   await expect(page.locator('footer .alt-ortak__kart')).toHaveCount(3);
-  await expect(page.locator('footer .alt-kurum')).toContainText('Hafta içi 08:30 ile 18:30 arası');
+  await expect(page.locator('footer .alt__saat')).toContainText('Hafta içi');
   for (const ad of ['LinkedIn', 'Instagram', 'Facebook']) {
     const a = page.getByRole('link', { name: ad });
     expect((await a.boundingBox())!.height).toBeGreaterThanOrEqual(44);
@@ -209,4 +209,11 @@ test('sayı sayacı gerçek değeri ekran okuyucuya verir', async ({ page }) => 
   await expect(page.locator('.ob__oge dd .sayac__gercek').first()).toHaveText('1,7 milyon+');
   await page.locator('.ob__liste').scrollIntoViewIfNeeded();
   await expect(page.locator('.ob__oge [data-sayac-kopya]').first()).toHaveText('1,7', { timeout: 4000 });
+});
+
+test('telif yılı güncel yıldır ve çalışma saatleri en alt katmandadır', async ({ page }) => {
+  await page.goto('');
+  await expect(page.locator('footer [data-yil]')).toHaveText(String(new Date().getFullYear()));
+  await expect(page.locator('.alt__dip .alt__saat')).toContainText('08:30 ile 18:30 arası');
+  await expect(page.locator('.alt-kurum')).not.toContainText('İstoç');
 });
