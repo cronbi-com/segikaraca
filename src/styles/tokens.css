@@ -20,6 +20,11 @@
   --renk-siyah: #000000;
   /* Alt bilgideki yasal bağlantı kabı: %35 siyah. Gece zemininin üstünde Segika yeşili 7,2:1 kontrast verir. */
   --renk-siyah-35: rgb(0 0 0 / 0.35);
+  /* Saat şeridi: yalnız varlığı belli olsun diye %17,5 siyah. */
+  --renk-siyah-18: rgb(0 0 0 / 0.175);
+  /* Alt bilgi menüsündeki sağ ok: belli belirsiz beyaz. Üzerine gelince biraz belirginleşir. */
+  --renk-beyaz-20: rgb(255 255 255 / 0.2);
+  --renk-beyaz-30: rgb(255 255 255 / 0.3);
 
   /* Renk: yazı */
   --renk-murekkep: #0f2326;

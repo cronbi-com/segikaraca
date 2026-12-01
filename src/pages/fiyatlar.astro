@@ -1,0 +1,29 @@
+---
+import Taban from '../layouts/Taban.astro';
+import SayfaBasi from '../components/SayfaBasi.astro';
+import FiyatHesabi from '../components/FiyatHesabi.astro';
+import Karsilastirma from '../components/Karsilastirma.astro';
+import Sss from '../components/Sss.astro';
+import CtaBandi from '../components/CtaBandi.astro';
+
+const sorular = [
+  { s: 'Fiyat neye göre değişir?', c: 'Fiyat paketinize ve çalışan sayınıza göre değişir. Kaydırıcıyla çalışan sayınızı seçin. Üç paketin fiyatı birlikte görünür.' },
+  { s: '500’den fazla çalışanım var. Ne yapmalıyım?', c: 'Segika 500’den fazla çalışan için yazılı teklif verir. Teklif formunu doldurun ya da bizi arayın.' },
+  { s: 'Fiyatlara KDV dahil mi?', c: 'segika.com fiyat sayfası KDV durumunu yazmıyor. Güncel fiyatı ve KDV durumunu Segika’dan yazılı isteyin.' },
+  { s: 'Hangi paketi seçmeliyim?', c: 'Teşvik hesabı istiyorsanız SGK Teşvik paketini seçin. Bildirimlerin kendiliğinden yapılmasını istiyorsanız SGK Otomasyon paketini seçin. İkisini de istiyorsanız Teşvik ve Otomasyon paketini seçin.' },
+  { s: 'Bordro entegrasyonu hangi pakette var?', c: 'Luca, Mikro, ETA ve özel entegrasyon SGK Teşvik ve Otomasyon paketindedir.' },
+];
+---
+<Taban baslik="Fiyatlar" aciklama="Segika paket fiyatları. Çalışan sayınızı seçin, üç paketin aylık fiyatını görün ve paketleri karşılaştırın.">
+  <SayfaBasi baslik="Fiyat açık. Çalışan sayınızı seçin." giris="Çalışan sayınızı seçin. Paketlerin aylık fiyatı hemen değişir. Paketlerin içeriği aşağıdaki tabloda yan yana durur." etiket="Fiyatlar" />
+  <section class="bolum bolum--sik" aria-label="Fiyat hesabı"><div class="kap"><FiyatHesabi /></div></section>
+  <section class="bolum bolum--sik" aria-labelledby="kars-baslik">
+    <div class="kap">
+      <h2 id="kars-baslik">Paketlerde neler var?</h2>
+      <Karsilastirma />
+    </div>
+  </section>
+  <section class="bolum" aria-labelledby="sss-baslik"><div class="kap sss-dar"><h2 id="sss-baslik">Fiyat hakkında sorular</h2><Sss sorular={sorular} ad="fiyat-sss" /></div></section>
+  <section class="bolum bolum--sik"><div class="kap"><CtaBandi /></div></section>
+</Taban>
+<style>.sss-dar { max-width: 52rem; display: grid; gap: var(--b-4); }</style>

@@ -1,7 +1,7 @@
 import { test, expect, type Page } from '@playwright/test';
 
 const sayfalar = [
-  '', 'sgk-tesvik-programi/', 'sgk-vizite-programi/', 'program-ozellikleri/fiyatlandirma/',
+  '', 'sgk-tesvik-programi/', 'sgk-vizite-programi/', 'fiyatlar/',
   'program-ozellikleri/sgk-tesvik-hesaplama/', 'sgk-isveren-rehberi/sgk-kontrol-listesi/',
   'kategori/sgk-tesvikleri/', 'iletisim/', 'is-ortakligi/', 'kampanya/tesvik/', 'kampanya/otomasyon/',
   'danismanlik-hizmetleri/', 'hakkimizda/', 'program-ozellikleri/tanitim-videolari-ve-brosur/',
@@ -63,7 +63,7 @@ test('telefonda sekme sayfa kaydıkça değişir', async ({ page }, info) => {
 });
 
 test('fiyat kaydırıcısı fiyatları değiştirir', async ({ page }) => {
-  await page.goto('program-ozellikleri/fiyatlandirma/');
+  await page.goto('fiyatlar/');
   const kart = page.locator('[data-paket="tesvik"] [data-tutar]');
   await expect(kart).toHaveText('4.800 TL');
   await expect(page.locator('[data-kaydirici]')).toHaveAttribute('aria-valuetext', '100 çalışan');
@@ -78,7 +78,7 @@ test('fiyat kaydırıcısı fiyatları değiştirir', async ({ page }) => {
 });
 
 test('karşılaştırma tablosu fiyat kartlarının altında durur', async ({ page }) => {
-  await page.goto('program-ozellikleri/fiyatlandirma/');
+  await page.goto('fiyatlar/');
   const kartlar = await page.locator('.fh__kartlar').boundingBox();
   const tablo = await page.locator('.kt').boundingBox();
   expect(tablo!.y).toBeGreaterThan(kartlar!.y + kartlar!.height);

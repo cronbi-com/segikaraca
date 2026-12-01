@@ -17,11 +17,11 @@ import { y, gorsel, icBaglantilar } from '../lib/yol';
 
 type Aktarilan = { baslik: string; html: string; gorseller: { dosya: string; alt: string }[] };
 const kayitlar = aktarilan as Record<string, Aktarilan>;
-const ozelSayfalar = ['/program-ozellikleri/fiyatlandirma/', '/program-ozellikleri/tanitim-videolari-ve-brosur/', '/program-ozellikleri/sektorler/', '/kurallar/cerez-ayarlari/', '/cerez-politikasi-ab/'];
+const ozelSayfalar = ['/fiyatlar/', '/program-ozellikleri/tanitim-videolari-ve-brosur/', '/program-ozellikleri/sektorler/', '/kurallar/cerez-ayarlari/', '/cerez-politikasi-ab/'];
 
 export function getStaticPaths() {
   const kayit = aktarilan as Record<string, Aktarilan>;
-  const ozel = ['/program-ozellikleri/fiyatlandirma/', '/program-ozellikleri/tanitim-videolari-ve-brosur/', '/program-ozellikleri/sektorler/', '/kurallar/cerez-ayarlari/', '/cerez-politikasi-ab/'];
+  const ozel = ['/fiyatlar/', '/program-ozellikleri/tanitim-videolari-ve-brosur/', '/program-ozellikleri/sektorler/', '/kurallar/cerez-ayarlari/', '/cerez-politikasi-ab/'];
   return Object.keys(kayit)
     .filter((k) => !ozel.includes(k))
     .map((k) => ({ params: { yol: k.replace(/^\/|\/$/g, '') } }));

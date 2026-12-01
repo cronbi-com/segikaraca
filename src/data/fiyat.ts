@@ -1,4 +1,4 @@
-// Fiyatlar. Kaynak: https://www.segika.com/program-ozellikleri/fiyatlandirma/
+// Fiyatlar. Kaynak: https://www.segika.com/fiyatlar/
 // Sayfanın kendi fiyat betiği 1 Aralık 2026 Salı günü okundu.
 // Betikte 7 basamak vardır. Kullanıcı kararıyla sitede yalnız 100 ve üstü basamaklar tutulur.
 // 500 üstü için Segika teklif verir.

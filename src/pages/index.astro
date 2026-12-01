@@ -30,7 +30,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap kh__ic">
       <div class="kh__metin">
         <p class="ust-etiket">SGK teşvik ve otomasyon yazılımı</p>
-        <h1><DonenKelime kelimeler={['Teşviki', 'Sağlık raporunu', 'Kimlik bildirimini', 'İŞKUR çizelgesini']} sonra=" bir daha kaçırmayın." tam="Teşviki, sağlık raporunu, kimlik bildirimini ve İŞKUR çizelgesini bir daha kaçırmayın." /></h1>
+        <h1><DonenKelime kelimeler={['Teşviki', 'Raporu', 'Bildirimi', 'Çizelgeyi']} sonra=" bir daha kaçırmayın." tam="Teşviki, sağlık raporunu, kimlik bildirimini ve İŞKUR çizelgesini bir daha kaçırmayın." /></h1>
         <p class="kh__giris">Kaçan teşvik, fazladan ödenen primdir. Segika teşviki her çalışan için dakikalar içinde hesaplar. Bildirimleri sizin yerinize gönderir.</p>
         <div class="dugme-sira">
           <a class="dugme dugme--ana dugme--buyuk" href={uygulama.kayit}>Ücretsiz deneyin<Ikon ad="ok" /></a>
@@ -123,7 +123,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
         <p>Kaydırıcıyı çekin. Fiyatlar her pakette hemen değişir.</p>
       </div>
       <FiyatHesabi />
-      <p class="tum-bag"><a class="dugme dugme--ikincil" href={y('/program-ozellikleri/fiyatlandirma/')}>Paketleri karşılaştırın<Ikon ad="ok" /></a></p>
+      <p class="tum-bag"><a class="dugme dugme--ikincil" href={y('/fiyatlar/')}>Paketleri karşılaştırın<Ikon ad="ok" /></a></p>
     </div>
   </section>
 

@@ -33,7 +33,7 @@ test('masaüstünde üzerine gelip tıklayınca menü açık kalır', async ({ p
 });
 
 test('fiyat adım düğmesi uçta odağı kaybetmez', async ({ page }) => {
-  await page.goto('program-ozellikleri/fiyatlandirma/');
+  await page.goto('fiyatlar/');
   const azalt = page.locator('[data-azalt]');
   await page.locator('[data-arttir]').click();
   await azalt.focus();
@@ -104,7 +104,7 @@ test('marka elçisi sayfası Reklam etiketini zorunlu tutar', async ({ page }) =
 });
 
 test('fiyat kartının üst satırı virgülle başlamaz', async ({ page }) => {
-  await page.goto('program-ozellikleri/fiyatlandirma/');
+  await page.goto('fiyatlar/');
   for (const satir of await page.locator('.fh__ust').allInnerTexts()) expect(satir.trim()).not.toMatch(/^,/m);
   await expect(page.locator('[data-paket="otomasyon"] .fh__ust')).toContainText('100 çalışana kadar, aylık');
 });
@@ -192,7 +192,7 @@ test('dönen kelime: ekran okuyucu tam cümleyi okur, kelime değişir, yerleşi
   await expect(page.locator('h1 .dk__gorsel')).toHaveAttribute('aria-hidden', 'true');
   await expect(page.locator('h1 [aria-live]')).toHaveCount(0);
   const ilk = await h1.boundingBox();
-  await expect(page.locator('.dk__kelime--etkin')).toHaveText('Sağlık raporunu', { timeout: 6000 });
+  await expect(page.locator('.dk__kelime--etkin')).toHaveText('Raporu', { timeout: 6000 });
   const sonra = await h1.boundingBox();
   expect(Math.abs(sonra!.height - ilk!.height)).toBeLessThan(1);
 });
@@ -220,7 +220,7 @@ test('telif yılı güncel yıldır ve çalışma saatleri en alt katmandadır',
 
 test('ardışık iki bölüm aynı zemini almaz', async ({ page }, info) => {
   test.skip(!info.project.name.startsWith('chromium-masaustu'), 'Bir tarayıcıda ölçmek yeter.');
-  for (const s of ['', 'sgk-tesvik-programi/', 'program-ozellikleri/fiyatlandirma/', 'is-ortakligi/', 'kampanya/tesvik/', 'danismanlik-hizmetleri/', 'hakkimizda/', 'program-ozellikleri/sgk-tesvik-hesaplama/']) {
+  for (const s of ['', 'sgk-tesvik-programi/', 'fiyatlar/', 'is-ortakligi/', 'kampanya/tesvik/', 'danismanlik-hizmetleri/', 'hakkimizda/', 'program-ozellikleri/sgk-tesvik-hesaplama/']) {
     await page.goto(s);
     const zeminler = await page.locator('main > section').evaluateAll((es) => es.map((e) => getComputedStyle(e).backgroundColor + getComputedStyle(e).backgroundImage));
     for (let i = 1; i < zeminler.length; i++) expect(zeminler[i], `/${s} ${i}. bölüm`).not.toBe(zeminler[i - 1]);
@@ -230,7 +230,7 @@ test('ardışık iki bölüm aynı zemini almaz', async ({ page }, info) => {
 // Yazı kutusuna sığar ve kenara yapışmaz. Ölçülü boşluk: en az 4 px.
 test('kutulardaki yazı sığar ve kenara yapışmaz', async ({ page }, info) => {
   test.skip(!info.project.name.startsWith('chromium'), 'Chromium’da ölçülür.');
-  for (const s of ['', 'sgk-tesvik-programi/', 'program-ozellikleri/fiyatlandirma/', 'is-ortakligi/', 'iletisim/']) {
+  for (const s of ['', 'sgk-tesvik-programi/', 'fiyatlar/', 'is-ortakligi/', 'iletisim/']) {
     await page.goto(s);
     await page.evaluate(() => document.querySelectorAll('.belir').forEach((e) => e.classList.add('belir--gorundu')));
     const sorunlar = await page.evaluate(() => {
@@ -267,7 +267,7 @@ test('düğmelerin yazı kontrastı normal ve hover hâlinde yeterlidir', async 
     const [a, b] = [L(y), L(z)].sort((m, n) => n - m);
     return (a + 0.05) / (b + 0.05);
   });
-  for (const s of ['', 'is-ortakligi/', 'program-ozellikleri/fiyatlandirma/', 'kampanya/tesvik/']) {
+  for (const s of ['', 'is-ortakligi/', 'fiyatlar/', 'kampanya/tesvik/']) {
     await page.goto(s);
     const sayi = await page.locator('main .dugme, footer .dugme').count();
     for (let i = 0; i < sayi; i++) {
@@ -286,4 +286,26 @@ test('düğmelerin yazı kontrastı normal ve hover hâlinde yeterlidir', async 
       expect(ustunde, `${ad} hover`).toBeGreaterThanOrEqual(4.5);
     }
   }
+});
+
+test('ana menü düzeni: ürünler, çözümler, rehber, fiyatlar, iş ortaklığı, kurumsal', async ({ page }, info) => {
+  test.skip(!info.project.name.includes('masaustu'), 'Masaüstü menüsü.');
+  await page.goto('');
+  const adlar = await page.locator('.ust__liste > li > .ust__bag').allInnerTexts();
+  expect(adlar.map((a) => a.trim())).toEqual(['Ürünler', 'Çözümler', 'Rehber', 'Fiyatlar', 'İş ortaklığı', 'Kurumsal']);
+  const urunler = page.locator('#menu-0 a');
+  await expect(urunler).toHaveCount(7);
+  await expect(page.locator('#menu-0')).not.toContainText('Tanıtım videoları');
+  const dugme = page.locator('[data-menu-dugme]').first();
+  await dugme.focus();
+  await page.keyboard.press('Enter');
+  await expect(dugme).toHaveAttribute('aria-expanded', 'true');
+  await page.keyboard.press('Escape');
+  await expect(dugme).toHaveAttribute('aria-expanded', 'false');
+  await expect(dugme).toBeFocused();
+});
+
+test('eski fiyat adresi yeni adrese yönlendirir', async ({ page }) => {
+  await page.goto('program-ozellikleri/fiyatlandirma/');
+  await expect(page).toHaveURL(/\/fiyatlar\/$/);
 });
