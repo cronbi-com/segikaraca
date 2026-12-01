@@ -74,4 +74,44 @@ Bu çelişkiler eski segika.com sayfalarındadır. Sitede ilgili sayfada “Doğ
 
 ## 7. Yapılan denetimler
 
-Denetim sonuçları yayından sonra bu bölüme yazılır.
+Denetimler 1 Aralık 2026 Salı günü yapıldı.
+
+| Denetim | Komut | Sonuç |
+|---|---|---|
+| Tip denetimi | `astro check` | pass: 0 hata, 0 uyarı |
+| Arayüz kapısı | `node scripts/ui-kapisi.mjs` | pass |
+| Birim testleri | `npm run birim` | pass: 11 test |
+| Bağlantı ve eski adres | `npm run baglanti` | pass: 76 sayfa, kırık bağlantı yok, 63 eski adresin hepsi açılıyor |
+| Tarayıcı testleri | `npx playwright test` | pass: 190 test |
+| Canlı site, 320 px | Chromium ile 75 canlı sayfa | pass: hepsi 200 döndü, yatay taşma yok |
+| Yalın Türkçe | `yalin-turkce-denetim.mjs` | pass: 0 hata, uyarılar incelendi |
+| Bağımsız inceleme | `standards-reviewer` | 16 bulgu, aşağıdaki bölüme bakın |
+
+Tarayıcı testleri şu profillerde çalıştı:
+
+- Chromium masaüstü, 1366 px genişlik
+- WebKit masaüstü, 1366 px genişlik
+- Chromium telefon (Pixel 7 öykünmesi)
+- WebKit telefon (iPhone 14 öykünmesi)
+
+Masaüstü profilleri ayrıca 320, 360, 375 ve 390 px genişlikte denendi. Firefox kullanıcı kararıyla çalıştırılmadı.
+
+Çalıştırılmayanlar:
+
+- Gerçek iPhone ve Android cihaz: not_run
+- Gerçek okur denemesi: not_run
+
+## 8. Bağımsız incelemenin bulguları
+
+İncelemeyi uygulayıcıdan ayrı bir ajan yaptı. Düzeltilen bulgular şunlardır. Her biri için önce başarısız olan test yazıldı. Testler `tests/erisim.spec.ts` dosyasındadır.
+
+1. Telefon menüsü başlığın içine sıkışabiliyordu. Bulanık zemin ayrı katmana taşındı.
+2. Menü açıkken odak sayfaya kaçıyordu. Menü dışı artık `inert` olur. Odak ilk öğeye gider. Escape menüyü kapatır ve odağı düğmeye döndürür.
+3. Kapalı alt menüdeki bağlantılar odak alıyordu. Kapalı panel artık gizlidir.
+4. Masaüstünde fareyle açılan menü tıklayınca kapanıyordu. Artık açık kalır.
+5. Odak çizgisi yuvarlak düğmede eğri çiziliyordu. Odaklı öğenin alt köşeleri radiussuz olur. Koyu zeminde açık renk odak çizgisi kullanılır.
+6. İçeriğe geç bağlantısı bütün metnin altını çizebiliyordu. Düzeltildi.
+7. Fiyat adım düğmesi uçta odağı kaybediyordu. `disabled` yerine `aria-disabled` kullanıldı.
+8. Telefonda sekme düğmeleri geçersiz `aria-selected` taşıyordu. Telefonda `aria-current` kullanılır.
+9. Döngülü hareketi durdurmanın yolu yoktu. “Hareketi durdur” düğmesi eklendi.
+10. Ayrıca şu küçük bulgular düzeltildi: eksik `id`, akordeonun gizli metni, yapışık düğmenin odak alması, üç kez okunan fiyat, azaltılmış harekette sıra gecikmesi, betik yüklenmezse gizli kalan içerik ve alt menüde eksik `aria-current`.

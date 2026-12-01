@@ -188,10 +188,10 @@ const simdi = Astro.url.pathname;
   ust.querySelectorAll<HTMLButtonElement>('[data-menu-dugme]').forEach((dugme) => {
     const oge = dugme.closest<HTMLElement>('[data-menu-oge]')!;
     let zaman = 0;
-    let fareylaAcildi = 0;
+    let fareylaAcik = false;
     dugme.addEventListener('click', () => {
-      // Fare üzerine gelince panel zaten açılır. Hemen ardından gelen tıklama paneli kapatmaz.
-      if (genis.matches && ince.matches && performance.now() - fareylaAcildi < 600) return;
+      // Fare üzerine gelince panel zaten açılır. Ardından gelen ilk tıklama paneli kapatmaz.
+      if (fareylaAcik) { fareylaAcik = false; return; }
       const acik = dugme.getAttribute('aria-expanded') !== 'true';
       hepsiniKapat(dugme);
       panelAyarla(dugme, acik);
@@ -199,12 +199,13 @@ const simdi = Astro.url.pathname;
     oge.addEventListener('pointerenter', (e) => {
       if (!genis.matches || !ince.matches || e.pointerType !== 'mouse') return;
       clearTimeout(zaman);
-      if (dugme.getAttribute('aria-expanded') !== 'true') fareylaAcildi = performance.now();
+      if (dugme.getAttribute('aria-expanded') !== 'true') fareylaAcik = true;
       hepsiniKapat(dugme);
       panelAyarla(dugme, true);
     });
     oge.addEventListener('pointerleave', () => {
       if (!genis.matches || !ince.matches) return;
+      fareylaAcik = false;
       zaman = window.setTimeout(() => panelAyarla(dugme, false), 160);
     });
     oge.addEventListener('focusout', (e) => {
