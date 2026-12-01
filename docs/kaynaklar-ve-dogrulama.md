@@ -169,3 +169,15 @@ Lisans durumu şöyledir:
 4. Yarıçaplar eş merkezli sisteme bağlandı. Ayrıntı `AGENTS.md` dosyasındadır.
 5. İş ortaklığı sayfasındaki adım bölümü seçili adımın ayrıntısını gösterir. Seçili adım koyu zeminle ve “Seçili adım” yazısıyla işaretlidir.
 6. Alt bilgi dört katman oldu. Yeni katmanlar iş ortaklığı kartları ve kurumsal bilgilerdir. Çalışma saatleri 19ekim deposundaki `brosur/onboarding/kaynak.mjs` dosyasından gelir.
+
+## 12. Şeritteki simgeler
+
+Marka olmayan üç kutu Phosphor Icons simgesi taşır. Simgeler `@phosphor-icons/core` 2.1.1 paketinin “duotone” setinden alındı. Dosyalar `src/ikonlar/phosphor/` klasöründedir. Lisans MIT’dir ve metni `docs/lisanslar/Phosphor-MIT.txt` dosyasındadır.
+
+| Kutu | Simge |
+|---|---|
+| Web API | `plugs-connected` |
+| Özel entegrasyon | `puzzle-piece` |
+| XML, TXT ve XLS dosyası | `file-xls` |
+
+Simge rengi `--renk-turkuaz-koyu` tokenıdır. Bu renk beyaz zeminde 5,99:1 kontrast verir. Şeritteki sekiz markanın hepsinin logosu vardır. Eksik logo yoktur.

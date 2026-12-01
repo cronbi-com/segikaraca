@@ -3,9 +3,13 @@
 // Logolar markalarının sahiplerine aittir. Uyumluluğu göstermek için kullanılır.
 // Logoların rengi, oranı ve biçimi değiştirilmez. Yalnız yükseklikleri eşitlenir.
 // Kaynaklar: docs/kaynaklar-ve-dogrulama.md, “Entegrasyon logoları” bölümü.
-import Ikon from './Ikon.astro';
+import plugsConnected from '../ikonlar/phosphor/plugs-connected.svg?raw';
+import puzzlePiece from '../ikonlar/phosphor/puzzle-piece.svg?raw';
+import fileXls from '../ikonlar/phosphor/file-xls.svg?raw';
 import { y } from '../lib/yol';
 
+// Marka olmayan kutular Phosphor simgesi taşır (MIT lisansı, docs/lisanslar/Phosphor-MIT.txt).
+const simgeler: Record<string, string> = { api: plugsConnected, ozel: puzzlePiece, dosya: fileXls };
 type Oge = { ad: string; logo?: string; ikon?: string };
 // Bordro programı entegrasyonu. Kaynak: segika.com SGK entegrasyonu sayfası.
 const sira1: Oge[] = [
@@ -13,8 +17,8 @@ const sira1: Oge[] = [
   { ad: 'Logo', logo: 'logo.svg' },
   { ad: 'Mikro', logo: 'mikro.svg' },
   { ad: 'ETA', logo: 'eta.png' },
-  { ad: 'Web API', ikon: 'kod' },
-  { ad: 'Özel entegrasyon', ikon: 'baglanti' },
+  { ad: 'Web API', ikon: 'api' },
+  { ad: 'Özel entegrasyon', ikon: 'ozel' },
 ];
 // Teşvik hesabı için veri alınan programlar. Kaynak: segika.com teşvik hesaplama sayfası.
 const sira2: Oge[] = [
@@ -22,7 +26,7 @@ const sira2: Oge[] = [
   { ad: 'Orca', logo: 'orca.png' },
   { ad: 'SAP', logo: 'sap.svg' },
   { ad: 'Canias', logo: 'canias.svg' },
-  { ad: 'XML, TXT ve XLS dosyası', ikon: 'belge' },
+  { ad: 'XML, TXT ve XLS dosyası', ikon: 'dosya' },
 ];
 ---
 <div class="ls-kap">
@@ -35,7 +39,7 @@ const sira2: Oge[] = [
           {[0, 1, 2, 3].map((kopya) => sira.map((a) => (
             a.logo
               ? <span class="ls__oge" aria-hidden={kopya > 0 ? 'true' : undefined}><img src={y(`/gorsel/entegrasyon/${a.logo}`)} alt={a.ad} loading="lazy" decoding="async" /></span>
-              : <span class="ls__oge ls__oge--genel" aria-hidden={kopya > 0 ? 'true' : undefined}><Ikon ad={a.ikon!} boyut={22} />{a.ad}</span>
+              : <span class="ls__oge ls__oge--genel" aria-hidden={kopya > 0 ? 'true' : undefined}><span class="ls__simge" aria-hidden="true" set:html={simgeler[a.ikon!]} /><span class="ls__ad">{a.ad}</span></span>
           )))}
         </div>
       </div>
@@ -55,7 +59,11 @@ const sira2: Oge[] = [
   .ls__iz { display: flex; gap: var(--b-3); width: max-content; }
   .ls__oge { display: grid; place-items: center; min-width: 9rem; height: 4.5rem; padding-inline: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
   .ls__oge img { height: 2.25rem; width: auto; max-width: 8rem; object-fit: contain; }
-  .ls__oge--genel { display: inline-flex; gap: var(--b-2); background: var(--renk-gece); color: var(--renk-gece-yazi); font-weight: 600; white-space: nowrap; }
+  /* Bütün kutular aynı zemini, boyutu ve yarıçapı kullanır. Simge logo yüksekliğindedir. */
+  .ls__oge--genel { display: inline-flex; align-items: center; gap: var(--b-2); color: var(--renk-murekkep); font-weight: 600; white-space: nowrap; }
+  .ls__simge { display: inline-flex; color: var(--renk-turkuaz-koyu); }
+  .ls__simge :global(svg) { width: 2.25rem; height: 2.25rem; }
+  .ls__ad { font-size: var(--boy-govde); }
   .ls__not { margin: 0; padding-inline: var(--kenar-bosluk); text-align: center; }
   @media (prefers-reduced-motion: no-preference) {
     .ls__iz { animation: ls-kay var(--sure-kayan) var(--egri) infinite alternate; }

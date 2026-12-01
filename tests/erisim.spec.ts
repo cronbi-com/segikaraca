@@ -176,3 +176,11 @@ test('ortaklık adımlarında seçili adım açıkça işaretlidir', async ({ pa
   if (info.project.name.includes('masaustu')) await expect(page.locator('[data-ayrinti="1"]')).toBeVisible();
   await expect(page.locator('main')).not.toContainText('fatura kesin');
 });
+
+test('şeritteki bütün kutular aynı zemini kullanır ve marka olmayanlarda simge vardır', async ({ page }) => {
+  await page.goto('');
+  const zeminler = await page.locator('.ls__oge').evaluateAll((es) => [...new Set(es.map((e) => getComputedStyle(e).backgroundColor))]);
+  expect(zeminler).toHaveLength(1);
+  await expect(page.locator('.ls__oge--genel .ls__simge svg')).not.toHaveCount(0);
+  for (const ad of ['Web API', 'Özel entegrasyon', 'XML, TXT ve XLS dosyası']) await expect(page.locator('.ls__oge--genel').filter({ hasText: ad }).first()).toBeVisible();
+});
