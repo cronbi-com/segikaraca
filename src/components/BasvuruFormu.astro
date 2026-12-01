@@ -7,7 +7,7 @@ import { formAdresi, iletisim } from '../data/site';
 import { y } from '../lib/yol';
 interface Props { baslik?: string; aciklama?: string; kaynak: string; urun?: 'tesvik' | 'otomasyon' | 'genel' }
 const { baslik = 'Birlikte başlayalım.', aciklama = 'Bilgilerinizi bırakın. Segika ekibi sizi arar.', kaynak, urun = 'genel' } = Astro.props;
-const calisan = ['1–24', '25–99', '100–499', '500 ve üstü'];
+const calisan = ['100’e kadar', '101–500', '501–2.000', '2.000’den fazla'];
 const ilgi = [
   { kod: 'tesvik', ad: 'Teşvik hesabı' },
   { kod: 'otomasyon', ad: 'SGK otomasyonu' },
@@ -71,7 +71,7 @@ const id = `form-${kaynak}`;
 </form>
 
 <style>
-  .bf { --kenar-ic: var(--renk-yuzey); display: grid; gap: var(--b-4); padding: var(--b-5); border-radius: var(--kose-3); background: var(--renk-yuzey); box-shadow: var(--golge-3); color: var(--renk-murekkep); }
+  .bf { display: grid; gap: var(--b-4); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); color: var(--renk-murekkep); }
   @media (min-width: 40rem) { .bf { padding: var(--b-6); } }
   .bf__baslik { font-size: var(--boy-baslik-3); margin: 0; }
   .bf__aciklama { color: var(--renk-soluk); margin: 0; }
@@ -79,7 +79,7 @@ const id = `form-${kaynak}`;
   .bf__iki { display: grid; gap: var(--b-4); }
   @media (min-width: 40rem) { .bf__iki { grid-template-columns: 1fr 1fr; } }
   .bf label, .bf legend { font-weight: 600; font-size: var(--boy-kucuk); }
-  .bf input[type='text'], .bf input[type='tel'], .bf input[type='email'] { width: 100%; min-height: 3rem; padding: var(--b-3) var(--b-4); border: 1px solid var(--renk-cizgi); border-radius: var(--kose-1); background: var(--renk-zemin); color: var(--renk-murekkep); font: inherit; font-size: var(--boy-govde); transition: border-color var(--sure-kisa) var(--egri), background-color var(--sure-kisa) var(--egri); }
+  .bf input[type='text'], .bf input[type='tel'], .bf input[type='email'] { width: 100%; min-height: 3rem; padding: var(--b-3) var(--b-4); border: 1px solid var(--renk-cizgi); border-radius: var(--r-control); background: var(--renk-zemin); color: var(--renk-murekkep); font: inherit; font-size: var(--boy-govde); transition: border-color var(--sure-kisa) var(--egri), background-color var(--sure-kisa) var(--egri); }
   .bf input::placeholder { color: var(--renk-soluk); }
   .bf input:hover { border-color: var(--renk-turkuaz); }
   .bf input:focus { background: var(--renk-yuzey); border-color: var(--renk-turkuaz-koyu); }
@@ -91,14 +91,14 @@ const id = `form-${kaynak}`;
   .bf__cipler { display: flex; flex-wrap: wrap; gap: var(--b-2); }
   .bf__cip { position: relative; cursor: pointer; }
   .bf__cip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
-  .bf__cip span { display: inline-flex; align-items: center; min-height: var(--dokunma); padding: var(--b-2) var(--b-4); border-radius: var(--kose-tam); background: var(--renk-zemin); box-shadow: inset 0 0 0 1px var(--renk-cizgi); font-weight: 500; font-size: var(--boy-govde); transition: background-color var(--sure-kisa) var(--egri), color var(--sure-kisa) var(--egri), box-shadow var(--sure-kisa) var(--egri); }
+  .bf__cip span { display: inline-flex; align-items: center; min-height: var(--dokunma); padding: var(--b-2) var(--b-4); border-radius: var(--r-control); background: var(--renk-zemin); box-shadow: inset 0 0 0 1px var(--renk-cizgi); font-weight: 500; font-size: var(--boy-govde); transition: background-color var(--sure-kisa) var(--egri), color var(--sure-kisa) var(--egri), box-shadow var(--sure-kisa) var(--egri); }
   .bf__cip:hover span { box-shadow: inset 0 0 0 1px var(--renk-turkuaz); }
   .bf__cip input:checked + span { background: var(--renk-gece); color: var(--renk-gece-yazi); box-shadow: none; }
   :global(html[data-klavye]) .bf__cip input:focus-visible + span { box-shadow: 0 var(--odak-kalinlik) 0 0 var(--renk-odak); }
   .bf__onay { display: grid; grid-template-columns: 1.5rem 1fr; gap: var(--b-2); align-items: start; font-weight: 400 !important; font-size: var(--boy-kucuk); color: var(--renk-soluk); }
   .bf__onay input { width: 1.25rem; height: 1.25rem; margin-top: 0.1rem; accent-color: var(--renk-yesil-koyu); }
   .bf__sonuc:empty { display: none; }
-  .bf__sonuc { padding: var(--b-4); border-radius: var(--kose-2); background: var(--renk-nane); }
+  .bf__sonuc { padding: var(--b-4); border-radius: var(--r-panel); background: var(--renk-nane); }
   .bf__sonuc p { margin: 0 0 var(--b-3); }
   .bf__sonuc .dugme-sira { margin: 0; }
 </style>

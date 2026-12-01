@@ -16,11 +16,11 @@ const { sorular, ad = 'sss' } = Astro.props;
 
 <style>
   .sss { display: grid; gap: var(--b-2); }
-  .sss__oge { background: var(--renk-yuzey); border-radius: var(--kose-2); box-shadow: var(--golge-1); interpolate-size: allow-keywords; }
+  .sss__oge { background: var(--renk-yuzey); border-radius: var(--r-panel); box-shadow: var(--golge-1); interpolate-size: allow-keywords; }
   .sss__oge summary { display: flex; align-items: center; justify-content: space-between; gap: var(--b-4); min-height: 3.5rem; padding: var(--b-4) var(--b-5); cursor: pointer; list-style: none; font-weight: 600; font-size: var(--boy-orta); }
   .sss__oge summary::-webkit-details-marker { display: none; }
-  .sss__arti { position: relative; flex: none; width: 1.75rem; height: 1.75rem; border-radius: var(--kose-tam); background: var(--renk-nane); }
-  .sss__arti::before, .sss__arti::after { content: ''; position: absolute; left: 50%; top: 50%; width: 0.75rem; height: 2px; margin: -1px 0 0 -0.375rem; background: var(--renk-yesil-koyu); border-radius: 2px; transition: transform var(--sure-orta) var(--egri); }
+  .sss__arti { position: relative; flex: none; width: 1.75rem; height: 1.75rem; border-radius: var(--r-control); background: var(--renk-nane); }
+  .sss__arti::before, .sss__arti::after { content: ''; position: absolute; left: 50%; top: 50%; width: 0.75rem; height: 2px; margin: -1px 0 0 -0.375rem; background: var(--renk-yesil-koyu); border-radius: var(--r-tam); transition: transform var(--sure-orta) var(--egri); }
   .sss__arti::after { transform: rotate(90deg); }
   .sss__oge[open] .sss__arti::after { transform: rotate(0deg); }
   .sss__cevap > div { padding-inline: var(--b-5); }

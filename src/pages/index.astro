@@ -181,10 +181,10 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
   .kh__alt { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b-2); margin-top: var(--b-4); color: var(--renk-soluk); }
   .kh__alt a { color: var(--renk-murekkep); font-weight: 600; }
   .kh__gorsel { position: relative; }
-  .kh__panel { --kenar-ic: var(--renk-yuzey); border-radius: var(--kose-3); }
-  .kh__rozet { position: absolute; left: -0.5rem; bottom: -1.5rem; display: flex; gap: var(--b-3); align-items: center; padding: var(--b-3) var(--b-4); border-radius: var(--kose-2); background: var(--renk-gece); color: var(--renk-gece-yazi); box-shadow: var(--golge-3); }
+  .kh__panel { border-radius: var(--r-shell); }
+  .kh__rozet { position: absolute; left: -0.5rem; bottom: -1.5rem; display: flex; gap: var(--b-3); align-items: center; padding: var(--b-3) var(--b-4); border-radius: var(--r-panel); background: var(--renk-gece); color: var(--renk-gece-yazi); box-shadow: var(--golge-3); }
   .kh__rozet small { display: block; color: var(--renk-gece-soluk); font-size: var(--boy-kucuk); }
-  .kh__rozet-ikon { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: var(--kose-1); background: var(--renk-yesil); color: var(--renk-gece); }
+  .kh__rozet-ikon { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: var(--r-control); background: var(--renk-yesil); color: var(--renk-gece); }
   @media (prefers-reduced-motion: no-preference) {
     .kh__rozet { animation: kh-yuz calc(var(--sure-dongu) / 1.5) var(--egri) infinite alternate; }
   }
@@ -198,7 +198,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
   .rh { display: grid; gap: var(--b-6); }
   .rh .bolum-baslik { margin-bottom: 0; }
   .rh__liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
-  .rh__liste a { display: flex; justify-content: space-between; align-items: center; gap: var(--b-3); min-height: 3.5rem; padding: var(--b-3) var(--b-4); border-radius: var(--kose-2); background: var(--renk-gece-2); color: var(--renk-gece-yazi); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
+  .rh__liste a { display: flex; justify-content: space-between; align-items: center; gap: var(--b-3); min-height: 3.5rem; padding: var(--b-3) var(--b-4); border-radius: var(--r-surface-lg); background: var(--renk-gece-2); color: var(--renk-gece-yazi); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
   .rh__liste a:hover { background: var(--renk-turkuaz-koyu); color: var(--renk-yuzey); }
   @media (min-width: 64rem) { .rh { grid-template-columns: 1fr 1.2fr; align-items: start; } .rh__liste { grid-template-columns: 1fr 1fr; } }
   .sss-duzen { display: grid; gap: var(--b-5); }

@@ -10,6 +10,7 @@
   --renk-gece: #10272a;
   --renk-gece-2: #183538;
   --renk-kum: #e8ebe6;
+  --renk-siyah: #000000; /* alt bilgideki yasal bağlantı kabı. Segika yeşili bu zeminde 8,48:1 */
 
   /* Renk: yazı */
   --renk-murekkep: #0f2326;
@@ -81,11 +82,21 @@
   --kenar-bosluk: 16px;
   --icerik-genislik: 76rem;
 
-  /* Köşe */
-  --kose-1: 8px;
-  --kose-2: 14px;
-  --kose-3: 22px;
-  --kose-tam: 999px;
+  /* Köşe: eş merkezli yarıçap sistemi. Yönerge: /Users/w6x/Documents/rules ai/radius.md
+     Çapa 5 px. Dış kap R = r_çocuk + min(d, 16). İç öğe r = max(R − d, 2). En büyük değer 29.
+     İzinli değerler yalnız şunlardır: 0, 3, 5, 7, 9, 13, 17, 21, 25, 29. Ham değer yazılmaz.
+     Kapsül (daire ve hap) öğeler --r-tam alır: r = h / 2. */
+  --r-none: 0px;
+  --r-micro: 3px;      /* 5 − 2 */
+  --r-control: 5px;    /* çapa: düğme, giriş, seçim, menü öğesi */
+  --r-ring: 7px;       /* 5 + 2 */
+  --r-menu: 9px;       /* 5 + 4 */
+  --r-surface: 13px;   /* 5 + 8 */
+  --r-surface-lg: 17px;/* 5 + 12 */
+  --r-panel: 21px;     /* 5 + 16 */
+  --r-shell-sm: 25px;  /* 13 + 12 */
+  --r-shell: 29px;     /* 13 + 16, en büyük değer */
+  --r-tam: 999px;      /* yalnız kapsül: daire ve hap */
 
   /* Gölge */
   --golge-1: 0 1px 2px rgb(15 35 38 / 0.06), 0 2px 8px rgb(15 35 38 / 0.05);

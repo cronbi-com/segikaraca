@@ -79,19 +79,19 @@ const digerleri = ortakYollari.filter((x) => x.kod !== o.kod);
 </Taban>
 
 <style>
-  .or-not { margin: 0; max-width: 52rem; padding: var(--b-4) var(--b-5); border-radius: var(--kose-2); background: var(--renk-bilgi-zemin); color: var(--renk-bilgi-yazi); font-size: var(--boy-orta); }
+  .or-not { margin: 0; max-width: 52rem; padding: var(--b-4) var(--b-5); border-radius: var(--r-panel); background: var(--renk-bilgi-zemin); color: var(--renk-bilgi-yazi); font-size: var(--boy-orta); }
   .or-not--uyari { background: var(--renk-bekliyor-zemin); color: var(--renk-bekliyor-yazi); }
   .or-iki { display: grid; gap: var(--b-7); }
   @media (min-width: 64rem) { .or-iki { grid-template-columns: 1.2fr 1fr; align-items: start; } }
-  .or-kimler { padding: var(--b-6); border-radius: var(--kose-3); background: var(--renk-nane); color: var(--renk-turkuaz-koyu); }
+  .or-kimler { padding: var(--b-6); border-radius: var(--r-panel); background: var(--renk-nane); color: var(--renk-turkuaz-koyu); }
   .or-kimler h3 { color: var(--renk-murekkep); margin-top: var(--b-3); }
   .or-kimler ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--b-2); }
-  .or-kimler li { padding: var(--b-1) var(--b-3); border-radius: var(--kose-tam); background: var(--renk-yuzey); color: var(--renk-murekkep); }
+  .or-kimler li { padding: var(--b-1) var(--b-3); border-radius: var(--r-control); background: var(--renk-yuzey); color: var(--renk-murekkep); }
   .or-sinir li { color: var(--renk-murekkep); }
   .or-adim { display: grid; gap: var(--b-5); }
   @media (min-width: 64rem) { .or-adim { grid-template-columns: 1fr 1.4fr; } }
   .or-diger { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
-  .or-diger a { display: grid; grid-template-columns: 1fr auto; gap: var(--b-1) var(--b-3); padding: var(--b-5); border-radius: var(--kose-2); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); transition: box-shadow var(--sure-kisa) var(--egri); }
+  .or-diger a { display: grid; grid-template-columns: 1fr auto; gap: var(--b-1) var(--b-3); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); transition: box-shadow var(--sure-kisa) var(--egri); }
   .or-diger a:hover { box-shadow: var(--golge-2); }
   .or-diger span { grid-column: 1; color: var(--renk-soluk); }
   .or-diger :global(.ikon) { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: var(--renk-yesil-koyu); }

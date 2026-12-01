@@ -1,0 +1,93 @@
+---
+// Uzun metni bölüm bölüm akordeona çevirir. WAI-ARIA APG akordeon desenini izler.
+// Başlık bir button'dur ve aria-expanded taşır. Enter ve Space bölümü açar.
+// Sunucu bütün bölümleri açık üretir. JavaScript yoksa metin okunur.
+// JavaScript bölümleri kapatır. Kapalı metin hidden="until-found" ile gizlenir.
+// Böylece sayfa içi arama ve arama motoru metni bulur. Eski #b-N adresleri ilgili bölümü açar.
+interface Props { html: string }
+const { html } = Astro.props;
+
+const parcalar = html.split(/<h2[^>]*>/);
+const giris = parcalar.shift() ?? '';
+const bolumler = parcalar.map((p, i) => {
+  const [baslik, ...govde] = p.split('</h2>');
+  return { id: `b-${i + 1}`, baslik: baslik.replace(/<[^>]+>/g, '').trim(), govde: govde.join('</h2>') };
+});
+---
+<div class="ak-kap" data-akordeon>
+  {giris.trim() && <div class="yazi ak-giris" set:html={giris} />}
+  {bolumler.map((b) => (
+    <section class="ak" id={b.id}>
+      <h2 class="ak__baslik">
+        <button type="button" class="ak__dugme" id={`${b.id}-dugme`} aria-expanded="true" aria-controls={`${b.id}-icerik`}>
+          <span>{b.baslik}</span><span class="ak__isaret" aria-hidden="true"></span>
+        </button>
+      </h2>
+      <div class="ak__govde" id={`${b.id}-icerik`} role="region" aria-labelledby={`${b.id}-dugme`}>
+        <div class="ak__ic"><div class="yazi" set:html={b.govde} /></div>
+      </div>
+    </section>
+  ))}
+</div>
+
+<style>
+  .ak-kap { display: grid; gap: var(--b-2); max-width: 46rem; }
+  .ak-giris { margin-bottom: var(--b-4); }
+  .ak { background: var(--renk-yuzey); border-radius: var(--r-surface-lg); /* işaret 5 + boşluk 12 */ box-shadow: var(--golge-1); scroll-margin-top: 6rem; }
+  .ak__baslik { margin: 0; font-size: var(--boy-orta); }
+  .ak__dugme { display: flex; align-items: center; justify-content: space-between; gap: var(--b-3); width: 100%; min-height: var(--dokunma); padding: var(--b-3) var(--b-4); border: 0; border-radius: var(--r-surface-lg); background: none; color: var(--renk-murekkep); font: inherit; font-weight: 600; line-height: 1.35; text-align: left; overflow-wrap: break-word; cursor: pointer; transition: background-color var(--sure-kisa) var(--egri); }
+  .ak__dugme:hover { background: var(--renk-yuzey-2); }
+  .ak__isaret { position: relative; flex: none; width: 1.75rem; height: 1.75rem; border-radius: var(--r-control); background: var(--renk-nane); }
+  .ak__isaret::before, .ak__isaret::after { content: ''; position: absolute; left: 50%; top: 50%; width: 0.75rem; height: 2px; margin: -1px 0 0 -0.375rem; background: var(--renk-yesil-koyu); transition: transform var(--sure-orta) var(--egri); }
+  .ak__isaret::after { transform: rotate(90deg); }
+  .ak__dugme[aria-expanded='true'] .ak__isaret::after { transform: rotate(0deg); }
+  .ak__govde { display: grid; grid-template-rows: 1fr; transition: grid-template-rows var(--sure-orta) var(--egri); }
+  .ak__govde[data-kapaniyor], .ak__govde[hidden] { grid-template-rows: 0fr; }
+  .ak__govde[hidden='until-found'] { display: grid; }
+  .ak__ic { min-height: 0; overflow: hidden; }
+  .ak__ic > .yazi { padding: 0 var(--b-4) var(--b-4); }
+  .ak__ic > .yazi > :first-child { margin-top: 0; }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-akordeon]').forEach((kok) => {
+    const bolumler = [...kok.querySelectorAll<HTMLElement>('.ak')];
+    const parca = (b: HTMLElement) => ({ dugme: b.querySelector<HTMLButtonElement>('.ak__dugme')!, govde: b.querySelector<HTMLElement>('.ak__govde')! });
+
+    const ac = (b: HTMLElement) => {
+      const { dugme, govde } = parca(b);
+      dugme.setAttribute('aria-expanded', 'true');
+      govde.removeAttribute('hidden');
+      govde.setAttribute('data-kapaniyor', '');
+      requestAnimationFrame(() => requestAnimationFrame(() => govde.removeAttribute('data-kapaniyor')));
+    };
+    const kapat = (b: HTMLElement, hemen = false) => {
+      const { dugme, govde } = parca(b);
+      dugme.setAttribute('aria-expanded', 'false');
+      const gizle = () => { if (dugme.getAttribute('aria-expanded') === 'false') { govde.removeAttribute('data-kapaniyor'); govde.setAttribute('hidden', 'until-found'); } };
+      if (hemen) { gizle(); return; }
+      govde.setAttribute('data-kapaniyor', '');
+      govde.addEventListener('transitionend', gizle, { once: true });
+      window.setTimeout(gizle, 700);
+    };
+
+    bolumler.forEach((b) => {
+      const { dugme, govde } = parca(b);
+      dugme.addEventListener('click', () => (dugme.getAttribute('aria-expanded') === 'true' ? kapat(b) : ac(b)));
+      // Sayfa içi arama kapalı metni bulunca bölüm açılır.
+      govde.addEventListener('beforematch', () => ac(b));
+    });
+
+    const adrestenAc = (kaydir: boolean) => {
+      const hedef = location.hash ? kok.querySelector<HTMLElement>(`.ak#${CSS.escape(location.hash.slice(1))}`) : null;
+      if (!hedef) return false;
+      ac(hedef);
+      if (kaydir) requestAnimationFrame(() => hedef.scrollIntoView({ block: 'start' }));
+      return true;
+    };
+
+    bolumler.forEach((b) => kapat(b, true));
+    if (!adrestenAc(true)) ac(bolumler[0]);
+    window.addEventListener('hashchange', () => adrestenAc(true));
+  });
+</script>

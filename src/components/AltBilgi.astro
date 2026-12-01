@@ -2,13 +2,64 @@
 import Logo from './Logo.astro';
 import Ikon from './Ikon.astro';
 import { y } from '../lib/yol';
-import { iletisim, sosyal } from '../data/site';
+import CizgiSekil from './CizgiSekil.astro';
+import { iletisim, sosyal, entegrasyonlar } from '../data/site';
 import { urunler } from '../data/urunler';
 import { danismanlik } from '../data/icerik';
+import { ortakYollari, MESLEK_NOTU } from '../data/ortaklik';
 
 const yil = 2026;
 ---
 <footer class="alt bolum--gece">
+  <!-- 1. katman: iş ortaklığı -->
+  <section class="kap alt-ortak" aria-labelledby="alt-ortak-baslik">
+    <div class="alt-ortak__ust">
+      <div>
+        <p class="ust-etiket">İş ortaklığı programı</p>
+        <h2 id="alt-ortak-baslik">Segika’yı <span class="gecis-yazi">birlikte</span> büyütelim.</h2>
+        <p>Müşterinizi siz tanıyorsunuz. Segika teşvik hesabını ve SGK bildirimlerini otomatik yapar. Size uyan yolu seçin.</p>
+      </div>
+      <a class="dugme dugme--gece dugme--buyuk" href={y('/is-ortakligi/#form')}>Ortaklık görüşmesi isteyin<Ikon ad="ok" /></a>
+    </div>
+    <ul class="alt-ortak__kartlar">
+      {ortakYollari.map((o, i) => (
+        <li><a class={`alt-ortak__kart alt-ortak__kart--${i}`} href={y(o.yol)}>
+          <CizgiSekil tur={o.sekil} boyut={72} />
+          <span class="ust-etiket">{o.kisa}</span>
+          <strong>{o.ad}</strong>
+          <span>{o.kim}</span>
+          <span class="alt-ortak__bag">Ayrıntıları okuyun<Ikon ad="ok" boyut={18} /></span>
+        </a></li>
+      ))}
+    </ul>
+    <p class="alt-ortak__not">{MESLEK_NOTU} Segika ortağa kazanç garantisi vermez.</p>
+  </section>
+
+  <!-- 2. katman: kurumsal duruş -->
+  <section class="kap alt-kurum" aria-label="Segika hakkında">
+    <div class="alt-kurum__oge">
+      <p class="alt__baslik">Segika</p>
+      <p>Segika, SGK teşvik hesabını ve SGK bildirimlerini otomatik yapan bir yazılımdır. Yanında iş hukuku, insan kaynakları ve işe alım danışmanlığı verilir.</p>
+      <a href={y('/hakkimizda/')}>Hakkımızda</a>
+    </div>
+    <div class="alt-kurum__oge">
+      <p class="alt__baslik">Ofis</p>
+      <address>{iletisim.ofisAdi}<br />{iletisim.adres.map((a) => <>{a}<br /></>)}</address>
+      <p class="alt-kurum__saat"><Ikon ad="saat" /><span>{iletisim.saatler.map((h) => <>{h}<br /></>)}Resmî tatiller tatildir.</span></p>
+    </div>
+    <div class="alt-kurum__oge">
+      <p class="alt__baslik">Kişisel veriler</p>
+      <p>Segika, 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında veri sorumlusudur. Bu web sitesi çerez kullanmaz.</p>
+      <a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik politikası</a>
+    </div>
+    <div class="alt-kurum__oge">
+      <p class="alt__baslik">Bağlantılı yazılımlar</p>
+      <ul class="alt-kurum__yazilim">{[...entegrasyonlar.bordro, ...entegrasyonlar.veriAlma].map((e) => <li>{e}</li>)}</ul>
+      <a href={y('/program-ozellikleri/sgk-entegrasyonu/')}>SGK entegrasyonu</a>
+    </div>
+  </section>
+
+  <!-- 3. katman: menü -->
   <div class="kap alt__ic">
     <div class="alt__marka">
       <Logo acik />
@@ -51,20 +102,53 @@ const yil = 2026;
     </nav>
   </div>
 
+  <!-- 4. katman: telif -->
   <div class="kap alt__dip">
     <p>© {yil} Segika. Tüm hakları saklıdır.</p>
-    <ul>
-      <li><a href={y('/kurallar/kullanim-kosullari/')}>Kullanım koşulları</a></li>
-      <li><a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik politikası</a></li>
-      <li><a href={y('/kurallar/cerez-ayarlari/')}>Çerezler</a></li>
-    </ul>
-    <ul>{sosyal.map((s) => <li><a href={s.href} rel="noopener">{s.ad}</a></li>)}</ul>
+    <nav aria-label="Yasal metinler">
+      <ul class="alt__yasal">
+        <li><a href={y('/kurallar/kullanim-kosullari/')}>Kullanım koşulları</a></li>
+        <li><a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik politikası</a></li>
+        <li><a href={y('/kurallar/cerez-ayarlari/')}>Çerezler</a></li>
+      </ul>
+    </nav>
+    <ul class="alt__sosyal">{sosyal.map((s) => <li><a href={s.href} rel="noopener" aria-label={s.ad}><Ikon ad={s.ad.toLowerCase()} boyut={22} /></a></li>)}</ul>
     <button class="alt__hareket" type="button" aria-pressed="false" data-hareket-dugme>Hareketi durdur</button>
   </div>
 </footer>
 
 <style>
-  .alt { padding-block: var(--b-8) var(--b-5); }
+  .alt { padding-block: var(--b-7) var(--b-5); }
+  .alt-ortak { display: grid; gap: var(--b-5); padding-bottom: var(--b-7); }
+  .alt-ortak__ust { display: grid; gap: var(--b-4); align-items: end; }
+  .alt-ortak__ust h2 { font-size: var(--boy-baslik-2); }
+  .alt-ortak__ust p { color: var(--renk-gece-soluk); font-size: var(--boy-orta); max-width: 36rem; margin: 0; }
+  @media (min-width: 64rem) { .alt-ortak__ust { grid-template-columns: 1fr auto; } }
+  .alt-ortak__kartlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-3); }
+  @media (min-width: 64rem) { .alt-ortak__kartlar { grid-template-columns: repeat(3, 1fr); } }
+  .alt .alt-ortak__kart { display: flex; flex-direction: column; gap: var(--b-2); height: 100%; padding: var(--b-5); border-radius: var(--r-panel); color: var(--renk-murekkep); transition: transform var(--sure-orta) var(--egri), box-shadow var(--sure-orta) var(--egri); --renk-odak: var(--renk-odak); }
+  .alt .alt-ortak__kart:hover { color: var(--renk-murekkep); transform: translateY(-3px); box-shadow: var(--golge-3); }
+  .alt-ortak__kart--0 { background: var(--renk-nane); }
+  .alt-ortak__kart--1 { background: var(--renk-kum); }
+  .alt-ortak__kart--2 { background: var(--renk-yuzey); }
+  .alt-ortak__kart :global(.cs) { color: var(--renk-turkuaz-koyu); }
+  .alt-ortak__kart .ust-etiket { color: var(--renk-turkuaz-koyu); margin: 0; }
+  .alt-ortak__kart strong { font-size: var(--boy-baslik-3); }
+  .alt-ortak__kart span:not(.ust-etiket):not(.alt-ortak__bag) { color: var(--renk-soluk); }
+  .alt-ortak__bag { display: inline-flex; align-items: center; gap: var(--b-1); margin-top: auto; padding-top: var(--b-2); font-weight: 600; color: var(--renk-yesil-koyu); }
+  .alt-ortak__not { margin: 0; color: var(--renk-gece-soluk); }
+  .alt-kurum { display: grid; gap: var(--b-5); padding-block: var(--b-6); border-top: 1px solid var(--renk-cizgi-gece); border-bottom: 1px solid var(--renk-cizgi-gece); margin-bottom: var(--b-7); }
+  @media (min-width: 48rem) { .alt-kurum { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 80rem) { .alt-kurum { grid-template-columns: repeat(4, 1fr); } }
+  .alt-kurum__oge p:not(.alt__baslik), .alt-kurum__oge address { color: var(--renk-gece-soluk); font-style: normal; margin: 0 0 var(--b-2); }
+  .alt-kurum__saat { display: grid; grid-template-columns: 1.5rem 1fr; gap: var(--b-2); margin-top: var(--b-3) !important; }
+  .alt-kurum__saat :global(.ikon) { color: var(--renk-yesil-acik); margin-top: 0.2rem; }
+  .alt-kurum__yazilim { list-style: none; margin: 0 0 var(--b-2); padding: 0; display: flex; flex-wrap: wrap; gap: var(--b-1) var(--b-3); color: var(--renk-gece-soluk); }
+  .alt__yasal { display: flex; flex-wrap: wrap; gap: var(--b-1); padding: var(--b-1); border-radius: var(--r-menu); /* bağlantı 5 + boşluk 4 */ background: var(--renk-siyah); }
+  .alt .alt__yasal a { display: inline-flex; align-items: center; min-height: var(--dokunma); padding: 0 var(--b-3); border-radius: var(--r-control); color: var(--renk-yesil); transition: background-color var(--sure-kisa) var(--egri); }
+  .alt .alt__yasal a:hover { background: var(--renk-gece-2); color: var(--renk-yesil); }
+  .alt__sosyal a { display: grid; place-items: center; width: var(--dokunma); height: var(--dokunma); border-radius: var(--r-control); background: var(--renk-gece-2); }
+  .alt__sosyal a:hover { background: var(--renk-turkuaz-koyu); }
   .alt__ic { display: grid; gap: var(--b-7); }
   .alt__marka p { color: var(--renk-gece-soluk); max-width: 22rem; margin-top: var(--b-4); }
   .alt__iletisim { list-style: none; padding: 0; margin: 0 0 var(--b-5); display: grid; gap: var(--b-2); }
@@ -78,10 +162,10 @@ const yil = 2026;
   .alt__kolonlar a { display: inline-block; padding-block: 0.125rem; }
   .alt__baslik { font-family: var(--yazi-es); font-size: var(--boy-kucuk); letter-spacing: 0.08em; text-transform: uppercase; color: var(--renk-yesil-acik); margin-bottom: var(--b-3); }
   .alt__baslik--ara { margin-top: var(--b-5); }
-  .alt__dip { display: flex; flex-wrap: wrap; gap: var(--b-4) var(--b-6); justify-content: space-between; margin-top: var(--b-7); padding-top: var(--b-5); border-top: 1px solid var(--renk-cizgi-gece); color: var(--renk-gece-soluk); font-size: var(--boy-kucuk); }
+  .alt__dip { display: flex; flex-wrap: wrap; gap: var(--b-4) var(--b-6); justify-content: space-between; margin-top: var(--b-7); padding-top: var(--b-5); border-top: 1px solid var(--renk-cizgi-gece); color: var(--renk-gece-soluk); font-size: var(--boy-govde); align-items: center; }
   .alt__dip p { margin: 0; }
-  .alt__hareket { min-height: var(--dokunma); padding: 0 var(--b-3); border: 0; border-radius: var(--kose-1); background: var(--renk-gece-2); color: var(--renk-gece-yazi); font: inherit; font-size: var(--boy-kucuk); cursor: pointer; }
+  .alt__hareket { min-height: var(--dokunma); padding: 0 var(--b-3); border: 0; border-radius: var(--r-control); background: var(--renk-gece-2); color: var(--renk-gece-yazi); font: inherit; font-size: var(--boy-govde); cursor: pointer; }
   .alt__hareket[aria-pressed='true'] { background: var(--renk-turkuaz-koyu); }
-  .alt__dip ul { display: flex; flex-wrap: wrap; gap: var(--b-4); }
+  .alt__dip ul { display: flex; flex-wrap: wrap; gap: var(--b-2); }
   @media (min-width: 64rem) { .alt__ic { grid-template-columns: 1fr 2fr; } }
 </style>

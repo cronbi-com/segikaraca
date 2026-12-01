@@ -136,3 +136,43 @@ test('entegrasyon şeridinde her markanın logosu ve adı var', async ({ page })
   }
   await expect(page.locator('.ls__not')).toContainText('sahiplerine aittir');
 });
+
+test('metin sayfası bölümleri akordeondur ve #b-5 adresi bölümü açar', async ({ page }) => {
+  await page.goto('danismanlik/insan-kaynaklari-yonetimi/#b-5');
+  const dugme = page.locator('#b-5-dugme');
+  await expect(dugme).toHaveAttribute('aria-expanded', 'true');
+  await expect(page.locator('#b-5-icerik')).toBeVisible();
+  await expect(page.locator('#b-2-dugme')).toHaveAttribute('aria-expanded', 'false');
+  await expect(page.locator('text=Bu sayfada')).toHaveCount(0);
+  await page.locator('#b-2-dugme').focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#b-2-dugme')).toHaveAttribute('aria-expanded', 'true');
+  await page.keyboard.press('Space');
+  await expect(page.locator('#b-2-dugme')).toHaveAttribute('aria-expanded', 'false');
+  expect((await page.locator('#b-2-dugme').boundingBox())!.height).toBeGreaterThanOrEqual(44);
+});
+
+test('alt bilgi dört katmandır, yasal bağlantılar siyah kapta yeşil yazılıdır', async ({ page }) => {
+  await page.goto('');
+  await expect(page.locator('footer .alt-ortak__kart')).toHaveCount(3);
+  await expect(page.locator('footer .alt-kurum')).toContainText('Hafta içi 08:30 ile 18:30 arası');
+  for (const ad of ['LinkedIn', 'Instagram', 'Facebook']) {
+    const a = page.getByRole('link', { name: ad });
+    expect((await a.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+  }
+  const yasal = await page.locator('.alt__yasal').evaluate((e) => getComputedStyle(e).backgroundColor);
+  expect(yasal).toBe('rgb(0, 0, 0)');
+  const renk = await page.locator('.alt__yasal a').first().evaluate((e) => getComputedStyle(e).color);
+  expect(renk).toBe('rgb(44, 188, 99)');
+  const kucuk = await page.locator('footer').evaluate((f) => [...f.querySelectorAll<HTMLElement>('*')].filter((e) => e.childNodes.length && [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim()) && parseFloat(getComputedStyle(e).fontSize) < 14).length);
+  expect(kucuk).toBe(0);
+});
+
+test('ortaklık adımlarında seçili adım açıkça işaretlidir', async ({ page }, info) => {
+  await page.goto('is-ortakligi/');
+  const ikinci = page.locator('[data-adim="1"]');
+  await ikinci.click();
+  await expect(ikinci).toHaveAttribute('aria-pressed', 'true');
+  if (info.project.name.includes('masaustu')) await expect(page.locator('[data-ayrinti="1"]')).toBeVisible();
+  await expect(page.locator('main')).not.toContainText('fatura kesin');
+});

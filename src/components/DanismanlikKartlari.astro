@@ -19,8 +19,8 @@ const { tam = false } = Astro.props;
 
 <style>
   .dk { display: grid; gap: var(--b-4); }
-  @media (min-width: 64rem) { .dk { grid-template-columns: repeat(3, 1fr); gap: 0; background: var(--renk-yuzey); border-radius: var(--kose-3); box-shadow: var(--golge-1); } .dk__kart { box-shadow: none !important; border-radius: 0 !important; } .dk__kart + .dk__kart { border-left: var(--cizgi); } }
-  .dk__kart { position: relative; display: flex; flex-direction: column; gap: var(--b-3); padding: var(--b-6); background: var(--renk-yuzey); border-radius: var(--kose-3); box-shadow: var(--golge-1); transition: background-color var(--sure-orta) var(--egri); }
+  @media (min-width: 64rem) { .dk { grid-template-columns: repeat(3, 1fr); gap: 0; background: var(--renk-yuzey); border-radius: var(--r-panel); box-shadow: var(--golge-1); } .dk__kart { box-shadow: none !important; border-radius: 0 !important; } .dk__kart + .dk__kart { border-left: var(--cizgi); } }
+  .dk__kart { position: relative; display: flex; flex-direction: column; gap: var(--b-3); padding: var(--b-6); background: var(--renk-yuzey); border-radius: var(--r-panel); box-shadow: var(--golge-1); transition: background-color var(--sure-orta) var(--egri); }
   .dk__kart:hover { background: var(--renk-yuzey-2); }
   .dk__no { margin: 0; font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-soluk); }
   .dk__kart h3 { margin: 0; font-size: var(--boy-buyuk); }

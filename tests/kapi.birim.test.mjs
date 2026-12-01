@@ -20,3 +20,5 @@ test('doğrusal eğri yakalanır', () => assert.equal(calistir('.a { transition:
 test('14 px altı yazı yakalanır', () => assert.equal(calistir('.a { font-size: 12px; }').status, 1));
 test('tek kenar vurgu çizgisi yakalanır', () => assert.equal(calistir('.a { border-left: 4px solid var(--renk-yesil); }').status, 1));
 test('ease anahtar kelimesi yakalanır', () => assert.equal(calistir('.a { transition: opacity var(--sure-kisa) ease; }').status, 1));
+test('ham yarıçap yakalanır', () => assert.equal(calistir('.a { border-radius: 10px; }').status, 1));
+test('token yarıçap geçer', () => assert.equal(calistir('.a { border-radius: var(--r-panel) 0 0 var(--r-panel); }').status, 0));

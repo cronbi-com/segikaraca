@@ -29,10 +29,22 @@ for (const f of dosyalar) {
     if (px && Number(px[1]) < 14) ekle(f, n, '14 px altı yazı', satir);
     const rem = s.match(/font-size\s*:\s*(\d*\.?\d+)rem/);
     if (rem && Number(rem[1]) < 0.875) ekle(f, n, '14 px altı yazı', satir);
+    // Yarıçap yalnız --r-* tokenıyla yazılır. Ham değer yasaktır.
+    if (!tokenDosyasi) for (const yaricap of s.matchAll(/border(?:-(?:top|bottom|start|end)-(?:left|right|start|end))?-radius\s*:\s*([^;}]+)/g)) {
+      const parcalar = yaricap[1].replace('!important', '').trim().split(/\s+/);
+      if (parcalar.some((x) => !/^(var\(--r-[a-z-]+\)|0|inherit)$/.test(x))) ekle(f, n, 'Ham yarıçap yasak. --r-* tokenı kullanın', satir);
+    }
     if (/border-(left|right|top|bottom)\s*:\s*\d+px\s+solid\s+var\(--renk-(yesil|turkuaz|mavi)/.test(s)) ekle(f, n, 'Tek kenara renkli vurgu çizgisi', satir);
   });
   // Yerel açılır liste yasaktır. Markalı ve erişilebilir bileşen kullanılır.
   if (f.endsWith('.astro') && /<select[\s>]/.test(metin)) ihlal.push(`${f} yerel <select> kullanılmış`);
+  // Yarıçap tokenları yalnız izinli basamaklardan değer alır.
+  if (tokenDosyasi) {
+    const izinli = [0, 3, 5, 7, 9, 13, 17, 21, 25, 29];
+    for (const m of metin.matchAll(/--r-([a-z-]+):\s*(\d+)px/g)) {
+      if (m[1] !== 'tam' && !izinli.includes(Number(m[2]))) ihlal.push(`${f} --r-${m[1]}: ${m[2]}px izinli basamak değil`);
+    }
+  }
   // Hareketli öğelerde azaltılmış hareket dalı bulunmalı.
   if (/@keyframes/.test(stil) && !/prefers-reduced-motion/.test(stil)) ihlal.push(`${f} @keyframes var ama azaltılmış hareket dalı yok`);
 }

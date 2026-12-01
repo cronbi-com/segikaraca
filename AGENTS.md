@@ -15,3 +15,13 @@ Bu dosya bu depoda çalışan herkes içindir. Ajanlar da bu dosyaya uyar.
 - Bütün denetimleri `npm run verify` komutu çalıştırır.
 - Kaynaklar ve doğrulama notları `docs/kaynaklar-ve-dogrulama.md` dosyasındadır.
 - Mali müşavir ve İK ortaklarına komisyon ya da kazanç sözü yazılmaz. Ayrıntı `src/data/ortaklik.ts` dosyasındadır.
+
+## Yarıçap sistemi
+
+- Kullanıcı 1 Aralık 2026 Salı günü eş merkezli yarıçap sistemini zorunlu yaptı. Yönerge `/Users/w6x/Documents/rules ai/radius.md` dosyasındadır.
+- Çapa 5 px’tir. Düğme, giriş, seçim ve menü öğesi 5 px alır.
+- Dış kap yarıçapı `R = r_çocuk + min(d, 16)` ile bulunur. İç öğe yarıçapı `r = max(R − d, 2)` ile bulunur. En büyük değer 29’dur.
+- İzinli değerler yalnız şunlardır: 0, 3, 5, 7, 9, 13, 17, 21, 25, 29. Daire ve hap öğeler `--r-tam` alır.
+- Yarıçap yalnız `--r-*` tokenıyla yazılır. `scripts/ui-kapisi.mjs` ham değeri reddeder. `tests/yaricap.spec.ts` iç içe köşeleri tarayıcıda ölçer.
+- Köşesine yuvarlak çocuk değmeyen metin kartı da çapa üzerinden hesaplanır: `5 + min(iç boşluk, 16)`.
+- Köşesi yuvarlak kutunun kenarına renkli çizgi konmaz. Eski hareketli kenar çizgisi kaldırıldı. Vurgu artık renk değiştiren bir gölgedir (`.kenar-canli`).

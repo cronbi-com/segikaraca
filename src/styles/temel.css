@@ -61,7 +61,7 @@ html[data-klavye] a:focus-visible:not([class]) { text-decoration: underline; tex
 .icerige-gec {
   position: absolute; left: var(--b-4); top: -4rem; z-index: 100;
   background: var(--renk-gece); color: var(--renk-gece-yazi);
-  padding: var(--b-3) var(--b-4); border-radius: var(--kose-1);
+  padding: var(--b-3) var(--b-4); border-radius: var(--r-control);
   transition: top var(--sure-kisa) var(--egri);
 }
 .icerige-gec:focus { top: var(--b-4); }
@@ -105,7 +105,7 @@ html[data-klavye] a:focus-visible:not([class]) { text-decoration: underline; tex
   display: inline-flex; align-items: center; justify-content: center; gap: var(--b-2);
   min-height: var(--dokunma);
   padding: var(--b-3) var(--b-5);
-  border: 0; border-radius: var(--kose-tam);
+  border: 0; border-radius: var(--r-control);
   background: var(--d-zemin); color: var(--d-yazi);
   font: inherit; font-weight: 600; font-size: var(--boy-govde);
   text-decoration: none; cursor: pointer;
@@ -129,7 +129,7 @@ html[data-klavye] a:focus-visible:not([class]) { text-decoration: underline; tex
 .rozet {
   display: inline-flex; align-items: center; gap: var(--b-1);
   padding: 0.125rem var(--b-2);
-  border-radius: var(--kose-tam);
+  border-radius: var(--r-control);
   font-size: var(--boy-kucuk); font-weight: 600; line-height: 1.5;
   white-space: nowrap;
 }
@@ -162,23 +162,14 @@ html[data-js] .belir { transition: opacity var(--sure-uzun) var(--egri), transfo
 .tire-liste li { display: grid; grid-template-columns: 1rem 1fr; gap: var(--b-2); color: var(--renk-soluk); }
 .tire-liste li::before { content: '—'; color: var(--renk-yesil); }
 
-/* Hareketli marka kenarı: kullanıcının açık isteğiyle eklendi (1 Aralık 2026 Salı).
-   Kenar kutunun bütün çevresini döner. Tek kenara vurgu çizgisi değildir. */
-@property --kenar-aci { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
-.kenar-canli { position: relative; isolation: isolate; }
-.kenar-canli::before {
-  content: ''; position: absolute; inset: -1.5px; z-index: -1; border-radius: inherit;
-  background: conic-gradient(from var(--kenar-aci), var(--renk-yesil) 0deg, var(--renk-turkuaz) 90deg, var(--renk-mavi) 160deg, transparent 220deg, transparent 300deg, var(--renk-yesil) 360deg);
-  animation: kenar-don var(--sure-dongu) var(--egri) infinite;
+/* Hareketli marka parıltısı. Önceki hareketli kenar çizgisinin yerine geldi (1 Aralık 2026 Salı).
+   Yuvarlak kutunun kenarına renkli çizgi konmaz. Vurgu, renk değiştiren bir gölgeyle verilir. */
+@property --parilti { syntax: '<color>'; inherits: false; initial-value: transparent; }
+.kenar-canli { --parilti: var(--renk-yesil); box-shadow: 0 18px 48px -12px color-mix(in srgb, var(--parilti) 55%, transparent), var(--golge-2); }
+@media (prefers-reduced-motion: no-preference) {
+  .kenar-canli { animation: parilti var(--sure-dongu) var(--egri) infinite alternate; }
 }
-.kenar-canli::after {
-  content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit;
-  background: var(--kenar-ic, var(--renk-yuzey));
-}
-@keyframes kenar-don { to { --kenar-aci: 360deg; } }
-@media (prefers-reduced-motion: reduce) {
-  .kenar-canli::before { animation: none; }
-}
+@keyframes parilti { 0% { --parilti: var(--renk-yesil); } 50% { --parilti: var(--renk-turkuaz); } 100% { --parilti: var(--renk-mavi); } }
 
 /* Hareketi durdur düğmesi bütün döngülü hareketi durdurur. */
 html[data-hareketsiz] *, html[data-hareketsiz] *::before, html[data-hareketsiz] *::after { animation-play-state: paused !important; }

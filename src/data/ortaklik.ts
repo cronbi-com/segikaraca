@@ -126,6 +126,16 @@ export const ortakYollari: OrtakYolu[] = [
   },
 ];
 
+// Ortaklığın genel adımları. Kaynak: politikalar/segika/{cozum,tavsiye,elci}.ts ve brosur/segika/metin.md.
+// Süre yazılmaz. Kaynakta ölçülmüş süre yoktur.
+export const ortaklikAdimlari = [
+  { baslik: 'Görüşme isteyin.', metin: 'Formu doldurun. Ortaklık sorumlusu sizinle görüşür.', kim: 'Siz başvurursunuz. Ortaklık sorumlusu görüşür.', ayrinti: ['Formda adınızı, telefonunuzu ve firmanızı yazın.', 'İlgilendiğiniz yolu görüşmede söyleyin.'] },
+  { baslik: 'Yolunuzu seçin.', metin: 'Yapacağınız işi ortaklık sorumlusu sizinle yazılı belirler.', kim: 'Ortaklık sorumlusu ve siz.', ayrinti: ['Her ortak tek programla çalışır.', 'İki programı birlikte istiyorsanız ortaklık sorumlusu yazılı karar verir.', 'Mali müşavir, avukat ve OSGB önce meslek kurallarına uygunluğu doğrulatır.'] },
+  { baslik: 'Müşteri kaydını açtırın.', metin: 'Segika her firmayı yalnız bir ortağın kaydına yazar.', kim: 'Ortaklık sorumlusu kaydı açar.', ayrinti: ['Kayıtta çalışan sayısını ve paketi yazın.', 'Ortaklık sorumlusu aynı firmanın başka kaydını kontrol eder.', 'Kayıt kabul edilmeden müşteri size ait sayılmaz. Kabul yanıtını saklayın.'] },
+  { baslik: 'Ürünü örnek veriyle gösterin.', metin: 'Gerçek çalışan bilgisi kullanmayın. Teşvik tutarı için söz vermeyin.', kim: 'Çözüm ortağı yolunda siz gösterirsiniz. Diğer yollarda satışı Segika yürütür.', ayrinti: ['Örnek bordro verisiyle teşvik ve otomasyon adımlarını gösterin.', 'Fiyat herkes için aynıdır. İndirim sözü vermeyin.'] },
+  { baslik: 'Kurulum ve destek.', metin: 'Teknik sorunları Segika çözer.', kim: 'Çözüm ortağı yolunda desteği siz verirsiniz. Diğer yollarda Segika verir.', ayrinti: ['Segika müşteri takip yazılımını sağlar.', 'Çözemediğiniz teknik sorunu Segika’nın teknik ekibine iletin.'] },
+];
+
 // Segika'nın ortaklara verdiği sözler. Kaynak: brosur/segika/metin.md, 10. bölüm.
 export const segikaTaahhutleri = [
   'Segika ürünü, fiyat tablosunu ve teklifi hazırlar.',

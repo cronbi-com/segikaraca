@@ -13,8 +13,8 @@ const { acik = false } = Astro.props;
   .logo { display: inline-flex; align-items: baseline; font-family: var(--yazi-govde); font-weight: 700; font-size: 1.75rem; letter-spacing: -0.04em; line-height: 1; color: var(--renk-murekkep); }
   .logo__yazi { position: relative; }
   .logo__yazi-dalga { position: absolute; inset: 0; pointer-events: none; color: var(--renk-yesil); opacity: 0; }
-  .logo__nokta { position: relative; width: 0.26em; height: 0.26em; margin-left: 0.06em; border-radius: 50%; background: var(--renk-yesil); }
-  .logo__halka { position: absolute; inset: 0; border-radius: 50%; pointer-events: none; box-shadow: 0 0 0 1.5px var(--renk-yesil); opacity: 0; }
+  .logo__nokta { position: relative; width: 0.26em; height: 0.26em; margin-left: 0.06em; border-radius: var(--r-tam); background: var(--renk-yesil); }
+  .logo__halka { position: absolute; inset: 0; border-radius: var(--r-tam); pointer-events: none; box-shadow: 0 0 0 1.5px var(--renk-yesil); opacity: 0; }
   .logo--acik { color: var(--renk-gece-yazi); }
 
   @media (prefers-reduced-motion: no-preference) {

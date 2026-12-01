@@ -20,8 +20,8 @@ const zeminler = ['nane', 'gece', 'kum'];
 
 <style>
   .ab { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-3); }
-  @media (min-width: 64rem) { .ab { grid-template-columns: repeat(3, 1fr); gap: 0; } .ab__oge:first-child { border-radius: var(--kose-3) 0 0 var(--kose-3); } .ab__oge:last-child { border-radius: 0 var(--kose-3) var(--kose-3) 0; } .ab__oge { border-radius: 0; } }
-  .ab__oge { display: flex; flex-direction: column; gap: var(--b-3); min-height: 19rem; padding: var(--b-6); border-radius: var(--kose-3); }
+  @media (min-width: 64rem) { .ab { grid-template-columns: repeat(3, 1fr); gap: 0; } .ab__oge:first-child { border-radius: var(--r-panel) 0 0 var(--r-panel); } .ab__oge:last-child { border-radius: 0 var(--r-panel) var(--r-panel) 0; } .ab__oge { border-radius: 0; } }
+  .ab__oge { display: flex; flex-direction: column; gap: var(--b-3); min-height: 19rem; padding: var(--b-6); border-radius: var(--r-panel); }
   .ab__oge--nane { background: var(--renk-nane); color: var(--renk-gece); }
   .ab__oge--gece { background: var(--renk-gece); color: var(--renk-gece-yazi); }
   .ab__oge--kum { background: var(--renk-kum); color: var(--renk-gece); }

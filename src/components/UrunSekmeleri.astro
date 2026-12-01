@@ -45,7 +45,7 @@ const menuAdi: Record<string, string> = { tesvik: 'Teşvik', vizite: 'Vizite', k
   .sk { display: grid; gap: var(--b-5); }
   .sk__liste { display: flex; gap: var(--b-2); overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; padding: var(--b-2) var(--kenar-bosluk); margin-inline: calc(var(--kenar-bosluk) * -1); }
   .sk__liste::-webkit-scrollbar { display: none; }
-  .sk__sekme { flex: none; display: inline-flex; align-items: center; gap: var(--b-2); min-height: var(--dokunma); padding: var(--b-2) var(--b-4); border: 0; border-radius: var(--kose-tam); background: var(--renk-yuzey); color: var(--renk-murekkep); font: inherit; font-weight: 600; cursor: pointer; scroll-snap-align: start; box-shadow: var(--golge-1); transition: background-color var(--sure-orta) var(--egri), color var(--sure-orta) var(--egri), box-shadow var(--sure-orta) var(--egri); }
+  .sk__sekme { flex: none; display: inline-flex; align-items: center; gap: var(--b-2); min-height: var(--dokunma); padding: var(--b-2) var(--b-4); border: 0; border-radius: var(--r-control); background: var(--renk-yuzey); color: var(--renk-murekkep); font: inherit; font-weight: 600; cursor: pointer; scroll-snap-align: start; box-shadow: var(--golge-1); transition: background-color var(--sure-orta) var(--egri), color var(--sure-orta) var(--egri), box-shadow var(--sure-orta) var(--egri); }
   .sk__sekme[aria-selected='true'], .sk__sekme[aria-current='true'] { background: var(--renk-gece); color: var(--renk-gece-yazi); }
   .sk__slogan { display: none; }
 
@@ -62,7 +62,7 @@ const menuAdi: Record<string, string> = { tesvik: 'Teşvik', vizite: 'Vizite', k
   @media (min-width: 64rem) {
     .sk { grid-template-columns: 20rem 1fr; gap: var(--b-7); align-items: start; }
     .sk__liste { flex-direction: column; overflow: visible; padding: 0; margin: 0; position: sticky; top: 6rem; }
-    .sk__sekme { display: grid; grid-template-columns: 1.5rem 1fr; text-align: left; border-radius: var(--kose-2); padding: var(--b-3) var(--b-4); box-shadow: none; background: transparent; row-gap: 2px; }
+    .sk__sekme { display: grid; grid-template-columns: 1.5rem 1fr; text-align: left; border-radius: var(--r-panel); padding: var(--b-3) var(--b-4); box-shadow: none; background: transparent; row-gap: 2px; }
     .sk__sekme :global(.ikon) { grid-row: span 2; align-self: start; margin-top: 2px; }
     .sk__slogan { display: block; font-weight: 400; font-size: var(--boy-kucuk); color: var(--renk-soluk); transition: color var(--sure-orta) var(--egri); }
     .sk__sekme:hover { background: var(--renk-yuzey); }

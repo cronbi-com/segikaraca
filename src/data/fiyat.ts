@@ -1,21 +1,22 @@
 // Fiyatlar. Kaynak: https://www.segika.com/program-ozellikleri/fiyatlandirma/
 // Sayfanın kendi fiyat betiği 1 Aralık 2026 Salı günü okundu.
-// Betikte 25 ile 500 çalışan arası 7 basamak vardır. 500 üstü için Segika teklif verir.
+// Betikte 7 basamak vardır. Kullanıcı kararıyla sitede yalnız 100 ve üstü basamaklar tutulur.
+// 500 üstü için Segika teklif verir.
 // Fiyatlar aylıktır. Kaynakta KDV durumu yazmıyor.
 
 export type PaketKodu = 'otomasyon' | 'tesvik' | 'tesvikOtomasyon';
 
-export const fiyatBasamaklari = [25, 50, 100, 200, 300, 400, 500] as const;
+export const fiyatBasamaklari = [100, 200, 300, 400, 500] as const;
 
 export const fiyatlar: Record<PaketKodu, number[]> = {
-  tesvik: [1850, 3000, 4800, 7300, 9600, 10750, 11850],
-  otomasyon: [1600, 2550, 4150, 6250, 8200, 9200, 10150],
-  tesvikOtomasyon: [2600, 4250, 6850, 10400, 13650, 15300, 16900],
+  tesvik: [4800, 7300, 9600, 10750, 11850],
+  otomasyon: [4150, 6250, 8200, 9200, 10150],
+  tesvikOtomasyon: [6850, 10400, 13650, 15300, 16900],
 };
 
 // Kaydırıcının durakları. Aralar büyüdükçe genişler (uzun kuyruk).
 // Kullanıcı kararıyla kaydırıcı 100 çalışandan başlar (1 Aralık 2026 Salı).
-// 25 ve 50 çalışan fiyatları kaynakla uyum için veride kalır. Sayfada gösterilmez.
+// Sitede 100 çalışandan az çalışanlı hiçbir veri ve örnek yoktur.
 // 500 üstündeki duraklarda fiyat yazmaz. Segika teklif verir.
 export const kaydiriciDuraklari = [
   100, 200, 300, 400, 500, 750, 1000, 1500, 2000, 3000, 5000, 7500, 10000,

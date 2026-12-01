@@ -154,3 +154,18 @@ Lisans durumu şöyledir:
 3. Vurgu renk geçişi tek bir tokendır: `--gecis-acik` ve `--gecis-koyu`. Kontrast `scripts/gecis-kontrast.mjs` ile ölçüldü. Açık zeminde en düşük oran 4,54:1, koyu zeminde 6,48:1 çıktı.
 4. Fiyat kaydırıcısı 100 çalışandan başlar. 25 ve 50 çalışan fiyatları veride kaldı, sayfada gösterilmez.
 5. 100 çalışan fiyatında iki kaynak farklıdır. segika.com 4.800, 4.150 ve 6.850 TL yazar. 19ekim deposu 6.250, 5.400 ve 8.900 TL yazar. Sitede segika.com fiyatı duruyor. Karar kullanıcıya bırakıldı.
+
+## 11. 1 Aralık 2026 Salı günkü ikinci ek kararlar
+
+1. Sitede 100 çalışandan az çalışanlı veri ve örnek yoktur. Değiştirilen yerler şunlardır:
+   - Fiyat verisinden 25 ve 50 çalışan basamakları çıktı.
+   - Formdaki çalışan sayısı seçenekleri “100’e kadar, 101–500, 501–2.000, 2.000’den fazla” oldu.
+   - Eski fiyat sayfasının aktarılan metni silindi. Bu metinde “25 çalışan” yazıyordu ve sitede gösterilmiyordu.
+   - Birim testlerindeki örnek değerler güncellendi.
+2. Şu mevzuat eşikleri bilerek yerinde bırakıldı:
+   - İŞKUR işgücü çizelgesi: özel sektörde 50 ve üstü çalışan, kamuda 1 ve üstü çalışan.
+   - KOSGEB desteği: aynı anda 2 kişi yararlanabilir.
+3. Rehber, teşvik, danışmanlık, özellik ve yasal sayfalarda bölümler akordeon oldu. “Bu sayfada” listesi kalktı. Eski `#b-N` adresleri ilgili bölümü açar.
+4. Yarıçaplar eş merkezli sisteme bağlandı. Ayrıntı `AGENTS.md` dosyasındadır.
+5. İş ortaklığı sayfasındaki adım bölümü seçili adımın ayrıntısını gösterir. Seçili adım koyu zeminle ve “Seçili adım” yazısıyla işaretlidir.
+6. Alt bilgi dört katman oldu. Yeni katmanlar iş ortaklığı kartları ve kurumsal bilgilerdir. Çalışma saatleri 19ekim deposundaki `brosur/onboarding/kaynak.mjs` dosyasından gelir.

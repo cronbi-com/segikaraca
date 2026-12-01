@@ -119,22 +119,22 @@ const simdi = Astro.url.pathname;
   .ust__giris { color: var(--renk-murekkep); font-weight: 500; text-decoration: none; padding: var(--b-2); }
   .ust__giris:hover { color: var(--renk-turkuaz-koyu); }
 
-  .ust__mobil { order: 3; display: inline-grid; place-items: center; width: var(--dokunma); height: var(--dokunma); border: 0; border-radius: var(--kose-tam); background: var(--renk-yuzey); box-shadow: var(--golge-1); cursor: pointer; }
+  .ust__mobil { order: 3; display: inline-grid; place-items: center; width: var(--dokunma); height: var(--dokunma); border: 0; border-radius: var(--r-tam); background: var(--renk-yuzey); box-shadow: var(--golge-1); cursor: pointer; }
   .ust__mobil-ikon { display: grid; gap: 4px; width: 18px; }
-  .ust__mobil-ikon span { display: block; height: 2px; background: var(--renk-murekkep); border-radius: 2px; transition: transform var(--sure-orta) var(--egri), opacity var(--sure-orta) var(--egri); }
+  .ust__mobil-ikon span { display: block; height: 2px; background: var(--renk-murekkep); border-radius: var(--r-tam); transition: transform var(--sure-orta) var(--egri), opacity var(--sure-orta) var(--egri); }
   .ust__mobil[aria-expanded='true'] .ust__mobil-ikon span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
   .ust__mobil[aria-expanded='true'] .ust__mobil-ikon span:nth-child(2) { opacity: 0; }
   .ust__mobil[aria-expanded='true'] .ust__mobil-ikon span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 
   .ust__liste { list-style: none; margin: 0; padding: 0; }
-  .ust__bag { display: inline-flex; align-items: center; gap: var(--b-1); min-height: var(--dokunma); padding: var(--b-2) var(--b-3); border: 0; background: none; font: inherit; font-weight: 500; color: var(--renk-murekkep); text-decoration: none; cursor: pointer; border-radius: var(--kose-1); }
+  .ust__bag { display: inline-flex; align-items: center; gap: var(--b-1); min-height: var(--dokunma); padding: var(--b-2) var(--b-3); border: 0; background: none; font: inherit; font-weight: 500; color: var(--renk-murekkep); text-decoration: none; cursor: pointer; border-radius: var(--r-control); }
   .ust__bag :global(.ikon) { transition: transform var(--sure-orta) var(--egri); }
   .ust__bag[aria-expanded='true'] :global(.ikon) { transform: rotate(180deg); }
   .ust__bag[aria-current='page'] { color: var(--renk-yesil-koyu); }
 
   .ust__kolon-baslik { font-family: var(--yazi-es); font-size: var(--boy-kucuk); letter-spacing: 0.08em; text-transform: uppercase; color: var(--renk-soluk); margin-bottom: var(--b-2); }
   .ust__kolon ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-1); }
-  .ust__kolon a { display: grid; gap: 2px; padding: var(--b-2) var(--b-3); border-radius: var(--kose-1); text-decoration: none; color: var(--renk-murekkep); transition: background-color var(--sure-kisa) var(--egri); }
+  .ust__kolon a { display: grid; gap: 2px; padding: var(--b-2) var(--b-3); border-radius: var(--r-control); text-decoration: none; color: var(--renk-murekkep); transition: background-color var(--sure-kisa) var(--egri); }
   .ust__kolon a:hover { background: var(--renk-yuzey-2); }
   .ust__ad { font-weight: 600; }
   .ust__alt { font-size: var(--boy-kucuk); color: var(--renk-soluk); }
@@ -161,7 +161,7 @@ const simdi = Astro.url.pathname;
     .ust__liste { display: flex; gap: var(--b-1); }
     .ust__oge { position: relative; }
     .ust__mobil-cta { display: none; }
-    .ust__panel { position: absolute; top: calc(100% + 8px); left: -1rem; min-width: 20rem; padding: var(--b-4); background: var(--renk-yuzey); border-radius: var(--kose-2); box-shadow: var(--golge-3); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity var(--sure-orta) var(--egri), transform var(--sure-orta) var(--egri), visibility var(--sure-orta) var(--egri); }
+    .ust__panel { position: absolute; top: calc(100% + 8px); left: -1rem; min-width: 20rem; padding: var(--b-4); background: var(--renk-yuzey); border-radius: var(--r-panel); box-shadow: var(--golge-3); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity var(--sure-orta) var(--egri), transform var(--sure-orta) var(--egri), visibility var(--sure-orta) var(--egri); }
     .ust__panel[data-acik] { opacity: 1; visibility: visible; transform: none; transition: opacity var(--sure-orta) var(--egri), transform var(--sure-orta) var(--egri), visibility var(--sure-orta) var(--egri); }
     .ust__panel-ic { display: flex; gap: var(--b-5); }
     .ust__kolon { min-width: 17rem; }

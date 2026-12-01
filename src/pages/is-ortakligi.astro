@@ -5,11 +5,11 @@ import Taban from '../layouts/Taban.astro';
 import Ikon from '../components/Ikon.astro';
 import CizgiSekil from '../components/CizgiSekil.astro';
 import YoneticiPaneli from '../components/YoneticiPaneli.astro';
-import Adimlar from '../components/Adimlar.astro';
+import AdimAyrintili from '../components/AdimAyrintili.astro';
 import OlcekBandi from '../components/OlcekBandi.astro';
 import Sss from '../components/Sss.astro';
 import BasvuruFormu from '../components/BasvuruFormu.astro';
-import { ortakYollari, segikaTaahhutleri, ortakKurallari, MESLEK_NOTU } from '../data/ortaklik';
+import { ortakYollari, segikaTaahhutleri, ortakKurallari, ortaklikAdimlari, MESLEK_NOTU } from '../data/ortaklik';
 import { y } from '../lib/yol';
 
 const sorular = [
@@ -99,16 +99,8 @@ const panelSatirlari = [
     </div>
   </section>
 
-  <section class="bolum" aria-labelledby="adim-baslik">
-    <div class="kap io-adim">
-      <div class="bolum-baslik"><p class="ust-etiket">Nasıl başlarım</p><h2 id="adim-baslik">İlk adım tek bir görüşmedir.</h2><p>Kayıt kabul edilmeden müşteri ortağa ait sayılmaz. Bu kural herkesi korur.</p></div>
-      <Adimlar adimlar={[
-        { baslik: 'Görüşme isteyin.', metin: 'Formu doldurun. Ortaklık sorumlusu sizinle görüşür.' },
-        { baslik: 'Yolunuzu seçin.', metin: 'Ortaklık sorumlusu yapacağınız işi sizinle yazılı belirler.' },
-        { baslik: 'Müşteri kaydını açtırın.', metin: 'Segika her firmayı yalnız bir ortağın kaydına yazar.' },
-        { baslik: 'Ürünü örnek veriyle gösterin.', metin: 'Gerçek çalışan bilgisi kullanmayın. Teşvik tutarı için söz vermeyin.' },
-      ]} />
-    </div>
+  <section class="bolum bolum--sik" aria-label="Ortaklık adımları">
+    <div class="kap"><AdimAyrintili etiket="Nasıl işler" baslik="İlk görüşmeden ilk müşteriye 5 adım." adimlar={ortaklikAdimlari} /></div>
   </section>
 
   <section class="bolum bolum--beyaz" aria-labelledby="kariyer-baslik">
@@ -133,14 +125,14 @@ const panelSatirlari = [
   .io-kh__ic { position: relative; display: grid; gap: var(--b-7); align-items: center; }
   .io-kh h1 { font-size: clamp(2.4rem, 1.3rem + 5vw, 5rem); line-height: 1; }
   .io-giris { font-size: var(--boy-buyuk); color: var(--renk-soluk); max-width: 36rem; margin-bottom: var(--b-5); }
-  .io-panel { --kenar-ic: var(--renk-yuzey); border-radius: var(--kose-3); }
+  .io-panel { border-radius: var(--r-shell); }
   @media (min-width: 64rem) { .io-kh__ic { grid-template-columns: 1.15fr 1fr; } }
   .io-neden { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
-  .io-neden li { display: flex; flex-direction: column; gap: var(--b-2); padding: var(--b-5); border-radius: var(--kose-3); background: var(--renk-zemin); color: var(--renk-turkuaz-koyu); }
+  .io-neden li { display: flex; flex-direction: column; gap: var(--b-2); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-zemin); color: var(--renk-turkuaz-koyu); }
   .io-neden h3 { margin: 0; color: var(--renk-murekkep); font-size: var(--boy-buyuk); }
   .io-neden p { margin: 0; color: var(--renk-soluk); }
   .io-yollar { list-style: none; margin: 0 0 var(--b-5); padding: 0; display: grid; gap: var(--b-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
-  .io-yol a { display: flex; flex-direction: column; gap: var(--b-3); height: 100%; padding: var(--b-6); border-radius: var(--kose-3); text-decoration: none; transition: transform var(--sure-orta) var(--egri), box-shadow var(--sure-orta) var(--egri); }
+  .io-yol a { display: flex; flex-direction: column; gap: var(--b-3); height: 100%; padding: var(--b-6); border-radius: var(--r-panel); text-decoration: none; transition: transform var(--sure-orta) var(--egri), box-shadow var(--sure-orta) var(--egri); }
   .io-yol a:hover { transform: translateY(-3px); box-shadow: var(--golge-3); }
   .io-yol--0 a { background: var(--renk-nane); color: var(--renk-murekkep); }
   .io-yol--1 a { background: var(--renk-gece); color: var(--renk-gece-yazi); --renk-odak: var(--renk-odak-gece); }
@@ -149,11 +141,9 @@ const panelSatirlari = [
   .io-yol h3 { margin: 0; font-size: var(--boy-baslik-3); }
   .io-yol p { margin: 0; opacity: 0.9; }
   .io-yol__bag { display: inline-flex; align-items: center; gap: var(--b-1); margin-top: auto; font-weight: 600; }
-  .io-not { max-width: 52rem; padding: var(--b-4) var(--b-5); border-radius: var(--kose-2); background: var(--renk-bilgi-zemin); color: var(--renk-bilgi-yazi); }
+  .io-not { max-width: 52rem; padding: var(--b-4) var(--b-5); border-radius: var(--r-panel); background: var(--renk-bilgi-zemin); color: var(--renk-bilgi-yazi); }
   .io-sozler { display: grid; gap: var(--b-7); }
   @media (min-width: 64rem) { .io-sozler { grid-template-columns: 1fr 1fr; } }
-  .io-adim { display: grid; gap: var(--b-5); }
-  @media (min-width: 64rem) { .io-adim { grid-template-columns: 1fr 1.4fr; } }
   .io-kariyer { display: flex; flex-wrap: wrap; gap: var(--b-5); align-items: center; justify-content: space-between; }
   .io-kariyer h2 { margin-bottom: var(--b-2); }
   .io-kariyer p { margin: 0; color: var(--renk-soluk); }
