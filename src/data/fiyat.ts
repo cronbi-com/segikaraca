@@ -14,10 +14,15 @@ export const fiyatlar: Record<PaketKodu, number[]> = {
 };
 
 // Kaydırıcının durakları. Aralar büyüdükçe genişler (uzun kuyruk).
+// Kullanıcı kararıyla kaydırıcı 100 çalışandan başlar (1 Aralık 2026 Salı).
+// 25 ve 50 çalışan fiyatları kaynakla uyum için veride kalır. Sayfada gösterilmez.
 // 500 üstündeki duraklarda fiyat yazmaz. Segika teklif verir.
 export const kaydiriciDuraklari = [
-  25, 50, 100, 200, 300, 400, 500, 750, 1000, 1500, 2000, 3000, 5000, 7500, 10000,
+  100, 200, 300, 400, 500, 750, 1000, 1500, 2000, 3000, 5000, 7500, 10000,
 ] as const;
+
+// Sayfada gösterilen ilk basamak: 100 çalışan.
+export const ilkBasamak = fiyatBasamaklari.indexOf(100);
 
 export const fiyatBul = (paket: PaketKodu, calisan: number): number | null => {
   const i = fiyatBasamaklari.findIndex((b) => calisan <= b);

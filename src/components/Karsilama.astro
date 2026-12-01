@@ -41,7 +41,7 @@ const p = Astro.props;
     <div class="kap ks__ic">
       <div class="ks__metin">
         <p class="ust-etiket">{p.ust}</p>
-        <h1>{p.vurgu.split('|')[0]}<span class="ks__vurgu">{p.vurgu.split('|')[1]}</span>{p.vurgu.split('|')[2]}</h1>
+        <h1>{p.vurgu.split('|')[0]}<span class="gecis-yazi">{p.vurgu.split('|')[1]}</span>{p.vurgu.split('|')[2]}</h1>
         <p class="ks__giris">{p.giris}</p>
         <ul class="tik-liste ks__maddeler">{p.maddeler.map((m) => <li>{m}</li>)}</ul>
         <div class="ks__panel"><YoneticiPaneli baslik={p.panelBaslik} satirlar={p.satirlar} /></div>
@@ -96,7 +96,6 @@ const p = Astro.props;
   .ks__cizim { position: absolute; right: -80px; top: -60px; color: var(--renk-turkuaz); opacity: 0.25; }
   .ks__ic { position: relative; display: grid; gap: var(--b-7); }
   .ks h1 { font-size: clamp(2.5rem, 1.4rem + 5vw, 5rem); line-height: 1; }
-  .ks__vurgu { color: var(--renk-yesil-koyu); }
   .ks__giris { font-size: var(--boy-buyuk); color: var(--renk-soluk); max-width: 36rem; }
   .ks__maddeler { margin-block: var(--b-5); font-size: var(--boy-orta); }
   .ks__panel { display: none; }

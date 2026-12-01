@@ -66,11 +66,11 @@ test('fiyat kaydırıcısı fiyatları değiştirir', async ({ page }) => {
   await page.goto('program-ozellikleri/fiyatlandirma/');
   const kart = page.locator('[data-paket="tesvik"] [data-tutar]');
   await expect(kart).toHaveText('4.800 TL');
-  await page.locator('[data-azalt]').click();
-  await page.locator('[data-azalt]').click();
-  await expect(kart).toHaveText('1.850 TL');
-  await expect(page.locator('[data-azalt]')).toBeDisabled();
-  for (let i = 0; i < 7; i++) await page.locator('[data-arttir]').click();
+  await expect(page.locator('[data-kaydirici]')).toHaveAttribute('aria-valuetext', '100 çalışan');
+  await expect(page.locator('[data-azalt]')).toHaveAttribute('aria-disabled', 'true');
+  await page.locator('[data-azalt]').click({ force: true });
+  await expect(page.locator('[data-calisan-yazi]')).toHaveText('100');
+  for (let i = 0; i < 5; i++) await page.locator('[data-arttir]').click();
   await expect(page.locator('[data-calisan-yazi]')).toHaveText('750');
   await expect(kart).toHaveText('Teklif');
   await expect(page.locator('[data-teklif-notu]')).toBeVisible();

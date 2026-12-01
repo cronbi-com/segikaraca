@@ -6,10 +6,10 @@ import Ikon from './Ikon.astro';
 import { paketler, fiyatlar, fiyatBasamaklari, kaydiriciDuraklari, fiyatBul, tl } from '../data/fiyat';
 import { uygulama } from '../data/site';
 import { y } from '../lib/yol';
-const baslangic = 2; // 100 çalışan
+const baslangic = 0; // 100 çalışan, kaydırıcının en küçük değeri
 const ilkCalisan = kaydiriciDuraklari[baslangic];
 const veri = JSON.stringify({ duraklar: kaydiriciDuraklari, basamaklar: fiyatBasamaklari, fiyatlar });
-const etiketler = [25, 100, 500, 2000, 10000];
+const etiketler = [100, 500, 2000, 10000];
 ---
 <div class="fh" data-fiyat={veri} data-kayit={uygulama.kayit} data-teklif={y('/iletisim/#form')}>
   <div class="fh__secici">
@@ -37,7 +37,7 @@ const etiketler = [25, 100, 500, 2000, 10000];
       const f = fiyatBul(p.kod, ilkCalisan);
       return (
         <article class:list={['fh__kart', { 'fh__kart--oneri kenar-canli': p.oneri }]} data-paket={p.kod}>
-          <p class="fh__ust">{p.oneri && <span class="rozet rozet--iyi">En kapsamlı</span>}<span data-kart-calisan>{ilkCalisan.toLocaleString('tr-TR')} çalışana kadar</span>, aylık</p>
+          <p class="fh__ust">{p.oneri && <span class="rozet rozet--iyi">En kapsamlı</span>}<span><span data-kart-calisan>{ilkCalisan.toLocaleString('tr-TR')}</span> çalışana kadar, aylık</span></p>
           <h3>{p.ad}</h3>
           <p class="fh__fiyat"><span data-tutar>{f ? tl(f) : 'Teklif'}</span><small data-ay>{f ? ' / ay' : ''}</small></p>
           <p class="fh__ozet">{p.ozet}</p>
@@ -143,7 +143,7 @@ const etiketler = [25, 100, 500, 2000, 10000];
         }
         tutar.textContent = yeni;
         kart.querySelector<HTMLElement>('[data-ay]')!.textContent = f ? ' / ay' : '';
-        kart.querySelector<HTMLElement>('[data-kart-calisan]')!.textContent = `${metin} çalışana kadar`;
+        kart.querySelector<HTMLElement>('[data-kart-calisan]')!.textContent = metin;
         const dugme = kart.querySelector<HTMLAnchorElement>('[data-kart-dugme]')!;
         dugme.firstChild!.textContent = f ? 'Ücretsiz deneyin' : 'Teklif isteyin';
         dugme.href = f ? kok.dataset.kayit! : kok.dataset.teklif!;

@@ -8,7 +8,7 @@ const { gece = false } = Astro.props;
     {olcek.map((o) => (
       <div class="ob__oge">
         <dt>{o.aciklama}</dt>
-        <dd>{o.deger}</dd>
+        <dd><span class="gecis-yazi">{o.deger}</span></dd>
         {'not' in o && <dd class="ob__not">{o.not}</dd>}
       </div>
     ))}

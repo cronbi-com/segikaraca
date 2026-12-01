@@ -28,7 +28,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap kh__ic">
       <div class="kh__metin">
         <p class="ust-etiket">SGK teşvik ve otomasyon yazılımı</p>
-        <h1>SGK işleri <span class="kh__vurgu">kendiliğinden</span> yürür.</h1>
+        <h1>SGK işleri <span class="gecis-yazi">kendiliğinden</span> yürür.</h1>
         <p class="kh__giris">Segika teşvik hesabını dakikalar içinde yapar. Sağlık raporu, kimlik ve İŞKUR bildirimlerini sizin yerinize yürütür.</p>
         <div class="dugme-sira">
           <a class="dugme dugme--ana dugme--buyuk" href={uygulama.kayit}>Ücretsiz deneyin<Ikon ad="ok" /></a>
@@ -59,7 +59,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap">
       <div class="bolum-baslik">
         <p class="ust-etiket">Tek panel, yedi ürün</p>
-        <h2 id="urun-baslik">Hangi işi kolaylaştırmak istiyorsunuz?</h2>
+        <h2 id="urun-baslik">Hangi işi <span class="gecis-yazi">kolaylaştırmak</span> istiyorsunuz?</h2>
         <p>Bir ürün seçin. Ekranda örnek veriyle nasıl çalıştığını görün.</p>
       </div>
       <UrunSekmeleri />
@@ -117,7 +117,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap">
       <div class="bolum-baslik">
         <p class="ust-etiket">Fiyatlar</p>
-        <h2 id="fiyat-baslik">Çalışan sayınızı seçin, fiyatı görün.</h2>
+        <h2 id="fiyat-baslik">Çalışan sayınızı seçin, <span class="gecis-yazi">fiyatı görün.</span></h2>
         <p>Kaydırıcıyı çekin. Fiyatlar her pakette hemen değişir.</p>
       </div>
       <FiyatHesabi />
@@ -176,7 +176,6 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
   .kh__cizim--2 { left: -30px; top: 30%; color: var(--renk-yesil); opacity: 0.25; }
   .kh__ic { position: relative; display: grid; gap: var(--b-7); align-items: center; }
   .kh h1 { font-size: clamp(2.6rem, 1.4rem + 6vw, 6rem); line-height: 0.98; margin-bottom: var(--b-5); }
-  .kh__vurgu { background: linear-gradient(90deg, var(--renk-yesil-koyu), var(--renk-turkuaz-koyu), var(--renk-mavi-koyu)); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .kh__giris { font-size: var(--boy-buyuk); color: var(--renk-soluk); max-width: 34rem; }
   .kh__metin .dugme-sira { margin-top: var(--b-5); }
   .kh__alt { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b-2); margin-top: var(--b-4); color: var(--renk-soluk); }

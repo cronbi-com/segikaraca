@@ -35,12 +35,13 @@ test('masaüstünde üzerine gelip tıklayınca menü açık kalır', async ({ p
 test('fiyat adım düğmesi uçta odağı kaybetmez', async ({ page }) => {
   await page.goto('program-ozellikleri/fiyatlandirma/');
   const azalt = page.locator('[data-azalt]');
+  await page.locator('[data-arttir]').click();
   await azalt.focus();
   await page.keyboard.press('Enter');
   await page.keyboard.press('Enter');
   await expect(azalt).toHaveAttribute('aria-disabled', 'true');
   await expect(azalt).toBeFocused();
-  await expect(page.locator('[data-calisan-yazi]')).toHaveText('25');
+  await expect(page.locator('[data-calisan-yazi]')).toHaveText('100');
 });
 
 test('telefonda sekme düğmeleri aria-selected taşımaz', async ({ page }, info) => {
@@ -100,4 +101,38 @@ test('çözüm ortağı sayfası komisyon oranı ve kazanç sözü içermez', as
 test('marka elçisi sayfası Reklam etiketini zorunlu tutar', async ({ page }) => {
   await page.goto('is-ortakligi/marka-elcisi/');
   await expect(page.locator('main')).toContainText('“Reklam” etiketi zorunludur.');
+});
+
+test('fiyat kartının üst satırı virgülle başlamaz', async ({ page }) => {
+  await page.goto('program-ozellikleri/fiyatlandirma/');
+  for (const satir of await page.locator('.fh__ust').allInnerTexts()) expect(satir.trim()).not.toMatch(/^,/m);
+  await expect(page.locator('[data-paket="otomasyon"] .fh__ust')).toContainText('100 çalışana kadar, aylık');
+});
+
+test('logo dalgası süstür ve azaltılmış harekette durur', async ({ page }) => {
+  await page.goto('');
+  const logo = page.locator('.ust__logo');
+  await expect(logo).toHaveAccessibleName('Segika ana sayfa');
+  expect(await page.locator('.ust__logo .logo__halka').first().evaluate((e) => getComputedStyle(e).animationName)).toBe('logo-halka');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.reload();
+  expect(await page.locator('.ust__logo .logo__halka').first().evaluate((e) => getComputedStyle(e).animationName)).toBe('none');
+});
+
+test('ana yazı tipi Roboto, etiket yazısı özel sabit genişlikli yazı', async ({ page }) => {
+  await page.goto('');
+  await page.evaluate(() => document.fonts.ready);
+  expect(await page.locator('h1').evaluate((e) => getComputedStyle(e).fontFamily)).toContain('Roboto Variable');
+  expect(await page.evaluate(() => document.fonts.check('700 32px "Roboto Variable"'))).toBe(true);
+  expect(await page.locator('.ust-etiket').first().evaluate((e) => getComputedStyle(e).fontFamily)).toContain('ui-monospace');
+});
+
+test('entegrasyon şeridinde her markanın logosu ve adı var', async ({ page }) => {
+  await page.goto('');
+  await page.locator('.ls').scrollIntoViewIfNeeded();
+  for (const ad of ['Luca', 'Logo', 'Mikro', 'ETA', 'Zirve', 'Orca', 'SAP', 'Canias']) {
+    const genislik = await page.locator(`.ls img[alt="${ad}"]`).first().evaluate(async (e: HTMLImageElement) => { e.loading = 'eager'; await e.decode(); return e.naturalWidth; });
+    expect(genislik, ad).toBeGreaterThan(0);
+  }
+  await expect(page.locator('.ls__not')).toContainText('sahiplerine aittir');
 });

@@ -14,4 +14,4 @@ Bu depoda iki ayrı lisans vardır.
 - Segika adı ve logosu.
 - Program ekran görüntüleri, tanıtım videoları ve PDF broşür. Bunlar `public/gorsel/`, `public/video/` ve `public/belge/` klasörlerindedir.
 - Luca, Logo, Mikro, ETA, Zirve, Orca, SAP ve Canias adları. Bu adlar sahiplerinin markasıdır.
-- Outfit yazı tipi. Yazı tipi kendi lisansıyla (SIL Open Font License 1.1) gelir.
+- Roboto yazı tipi. Yazı tipi kendi lisansıyla (SIL Open Font License 1.1) gelir. Lisans metni `docs/lisanslar/Roboto-OFL-1.1.txt` dosyasındadır.

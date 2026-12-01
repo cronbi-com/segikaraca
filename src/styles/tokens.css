@@ -37,6 +37,12 @@
   --renk-bilgi-yazi: #1a4d94;
   --renk-hata: #b3261e;
 
+  /* Vurgu renk geçişi. Yeşil ve mavi baskın, turuncu ve mor orta, kırmızı ve sarı kısa dokunuş.
+     Her nokta ölçüldü: açık zeminde en düşük 4,54:1, koyu zeminde en düşük 6,48:1 (WCAG AA).
+     Ölçüm betiği: scripts/gecis-kontrast.mjs */
+  --gecis-acik: linear-gradient(90deg, #b42318 0%, #b42318 3%, #a8480a 7%, #a8480a 14%, #8a6200 18%, #157a3e 24%, #157a3e 40%, #0b6f6c 52%, #1a55a8 64%, #1a55a8 84%, #6a3fb0 92%, #6a3fb0 100%);
+  --gecis-koyu: linear-gradient(90deg, #ff9c8f 0%, #ff9c8f 3%, #ffb37a 7%, #ffb37a 14%, #ffd86b 18%, #7fe0a4 24%, #7fe0a4 40%, #6fdcd6 52%, #8cc3ff 64%, #8cc3ff 84%, #c8a8ff 92%, #c8a8ff 100%);
+
   /* Çizgi */
   --renk-cizgi: #d9e2df;
   --renk-cizgi-gece: #2c4a4d;
@@ -48,7 +54,9 @@
   --odak-kalinlik: 3px;
 
   /* Yazı */
-  --yazi-govde: 'Outfit Variable', 'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* Ana yazı tipi Roboto'dur. Kullanıcı kararı, 1 Aralık 2026 Salı. */
+  --yazi-govde: 'Roboto Variable', 'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* Özel yazı tipi: sabit genişlikli sistem yazısı. Etiket, rozet ve adres çubuğunda kullanılır. Korunur. */
   --yazi-es: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   --boy-kucuk: 0.875rem; /* 14 px alt sınır */
   --boy-govde: 1rem;
@@ -96,6 +104,10 @@
   --sure-sira: 90ms; /* sıralı girişte her öğenin gecikmesi */
   --sure-dongu: 6s;
   --sure-kayan: 48s;
+  /* Logo dalgası: her 2,4 saniyede bir yayılır. Yazının dalgası noktanınkinden soluktur. */
+  --dalga-sure: 2400ms;
+  --dalga-nokta-opaklik: 0.7;
+  --dalga-yazi-opaklik: 0.3;
 }
 
 @media (min-width: 48rem) {

@@ -9,7 +9,7 @@ const { baslik = 'SGK işlerinizi bu ay Segika’ya bırakın.', metin = 'Hesab�
 <section class="cta bolum--gece kenar-canli" aria-labelledby="cta-baslik">
   <div class="cta__cizim" aria-hidden="true"><CizgiSekil tur="gunes" boyut={160} /></div>
   <div class="cta__metin">
-    <h2 id="cta-baslik">{baslik}</h2>
+    <h2 id="cta-baslik" set:html={baslik.replace(/(kendiliğinden|bu ay|Segika)/, '<span class="gecis-yazi">$1</span>')} />
     <p>{metin}</p>
   </div>
   <div class="dugme-sira">

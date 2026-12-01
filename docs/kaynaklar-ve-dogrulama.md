@@ -123,3 +123,34 @@ Masaüstü profilleri ayrıca 320, 360, 375 ve 390 px genişlikte denendi. Firef
 8. Telefonda sekme düğmeleri geçersiz `aria-selected` taşıyordu. Telefonda `aria-current` kullanılır.
 9. Döngülü hareketi durdurmanın yolu yoktu. “Hareketi durdur” düğmesi eklendi.
 10. Ayrıca şu küçük bulgular düzeltildi: eksik `id`, akordeonun gizli metni, yapışık düğmenin odak alması, üç kez okunan fiyat, azaltılmış harekette sıra gecikmesi, betik yüklenmezse gizli kalan içerik ve alt menüde eksik `aria-current`.
+
+## 9. Entegrasyon logoları
+
+Logolar 1 Aralık 2026 Salı günü ekip taslağından alındı. Taslağın adresi şudur: https://ahmeetseker.github.io/segika-onizleme/v2/assets/int/
+
+| Marka | Dosya | Segika ile bağı | Bağın kaynağı |
+|---|---|---|---|
+| Luca | `luca.png` | Bordro entegrasyonu | segika.com SGK entegrasyonu sayfası |
+| Logo | `logo.svg` | Bordro entegrasyonu | segika.com SGK entegrasyonu sayfası |
+| Mikro | `mikro.svg` | Bordro entegrasyonu | segika.com SGK entegrasyonu sayfası |
+| ETA | `eta.png` | Bordro entegrasyonu | segika.com SGK entegrasyonu sayfası |
+| Zirve | `zirve.svg` | Teşvik hesabı için veri alma | segika.com teşvik hesaplama sayfası |
+| Orca | `orca.png` | Teşvik hesabı için veri alma | segika.com teşvik hesaplama sayfası |
+| SAP | `sap.svg` | Teşvik hesabı için veri alma | segika.com teşvik hesaplama sayfası |
+| Canias | `canias.svg` | Teşvik hesabı için veri alma | segika.com teşvik hesaplama sayfası |
+
+Lisans durumu şöyledir:
+
+- Bu logolar markalarının sahiplerine aittir. Açık lisanslı değildir.
+- Sitede logolar yalnız uyumluluğu göstermek için kullanılır. Şeridin altında bu not yazar.
+- Logoların özgün kaynağını taslağın yazarı bildirmedi. Segika, logoları markaların kendi basın kitinden almak isteyebilir.
+- “Web API”, “Özel entegrasyon” ve “XML, TXT ve XLS dosyası” marka değildir. Bunlar için sade bir simge kullanıldı.
+- Eski şeritte “Excel” yazıyordu. Kaynaklar Excel’i entegrasyon olarak anmaz. Kaynak yalnız dosyanın Excel olarak indirildiğini yazar. Bu yüzden Excel şeritten çıktı. Yerine dosya türleri yazıldı.
+
+## 10. 1 Aralık 2026 Salı günkü ek kararlar
+
+1. Ana yazı tipi Roboto oldu. Roboto siteden sunulur. Lisansı SIL Open Font License 1.1’dir ve `docs/lisanslar/` klasöründedir. Etiketlerdeki sabit genişlikli sistem yazısı özel yazı tipidir ve korundu.
+2. Logodaki yeşil noktadan ve yazıdan kendiliğinden dalga yayılır. Dalga 2,4 saniyede bir tekrarlanır. Noktanın dalgası 0,7, yazının dalgası 0,3 opaklıkla başlar.
+3. Vurgu renk geçişi tek bir tokendır: `--gecis-acik` ve `--gecis-koyu`. Kontrast `scripts/gecis-kontrast.mjs` ile ölçüldü. Açık zeminde en düşük oran 4,54:1, koyu zeminde 6,48:1 çıktı.
+4. Fiyat kaydırıcısı 100 çalışandan başlar. 25 ve 50 çalışan fiyatları veride kaldı, sayfada gösterilmez.
+5. 100 çalışan fiyatında iki kaynak farklıdır. segika.com 4.800, 4.150 ve 6.850 TL yazar. 19ekim deposu 6.250, 5.400 ve 8.900 TL yazar. Sitede segika.com fiyatı duruyor. Karar kullanıcıya bırakıldı.

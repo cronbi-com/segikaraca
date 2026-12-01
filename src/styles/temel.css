@@ -1,4 +1,4 @@
-@import '@fontsource-variable/outfit';
+@import '@fontsource-variable/roboto/wght.css';
 @import './tokens.css';
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -92,6 +92,11 @@ html[data-klavye] a:focus-visible:not([class]) { text-decoration: underline; tex
 
 .vurgu { color: var(--renk-yesil-koyu); }
 .bolum--gece .vurgu { color: var(--renk-yesil-acik); }
+
+/* Vurgu renk geçişi. Az kullanılır: büyük başlıktaki vurgu sözcüğü ve önemli rakamlar. Logoya uygulanmaz. */
+.gecis-yazi { --gecis: var(--gecis-acik); background: var(--gecis); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.bolum--gece .gecis-yazi, .ob--gece .gecis-yazi, .gecis-yazi--koyu { --gecis: var(--gecis-koyu); }
+@media (forced-colors: active) { .gecis-yazi { background: none; color: CanvasText; } }
 
 /* Düğmeler */
 .dugme {

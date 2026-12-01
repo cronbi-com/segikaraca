@@ -1,24 +1,47 @@
 ---
 // İki sıralı entegrasyon şeridi. Sıralar ters yönde yavaşça kayar.
-// Firma logoları yerine adlar yazılır. Logolar firmaların markasıdır.
-import { entegrasyonlar } from '../data/site';
-const sira1 = [...entegrasyonlar.bordro, ...entegrasyonlar.diger];
-const sira2 = [...entegrasyonlar.veriAlma, 'Excel', 'XML ve TXT dosyası'];
+// Logolar markalarının sahiplerine aittir. Uyumluluğu göstermek için kullanılır.
+// Logoların rengi, oranı ve biçimi değiştirilmez. Yalnız yükseklikleri eşitlenir.
+// Kaynaklar: docs/kaynaklar-ve-dogrulama.md, “Entegrasyon logoları” bölümü.
+import Ikon from './Ikon.astro';
+import { y } from '../lib/yol';
+
+type Oge = { ad: string; logo?: string; ikon?: string };
+// Bordro programı entegrasyonu. Kaynak: segika.com SGK entegrasyonu sayfası.
+const sira1: Oge[] = [
+  { ad: 'Luca', logo: 'luca.png' },
+  { ad: 'Logo', logo: 'logo.svg' },
+  { ad: 'Mikro', logo: 'mikro.svg' },
+  { ad: 'ETA', logo: 'eta.png' },
+  { ad: 'Web API', ikon: 'kod' },
+  { ad: 'Özel entegrasyon', ikon: 'baglanti' },
+];
+// Teşvik hesabı için veri alınan programlar. Kaynak: segika.com teşvik hesaplama sayfası.
+const sira2: Oge[] = [
+  { ad: 'Zirve', logo: 'zirve.svg' },
+  { ad: 'Orca', logo: 'orca.png' },
+  { ad: 'SAP', logo: 'sap.svg' },
+  { ad: 'Canias', logo: 'canias.svg' },
+  { ad: 'XML, TXT ve XLS dosyası', ikon: 'belge' },
+];
 ---
 <div class="ls-kap">
-<button class="ls__dur" type="button" aria-pressed="false" data-hareket-dugme><span class="ls__dur-ikon" aria-hidden="true"></span>Hareketi durdur</button>
-<div class="ls" role="region" aria-label="Entegrasyonlar">
-  <ul class="gizli">{[...sira1, ...sira2].map((a) => <li>{a}</li>)}</ul>
-  {[sira1, sira2].map((sira, i) => (
-    <div class:list={['ls__sira', { 'ls__sira--ters': i === 1 }]} aria-hidden="true">
-      <div class="ls__iz">
-        {[0, 1, 2, 3].map(() => sira.map((a) => (
-          <span class:list={['ls__oge', { 'ls__oge--koyu': a === 'Web API' }]}>{a}</span>
-        )))}
+  <button class="ls__dur" type="button" aria-pressed="false" data-hareket-dugme><span class="ls__dur-ikon" aria-hidden="true"></span>Hareketi durdur</button>
+  <div class="ls" role="region" aria-label="Entegrasyonlar">
+    {[sira1, sira2].map((sira, i) => (
+      <div class:list={['ls__sira', { 'ls__sira--ters': i === 1 }]}>
+        <div class="ls__iz">
+          {/* İlk kopya ekran okuyucuya marka adını okutur. Kayma için eklenen kopyalar gizlidir. */}
+          {[0, 1, 2, 3].map((kopya) => sira.map((a) => (
+            a.logo
+              ? <span class="ls__oge" aria-hidden={kopya > 0 ? 'true' : undefined}><img src={y(`/gorsel/entegrasyon/${a.logo}`)} alt={a.ad} loading="lazy" decoding="async" /></span>
+              : <span class="ls__oge ls__oge--genel" aria-hidden={kopya > 0 ? 'true' : undefined}><Ikon ad={a.ikon!} boyut={22} />{a.ad}</span>
+          )))}
+        </div>
       </div>
-    </div>
-  ))}
-</div>
+    ))}
+  </div>
+  <p class="kaynak ls__not">Markalar ve logolar sahiplerine aittir. Logolar uyumluluğu göstermek için kullanılır.</p>
 </div>
 
 <style>
@@ -30,13 +53,16 @@ const sira2 = [...entegrasyonlar.veriAlma, 'Excel', 'XML ve TXT dosyası'];
   .ls { display: grid; gap: var(--b-3); overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent); mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent); }
   .ls__sira { overflow: hidden; }
   .ls__iz { display: flex; gap: var(--b-3); width: max-content; }
-  .ls__oge { display: grid; place-items: center; min-width: 9rem; height: 4.5rem; padding-inline: var(--b-5); border-radius: var(--kose-2); background: var(--renk-yuzey); box-shadow: var(--golge-1); font-weight: 700; font-size: var(--boy-buyuk); letter-spacing: -0.02em; color: var(--renk-murekkep); white-space: nowrap; }
-  .ls__oge--koyu { background: var(--renk-gece); color: var(--renk-gece-yazi); }
+  .ls__oge { display: grid; place-items: center; min-width: 9rem; height: 4.5rem; padding-inline: var(--b-5); border-radius: var(--kose-2); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  .ls__oge img { height: 2.25rem; width: auto; max-width: 8rem; object-fit: contain; }
+  .ls__oge--genel { display: inline-flex; gap: var(--b-2); background: var(--renk-gece); color: var(--renk-gece-yazi); font-weight: 600; white-space: nowrap; }
+  .ls__not { margin: 0; padding-inline: var(--kenar-bosluk); text-align: center; }
   @media (prefers-reduced-motion: no-preference) {
     .ls__iz { animation: ls-kay var(--sure-kayan) var(--egri) infinite alternate; }
     .ls__sira--ters .ls__iz { animation-direction: alternate-reverse; }
     .ls:hover .ls__iz, .ls:focus-within .ls__iz { animation-play-state: paused; }
   }
   @keyframes ls-kay { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-  @media (prefers-reduced-motion: reduce) { .ls__iz { flex-wrap: wrap; width: auto; } .ls__iz > :nth-child(n + 13) { display: none; } }
+  /* Hareket azaltılınca şerit durur. Her logo bir kez görünür. */
+  @media (prefers-reduced-motion: reduce) { .ls__iz { flex-wrap: wrap; width: auto; justify-content: center; } .ls__sira:first-of-type .ls__iz > :nth-child(n + 7), .ls__sira--ters .ls__iz > :nth-child(n + 6) { display: none; } }
 </style>

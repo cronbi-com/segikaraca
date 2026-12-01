@@ -8,7 +8,7 @@ Site şu adreste yayındadır: https://cronbi-com.github.io/segika/
 
 - Site [Astro](https://astro.build) 7.4 ile statik olarak derlenir.
 - Arayüz kütüphanesi yoktur. Etkileşimler küçük TypeScript betikleridir.
-- Yazı tipi Outfit’tir.
+- Ana yazı tipi Roboto’dur. Etiketlerdeki sabit genişlikli yazı özel yazı tipidir ve korunur.
 - Site GitHub Pages’ta yayınlanır. Yayını `.github/workflows/pages.yml` yapar.
 
 ## Çalıştırma
