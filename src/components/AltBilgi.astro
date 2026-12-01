@@ -78,7 +78,6 @@ const degerler = [
         <li><Ikon ad="posta" /><a href={`mailto:${iletisim.eposta}`}>{iletisim.eposta}</a></li>
         <li><Ikon ad="konum" /><span>{iletisim.adres.join(', ')}</span></li>
       </ul>
-      <a class="dugme dugme--gece" href={iletisim.whatsapp}><Ikon ad="whatsapp" />WhatsApp ile yazın</a>
     </div>
 
     <nav class="alt__kolonlar" aria-label="Alt menü" data-alt-menu>
@@ -94,6 +93,7 @@ const degerler = [
   <!-- 4. katman: telif -->
   <div class="kap alt__dip">
     <div class="alt__saat">
+      <a class="dugme dugme--gece alt__wa" href={iletisim.whatsapp}><Ikon ad="whatsapp" />WhatsApp ile yazın</a>
       <span class="alt__saat-ikon" aria-hidden="true"><Ikon ad="saat" boyut={20} /></span>
       <dl>
         <div><dt>Hafta içi</dt><dd>09:00 ile 18:00 arası</dd></div>
@@ -150,7 +150,9 @@ const degerler = [
   .alt-deger__karo strong { font-size: var(--boy-orta); }
   .alt-deger__metin { color: var(--renk-gece-soluk); }
   .alt-deger__bag { display: inline-flex; align-items: center; gap: var(--b-1); margin-top: auto; padding-top: var(--b-3); font-weight: 600; color: var(--renk-yesil-acik); }
-  .alt__saat { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b-2) var(--b-4); width: 100%; padding: var(--b-3) var(--b-4); border-radius: var(--r-panel); background: var(--renk-siyah-18); }
+  .alt__saat { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b-2) var(--b-4); width: 100%; padding: var(--b-3) var(--b-4); border-radius: var(--r-surface-lg); /* düğme 5 + boşluk 12 */ background: var(--renk-siyah-18); }
+  .alt__wa { flex: none; }
+  @media (min-width: 48rem) { .alt__wa { margin-right: var(--b-2); } }
   .alt__saat-ikon { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: var(--r-control); background: var(--renk-yesil); color: var(--renk-gece); }
   .alt__saat dl { display: flex; flex-wrap: wrap; gap: var(--b-1) var(--b-5); margin: 0; }
   .alt__saat dl div { display: flex; gap: var(--b-2); align-items: baseline; }
