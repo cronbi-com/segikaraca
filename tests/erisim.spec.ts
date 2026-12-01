@@ -310,3 +310,16 @@ test('eski fiyat adresi yeni adrese yönlendirir', async ({ page }) => {
   await page.goto('program-ozellikleri/fiyatlandirma/');
   await expect(page).toHaveURL(/\/fiyatlar\/$/);
 });
+
+// Logo yazısı yazı tipine bağlı değildir. Ana yazı tipi değişse de logo aynı kalır.
+test('logo yazı tipinden bağımsızdır ve adı Segika’dır', async ({ page }) => {
+  await page.goto('');
+  const logo = page.locator('.ust__logo svg[data-logo]');
+  await expect(logo).toHaveAttribute('aria-label', 'Segika');
+  await expect(logo.locator('text')).toHaveCount(0);
+  const once = await logo.locator('.logo__yazi').boundingBox();
+  await page.addStyleTag({ content: ':root { --yazi-govde: monospace !important; } * { font-family: monospace !important; }' });
+  const sonra = await logo.locator('.logo__yazi').boundingBox();
+  expect(Math.abs(sonra!.width - once!.width)).toBeLessThan(0.5);
+  await expect(page.locator('.ust__logo')).toHaveAttribute('href', /\/segikaraca\/$/);
+});

@@ -192,3 +192,21 @@ Simge rengi `--renk-turkuaz-koyu` tokenıdır. Bu renk beyaz zeminde 5,99:1 kont
 ## 14. Bölüm zeminleri
 
 Kullanıcı 1 Aralık 2026 Salı günü bölüm zeminlerinin renksiz olmasını istedi. Zeminler artık çok açık soğuk gri tonlardır. Ardışık bölümler yine farklı ton alır. Küçük yazının en düşük kontrastı 4,91:1’dir.
+
+## 15. Logo ve vurgu rengi (1 Aralık 2026 Salı)
+
+1. Logo segika.com’daki özgün logoyla aynıdır. Kaynak dosya `https://www.segika.com/wp-content/uploads/2025/12/segika-logo-512b.png` adresindedir.
+2. Harfler Poppins Bold yazı tipinden yol olarak çizildi. Poppins’in lisansı SIL Open Font License 1.1’dir. Metni `docs/lisanslar/Poppins-OFL-1.1.txt` dosyasındadır.
+3. Noktanın rengi özgün logodan ölçüldü: `#2CBC63`. Bu renk sitedeki `--renk-yesil` tokenıdır.
+4. Karşılaştırma görseli `docs/logo-karsilastirma.png` dosyasındadır.
+5. Vurgu bulutunun renkleri şunlardır. Zemin ve büyük bulut yeşildir, en geniş payı bunlar alır.
+
+| Renk | Açık zeminde | Koyu zeminde | Pay |
+|---|---|---|---|
+| Segika yeşili | `#146F39` | `#2CBC63` | Zemin, en geniş |
+| Spotify yeşili | `#0D7437` | `#1DB954` | Büyük bulut |
+| Turkuaz | `#0B6F6C` | `#6FDCD6` | Küçük bulut |
+| Camgöbeği | `#0E6A80` | `#5FD4EE` | Küçük bulut |
+| Parlament mavisi | `#1F3A68` | `#9DB7E6` | En küçük bulut |
+
+Ham Spotify ve Segika yeşili açık zeminde 2,0 ile 2,6:1 kontrast verir. Bu yüzden açık zeminde koyu karşılıkları kullanılır. Bütün renkler ve karışımları ölçüldü. Açık zeminde en düşük oran 4,81:1, koyu zeminde 5,06:1’dir.

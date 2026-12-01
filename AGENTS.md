@@ -7,6 +7,7 @@ Bu dosya bu depoda çalışan herkes içindir. Ajanlar da bu dosyaya uyar.
 - Kullanıcı 1 Aralık 2026 Salı günü ana yazı tipini Roboto yaptı. Bu karar yalnız bu site içindir.
 - Ana yazı tipi tokenı `--yazi-govde` tokenıdır. Gövde, başlık, düğme, form, menü ve logo yazısı bu tokenı kullanır.
 - Roboto siteden sunulur. Dosyalar `@fontsource-variable/roboto` paketinden gelir. Dış yazı tipi servisi kullanılmaz.
+- Logo yazısı özel ve korunur. Logo Poppins Bold harflerinden yol (path) olarak çizilmiş bir SVG’dir. Ana yazı tipi değişse de logo değişmez. Lisans: `docs/lisanslar/Poppins-OFL-1.1.txt`.
 - Özel yazı tipi `--yazi-es` tokenıdır. Bu sabit genişlikli sistem yazısıdır. Etiketlerde, baş harf rozetlerinde ve uygulama adres çubuğunda kullanılır. Kullanıcı bu yazının korunmasını istedi.
 
 ## Diğer kurallar

@@ -17,7 +17,7 @@
   --ton-serin: #eceff3;
   --ton-sicak: #f2f4f7;
   --ton-orta: #e5e9ee;
-  --renk-siyah: #000000;
+  --renk-siyah: #000000; /* özgün logodaki yazı rengi de budur */
   /* Alt bilgideki yasal bağlantı kabı: %35 siyah. Gece zemininin üstünde Segika yeşili 7,2:1 kontrast verir. */
   --renk-siyah-35: rgb(0 0 0 / 0.35);
   /* Saat şeridi: yalnız varlığı belli olsun diye %17,5 siyah. */
@@ -52,18 +52,21 @@
   --renk-bilgi-yazi: #1a4d94;
   --renk-hata: #b3261e;
 
-  /* Vurgu rengi: yavaş hareket eden bulut. Segika yeşili zemindir ve en çok görünür.
-     Bulutlar yalnız turkuaz, mavi ve laciverttir. Mor, kırmızı, pembe, magenta, turuncu ve sarı yoktur.
-     Her renk ölçüldü: açık zeminlerde en düşük 4,56:1, koyu zeminde en düşük 5,96:1 (WCAG AA).
+  /* Vurgu rengi: yavaş hareket eden bulut. Kullanıcı kararı, 1 Aralık 2026 Salı.
+     En geniş pay: Segika yeşili (zemin) ve Spotify yeşili (büyük bulut). Daha az pay: turkuaz, camgöbeği, parlament mavisi.
+     Mor, kırmızı, sarı ve turuncu yoktur.
+     Açık zeminde ham yeşiller 3:1'i geçmez. Bu yüzden açık zeminde aynı tonların koyu karşılıkları kullanılır.
      Ölçüm betiği: scripts/gecis-kontrast.mjs */
-  --bulut-zemin-acik: #146f39;
-  --bulut-1-acik: #0b6f6c;
-  --bulut-2-acik: #1a55a8;
-  --bulut-3-acik: #1e3a8a;
-  --bulut-zemin-koyu: #5fd38d;
-  --bulut-1-koyu: #6fdcd6;
-  --bulut-2-koyu: #8cc3ff;
-  --bulut-3-koyu: #8fb0ea;
+  --bulut-zemin-acik: #146f39;  /* Segika yeşili, koyu */
+  --bulut-1-acik: #0d7437;      /* Spotify yeşili, koyu */
+  --bulut-2-acik: #0b6f6c;      /* turkuaz */
+  --bulut-3-acik: #0e6a80;      /* camgöbeği, koyu */
+  --bulut-4-acik: #1f3a68;      /* parlament mavisi */
+  --bulut-zemin-koyu: #2cbc63;  /* Segika yeşili */
+  --bulut-1-koyu: #1db954;      /* Spotify yeşili */
+  --bulut-2-koyu: #6fdcd6;      /* turkuaz */
+  --bulut-3-koyu: #5fd4ee;      /* camgöbeği */
+  --bulut-4-koyu: #9db7e6;      /* parlament mavisi, açık */
   --sure-bulut: 14s;
 
   /* Çizgi */

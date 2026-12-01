@@ -9,7 +9,9 @@ const enDusuk = (renkler, zeminler) => {
   for (const a of renkler) for (const b of renkler) for (let t = 0; t <= 1; t += 0.05) for (const z of zeminler) min = Math.min(min, k(karis(a, b, t), z));
   return min.toFixed(2);
 };
-const acik = ['#146f39', '#0b6f6c', '#1a55a8', '#1e3a8a'];
-const koyu = ['#5fd38d', '#6fdcd6', '#8cc3ff', '#8fb0ea'];
-console.log('açık zemin en düşük', enDusuk(acik, ['#ffffff', '#f5f7f5', '#d7f2e1', '#d6e6f1', '#dbefc4', '#dde2da']));
+const acik = ['#146f39', '#0d7437', '#0b6f6c', '#0e6a80', '#1f3a68'];
+const koyu = ['#2cbc63', '#1db954', '#6fdcd6', '#5fd4ee', '#9db7e6'];
+console.log('açık zemin en düşük', enDusuk(acik, ['#ffffff', '#f6f7f9', '#eceff3', '#f2f4f7', '#e5e9ee', '#d7f2e1']));
 console.log('koyu zemin en düşük', enDusuk(koyu, ['#10272a', '#183538', '#000000']));
+for (const [ad, r] of Object.entries({ segika: acik[0], spotify: acik[1], turkuaz: acik[2], camgobegi: acik[3], parlament: acik[4] })) console.log('açık', ad, r, ['#ffffff', '#e5e9ee'].map((z) => k(r, z).toFixed(2)).join(' '));
+for (const [ad, r] of Object.entries({ segika: koyu[0], spotify: koyu[1], turkuaz: koyu[2], camgobegi: koyu[3], parlament: koyu[4] })) console.log('koyu', ad, r, ['#10272a', '#183538'].map((z) => k(r, z).toFixed(2)).join(' '));

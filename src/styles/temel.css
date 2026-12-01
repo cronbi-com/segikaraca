@@ -110,14 +110,14 @@ main > section.bolum:not(.bolum--gece):nth-child(4n + 4) { background: var(--ton
   -webkit-background-clip: text; background-clip: text; color: transparent;
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
 }
-.bolum--gece .gecis-yazi, .ob--gece .gecis-yazi, .gecis-yazi--koyu { --z: var(--bulut-zemin-koyu); --b1: var(--bulut-1-koyu); --b2: var(--bulut-2-koyu); --b3: var(--bulut-3-koyu); }
+.bolum--gece .gecis-yazi, .ob--gece .gecis-yazi, .gecis-yazi--koyu { --z: var(--bulut-zemin-koyu); --b1: var(--bulut-1-koyu); --b2: var(--bulut-2-koyu); --b3: var(--bulut-3-koyu); --b4: var(--bulut-4-koyu); }
 @media (prefers-reduced-motion: no-preference) {
   .gecis-yazi { animation: bulut var(--sure-bulut) var(--egri) infinite alternate; }
 }
 @keyframes bulut {
-  0% { background-position: 0% 30%, 100% 70%, 50% 50%, 0 0; }
-  50% { background-position: 70% 75%, 20% 20%, 95% 40%, 0 0; }
-  100% { background-position: 100% 35%, 0% 65%, 10% 70%, 0 0; }
+  0% { background-position: 100% 70%, 50% 50%, 0% 60%, 0% 30%, 0 0; }
+  50% { background-position: 20% 25%, 90% 40%, 60% 80%, 70% 70%, 0 0; }
+  100% { background-position: 0% 60%, 15% 70%, 100% 30%, 100% 35%, 0 0; }
 }
 @media (forced-colors: active) { .gecis-yazi { background: none; color: CanvasText; } }
 

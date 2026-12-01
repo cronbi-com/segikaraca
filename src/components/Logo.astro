@@ -1,21 +1,27 @@
 ---
-// Segika yazı logosu. segika.com logosundaki koyu yazı ve yeşil noktayı izler.
-// Noktadan ve yazıdan kendiliğinden dalga yayılır. Suya atılan taşın halkası gibidir.
-// Dalga yalnız süstür. aria-hidden taşır, tıklamayı engellemez, yerleşimi kaydırmaz.
-// Yazının dalgası noktanınkinden daha soluktur. Değerler tokens.css içindedir.
+// Segika logosu. segika.com’daki özgün logonun (segika-logo-512b.png) görünümünü izler.
+// Harfler Poppins Bold yazı tipinden yol (path) olarak çizildi. Bu yüzden logo sitenin
+// ana yazı tipine bağlı değildir. Ana yazı tipi değişse de logo değişmez.
+// Yazı tipi: Poppins, SIL Open Font License 1.1. Yer ve ölçü özgün logodan hesaplandı.
+// Noktadan ve yazıdan kendiliğinden dalga yayılır. Dalga yalnız süstür.
+import yazi from '../ikonlar/logo-yazi.txt?raw';
 interface Props { acik?: boolean }
 const { acik = false } = Astro.props;
 ---
-<span class:list={['logo', { 'logo--acik': acik }]}>
-  <span class="logo__yazi">Segika<span class="logo__yazi-dalga" aria-hidden="true">Segika</span></span><span class="logo__nokta" aria-hidden="true"><span class="logo__halka"></span><span class="logo__halka logo__halka--2"></span></span>
-</span>
+<svg class:list={['logo', { 'logo--acik': acik }]} viewBox="0 -86 392 118" role="img" aria-label="Segika" data-logo>
+  <path class="logo__yazi-dalga" d={yazi} aria-hidden="true" />
+  <path class="logo__yazi" d={yazi} />
+  <circle class="logo__halka" cx="371.2" cy="-11.6" r="12.8" aria-hidden="true" />
+  <circle class="logo__halka logo__halka--2" cx="371.2" cy="-11.6" r="12.8" aria-hidden="true" />
+  <circle class="logo__nokta" cx="371.2" cy="-11.6" r="12.8" />
+</svg>
 <style>
-  .logo { display: inline-flex; align-items: baseline; font-family: var(--yazi-govde); font-weight: 700; font-size: 1.75rem; letter-spacing: -0.04em; line-height: 1; color: var(--renk-murekkep); }
-  .logo__yazi { position: relative; }
-  .logo__yazi-dalga { position: absolute; inset: 0; pointer-events: none; color: var(--renk-yesil); opacity: 0; }
-  .logo__nokta { position: relative; width: 0.26em; height: 0.26em; margin-left: 0.06em; border-radius: var(--r-tam); background: var(--renk-yesil); }
-  .logo__halka { position: absolute; inset: 0; border-radius: var(--r-tam); pointer-events: none; box-shadow: 0 0 0 1.5px var(--renk-yesil); opacity: 0; }
-  .logo--acik { color: var(--renk-gece-yazi); }
+  .logo { display: block; width: auto; height: 2rem; overflow: visible; }
+  .logo__yazi { fill: var(--renk-siyah); }
+  .logo--acik .logo__yazi { fill: var(--renk-gece-yazi); }
+  .logo__nokta { fill: var(--renk-yesil); }
+  .logo__halka { fill: none; stroke: var(--renk-yesil); stroke-width: 3; opacity: 0; transform-box: fill-box; transform-origin: center; pointer-events: none; }
+  .logo__yazi-dalga { fill: var(--renk-yesil); opacity: 0; transform-box: fill-box; transform-origin: center; pointer-events: none; }
 
   @media (prefers-reduced-motion: no-preference) {
     .logo__halka { animation: logo-halka var(--dalga-sure) var(--egri) infinite; }
@@ -23,7 +29,7 @@ const { acik = false } = Astro.props;
     .logo__yazi-dalga { animation: logo-yazi var(--dalga-sure) var(--egri) infinite; }
   }
 
-  /* Dalga döngünün ilk %60'ında yayılır. Kalan sürede durgun bekler. Böylece taş aralıklı düşer. */
+  /* Dalga döngünün ilk %60’ında yayılır. Kalan sürede durgun bekler. */
   @keyframes logo-halka {
     0% { transform: scale(1); opacity: var(--dalga-nokta-opaklik); }
     60% { transform: scale(3.6); opacity: 0; }
@@ -31,7 +37,7 @@ const { acik = false } = Astro.props;
   }
   @keyframes logo-yazi {
     0% { transform: scale(1); opacity: var(--dalga-yazi-opaklik); }
-    60% { transform: scale(1.18); opacity: 0; }
-    100% { transform: scale(1.18); opacity: 0; }
+    60% { transform: scale(1.12); opacity: 0; }
+    100% { transform: scale(1.12); opacity: 0; }
   }
 </style>
