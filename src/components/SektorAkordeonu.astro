@@ -14,7 +14,7 @@ const renkler = ['gece', 'nane', 'turkuaz', 'kum', 'mavi', 'gece', 'nane', 'turk
         <span class="ya__no">{String(i + 1).padStart(2, '0')}</span>
         <span class="ya__ad">{s.ad}</span>
       </button>
-      <div class="ya__icerik" id={`ya-${i}`}>
+      <div class="ya__icerik" id={`ya-${i}`} aria-hidden={i === 1 ? undefined : 'true'}>
         <div class="ya__ic">
           <CizgiSekil tur={s.cizim as any} boyut={96} />
           <p>{s.metin}</p>
@@ -65,6 +65,8 @@ const renkler = ['gece', 'nane', 'turkuaz', 'kum', 'mavi', 'gece', 'nane', 'turk
         const acik = p === hedef;
         p.toggleAttribute('data-etkin', acik);
         p.querySelector('button')!.setAttribute('aria-expanded', String(acik));
+        const icerik = p.querySelector('.ya__icerik')!;
+        acik ? icerik.removeAttribute('aria-hidden') : icerik.setAttribute('aria-hidden', 'true');
       });
     };
     paneller.forEach((p) => {

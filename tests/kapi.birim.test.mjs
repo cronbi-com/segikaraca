@@ -19,3 +19,4 @@ test('sabit renk yakalanır', () => assert.equal(calistir('.a { color: #ff0000; 
 test('doğrusal eğri yakalanır', () => assert.equal(calistir('.a { transition: transform 200ms linear; }').status, 1));
 test('14 px altı yazı yakalanır', () => assert.equal(calistir('.a { font-size: 12px; }').status, 1));
 test('tek kenar vurgu çizgisi yakalanır', () => assert.equal(calistir('.a { border-left: 4px solid var(--renk-yesil); }').status, 1));
+test('ease anahtar kelimesi yakalanır', () => assert.equal(calistir('.a { transition: opacity var(--sure-kisa) ease; }').status, 1));

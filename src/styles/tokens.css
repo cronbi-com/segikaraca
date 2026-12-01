@@ -44,6 +44,7 @@
 
   /* Odak: çevrelemeyen alt çizgi */
   --renk-odak: #0b6f6c;
+  --renk-odak-gece: #8fe0ad; /* koyu zeminde odak çizgisi */
   --odak-kalinlik: 3px;
 
   /* Yazı */
@@ -106,5 +107,6 @@
     --sure-kisa: 1ms;
     --sure-orta: 1ms;
     --sure-uzun: 1ms;
+    --sure-sira: 1ms;
   }
 }

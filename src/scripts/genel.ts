@@ -12,6 +12,7 @@ document.addEventListener('touchstart', kapat, { passive: true });
 
 // 2. Görünür olunca belirme. Tarayıcı desteklemezse öğeler hemen görünür.
 const belirenler = document.querySelectorAll<HTMLElement>('.belir');
+kok.setAttribute('data-belir', '');
 if ('IntersectionObserver' in window) {
   const gozcu = new IntersectionObserver(
     (girdiler) => {
@@ -22,9 +23,19 @@ if ('IntersectionObserver' in window) {
         }
       }
     },
-    { rootMargin: '0px 0px -8% 0px' },
+    { rootMargin: '0px', threshold: 0 },
   );
   belirenler.forEach((o) => gozcu.observe(o));
 } else {
   belirenler.forEach((o) => o.classList.add('belir--gorundu'));
 }
+
+// 3. Hareketi durdur düğmesi. Döngülü hareketleri durdurur ve yeniden başlatır.
+const hareketDugmeleri = document.querySelectorAll<HTMLButtonElement>('[data-hareket-dugme]');
+const hareketAyarla = (dur: boolean) => {
+  kok.toggleAttribute('data-hareketsiz', dur);
+  hareketDugmeleri.forEach((d) => {
+    d.setAttribute('aria-pressed', String(dur));
+  });
+};
+hareketDugmeleri.forEach((d) => d.addEventListener('click', () => hareketAyarla(!kok.hasAttribute('data-hareketsiz'))));

@@ -1,0 +1,88 @@
+import { test, expect } from '@playwright/test';
+
+// Bağımsız incelemenin bulduğu hatalar için regresyon testleri (1 Aralık 2026 Salı).
+
+test('telefon menüsü ekranı kaplar ve odak menüde kalır', async ({ page }, info) => {
+  test.skip(!info.project.name.includes('telefon'), 'Telefon görünümü gerekir.');
+  await page.goto('');
+  const dugme = page.locator('[data-mobil-dugme]');
+  await dugme.click();
+  await expect(dugme).toHaveAttribute('aria-expanded', 'true');
+  const nav = page.locator('#mobil-menu');
+  const kutu = await nav.boundingBox();
+  const vp = page.viewportSize()!;
+  expect(kutu!.height).toBeGreaterThan(vp.height * 0.6);
+  await expect(page.locator('main')).toHaveAttribute('inert', '');
+  await expect(nav.locator('[data-menu-dugme]').first()).toBeFocused();
+  // Kapalı alt paneldeki bağlantılar odak almaz.
+  await expect(nav.locator('#menu-0 a').first()).toBeHidden();
+  await page.keyboard.press('Escape');
+  await expect(dugme).toHaveAttribute('aria-expanded', 'false');
+  await expect(dugme).toBeFocused();
+  await expect(page.locator('main')).not.toHaveAttribute('inert', '');
+});
+
+test('masaüstünde üzerine gelip tıklayınca menü açık kalır', async ({ page }, info) => {
+  test.skip(!info.project.name.includes('masaustu'), 'Fare gerekir.');
+  await page.goto('');
+  const dugme = page.locator('[data-menu-dugme]').first();
+  await dugme.hover();
+  await expect(dugme).toHaveAttribute('aria-expanded', 'true');
+  await dugme.click();
+  await expect(dugme).toHaveAttribute('aria-expanded', 'true');
+});
+
+test('fiyat adım düğmesi uçta odağı kaybetmez', async ({ page }) => {
+  await page.goto('program-ozellikleri/fiyatlandirma/');
+  const azalt = page.locator('[data-azalt]');
+  await azalt.focus();
+  await page.keyboard.press('Enter');
+  await page.keyboard.press('Enter');
+  await expect(azalt).toHaveAttribute('aria-disabled', 'true');
+  await expect(azalt).toBeFocused();
+  await expect(page.locator('[data-calisan-yazi]')).toHaveText('25');
+});
+
+test('telefonda sekme düğmeleri aria-selected taşımaz', async ({ page }, info) => {
+  test.skip(!info.project.name.includes('telefon'), 'Telefon görünümü gerekir.');
+  await page.goto('');
+  await expect(page.locator('[data-sekme][aria-selected]')).toHaveCount(0);
+  await expect(page.locator('[data-sekme][aria-current="true"]')).toHaveCount(1);
+});
+
+test('masaüstünde sekmeler tab rolü taşır', async ({ page }, info) => {
+  test.skip(!info.project.name.includes('masaustu'), 'Fare gerekir.');
+  await page.goto('');
+  await expect(page.locator('[data-sekme-liste]')).toHaveAttribute('role', 'tablist');
+  await expect(page.locator('[data-sekme][role="tab"]')).toHaveCount(7);
+});
+
+test('odak çizgisi yuvarlak düğmede düz kalır', async ({ page }, info) => {
+  test.skip(!info.project.name.includes('masaustu'), 'Klavye gerekir.');
+  await page.goto('');
+  // Safari Tab ile bağlantılara gitmez. Bu yüzden klavye modu Tab ile açılır, odak sonra verilir.
+  await page.keyboard.press('Tab');
+  await page.locator('.kh .dugme--ana').focus();
+  const s = await page.locator('.kh .dugme--ana').evaluate((e) => { const c = getComputedStyle(e); return { borderBottomLeftRadius: c.borderBottomLeftRadius, borderBottomRightRadius: c.borderBottomRightRadius, outlineStyle: c.outlineStyle }; });
+  expect(s.borderBottomLeftRadius).toBe('0px');
+  expect(s.borderBottomRightRadius).toBe('0px');
+  expect(s.outlineStyle).toBe('none');
+});
+
+test('içeriğe geç bağlantısı bütün metnin altını çizmez', async ({ page }, info) => {
+  test.skip(!info.project.name.includes('masaustu'), 'Klavye gerekir.');
+  await page.goto('');
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Enter');
+  const cizgi = await page.locator('main').evaluate((e) => getComputedStyle(e).textDecorationLine);
+  expect(cizgi).toBe('none');
+});
+
+test('hareketi durdur düğmesi döngülü hareketi durdurur', async ({ page }) => {
+  await page.goto('');
+  const dugme = page.locator('[data-hareket-dugme]').first();
+  await dugme.click();
+  await expect(dugme).toHaveAttribute('aria-pressed', 'true');
+  const durum = await page.locator('.ls__iz').first().evaluate((e) => getComputedStyle(e).animationPlayState);
+  expect(durum).toBe('paused');
+});

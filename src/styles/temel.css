@@ -40,12 +40,14 @@ a:hover { color: var(--renk-murekkep); }
 /* Odak: normal temada çevreleyen halka yok. Klavye modu açıkken alt çizgi görünür. */
 :focus { outline: none; }
 :focus-visible { outline: none; }
-html[data-klavye] :focus-visible {
+/* Çizgi düz kalsın diye odaklı öğenin alt köşeleri radiussuz olur. Diğer köşeler korunur. */
+html[data-klavye] :focus-visible:not([tabindex='-1']) {
   box-shadow: 0 var(--odak-kalinlik) 0 0 var(--renk-odak);
-  text-decoration: underline;
-  text-decoration-color: var(--renk-odak);
-  text-decoration-thickness: 2px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
 }
+html[data-klavye] a:focus-visible:not([class]) { text-decoration: underline; text-decoration-color: var(--renk-odak); text-decoration-thickness: 2px; }
+.bolum--gece, .fh__kart--oneri, .yan-cta, .ya__panel--gece, .ya__panel--turkuaz, .ya__panel--mavi, .io-yol--gece, .ab__oge--gece { --renk-odak: var(--renk-odak-gece); }
 @media (forced-colors: active) {
   html[data-klavye] :focus-visible { outline: 2px solid CanvasText; box-shadow: none; }
 }
@@ -133,7 +135,7 @@ html[data-klavye] :focus-visible {
 
 /* Görünür olunca belirme */
 .belir { opacity: 1; transform: none; }
-html[data-js] .belir:not(.belir--gorundu) { opacity: 0; transform: translateY(16px); }
+html[data-js][data-belir] .belir:not(.belir--gorundu) { opacity: 0; transform: translateY(16px); }
 html[data-js] .belir { transition: opacity var(--sure-uzun) var(--egri), transform var(--sure-uzun) var(--egri); }
 
 /* Kaynak notu */
@@ -172,3 +174,6 @@ html[data-js] .belir { transition: opacity var(--sure-uzun) var(--egri), transfo
 @media (prefers-reduced-motion: reduce) {
   .kenar-canli::before { animation: none; }
 }
+
+/* Hareketi durdur düğmesi bütün döngülü hareketi durdurur. */
+html[data-hareketsiz] *, html[data-hareketsiz] *::before, html[data-hareketsiz] *::after { animation-play-state: paused !important; }

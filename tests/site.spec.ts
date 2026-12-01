@@ -58,7 +58,7 @@ test('telefonda sekme sayfa kaydıkça değişir', async ({ page }, info) => {
     const p = document.getElementById('panel-iskur')!;
     window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.4);
   });
-  await expect(page.locator('[data-sekme="iskur"]')).toHaveAttribute('aria-selected', 'true');
+  await expect(page.locator('[data-sekme="iskur"]')).toHaveAttribute('aria-current', 'true');
 });
 
 test('fiyat kaydırıcısı fiyatları değiştirir', async ({ page }) => {

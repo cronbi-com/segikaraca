@@ -15,7 +15,7 @@ const etiketler = [25, 100, 500, 2000, 10000];
   <div class="fh__secici">
     <div class="fh__sayi">
       <button class="fh__adim" type="button" data-azalt aria-label="Çalışan sayısını azalt"><Ikon ad="tire" /></button>
-      <p class="fh__deger" aria-hidden="true"><strong data-calisan-yazi>{ilkCalisan.toLocaleString('tr-TR')}</strong> çalışana kadar</p>
+      <p class="fh__deger"><strong data-calisan-yazi>{ilkCalisan.toLocaleString('tr-TR')}</strong> çalışana kadar</p>
       <button class="fh__adim" type="button" data-arttir aria-label="Çalışan sayısını arttır"><Ikon ad="arti" /></button>
     </div>
     <div class="fh__ray">
@@ -28,6 +28,7 @@ const etiketler = [25, 100, 500, 2000, 10000];
         })}
       </ul>
     </div>
+    <p class="gizli" aria-live="polite" data-ozet></p>
     <p class="fh__not" data-teklif-notu hidden>500’den fazla çalışan için Segika yazılı teklif verir. <a href={y('/iletisim/#form')}>Teklif isteyin</a>.</p>
   </div>
 
@@ -38,7 +39,7 @@ const etiketler = [25, 100, 500, 2000, 10000];
         <article class:list={['fh__kart', { 'fh__kart--oneri kenar-canli': p.oneri }]} data-paket={p.kod}>
           <p class="fh__ust">{p.oneri && <span class="rozet rozet--iyi">En kapsamlı</span>}<span data-kart-calisan>{ilkCalisan.toLocaleString('tr-TR')} çalışana kadar</span>, aylık</p>
           <h3>{p.ad}</h3>
-          <p class="fh__fiyat" aria-live="polite"><span data-tutar>{f ? tl(f) : 'Teklif'}</span><small data-ay>{f ? ' / ay' : ''}</small></p>
+          <p class="fh__fiyat"><span data-tutar>{f ? tl(f) : 'Teklif'}</span><small data-ay>{f ? ' / ay' : ''}</small></p>
           <p class="fh__ozet">{p.ozet}</p>
           <ul class="tik-liste">{p.maddeler.map((m) => <li>{m}</li>)}</ul>
           <a class:list={['dugme dugme--tam', p.oneri ? 'dugme--ana' : 'dugme--ikincil']} href={uygulama.kayit} data-kart-dugme>Ücretsiz deneyin<Ikon ad="ok" /></a>
@@ -65,7 +66,7 @@ const etiketler = [25, 100, 500, 2000, 10000];
   .fh__adim { display: grid; place-items: center; width: 3rem; height: 3rem; flex: none; border: 0; border-radius: var(--kose-tam); background: var(--renk-gece); color: var(--renk-gece-yazi); cursor: pointer; transition: background-color var(--sure-kisa) var(--egri), transform var(--sure-kisa) var(--egri); }
   .fh__adim:hover { background: var(--renk-yesil-koyu); }
   .fh__adim:active { transform: scale(0.94); }
-  .fh__adim:disabled { background: var(--renk-cizgi); color: var(--renk-soluk); cursor: default; }
+  .fh__adim[aria-disabled='true'] { background: var(--renk-cizgi); color: var(--renk-soluk); cursor: default; }
   .fh__deger { margin: 0; text-align: center; color: var(--renk-soluk); line-height: 1.2; }
   .fh__deger strong { display: block; font-size: var(--boy-baslik-3); color: var(--renk-murekkep); font-variant-numeric: tabular-nums; }
 
@@ -112,6 +113,8 @@ const etiketler = [25, 100, 500, 2000, 10000];
     const arttir = kok.querySelector<HTMLButtonElement>('[data-arttir]')!;
     const yazi = kok.querySelector<HTMLElement>('[data-calisan-yazi]')!;
     const teklifNotu = kok.querySelector<HTMLElement>('[data-teklif-notu]')!;
+    const ozet = kok.querySelector<HTMLElement>('[data-ozet]')!;
+    let ilk = true;
     const enSon = v.duraklar.length - 1;
 
     const fiyat = (paket: string, n: number) => {
@@ -126,8 +129,9 @@ const etiketler = [25, 100, 500, 2000, 10000];
       kaydirici.style.setProperty('--yuzde', `${(i / enSon) * 100}%`);
       kaydirici.setAttribute('aria-valuetext', `${metin} çalışan`);
       yazi.textContent = metin;
-      azalt.disabled = i === 0;
-      arttir.disabled = i === enSon;
+      // disabled yerine aria-disabled kullanılır. Böylece odak düğmede kalır.
+      azalt.setAttribute('aria-disabled', String(i === 0));
+      arttir.setAttribute('aria-disabled', String(i === enSon));
       teklifNotu.hidden = n <= v.basamaklar[v.basamaklar.length - 1];
       kok.querySelectorAll<HTMLElement>('[data-paket]').forEach((kart) => {
         const f = fiyat(kart.dataset.paket!, n);
@@ -144,11 +148,17 @@ const etiketler = [25, 100, 500, 2000, 10000];
         dugme.firstChild!.textContent = f ? 'Ücretsiz deneyin' : 'Teklif isteyin';
         dugme.href = f ? kok.dataset.kayit! : kok.dataset.teklif!;
       });
+      // Ekran okuyucuya tek bir özet okunur.
+      if (!ilk) {
+        const parca = [...kok.querySelectorAll<HTMLElement>('[data-paket]')].map((k) => `${k.querySelector('h3')!.textContent}: ${k.querySelector('[data-tutar]')!.textContent}`);
+        ozet.textContent = `${metin} çalışan. ${parca.join('. ')}.`;
+      }
+      ilk = false;
     };
 
     kaydirici.addEventListener('input', () => guncelle(Number(kaydirici.value)));
-    azalt.addEventListener('click', () => guncelle(Math.max(0, Number(kaydirici.value) - 1)));
-    arttir.addEventListener('click', () => guncelle(Math.min(enSon, Number(kaydirici.value) + 1)));
+    azalt.addEventListener('click', () => { if (azalt.getAttribute('aria-disabled') !== 'true') guncelle(Number(kaydirici.value) - 1); });
+    arttir.addEventListener('click', () => { if (arttir.getAttribute('aria-disabled') !== 'true') guncelle(Number(kaydirici.value) + 1); });
     guncelle(Number(kaydirici.value));
   });
 </script>

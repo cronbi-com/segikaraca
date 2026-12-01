@@ -12,9 +12,9 @@ const ikonlar: Record<string, string> = { tesvik: 'hesap', vizite: 'kalp', kimli
 const menuAdi: Record<string, string> = { tesvik: 'Teşvik', vizite: 'Vizite', kimlik: 'Kimlik', iskur: 'İŞKUR', araclar: 'Araçlar', ik: 'İK', myk: 'İK' };
 ---
 <div class="sk" data-sekmeler data-kip="kaydir">
-  <div class="sk__liste" data-sekme-liste aria-label="Segika ürünleri">
+  <div class="sk__liste" data-sekme-liste>
     {urunler.map((u, i) => (
-      <button class="sk__sekme" type="button" id={`sekme-${u.kod}`} data-sekme={u.kod} aria-controls={`panel-${u.kod}`} aria-selected={i === 0 ? 'true' : 'false'}>
+      <button class="sk__sekme" type="button" id={`sekme-${u.kod}`} data-sekme={u.kod} aria-controls={`panel-${u.kod}`} aria-current={i === 0 ? 'true' : undefined}>
         <Ikon ad={ikonlar[u.kod]} />
         <span class="sk__ad">{u.ad}</span>
         <span class="sk__slogan">{u.slogan}</span>
@@ -46,7 +46,7 @@ const menuAdi: Record<string, string> = { tesvik: 'Teşvik', vizite: 'Vizite', k
   .sk__liste { display: flex; gap: var(--b-2); overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; padding: var(--b-2) var(--kenar-bosluk); margin-inline: calc(var(--kenar-bosluk) * -1); }
   .sk__liste::-webkit-scrollbar { display: none; }
   .sk__sekme { flex: none; display: inline-flex; align-items: center; gap: var(--b-2); min-height: var(--dokunma); padding: var(--b-2) var(--b-4); border: 0; border-radius: var(--kose-tam); background: var(--renk-yuzey); color: var(--renk-murekkep); font: inherit; font-weight: 600; cursor: pointer; scroll-snap-align: start; box-shadow: var(--golge-1); transition: background-color var(--sure-orta) var(--egri), color var(--sure-orta) var(--egri), box-shadow var(--sure-orta) var(--egri); }
-  .sk__sekme[aria-selected='true'] { background: var(--renk-gece); color: var(--renk-gece-yazi); }
+  .sk__sekme[aria-selected='true'], .sk__sekme[aria-current='true'] { background: var(--renk-gece); color: var(--renk-gece-yazi); }
   .sk__slogan { display: none; }
 
   .sk__paneller { display: grid; gap: var(--b-8); }
@@ -87,7 +87,9 @@ const menuAdi: Record<string, string> = { tesvik: 'Teşvik', vizite: 'Vizite', k
     const sec = (kod: string, odak = false) => {
       sekmeler.forEach((s) => {
         const secili = s.dataset.sekme === kod;
-        s.setAttribute('aria-selected', String(secili));
+        // Sekme kipinde aria-selected, kaydırma kipinde aria-current kullanılır.
+        if (kok.dataset.kip === 'sekme') { s.setAttribute('aria-selected', String(secili)); s.removeAttribute('aria-current'); }
+        else { s.removeAttribute('aria-selected'); secili ? s.setAttribute('aria-current', 'true') : s.removeAttribute('aria-current'); }
         if (kok.dataset.kip === 'sekme') s.tabIndex = secili ? 0 : -1;
         if (secili && odak) s.focus();
         if (secili && kok.dataset.kip === 'kaydir') {
@@ -103,14 +105,18 @@ const menuAdi: Record<string, string> = { tesvik: 'Teşvik', vizite: 'Vizite', k
       gozcu?.disconnect();
       if (sekme) {
         liste.setAttribute('role', 'tablist');
+        liste.setAttribute('aria-label', 'Segika ürünleri');
         liste.setAttribute('aria-orientation', 'vertical');
         sekmeler.forEach((s) => s.setAttribute('role', 'tab'));
         paneller.forEach((p) => { p.setAttribute('role', 'tabpanel'); p.setAttribute('aria-labelledby', `sekme-${p.dataset.sekmePanel}`); });
-        const secili = sekmeler.find((s) => s.getAttribute('aria-selected') === 'true') ?? sekmeler[0];
+        const secili = sekmeler.find((s) => s.getAttribute('aria-selected') === 'true' || s.getAttribute('aria-current') === 'true') ?? sekmeler[0];
         sec(secili.dataset.sekme!);
       } else {
         liste.removeAttribute('role');
         liste.removeAttribute('aria-orientation');
+        liste.removeAttribute('aria-label');
+        const secili = sekmeler.find((s) => s.getAttribute('aria-selected') === 'true' || s.getAttribute('aria-current') === 'true') ?? sekmeler[0];
+        sec(secili.dataset.sekme!);
         sekmeler.forEach((s) => { s.removeAttribute('role'); s.tabIndex = 0; });
         paneller.forEach((p) => { p.removeAttribute('role'); p.setAttribute('aria-labelledby', `baslik-${p.dataset.sekmePanel}`); });
         gozcu = new IntersectionObserver((girdiler) => {

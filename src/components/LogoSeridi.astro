@@ -5,6 +5,8 @@ import { entegrasyonlar } from '../data/site';
 const sira1 = [...entegrasyonlar.bordro, ...entegrasyonlar.diger];
 const sira2 = [...entegrasyonlar.veriAlma, 'Excel', 'XML ve TXT dosyası'];
 ---
+<div class="ls-kap">
+<button class="ls__dur" type="button" aria-pressed="false" data-hareket-dugme><span class="ls__dur-ikon" aria-hidden="true"></span>Hareketi durdur</button>
 <div class="ls" role="region" aria-label="Entegrasyonlar">
   <ul class="gizli">{[...sira1, ...sira2].map((a) => <li>{a}</li>)}</ul>
   {[sira1, sira2].map((sira, i) => (
@@ -17,8 +19,14 @@ const sira2 = [...entegrasyonlar.veriAlma, 'Excel', 'XML ve TXT dosyası'];
     </div>
   ))}
 </div>
+</div>
 
 <style>
+  .ls-kap { display: grid; gap: var(--b-3); }
+  .ls__dur { justify-self: end; display: inline-flex; align-items: center; gap: var(--b-2); min-height: var(--dokunma); margin-right: var(--kenar-bosluk); padding: var(--b-2) var(--b-4); border: 0; border-radius: var(--kose-tam); background: var(--renk-yuzey); color: var(--renk-murekkep); font: inherit; font-size: var(--boy-kucuk); font-weight: 600; cursor: pointer; box-shadow: var(--golge-1); transition: background-color var(--sure-kisa) var(--egri); }
+  .ls__dur:hover { background: var(--renk-yuzey-2); }
+  .ls__dur-ikon { width: 10px; height: 12px; border-inline: 3px solid currentColor; }
+  .ls__dur[aria-pressed='true'] .ls__dur-ikon { width: 0; height: 0; border-inline: 0; border-block: 6px solid transparent; border-left: 10px solid currentColor; }
   .ls { display: grid; gap: var(--b-3); overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent); mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent); }
   .ls__sira { overflow: hidden; }
   .ls__iz { display: flex; gap: var(--b-3); width: max-content; }
@@ -27,7 +35,7 @@ const sira2 = [...entegrasyonlar.veriAlma, 'Excel', 'XML ve TXT dosyası'];
   @media (prefers-reduced-motion: no-preference) {
     .ls__iz { animation: ls-kay var(--sure-kayan) var(--egri) infinite alternate; }
     .ls__sira--ters .ls__iz { animation-direction: alternate-reverse; }
-    .ls:hover .ls__iz { animation-play-state: paused; }
+    .ls:hover .ls__iz, .ls:focus-within .ls__iz { animation-play-state: paused; }
   }
   @keyframes ls-kay { from { transform: translateX(0); } to { transform: translateX(-50%); } }
   @media (prefers-reduced-motion: reduce) { .ls__iz { flex-wrap: wrap; width: auto; } .ls__iz > :nth-child(n + 13) { display: none; } }

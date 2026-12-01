@@ -57,7 +57,12 @@ const simdi = Astro.url.pathname;
   <div class="ust__ic kap">
     <a class="ust__logo" href={y('/')} aria-label="Segika ana sayfa"><Logo /></a>
 
-    <nav class="ust__nav" aria-label="Ana menü" data-nav>
+    <button class="ust__mobil" type="button" aria-expanded="false" aria-controls="mobil-menu" data-mobil-dugme>
+      <span class="gizli" data-mobil-etiket>Menüyü aç</span>
+      <span class="ust__mobil-ikon" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+
+    <nav class="ust__nav" id="mobil-menu" aria-label="Ana menü" data-nav>
       <ul class="ust__liste">
         {menuler.map((m, i) => (
           <li class="ust__oge" data-menu-oge>
@@ -75,7 +80,7 @@ const simdi = Astro.url.pathname;
                         <p class="ust__kolon-baslik">{k.baslik}</p>
                         <ul>
                           {k.ogeler.map((o) => (
-                            <li><a href={y(o.yol)}><span class="ust__ad">{o.ad}</span><span class="ust__alt">{o.alt}</span></a></li>
+                            <li><a href={y(o.yol)} aria-current={simdi === y(o.yol) ? 'page' : undefined}><span class="ust__ad">{o.ad}</span><span class="ust__alt">{o.alt}</span></a></li>
                           ))}
                         </ul>
                       </div>
@@ -98,15 +103,13 @@ const simdi = Astro.url.pathname;
       <a class="dugme dugme--ana" href={uygulama.kayit}>Ücretsiz deneyin</a>
     </div>
 
-    <button class="ust__mobil" type="button" aria-expanded="false" aria-controls="mobil-menu" data-mobil-dugme>
-      <span class="gizli" data-mobil-etiket>Menüyü aç</span>
-      <span class="ust__mobil-ikon" aria-hidden="true"><span></span><span></span><span></span></span>
-    </button>
   </div>
 </header>
 
 <style>
-  .ust { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--renk-zemin) 88%, transparent); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); transition: box-shadow var(--sure-orta) var(--egri); }
+  /* Bulanık zemin ayrı katmandadır. backdrop-filter başlığa konursa sabit menü başlığın içine sıkışır. */
+  .ust { position: sticky; top: 0; z-index: 50; transition: box-shadow var(--sure-orta) var(--egri); }
+  .ust::before { content: ''; position: absolute; inset: 0; z-index: -1; background: color-mix(in srgb, var(--renk-zemin) 88%, transparent); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
   .ust[data-kaydi] { box-shadow: 0 1px 0 var(--renk-cizgi); }
   .ust__ic { display: flex; align-items: center; gap: var(--b-4); min-height: 4.25rem; }
   .ust__logo { display: inline-flex; padding-block: var(--b-2); margin-right: auto; text-decoration: none; }
@@ -115,7 +118,7 @@ const simdi = Astro.url.pathname;
   .ust__giris { color: var(--renk-murekkep); font-weight: 500; text-decoration: none; padding: var(--b-2); }
   .ust__giris:hover { color: var(--renk-turkuaz-koyu); }
 
-  .ust__mobil { display: inline-grid; place-items: center; width: var(--dokunma); height: var(--dokunma); border: 0; border-radius: var(--kose-tam); background: var(--renk-yuzey); box-shadow: var(--golge-1); cursor: pointer; }
+  .ust__mobil { order: 3; display: inline-grid; place-items: center; width: var(--dokunma); height: var(--dokunma); border: 0; border-radius: var(--kose-tam); background: var(--renk-yuzey); box-shadow: var(--golge-1); cursor: pointer; }
   .ust__mobil-ikon { display: grid; gap: 4px; width: 18px; }
   .ust__mobil-ikon span { display: block; height: 2px; background: var(--renk-murekkep); border-radius: 2px; transition: transform var(--sure-orta) var(--egri), opacity var(--sure-orta) var(--egri); }
   .ust__mobil[aria-expanded='true'] .ust__mobil-ikon span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
@@ -142,8 +145,8 @@ const simdi = Astro.url.pathname;
     .ust__liste { display: grid; gap: var(--b-1); }
     .ust__oge { border-bottom: var(--cizgi); }
     .ust__bag { width: 100%; justify-content: space-between; font-size: var(--boy-orta); padding-inline: 0; }
-    .ust__panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--sure-orta) var(--egri); }
-    .ust__panel[data-acik] { grid-template-rows: 1fr; }
+    .ust__panel { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows var(--sure-orta) var(--egri), visibility var(--sure-orta) var(--egri); }
+    .ust__panel[data-acik] { grid-template-rows: 1fr; visibility: visible; }
     .ust__panel-ic { overflow: hidden; display: grid; gap: var(--b-4); }
     .ust__panel[data-acik] .ust__panel-ic { padding-bottom: var(--b-4); }
     .ust__kolon a { padding-inline: 0; }
@@ -184,15 +187,19 @@ const simdi = Astro.url.pathname;
 
   ust.querySelectorAll<HTMLButtonElement>('[data-menu-dugme]').forEach((dugme) => {
     const oge = dugme.closest<HTMLElement>('[data-menu-oge]')!;
+    let zaman = 0;
+    let fareylaAcildi = 0;
     dugme.addEventListener('click', () => {
+      // Fare üzerine gelince panel zaten açılır. Hemen ardından gelen tıklama paneli kapatmaz.
+      if (genis.matches && ince.matches && performance.now() - fareylaAcildi < 600) return;
       const acik = dugme.getAttribute('aria-expanded') !== 'true';
       hepsiniKapat(dugme);
       panelAyarla(dugme, acik);
     });
-    let zaman = 0;
-    oge.addEventListener('pointerenter', () => {
-      if (!genis.matches || !ince.matches) return;
+    oge.addEventListener('pointerenter', (e) => {
+      if (!genis.matches || !ince.matches || e.pointerType !== 'mouse') return;
       clearTimeout(zaman);
+      if (dugme.getAttribute('aria-expanded') !== 'true') fareylaAcildi = performance.now();
       hepsiniKapat(dugme);
       panelAyarla(dugme, true);
     });
@@ -205,15 +212,26 @@ const simdi = Astro.url.pathname;
     });
   });
 
+  // Menü açıkken sayfanın geri kalanı etkisiz olur. Odak menünün içinde kalır.
+  const disaridakiler = () => [...document.querySelectorAll<HTMLElement>('main, footer, .wa, .icerige-gec, .ust__logo')];
   const mobilAyarla = (acik: boolean) => {
     mobilDugme.setAttribute('aria-expanded', String(acik));
     mobilEtiket.textContent = acik ? 'Menüyü kapat' : 'Menüyü aç';
     nav.toggleAttribute('data-acik', acik);
     document.documentElement.style.overflow = acik ? 'hidden' : '';
-    if (!acik) hepsiniKapat();
+    disaridakiler().forEach((e) => e.toggleAttribute('inert', acik));
+    // Menü görünür olduktan sonra odak ilk öğeye taşınır.
+    if (acik) {
+      // Görünürlük geçişi bitmeden odak alınamaz. Odak alınana kadar her karede yeniden denenir.
+      const hedef = nav.querySelector<HTMLElement>('a, button');
+      let kare = 0;
+      const dene = () => { hedef?.focus(); if (document.activeElement !== hedef && ++kare < 40) requestAnimationFrame(dene); };
+      requestAnimationFrame(dene);
+    }
+    else hepsiniKapat();
   };
   mobilDugme.addEventListener('click', () => mobilAyarla(mobilDugme.getAttribute('aria-expanded') !== 'true'));
-  genis.addEventListener('change', () => mobilAyarla(false));
+  genis.addEventListener('change', () => { if (mobilDugme.getAttribute('aria-expanded') === 'true') mobilAyarla(false); });
 
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;

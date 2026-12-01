@@ -21,7 +21,7 @@ for (const f of dosyalar) {
     if (!tokenDosyasi && /#[0-9a-fA-F]{3,8}\b/.test(s) && !/url\(/.test(s)) ekle(f, n, 'Renk tokenı yerine sabit renk', satir);
     if (!tokenDosyasi && /\b(rgb|hsl)a?\(\s*\d/.test(s) && !/--golge/.test(s)) ekle(f, n, 'Renk tokenı yerine sabit renk', satir);
     if (/transition\s*:\s*all/.test(s)) ekle(f, n, '“transition: all” yasak', satir);
-    if (/(transition|animation)[^;]*\b(linear|ease-in-out|ease-in|ease-out|steps\()/.test(s.replace(/linear-gradient/g, ''))) ekle(f, n, 'Merkezi eğri yerine başka eğri', satir);
+    if (/(transition|animation)[^;]*\b(linear|ease-in-out|ease-in|ease-out|ease|steps\()/.test(s.replace(/linear-gradient/g, ''))) ekle(f, n, 'Merkezi eğri yerine başka eğri', satir);
     if (/(transition|animation)[^;]*\b\d+m?s\b/.test(s) && !tokenDosyasi) ekle(f, n, 'Süre tokenı yerine sabit süre', satir);
     if (/\boutline\s*:\s*(?!\s|none|0\b|2px solid CanvasText)/.test(s)) ekle(f, n, 'Çevreleyen odak halkası yasak', satir);
     if (/box-shadow\s*:\s*0 0 0 \d+px var\(--renk-odak/.test(s)) ekle(f, n, 'Çevreleyen odak gölgesi yasak', satir);
@@ -31,6 +31,8 @@ for (const f of dosyalar) {
     if (rem && Number(rem[1]) < 0.875) ekle(f, n, '14 px altı yazı', satir);
     if (/border-(left|right|top|bottom)\s*:\s*\d+px\s+solid\s+var\(--renk-(yesil|turkuaz|mavi)/.test(s)) ekle(f, n, 'Tek kenara renkli vurgu çizgisi', satir);
   });
+  // Yerel açılır liste yasaktır. Markalı ve erişilebilir bileşen kullanılır.
+  if (f.endsWith('.astro') && /<select[\s>]/.test(metin)) ihlal.push(`${f} yerel <select> kullanılmış`);
   // Hareketli öğelerde azaltılmış hareket dalı bulunmalı.
   if (/@keyframes/.test(stil) && !/prefers-reduced-motion/.test(stil)) ihlal.push(`${f} @keyframes var ama azaltılmış hareket dalı yok`);
 }

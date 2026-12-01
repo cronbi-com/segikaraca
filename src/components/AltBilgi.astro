@@ -58,6 +58,7 @@ const yil = 2026;
       <li><a href={y('/kurallar/cerez-ayarlari/')}>Çerezler</a></li>
     </ul>
     <ul>{sosyal.map((s) => <li><a href={s.href} rel="noopener">{s.ad}</a></li>)}</ul>
+    <button class="alt__hareket" type="button" aria-pressed="false" data-hareket-dugme>Hareketi durdur</button>
   </div>
 </footer>
 
@@ -78,6 +79,8 @@ const yil = 2026;
   .alt__baslik--ara { margin-top: var(--b-5); }
   .alt__dip { display: flex; flex-wrap: wrap; gap: var(--b-4) var(--b-6); justify-content: space-between; margin-top: var(--b-7); padding-top: var(--b-5); border-top: 1px solid var(--renk-cizgi-gece); color: var(--renk-gece-soluk); font-size: var(--boy-kucuk); }
   .alt__dip p { margin: 0; }
+  .alt__hareket { min-height: var(--dokunma); padding: 0 var(--b-3); border: 0; border-radius: var(--kose-1); background: var(--renk-gece-2); color: var(--renk-gece-yazi); font: inherit; font-size: var(--boy-kucuk); cursor: pointer; }
+  .alt__hareket[aria-pressed='true'] { background: var(--renk-turkuaz-koyu); }
   .alt__dip ul { display: flex; flex-wrap: wrap; gap: var(--b-4); }
   @media (min-width: 64rem) { .alt__ic { grid-template-columns: 1fr 2fr; } }
 </style>

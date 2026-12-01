@@ -33,6 +33,8 @@ const kanonik = new URL(Astro.url.pathname, Astro.site);
     <link rel="icon" href={y('/favicon.svg')} type="image/svg+xml" />
     <script is:inline>
       document.documentElement.setAttribute('data-js', '');
+      // Betik yüklenmezse gizli içerik 2,5 saniye sonra görünür olur.
+      setTimeout(function () { if (!document.documentElement.hasAttribute('data-belir')) document.documentElement.removeAttribute('data-js'); }, 2500);
     </script>
   </head>
   <body>
