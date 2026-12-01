@@ -346,3 +346,20 @@ test('masaüstünde alt bilgi menü grupları açıktır', async ({ page }, info
   await expect(page.locator('[data-alt-menu] details[open]')).toHaveCount(4);
   await expect(page.locator('[data-alt-menu] a', { hasText: 'Kariyer' })).toBeVisible();
 });
+
+test('alt menüde ok öğenin başındadır, zeminde iç boşluk vardır ve ok kesilmez', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto('');
+  const bag = page.locator('[data-alt-menu] a').first();
+  await bag.scrollIntoViewIfNeeded();
+  const olcu = await bag.evaluate((a) => {
+    const ok = a.querySelector('.alt__sag-ok')!;
+    const yazi = a.querySelector('span:not(.alt__sag-ok)')!;
+    const r = a.getBoundingClientRect(), o = ok.getBoundingClientRect(), y = yazi.getBoundingClientRect();
+    return { okOnce: o.right <= y.left, solBosluk: parseFloat(getComputedStyle(a).paddingLeft), icinde: o.left >= r.left && o.right <= r.right, solTasma: r.left - (a.parentElement as HTMLElement).getBoundingClientRect().left };
+  });
+  expect(olcu.okOnce).toBe(true);
+  expect(olcu.solBosluk).toBeGreaterThanOrEqual(12);
+  expect(olcu.icinde).toBe(true);
+  expect(olcu.solTasma).toBeGreaterThanOrEqual(0);
+});

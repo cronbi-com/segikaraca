@@ -85,7 +85,7 @@ const degerler = [
       {altGruplar.map((g) => (
         <details class="alt__grup">
           <summary class="alt__baslik"><span>{g.ad}</span><span class="alt__ok" aria-hidden="true"></span></summary>
-          <ul>{g.ogeler.map((o) => <li><a href={y(o.yol)}><span>{o.ad}</span><span class="alt__sag-ok" aria-hidden="true"></span></a></li>)}</ul>
+          <ul>{g.ogeler.map((o) => <li><a href={y(o.yol)}><span class="alt__sag-ok" aria-hidden="true"></span><span>{o.ad}</span></a></li>)}</ul>
         </details>
       ))}
     </nav>
@@ -202,11 +202,11 @@ const degerler = [
   .alt__kolonlar ul, .alt__dip ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
   /* Menü öğesi bir satırdır: ad solda, ok sağda. Ok normalde soluk durur. Üzerine gelince belirginleşir ve kayar. */
   .alt__kolonlar ul { gap: var(--b-1); }
-  .alt .alt__kolonlar a { display: flex; align-items: center; justify-content: space-between; gap: var(--b-3); min-height: var(--dokunma); padding: var(--b-2) var(--b-3); margin-inline: calc(var(--b-3) * -1); border-radius: var(--r-control); color: var(--renk-gece-yazi); line-height: 1.35; transition: background-color var(--sure-kisa) var(--egri), color var(--sure-kisa) var(--egri); }
+  .alt .alt__kolonlar a { display: flex; align-items: center; justify-content: flex-start; gap: var(--b-3); min-height: var(--dokunma); padding: var(--b-2) var(--b-4); border-radius: var(--r-control); color: var(--renk-gece-yazi); line-height: 1.35; transition: background-color var(--sure-kisa) var(--egri), color var(--sure-kisa) var(--egri); }
   .alt .alt__kolonlar a:hover { background: var(--renk-gece-2); color: var(--renk-yuzey); }
   /* Ok yazı değil, kenarlıkla çizilir. */
   .alt__sag-ok { flex: none; width: 0.5em; height: 0.5em; border-top: 2px solid var(--renk-beyaz-20); border-right: 2px solid var(--renk-beyaz-20); transform: rotate(45deg); transition: border-color var(--sure-kisa) var(--egri), transform var(--sure-kisa) var(--egri); }
-  .alt__kolonlar a:hover .alt__sag-ok { border-color: var(--renk-yesil-acik); transform: translateX(3px) rotate(45deg); }
+  .alt__kolonlar a:hover .alt__sag-ok { border-color: var(--renk-yesil-acik); transform: translateX(2px) rotate(45deg); }
   .alt__baslik { font-family: var(--yazi-es); font-size: var(--boy-kucuk); letter-spacing: 0.08em; text-transform: uppercase; color: var(--renk-yesil-acik); margin-bottom: var(--b-3); }
   .alt__dip { display: flex; flex-wrap: wrap; gap: var(--b-6) var(--b-6); justify-content: space-between; margin-top: var(--b-7); padding-top: var(--b-5); border-top: 1px solid var(--renk-cizgi-gece); color: var(--renk-gece-soluk); font-size: var(--boy-govde); align-items: center; }
   .alt__dip p { margin: 0; }
