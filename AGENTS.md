@@ -26,3 +26,10 @@ Bu dosya bu depoda çalışan herkes içindir. Ajanlar da bu dosyaya uyar.
 - Yarıçap yalnız `--r-*` tokenıyla yazılır. `scripts/ui-kapisi.mjs` ham değeri reddeder. `tests/yaricap.spec.ts` iç içe köşeleri tarayıcıda ölçer.
 - Köşesine yuvarlak çocuk değmeyen metin kartı da çapa üzerinden hesaplanır: `5 + min(iç boşluk, 16)`.
 - Köşesi yuvarlak kutunun kenarına renkli çizgi konmaz. Eski hareketli kenar çizgisi kaldırıldı. Vurgu artık renk değiştiren bir gölgedir (`.kenar-canli`).
+
+## Hareket kararı
+
+- Kullanıcı 1 Aralık 2026 Salı günü “Hareketi durdur” düğmesini sitenin her yerinden kaldırttı. Bu bilinçli bir karardır.
+- Bu yüzden site WCAG 2.2 başarı ölçütü 2.2.2’yi (Duraklat, Durdur, Gizle) sağlamaz. Sitede WCAG 2.2 AA uyumu iddiası yazılmaz.
+- İşletim sisteminde hareketi azaltma ayarı açıksa bütün animasyonlar durur. Bu kural kalıcı hareket sözleşmesinin parçasıdır ve kaldırılmaz.
+- Ayrıntı `docs/erisilebilirlik.md` dosyasındadır.

@@ -35,8 +35,8 @@ const { once = '', kelimeler, sonra = '', tam } = Astro.props;
     const kelimeler = [...dk.querySelectorAll<HTMLElement>('.dk__kelime')];
     let i = 0;
     window.setInterval(() => {
-      // Hareketi durdur düğmesi ve hareketi azalt tercihi değişimi durdurur.
-      if (azalt.matches || kok.hasAttribute('data-hareketsiz') || document.hidden) return;
+      // Hareketi azalt tercihi değişimi durdurur.
+      if (azalt.matches || document.hidden) return;
       const eski = kelimeler[i];
       i = (i + 1) % kelimeler.length;
       const yeni = kelimeler[i];

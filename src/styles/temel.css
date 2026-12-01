@@ -196,8 +196,6 @@ html[data-js] .belir { transition: opacity var(--sure-uzun) var(--egri), transfo
 }
 @keyframes parilti { 0% { --parilti: var(--renk-yesil); } 50% { --parilti: var(--renk-turkuaz); } 100% { --parilti: var(--renk-mavi); } }
 
-/* Hareketi durdur düğmesi bütün döngülü hareketi durdurur. */
-html[data-hareketsiz] *, html[data-hareketsiz] *::before, html[data-hareketsiz] *::after { animation-play-state: paused !important; }
 
 /* Yazı hareketleri. Tetikleyici: src/scripts/yazi-hareket.ts. Hareket azaltılınca son hâl hemen görünür. */
 /* Kelime kelime belirme: başlık görününce kelimeler sırayla gelir. */

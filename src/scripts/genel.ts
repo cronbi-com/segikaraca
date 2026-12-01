@@ -29,13 +29,3 @@ if ('IntersectionObserver' in window) {
 } else {
   belirenler.forEach((o) => o.classList.add('belir--gorundu'));
 }
-
-// 3. Hareketi durdur düğmesi. Döngülü hareketleri durdurur ve yeniden başlatır.
-const hareketDugmeleri = document.querySelectorAll<HTMLButtonElement>('[data-hareket-dugme]');
-const hareketAyarla = (dur: boolean) => {
-  kok.toggleAttribute('data-hareketsiz', dur);
-  hareketDugmeleri.forEach((d) => {
-    d.setAttribute('aria-pressed', String(dur));
-  });
-};
-hareketDugmeleri.forEach((d) => d.addEventListener('click', () => hareketAyarla(!kok.hasAttribute('data-hareketsiz'))));

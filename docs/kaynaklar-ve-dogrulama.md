@@ -121,7 +121,7 @@ Masaüstü profilleri ayrıca 320, 360, 375 ve 390 px genişlikte denendi. Firef
 6. İçeriğe geç bağlantısı bütün metnin altını çizebiliyordu. Düzeltildi.
 7. Fiyat adım düğmesi uçta odağı kaybediyordu. `disabled` yerine `aria-disabled` kullanıldı.
 8. Telefonda sekme düğmeleri geçersiz `aria-selected` taşıyordu. Telefonda `aria-current` kullanılır.
-9. Döngülü hareketi durdurmanın yolu yoktu. “Hareketi durdur” düğmesi eklendi.
+9. Döngülü hareketi durdurmanın yolu yoktu. “Hareketi durdur” düğmesi eklendi. Kullanıcı bu düğmeyi sonra kaldırttı. Ayrıntı `docs/erisilebilirlik.md` dosyasındadır.
 10. Ayrıca şu küçük bulgular düzeltildi: eksik `id`, akordeonun gizli metni, yapışık düğmenin odak alması, üç kez okunan fiyat, azaltılmış harekette sıra gecikmesi, betik yüklenmezse gizli kalan içerik ve alt menüde eksik `aria-current`.
 
 ## 9. Entegrasyon logoları
@@ -168,7 +168,7 @@ Lisans durumu şöyledir:
 3. Rehber, teşvik, danışmanlık, özellik ve yasal sayfalarda bölümler akordeon oldu. “Bu sayfada” listesi kalktı. Eski `#b-N` adresleri ilgili bölümü açar.
 4. Yarıçaplar eş merkezli sisteme bağlandı. Ayrıntı `AGENTS.md` dosyasındadır.
 5. İş ortaklığı sayfasındaki adım bölümü seçili adımın ayrıntısını gösterir. Seçili adım koyu zeminle ve “Seçili adım” yazısıyla işaretlidir.
-6. Alt bilgi dört katman oldu. Yeni katmanlar iş ortaklığı kartları ve kurumsal bilgilerdir. Çalışma saatleri 19ekim deposundaki `brosur/onboarding/kaynak.mjs` dosyasından gelir.
+6. Alt bilgi dört katman oldu. Yeni katmanlar iş ortaklığı kartları ve kurumsal bilgilerdir. Çalışma saatleri hafta içi 09:00 ile 18:00 arasıdır. Hafta sonu kapalıdır. Kaynak: kullanıcı kararı, 1 Aralık 2026 Salı.
 
 ## 12. Şeritteki simgeler
 

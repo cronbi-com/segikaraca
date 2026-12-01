@@ -30,7 +30,6 @@ const sira2: Oge[] = [
 ];
 ---
 <div class="ls-kap">
-  <button class="ls__dur" type="button" aria-pressed="false" data-hareket-dugme><span class="ls__dur-ikon" aria-hidden="true"></span>Hareketi durdur</button>
   <div class="ls" role="region" aria-label="Entegrasyonlar">
     {[sira1, sira2].map((sira, i) => (
       <div class:list={['ls__sira', { 'ls__sira--ters': i === 1 }]}>
@@ -50,10 +49,6 @@ const sira2: Oge[] = [
 
 <style>
   .ls-kap { display: grid; gap: var(--b-3); }
-  .ls__dur { justify-self: end; display: inline-flex; align-items: center; gap: var(--b-2); min-height: var(--dokunma); margin-right: var(--kenar-bosluk); padding: var(--b-2) var(--b-4); border: 0; border-radius: var(--r-control); background: var(--renk-yuzey); color: var(--renk-murekkep); font: inherit; font-size: var(--boy-kucuk); font-weight: 600; cursor: pointer; box-shadow: var(--golge-1); transition: background-color var(--sure-kisa) var(--egri); }
-  .ls__dur:hover { background: var(--renk-yuzey-2); }
-  .ls__dur-ikon { width: 10px; height: 12px; border-inline: 3px solid currentColor; }
-  .ls__dur[aria-pressed='true'] .ls__dur-ikon { width: 0; height: 0; border-inline: 0; border-block: 6px solid transparent; border-left: 10px solid currentColor; }
   .ls { display: grid; gap: var(--b-3); overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent); mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent); }
   .ls__sira { overflow: hidden; }
   .ls__iz { display: flex; gap: var(--b-3); width: max-content; }

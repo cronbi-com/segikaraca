@@ -79,13 +79,13 @@ test('içeriğe geç bağlantısı bütün metnin altını çizmez', async ({ pa
   expect(cizgi).toBe('none');
 });
 
-test('hareketi durdur düğmesi döngülü hareketi durdurur', async ({ page }) => {
+test('hareketi durdur düğmesi hiçbir yerde yoktur, hareket azaltılınca döngüler durur', async ({ page }) => {
   await page.goto('');
-  const dugme = page.locator('[data-hareket-dugme]').first();
-  await dugme.click();
-  await expect(dugme).toHaveAttribute('aria-pressed', 'true');
-  const durum = await page.locator('.ls__iz').first().evaluate((e) => getComputedStyle(e).animationPlayState);
-  expect(durum).toBe('paused');
+  await expect(page.getByText('Hareketi durdur')).toHaveCount(0);
+  await expect(page.locator('[data-hareket-dugme]')).toHaveCount(0);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.reload();
+  expect(await page.locator('.ls__iz').first().evaluate((e) => getComputedStyle(e).animationName)).toBe('none');
 });
 
 // Mali müşavir ve İK ortaklarına komisyon ya da kazanç sözü yazılmaz (19ekim, cozum.ts).
@@ -214,7 +214,8 @@ test('sayı sayacı gerçek değeri ekran okuyucuya verir', async ({ page }) => 
 test('telif yılı güncel yıldır ve çalışma saatleri en alt katmandadır', async ({ page }) => {
   await page.goto('');
   await expect(page.locator('footer [data-yil]')).toHaveText(String(new Date().getFullYear()));
-  await expect(page.locator('.alt__dip .alt__saat')).toContainText('08:30 ile 18:30 arası');
+  await expect(page.locator('.alt__dip .alt__saat')).toContainText('09:00 ile 18:00 arası');
+  await expect(page.locator('.alt__dip .alt__saat')).not.toContainText('Cumartesi');
   await expect(page.locator('.alt-deger')).not.toContainText('İstoç');
 });
 
@@ -323,4 +324,25 @@ test('logo yazı tipinden bağımsızdır ve adı Segika’dır', async ({ page 
   const sonra = await logo.locator('.logo__yazi').boundingBox();
   expect(Math.abs(sonra!.width - once!.width)).toBeLessThan(0.5);
   await expect(page.locator('.ust__logo')).toHaveAttribute('href', /\/segikaraca\/$/);
+});
+
+test('telefonda alt bilgi menü grupları kapalı akordeondur', async ({ page }, info) => {
+  test.skip(!info.project.name.includes('telefon'), 'Telefon görünümü.');
+  await page.goto('');
+  const gruplar = page.locator('[data-alt-menu] details');
+  await expect(gruplar).toHaveCount(4);
+  for (let i = 0; i < 4; i++) await expect(gruplar.nth(i)).not.toHaveAttribute('open', '');
+  const ilk = gruplar.first().locator('summary');
+  await expect(ilk).toHaveText(/Ürünler/);
+  expect((await ilk.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+  await ilk.click();
+  await expect(gruplar.first()).toHaveAttribute('open', '');
+  await expect(gruplar.first().locator('a').first()).toBeVisible();
+});
+
+test('masaüstünde alt bilgi menü grupları açıktır', async ({ page }, info) => {
+  test.skip(!info.project.name.includes('masaustu'), 'Masaüstü.');
+  await page.goto('');
+  await expect(page.locator('[data-alt-menu] details[open]')).toHaveCount(4);
+  await expect(page.locator('[data-alt-menu] a', { hasText: 'Kariyer' })).toBeVisible();
 });

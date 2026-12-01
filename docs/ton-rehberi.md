@@ -53,6 +53,6 @@ Bu rehber sitedeki başlık, düğme ve kısa metinler içindir. Rehber 1 Aralı
 | Sayı sayacı | Ölçek bandındaki sayılar | Gerçek sayı HTML’de yazar. Sayan kopya `aria-hidden` taşır. |
 | Kelime kelime belirme | Ana sayfa ürün bölümü başlığı | Görününce bir kez çalışır. |
 | Çizilen vurgu çizgisi | Karşılama sayfaları ve iş ortaklığı başlığı | Görününce bir kez çizilir. |
-| Renk bulutu | Bütün vurgu kelimeleri | Renkler 14 saniyede yavaşça kayar. Segika yeşili zemindir ve en çok görünür. Bulutlar yalnız turkuaz, mavi ve laciverttir. Mor, kırmızı, pembe, magenta, turuncu ve sarı yoktur. “Hareketi durdur” düğmesi durdurur. |
+| Renk bulutu | Bütün vurgu kelimeleri | Renkler 14 saniyede yavaşça kayar. Segika yeşili zemindir ve en çok görünür. Bulutlar yalnız turkuaz, mavi ve laciverttir. Mor, kırmızı, pembe, magenta, turuncu ve sarı yoktur. |
 
 Hareket azaltıldıysa bütün hareketler durur ve son hâl görünür. JavaScript çalışmazsa tam cümle görünür.

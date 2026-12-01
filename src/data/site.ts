@@ -11,8 +11,8 @@ export const iletisim = {
   gsmHref: 'tel:+905551427171',
   eposta: 'sgk@turksab.com',
   whatsapp: 'https://wa.me/905551427171',
-  // Kaynak: 19ekim deposu, brosur/onboarding/kaynak.mjs. Resmî tatiller tatildir.
-  saatler: ['Hafta içi 08:30 ile 18:30 arası', 'Cumartesi 08:30 ile 13:30 arası'],
+  // Kaynak: kullanıcı kararı, 1 Aralık 2026 Salı. Hafta sonu çalışılmaz.
+  saatler: ['Hafta içi 09:00 ile 18:00 arası'],
 } as const;
 
 export const sosyal = [
