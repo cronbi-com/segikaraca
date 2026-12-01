@@ -11,12 +11,12 @@
   --renk-gece-2: #183538;
   --renk-kum: #e8ebe6;
 
-  /* Bölüm tonları. Ardışık bölümler farklı ton alır. Koyu ton --renk-gece'dir ve elle verilir.
-     Ölçüm: küçük yazının en düşük oranı 4,56:1 (turkuaz yazı, orta ton). */
-  --ton-acik: #f5f7f5;
-  --ton-serin: #d6e6f1;
-  --ton-sicak: #dbefc4;
-  --ton-orta: #dde2da;
+  /* Bölüm tonları: renksiz, çok açık soğuk gri. Ardışık bölümler farklı ton alır. Koyu ton --renk-gece'dir ve elle verilir.
+     Kullanıcı kararı, 1 Aralık 2026 Salı. Ölçüm: küçük yazının en düşük oranı 4,91:1 (turkuaz yazı, en koyu gri). */
+  --ton-acik: #f6f7f9;
+  --ton-serin: #eceff3;
+  --ton-sicak: #f2f4f7;
+  --ton-orta: #e5e9ee;
   --renk-siyah: #000000;
   /* Alt bilgideki yasal bağlantı kabı: %35 siyah. Gece zemininin üstünde Segika yeşili 7,2:1 kontrast verir. */
   --renk-siyah-35: rgb(0 0 0 / 0.35);

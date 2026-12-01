@@ -10,10 +10,12 @@ import { ortakYollari, MESLEK_NOTU } from '../data/ortaklik';
 
 // Telif yılı derlemede yazılır. Tarayıcı açılışta güncel yılı koyar.
 const yil = new Date().getFullYear();
-// Kaynak: docs/kaynaklar-ve-dogrulama.md, “Entegrasyon logoları” bölümü.
-const logolar = [
-  { ad: 'Luca', dosya: 'luca.png' }, { ad: 'Logo', dosya: 'logo.svg' }, { ad: 'Mikro', dosya: 'mikro.svg' }, { ad: 'ETA', dosya: 'eta.png' },
-  { ad: 'Zirve', dosya: 'zirve.svg' }, { ad: 'Orca', dosya: 'orca.png' }, { ad: 'SAP', dosya: 'sap.svg' }, { ad: 'Canias', dosya: 'canias.svg' },
+// Değer önerisi karoları. Kaynak: src/data/site.ts (ölçek), segika.com teşvik, vizite ve iş kazası sayfaları.
+const degerler = [
+  { sayi: '20 bin+', baslik: 'firma için her ay işlem', metin: 'Segika bu işi her ay binlerce firma için yapar.', bag: 'Hakkımızda', yol: '/hakkimizda/', ikon: 'rapor' },
+  { sayi: '7', baslik: 'teşvik, her çalışan için ayrı', metin: 'Yürürlükteki 7 teşvik çalışan bazında kontrol edilir. Kaçan teşvik, fazladan ödenen primdir.', bag: 'Teşvik programı', yol: '/sgk-tesvik-programi/', ikon: 'hesap' },
+  { sayi: '16 bin+', baslik: 'sicil için otomatik rapor onayı', metin: 'Sağlık raporları her ay SMS kodu beklemeden onaylanır.', bag: 'Vizite programı', yol: '/sgk-vizite-programi/', ikon: 'kalp' },
+  { sayi: '3 iş günü', baslik: 'iş kazası bildirim süresi', metin: 'Yeni iş kazası kaydı çıkınca Segika yetkiliye e-posta gönderir.', bag: 'İş kazası takibi', yol: '/program-ozellikleri/sgk-is-kazasi-takibi/', ikon: 'kalkan' },
 ];
 ---
 <footer class="alt bolum--gece">
@@ -41,34 +43,21 @@ const logolar = [
     <p class="alt-ortak__not">{MESLEK_NOTU} Segika ortağa kazanç garantisi vermez.</p>
   </section>
 
-  <!-- 2. katman: kurumsal duruş. Menü katmanından ayrışsın diye karolarla kuruldu. -->
-  <section class="kap alt-kurum" aria-label="Segika hakkında">
-    <article class="alt-karo alt-karo--kimlik">
-      <CizgiSekil tur="cicek" boyut={64} />
-      <p class="alt__baslik">Segika</p>
-      <p class="alt-karo__soz">SGK işini <span class="gecis-yazi">yazılıma</span>, hukuku uzmana bırakın.</p>
-      <p>Segika, SGK teşvik hesabını ve bildirimleri otomatik yapar. Yanında iş hukuku, insan kaynakları ve işe alım danışmanlığı verilir.</p>
-      <a class="alt-karo__bag" href={y('/hakkimizda/')}>Hakkımızda<Ikon ad="ok" boyut={18} /></a>
-    </article>
-    <article class="alt-karo alt-karo--kvkk">
-      <span class="alt-karo__ikon" aria-hidden="true"><Ikon ad="kalkan" boyut={26} /></span>
-      <p class="alt__baslik">Kişisel veriler</p>
-      <p class="alt-karo__soz">KVKK’ya bağlıyız.</p>
-      <p>Segika, 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında veri sorumlusudur.</p>
-      <ul class="alt-karo__rozetler">
-        <li><Ikon ad="tik" boyut={16} />Bu sitede çerez yok</li>
-        <li><Ikon ad="tik" boyut={16} />Ziyaret ölçüm aracı yok</li>
-      </ul>
-      <a class="alt-karo__bag" href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik politikası<Ikon ad="ok" boyut={18} /></a>
-    </article>
-    <article class="alt-karo alt-karo--yazilim">
-      <p class="alt__baslik">Bağlantılı yazılımlar</p>
-      <p class="alt-karo__soz">Bordro programınız <span class="gecis-yazi">kalsın</span>.</p>
-      <ul class="alt-karo__logolar">
-        {logolar.map((l) => <li><img src={y(`/gorsel/entegrasyon/${l.dosya}`)} alt={l.ad} loading="lazy" decoding="async" /></li>)}
-      </ul>
-      <a class="alt-karo__bag" href={y('/program-ozellikleri/sgk-entegrasyonu/')}>SGK entegrasyonu<Ikon ad="ok" boyut={18} /></a>
-    </article>
+  <!-- 2. katman: değer önerisi. Her rakam kaynaklıdır. Kaynak: src/data/site.ts ve segika.com ürün sayfaları. -->
+  <section class="kap alt-deger" aria-labelledby="alt-deger-baslik">
+    <h2 id="alt-deger-baslik" class="alt-deger__baslik">Segika her ay sizin yerinize <span class="gecis-yazi">çalışır</span>.</h2>
+    <ul class="alt-deger__liste">
+      {degerler.map((d) => (
+        <li><a class="alt-deger__karo" href={y(d.yol)}>
+          <span class="alt-deger__ikon" aria-hidden="true"><Ikon ad={d.ikon} boyut={24} /></span>
+          <span class="alt-deger__sayi gecis-yazi">{d.sayi}</span>
+          <strong>{d.baslik}</strong>
+          <span class="alt-deger__metin">{d.metin}</span>
+          <span class="alt-deger__bag">{d.bag}<Ikon ad="ok" boyut={18} /></span>
+        </a></li>
+      ))}
+    </ul>
+    <p class="kaynak">Firma ve sicil sayıları Segika’nın kendi beyanıdır. Kaynak: Segika tanıtım broşürü, Temmuz 2025 verileri.</p>
   </section>
 
   <!-- 3. katman: menü -->
@@ -164,22 +153,18 @@ const logolar = [
   .alt-ortak__kart span:not(.ust-etiket):not(.alt-ortak__bag) { color: var(--renk-soluk); }
   .alt-ortak__bag { display: inline-flex; align-items: center; gap: var(--b-1); margin-top: auto; padding-top: var(--b-2); font-weight: 600; color: var(--renk-yesil-koyu); }
   .alt-ortak__not { margin: 0; color: var(--renk-gece-soluk); }
-  .alt-kurum { display: grid; gap: var(--b-3); padding-block: var(--b-6); margin-bottom: var(--b-6); }
-  @media (min-width: 64rem) { .alt-kurum { grid-template-columns: 1.15fr 1fr 1.25fr; } }
-  .alt-karo { display: flex; flex-direction: column; gap: var(--b-3); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-gece-2); }
-  .alt-karo p { margin: 0; color: var(--renk-gece-soluk); }
-  .alt-karo .alt__baslik { margin: 0; color: var(--renk-yesil-acik); }
-  .alt-karo .alt-karo__soz { color: var(--renk-gece-yazi); font-size: var(--boy-baslik-3); font-weight: 650; line-height: 1.2; letter-spacing: -0.02em; }
-  .alt-karo--kimlik { background: linear-gradient(160deg, var(--renk-gece-2), var(--renk-gece)); color: var(--renk-yesil-acik); }
-  .alt-karo__ikon { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: var(--r-control); background: var(--renk-nane); color: var(--renk-yesil-koyu); }
-  .alt-karo__rozetler { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--b-2); }
-  .alt-karo__rozetler li { display: inline-flex; align-items: center; gap: var(--b-1); padding: var(--b-1) var(--b-3); border-radius: var(--r-control); background: var(--renk-gece); color: var(--renk-gece-yazi); }
-  .alt-karo__rozetler :global(.ikon) { color: var(--renk-yesil-acik); }
-  .alt-karo__logolar { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--b-2); }
-  .alt-karo__logolar li { display: grid; place-items: center; height: 3.5rem; padding: var(--b-2); border-radius: var(--r-control); background: var(--renk-yuzey); }
-  .alt-karo__logolar img { max-height: 1.75rem; width: auto; max-width: 100%; object-fit: contain; }
-  .alt .alt-karo__bag { display: inline-flex; align-items: center; gap: var(--b-1); margin-top: auto; padding-top: var(--b-2); min-height: var(--dokunma); font-weight: 600; color: var(--renk-gece-yazi); }
-  .alt .alt-karo__bag:hover { color: var(--renk-yesil-acik); }
+  .alt-deger { display: grid; gap: var(--b-5); padding-block: var(--b-6); margin-bottom: var(--b-6); }
+  .alt-deger__baslik { font-size: var(--boy-baslik-2); margin: 0; }
+  .alt-deger__liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-3); }
+  @media (min-width: 40rem) { .alt-deger__liste { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 80rem) { .alt-deger__liste { grid-template-columns: repeat(4, 1fr); } }
+  .alt .alt-deger__karo { display: flex; flex-direction: column; gap: var(--b-2); height: 100%; padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-gece-2); color: var(--renk-gece-yazi); transition: transform var(--sure-orta) var(--egri), background-color var(--sure-orta) var(--egri); }
+  .alt .alt-deger__karo:hover { transform: translateY(-3px); background: var(--renk-cizgi-gece); color: var(--renk-gece-yazi); }
+  .alt-deger__ikon { display: grid; place-items: center; width: 3rem; height: 3rem; margin-bottom: var(--b-2); border-radius: var(--r-control); background: var(--renk-nane); color: var(--renk-yesil-koyu); }
+  .alt-deger__sayi { font-size: var(--boy-baslik-2); font-weight: 700; letter-spacing: -0.03em; line-height: 1.05; align-self: flex-start; }
+  .alt-deger__karo strong { font-size: var(--boy-orta); }
+  .alt-deger__metin { color: var(--renk-gece-soluk); }
+  .alt-deger__bag { display: inline-flex; align-items: center; gap: var(--b-1); margin-top: auto; padding-top: var(--b-3); font-weight: 600; color: var(--renk-yesil-acik); }
   .alt__saat { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b-2) var(--b-4); width: 100%; padding: var(--b-3) var(--b-4); border-radius: var(--r-panel); background: var(--renk-siyah-18); }
   .alt__saat-ikon { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: var(--r-control); background: var(--renk-yesil); color: var(--renk-gece); }
   .alt__saat dl { display: flex; flex-wrap: wrap; gap: var(--b-1) var(--b-5); margin: 0; }

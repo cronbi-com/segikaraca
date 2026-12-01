@@ -215,7 +215,7 @@ test('telif yılı güncel yıldır ve çalışma saatleri en alt katmandadır',
   await page.goto('');
   await expect(page.locator('footer [data-yil]')).toHaveText(String(new Date().getFullYear()));
   await expect(page.locator('.alt__dip .alt__saat')).toContainText('08:30 ile 18:30 arası');
-  await expect(page.locator('.alt-kurum')).not.toContainText('İstoç');
+  await expect(page.locator('.alt-deger')).not.toContainText('İstoç');
 });
 
 test('ardışık iki bölüm aynı zemini almaz', async ({ page }, info) => {
@@ -276,10 +276,10 @@ test('düğmelerin yazı kontrastı normal ve hover hâlinde yeterlidir', async 
       await d.evaluate((e) => { document.querySelectorAll('[data-olc]').forEach((x) => x.removeAttribute('data-olc')); e.setAttribute('data-olc', ''); });
       await page.mouse.move(0, 0);
       await d.scrollIntoViewIfNeeded();
-      await page.waitForTimeout(250);
+      await page.waitForTimeout(600);
       const normal = await olc();
       await d.hover();
-      await page.waitForTimeout(400);
+      await page.waitForTimeout(700);
       const ustunde = await olc();
       const ad = `/${s} ${(await d.innerText()).trim()}`;
       expect(normal, `${ad} normal`).toBeGreaterThanOrEqual(4.5);

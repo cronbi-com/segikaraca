@@ -188,3 +188,7 @@ Simge rengi `--renk-turkuaz-koyu` tokenıdır. Bu renk beyaz zeminde 5,99:1 kont
 2. Vurgu kelimesinin içinde renk bulutları yavaşça kayar. Zemin Segika yeşilidir. Bulutlar turkuaz, mavi ve laciverttir. Mor ve sarıya yakın yeşil de kullanıcı isteğiyle çıkarıldı.
 3. Bütün renkler ve karışımları ölçüldü. Sonuçlar `scripts/gecis-kontrast.mjs` betiğindedir.
 4. Alt bilgideki yasal bağlantı kabının zemini %35 siyahtır. Segika yeşili bu zeminde 7,24:1 kontrast verir.
+
+## 14. Bölüm zeminleri
+
+Kullanıcı 1 Aralık 2026 Salı günü bölüm zeminlerinin renksiz olmasını istedi. Zeminler artık çok açık soğuk gri tonlardır. Ardışık bölümler yine farklı ton alır. Küçük yazının en düşük kontrastı 4,91:1’dir.
