@@ -47,8 +47,8 @@ test('masaüstünde sekme fare üzerine gelince değişir', async ({ page }, inf
   await expect(page.locator('#panel-tesvik')).not.toHaveAttribute('data-etkin', '');
   await vizite.focus();
   await page.keyboard.press('ArrowDown');
-  await expect(page.locator('[data-sekme="kimlik"]')).toHaveAttribute('aria-selected', 'true');
-  await expect(page.locator('[data-sekme="kimlik"]')).toBeFocused();
+  await expect(page.locator('[data-sekme="iskur"]')).toHaveAttribute('aria-selected', 'true');
+  await expect(page.locator('[data-sekme="iskur"]')).toBeFocused();
 });
 
 test('telefonda sekme sayfa kaydıkça değişir', async ({ page }, info) => {
