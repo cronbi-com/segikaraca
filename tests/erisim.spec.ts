@@ -318,7 +318,8 @@ test('logo yazı tipinden bağımsızdır ve adı Segika’dır', async ({ page 
   await expect(logo).toHaveAttribute('aria-label', 'Segika');
   await expect(logo.locator('text')).toHaveCount(0);
   const once = await logo.locator('.logo__yazi').boundingBox();
-  await page.addStyleTag({ content: ':root { --yazi-govde: monospace !important; } * { font-family: monospace !important; }' });
+  // monospace değil: tarayıcı monospace için kök yazı boyunu 13 px yapar ve ölçüyü bozar.
+  await page.addStyleTag({ content: ':root { --yazi-govde: Georgia, serif !important; } * { font-family: Georgia, serif !important; }' });
   const sonra = await logo.locator('.logo__yazi').boundingBox();
   expect(Math.abs(sonra!.width - once!.width)).toBeLessThan(0.5);
   await expect(page.locator('.ust__logo')).toHaveAttribute('href', /\/segikaraca\/$/);
