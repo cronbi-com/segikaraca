@@ -258,6 +258,7 @@ test('kutulardaki yazı sığar ve kenara yapışmaz', async ({ page }, info) =>
 // Düğme yazısı normal ve üzerine gelinmiş hâlde okunur kalır (WCAG AA 4,5:1).
 test('düğmelerin yazı kontrastı normal ve hover hâlinde yeterlidir', async ({ page }, info) => {
   test.skip(info.project.name !== 'chromium-masaustu', 'Fareyle ölçülür.');
+  test.setTimeout(120_000); // Her düğme iki kez ölçülür.
   const olc = () => page.evaluate(() => {
     const parca = (c: string) => (c.match(/[\d.]+/g) ?? []).map(Number);
     const L = ([r, g, b]: number[]) => { const f = (v: number) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
