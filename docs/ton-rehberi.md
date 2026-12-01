@@ -12,7 +12,7 @@ Bu rehber sitedeki başlık, düğme ve kısa metinler içindir. Rehber 1 Aralı
 ## Vurgu kuralları
 
 1. Bir cümlede yalnız bir kelime vurgulanır.
-2. Vurgu kelimesi renk geçişiyle (`.gecis-yazi`) gösterilir. Bazı yerlerde altına çizgi çizilir (`.cizgi-vurgu`).
+2. Vurgu kelimesi renk bulutuyla (`.gecis-yazi`) gösterilir. Bazı yerlerde altına çizgi çizilir (`.cizgi-vurgu`).
 3. Vurgu, işin özünü taşıyan kelimeye verilir. Örneğin “kaçmasın”, “açık”, “ucuzdur”.
 4. Sayfa başına en çok iki yazı hareketi kullanılır.
 
@@ -53,6 +53,6 @@ Bu rehber sitedeki başlık, düğme ve kısa metinler içindir. Rehber 1 Aralı
 | Sayı sayacı | Ölçek bandındaki sayılar | Gerçek sayı HTML’de yazar. Sayan kopya `aria-hidden` taşır. |
 | Kelime kelime belirme | Ana sayfa ürün bölümü başlığı | Görününce bir kez çalışır. |
 | Çizilen vurgu çizgisi | Karşılama sayfaları ve iş ortaklığı başlığı | Görününce bir kez çizilir. |
-| Kayan renk geçişi | Çağrı bandındaki vurgu kelimesi | Döngülüdür. “Hareketi durdur” düğmesi durdurur. |
+| Renk bulutu | Bütün vurgu kelimeleri | Renkler 14 saniyede yavaşça kayar. Segika yeşili zemindir ve en çok görünür. Kırmızı, pembe, magenta ve turuncu yoktur. “Hareketi durdur” düğmesi durdurur. |
 
 Hareket azaltıldıysa bütün hareketler durur ve son hâl görünür. JavaScript çalışmazsa tam cümle görünür.

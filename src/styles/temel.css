@@ -93,9 +93,26 @@ html[data-klavye] a:focus-visible:not([class]) { text-decoration: underline; tex
 .vurgu { color: var(--renk-yesil-koyu); }
 .bolum--gece .vurgu { color: var(--renk-yesil-acik); }
 
-/* Vurgu renk geçişi. Az kullanılır: büyük başlıktaki vurgu sözcüğü ve önemli rakamlar. Logoya uygulanmaz. */
-.gecis-yazi { --gecis: var(--gecis-acik); background: var(--gecis); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.bolum--gece .gecis-yazi, .ob--gece .gecis-yazi, .gecis-yazi--koyu { --gecis: var(--gecis-koyu); }
+/* Vurgu rengi: yazının içinde yavaşça kayan renk bulutları. Az kullanılır. Logoya uygulanmaz. */
+.gecis-yazi {
+  --z: var(--bulut-zemin-acik); --b1: var(--bulut-1-acik); --b2: var(--bulut-2-acik); --b3: var(--bulut-3-acik);
+  background:
+    radial-gradient(closest-side, var(--b1), transparent) 0% 30% / 55% 170% no-repeat,
+    radial-gradient(closest-side, var(--b2), transparent) 100% 70% / 50% 160% no-repeat,
+    radial-gradient(closest-side, var(--b3), transparent) 50% 50% / 40% 150% no-repeat,
+    var(--z);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.bolum--gece .gecis-yazi, .ob--gece .gecis-yazi, .gecis-yazi--koyu { --z: var(--bulut-zemin-koyu); --b1: var(--bulut-1-koyu); --b2: var(--bulut-2-koyu); --b3: var(--bulut-3-koyu); }
+@media (prefers-reduced-motion: no-preference) {
+  .gecis-yazi { animation: bulut var(--sure-bulut) var(--egri) infinite alternate; }
+}
+@keyframes bulut {
+  0% { background-position: 0% 30%, 100% 70%, 50% 50%, 0 0; }
+  50% { background-position: 70% 75%, 20% 20%, 95% 40%, 0 0; }
+  100% { background-position: 100% 35%, 0% 65%, 10% 70%, 0 0; }
+}
 @media (forced-colors: active) { .gecis-yazi { background: none; color: CanvasText; } }
 
 /* Düğmeler */
@@ -187,11 +204,5 @@ html[data-hareketsiz] *, html[data-hareketsiz] *::before, html[data-hareketsiz] 
   html[data-js] .cizgi-vurgu { transition: background-size var(--sure-uzun) var(--egri); transition-delay: var(--sure-orta); }
   html[data-js] .cizgi-vurgu:not(.yh--gorundu) { background-size: 0% 0.12em; }
 }
-/* Renk geçişi kelimenin üstünde ileri geri kayar. */
-.gecis-kayan { background-size: 220% 100%; }
-@media (prefers-reduced-motion: no-preference) {
-  .gecis-kayan { animation: gecis-kay var(--sure-dongu) var(--egri) infinite alternate; }
-}
-@keyframes gecis-kay { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
 /* Sayı sayacı: sayan kopya görünür, gerçek değer ekran okuyucuya kalır. */
 .sayac__gercek { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

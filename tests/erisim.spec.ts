@@ -161,7 +161,7 @@ test('alt bilgi dört katmandır, yasal bağlantılar siyah kapta yeşil yazıl�
     expect((await a.boundingBox())!.height).toBeGreaterThanOrEqual(44);
   }
   const yasal = await page.locator('.alt__yasal').evaluate((e) => getComputedStyle(e).backgroundColor);
-  expect(yasal).toBe('rgb(0, 0, 0)');
+  expect(yasal).toBe('rgba(0, 0, 0, 0.35)');
   const renk = await page.locator('.alt__yasal a').first().evaluate((e) => getComputedStyle(e).color);
   expect(renk).toBe('rgb(44, 188, 99)');
   const kucuk = await page.locator('footer').evaluate((f) => [...f.querySelectorAll<HTMLElement>('*')].filter((e) => e.childNodes.length && [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim()) && parseFloat(getComputedStyle(e).fontSize) < 14).length);

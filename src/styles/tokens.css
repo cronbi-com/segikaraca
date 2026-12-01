@@ -10,7 +10,9 @@
   --renk-gece: #10272a;
   --renk-gece-2: #183538;
   --renk-kum: #e8ebe6;
-  --renk-siyah: #000000; /* alt bilgideki yasal bağlantı kabı. Segika yeşili bu zeminde 8,48:1 */
+  --renk-siyah: #000000;
+  /* Alt bilgideki yasal bağlantı kabı: %35 siyah. Gece zemininin üstünde Segika yeşili 7,2:1 kontrast verir. */
+  --renk-siyah-35: rgb(0 0 0 / 0.35);
 
   /* Renk: yazı */
   --renk-murekkep: #0f2326;
@@ -38,11 +40,19 @@
   --renk-bilgi-yazi: #1a4d94;
   --renk-hata: #b3261e;
 
-  /* Vurgu renk geçişi. Yeşil ve mavi baskın, turuncu ve mor orta, kırmızı ve sarı kısa dokunuş.
-     Her nokta ölçüldü: açık zeminde en düşük 4,54:1, koyu zeminde en düşük 6,48:1 (WCAG AA).
+  /* Vurgu rengi: yavaş hareket eden bulut. Segika yeşili zemindir ve en çok görünür.
+     Bulutlar sarıya yakın yeşil, turkuaz-mavi ve mordur. Kırmızı, pembe, magenta ve turuncu yoktur.
+     Her renk ölçüldü: açık zeminde en düşük 4,84:1, koyu zeminde en düşük 5,28:1 (WCAG AA).
      Ölçüm betiği: scripts/gecis-kontrast.mjs */
-  --gecis-acik: linear-gradient(90deg, #b42318 0%, #b42318 3%, #a8480a 7%, #a8480a 14%, #8a6200 18%, #157a3e 24%, #157a3e 40%, #0b6f6c 52%, #1a55a8 64%, #1a55a8 84%, #6a3fb0 92%, #6a3fb0 100%);
-  --gecis-koyu: linear-gradient(90deg, #ff9c8f 0%, #ff9c8f 3%, #ffb37a 7%, #ffb37a 14%, #ffd86b 18%, #7fe0a4 24%, #7fe0a4 40%, #6fdcd6 52%, #8cc3ff 64%, #8cc3ff 84%, #c8a8ff 92%, #c8a8ff 100%);
+  --bulut-zemin-acik: #146f39;
+  --bulut-1-acik: #437208;
+  --bulut-2-acik: #1a55a8;
+  --bulut-3-acik: #6a3fb0;
+  --bulut-zemin-koyu: #5fd38d;
+  --bulut-1-koyu: #c6f06a;
+  --bulut-2-koyu: #8cc3ff;
+  --bulut-3-koyu: #c8a8ff;
+  --sure-bulut: 14s;
 
   /* Çizgi */
   --renk-cizgi: #d9e2df;
