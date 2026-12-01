@@ -1,0 +1,15 @@
+---
+import Taban from '../../layouts/Taban.astro';
+import SayfaBasi from '../../components/SayfaBasi.astro';
+import Listeleme from '../../components/Listeleme.astro';
+import { wikiMaddeleri } from '../../lib/icerik';
+import { wikiKarti, wikiKategoriListesi, harfListesi } from '../../lib/kartlar';
+---
+<Taban baslik="Bütün wiki maddeleri" aciklama={`SGK, bordro, iş hukuku ve İSG kavramları. ${wikiMaddeleri.length} madde. Kategoriye ve baş harfe göre süzün.`}>
+  <SayfaBasi baslik="Bütün wiki maddeleri" yollar={[{ ad: 'Wiki', yol: '/wiki/' }]} giris="Kategoriyi ya da baş harfi seçin. Ya da aradığınız terimi yazın." />
+  <section class="bolum bolum--ince">
+    <div class="kap">
+      <Listeleme tur="wiki" kartlar={wikiMaddeleri.map(wikiKarti)} kategoriler={wikiKategoriListesi()} harfler={harfListesi()} tumYol="/wiki/tum-maddeler/" />
+    </div>
+  </section>
+</Taban>

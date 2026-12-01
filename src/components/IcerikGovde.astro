@@ -1,0 +1,42 @@
+---
+// Blog yazısı ve wiki maddesinin ortak gövdesi.
+// Bölümler, sık sorulan sorular, kaynaklar ve bilgi notu buradan çizilir.
+import Sss from './Sss.astro';
+import Ikon from './Ikon.astro';
+import type { Bolum, Kaynak } from '../lib/icerik';
+import { guncelleme } from '../lib/icerik';
+interface Props { bolumler: Bolum[]; sss?: { s: string; c: string }[]; kaynaklar: Kaynak[]; ad: string }
+const { bolumler, sss = [], kaynaklar, ad } = Astro.props;
+---
+<div class="yazi ig">
+  {bolumler.map((b, i) => (
+    <section aria-labelledby={`bolum-${i + 1}`}>
+      <h2 id={`bolum-${i + 1}`}>{b.baslik}</h2>
+      {(b.paragraflar ?? []).map((p) => <p>{p}</p>)}
+      {b.maddeler?.length ? (b.sirali ? <ol>{b.maddeler.map((m) => <li>{m}</li>)}</ol> : <ul>{b.maddeler.map((m) => <li>{m}</li>)}</ul>) : null}
+    </section>
+  ))}
+
+  {sss.length > 0 && (
+    <section aria-labelledby="bolum-sss">
+      <h2 id="bolum-sss">Sık sorulan sorular</h2>
+      <Sss sorular={sss} ad={`sss-${ad}`} />
+    </section>
+  )}
+
+  <section class="ig__kaynak" aria-labelledby="bolum-kaynak">
+    <h2 id="bolum-kaynak">Kaynaklar</h2>
+    <ul>
+      {kaynaklar.map((k) => <li><a href={k.url} rel="noopener" target="_blank">{k.ad}<Ikon ad="ok-cikis" boyut={16} /></a></li>)}
+    </ul>
+  </section>
+
+  <p class="ig__not">
+    Bu metin bilgi vermek içindir. Hukuki görüş yerine geçmez. Mevzuat değişebilir. Karar vermeden önce resmî kaynağı kontrol edin ya da bir uzmana danışın. Son gözden geçirme: <time datetime={guncelleme.iso}>{guncelleme.metin}</time>.
+  </p>
+</div>
+<style>
+  .ig__kaynak ul { list-style: none; padding: 0; }
+  .ig__kaynak a { display: inline-flex; align-items: center; gap: var(--b-2); }
+  .ig__not { margin-top: var(--b-7); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey-2); font-size: var(--boy-govde); }
+</style>

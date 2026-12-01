@@ -1,0 +1,1295 @@
+[
+  {
+    "slug": "ise-giris-bildirgesi-ne-zaman-verilir",
+    "baslik": "İşe giriş bildirgesi ne zaman verilir?",
+    "ozet": "İşveren yeni çalışanı işe başlamadan önce SGK'ya bildirir. Bu yazı genel kuralı, istisnaları ve adımları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir",
+      "girisimci"
+    ],
+    "etiketler": [
+      "işe giriş bildirgesi",
+      "sgk",
+      "yeni çalışan"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Genel kural",
+        "paragraflar": [
+          "İşveren yeni çalışanı sigortalı işe giriş bildirgesi ile SGK'ya bildirir. Bildirim, çalışan işe başlamadan önce yapılır.",
+          "Örneğin çalışan pazartesi başlayacaksa bildirimi en geç bir önceki gün yapın.",
+          "Bildirim e-Bildirge sistemi üzerinden yapılır."
+        ]
+      },
+      {
+        "baslik": "İstisnalar",
+        "maddeler": [
+          "İnşaat, balıkçılık ve tarım işyerlerinde bildirim en geç çalışmaya başlanan gün yapılabilir.",
+          "SGK'ya ilk kez işyeri bildirgesi veren işyerleri için ayrı bir süre vardır.",
+          "Bu işyerinde ilk bir ay içinde başlayan çalışanlar o bir ayın sonuna kadar bildirilebilir.",
+          "Yabancı ülkelere sefer yapan araçlara yolda alınan çalışanlar için de bu bir aylık süre geçerlidir."
+        ]
+      },
+      {
+        "baslik": "Bildirim adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanın kimlik bilgilerini ve işe başlama tarihini alın.",
+          "Görevini ve meslek kodunu belirleyin.",
+          "e-Bildirge sistemine işyeri bilgilerinizle girin.",
+          "İşe giriş bildirgesini doldurun ve gönderin.",
+          "Bildirge çıktısını özlük dosyasına koyun.",
+          "Çalışan işe başlasın."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bildirimi geç yaparsam ne olur?",
+        "c": "İdari para cezası uygulanabilir. Ceza tutarı her yıl değişir. Güncel tutarı SGK duyurularından öğrenin."
+      },
+      {
+        "s": "Çalışanın kendisi de bildirim yapar mı?",
+        "c": "Kanun çalışana da bir ay içinde bildirim yapmasını söyler. Çalışan bildirmese bile bu durum onun aleyhine kanıt sayılmaz."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 8. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK e-Bildirge sistemi",
+        "url": "https://ebildirge.sgk.gov.tr/EBildirgeV2"
+      }
+    ]
+  },
+  {
+    "slug": "isten-ayrilis-bildirgesi-suresi-sgk",
+    "baslik": "SGK'ya işten ayrılış bildirimi kaç gün içinde yapılır?",
+    "ozet": "Çalışanın sözleşmesi bitince işveren bunu en geç 10 gün içinde SGK'ya bildirir. Bu yazı süreyi ve adımları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "işten ayrılış bildirgesi",
+      "sgk",
+      "bildirim süresi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Süre",
+        "paragraflar": [
+          "Çalışanın sigortalılığı iş sözleşmesinin bittiği tarihte sona erer. İşveren bunu en geç 10 gün içinde SGK'ya bildirir.",
+          "Bildirim sigortalı işten ayrılış bildirgesi ile yapılır. Bildirge e-Bildirge sisteminden verilir.",
+          "Süre, sözleşmenin bittiği tarihten başlar."
+        ]
+      },
+      {
+        "baslik": "Bildirim adımları",
+        "sirali": true,
+        "maddeler": [
+          "Sözleşmenin bittiği tarihi kesinleştirin.",
+          "Ayrılış nedenine uygun çıkış kodunu belirleyin.",
+          "Ayrılış ayına ait kazancı ve gün sayısını hazırlayın.",
+          "e-Bildirge sistemine girin.",
+          "İşten ayrılış bildirgesini doldurun ve gönderin.",
+          "Bildirge çıktısını özlük dosyasında saklayın."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Çıkış tarihi fesih belgesiyle aynı.",
+          "Çıkış kodu ayrılış nedeniyle uyumlu.",
+          "Bildirge 10 gün içinde gönderildi.",
+          "Gönderim belgesi saklandı."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Süreyi kaçırırsam ne olur?",
+        "c": "İdari para cezası uygulanabilir. Güncel tutarı SGK duyurularından öğrenin. Bildirimi yine de hemen yapın."
+      },
+      {
+        "s": "Kamu ile sözleşmeli personelde süre farklı mı?",
+        "c": "Bazı özel gruplar için süre 3 aydır. Özel sektör işvereni için süre 10 gündür."
+      },
+      {
+        "s": "Ayrılış bildirgesinde hangi kod kullanılır?",
+        "c": "Kod, ayrılış nedenine göre seçilir. Örneğin istifa için 03 kodu kullanılır. Güncel listeyi e-Bildirge sisteminden kontrol edin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 9. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK e-Bildirge sistemi",
+        "url": "https://ebildirge.sgk.gov.tr/EBildirgeV2"
+      }
+    ]
+  },
+  {
+    "slug": "is-kazasi-bildirimi-3-is-gunu",
+    "baslik": "İş kazası SGK'ya kaç gün içinde bildirilir?",
+    "ozet": "İşveren iş kazasını kolluğa hemen, SGK'ya en geç kazadan sonraki 3 iş günü içinde bildirir. Bu yazı adımları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "iş kazası",
+      "sgk bildirimi",
+      "iş sağlığı ve güvenliği"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İş kazası nedir?",
+        "paragraflar": [
+          "İş kazası, çalışanı hemen ya da sonradan bedenen veya ruhen engelli hâle getiren olaydır. Olay kanunda sayılan durumlardan birinde olmalıdır."
+        ],
+        "maddeler": [
+          "Çalışan işyerindeyken",
+          "İşveren adına yürütülen bir iş sırasında",
+          "Görevli olarak işyeri dışına gönderildiğinde",
+          "Emziren çalışan süt izni sırasındayken",
+          "İşverenin sağladığı taşıtla işe gidip gelirken"
+        ]
+      },
+      {
+        "baslik": "Bildirim adımları",
+        "sirali": true,
+        "maddeler": [
+          "Yaralıya hemen ilk yardım yapın ve sağlık ekibini çağırın.",
+          "Olayı o yerdeki kolluğa hemen bildirin.",
+          "Olayın yerini, saatini ve tanıklarını yazın.",
+          "İş kazası ve meslek hastalığı bildirgesini hazırlayın.",
+          "Bildirgeyi en geç kazadan sonraki 3 iş günü içinde SGK'ya verin.",
+          "Bildirim belgesini saklayın."
+        ]
+      },
+      {
+        "baslik": "Kaza işyeri dışında olduysa",
+        "paragraflar": [
+          "Kaza işverenin kontrolü dışındaki bir yerde olabilir. Bu durumda 3 iş günlük süre kazanın öğrenildiği tarihte başlar."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bildirim nasıl yapılır?",
+        "c": "Kanun bildirimi doğrudan ya da taahhütlü postayla yapmayı sayar. Uygulamada SGK'nın elektronik sistemi de kullanılır."
+      },
+      {
+        "s": "Kazanın iş kazası olup olmadığına kim karar verir?",
+        "c": "Gerekirse SGK soruşturma yapar. Gerçeğe aykırı bildirimde yapılan ödemeler bildirenden geri alınır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 13. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "sgk-meslek-hastaligi-bildirimi",
+    "baslik": "Meslek hastalığı nasıl ve ne zaman bildirilir?",
+    "ozet": "İşveren meslek hastalığını öğrendiği günden başlayarak 3 iş günü içinde SGK'ya bildirir. Bu yazı süreci anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "meslek hastalığı",
+      "sgk bildirimi",
+      "iş sağlığı ve güvenliği"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Meslek hastalığı nedir?",
+        "paragraflar": [
+          "Meslek hastalığı, çalışanın yaptığı işin niteliğinden doğan hastalıktır. Tekrarlanan bir neden ya da işin koşulları bu hastalığa yol açar.",
+          "Hastalık geçici ya da sürekli olabilir. Bedensel ya da ruhsal engellilik de bu tanıma girer.",
+          "Meslek hastalığına SGK Sağlık Kurulu karar verir. Karar, sağlık kurulu raporu ve tıbbi belgelerle verilir."
+        ]
+      },
+      {
+        "baslik": "Bildirim adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanın meslek hastalığına yakalandığını öğrendiğiniz tarihi not edin.",
+          "Sağlık raporunu ve tıbbi belgeleri toplayın.",
+          "İş kazası ve meslek hastalığı bildirgesini hazırlayın.",
+          "Bildirgeyi öğrendiğiniz günden başlayarak 3 iş günü içinde SGK'ya verin.",
+          "İşyeri hekimine ve iş güvenliği uzmanına bilgi verin.",
+          "Bildirim belgesini saklayın."
+        ]
+      },
+      {
+        "baslik": "Bildirim yapılmazsa",
+        "paragraflar": [
+          "İşveren bildirimi yapmayabilir ya da kasten eksik bildirebilir. Bu durumda SGK'nın yaptığı masraflar işverenden istenir.",
+          "Ödenen geçici iş göremezlik ödenekleri de işverenden istenir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan işten ayrıldıktan sonra hastalık çıkarsa ne olur?",
+        "c": "Hastalık eski işten kaynaklanıyorsa çalışan haklarından yararlanabilir. Bunun için yönetmelikteki süre aşılmamış olmalıdır."
+      },
+      {
+        "s": "Hastalığın işten kaynaklandığını nasıl anlarım?",
+        "c": "Buna işveren karar vermez. İşyeri hekiminize danışın ve SGK sürecini izleyin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "saglik-raporu-onayi-nasil-yapilir",
+    "baslik": "Çalışanın sağlık raporu SGK'da nasıl onaylanır?",
+    "ozet": "Raporlu çalışanın ödeneği için işveren çalışmadığına dair bildirimi SGK'nın vizite uygulamasından yapar. Bu yazı adımları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "rapor onayı",
+      "vizite",
+      "geçici iş göremezlik"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Rapor onayı ne demek?",
+        "paragraflar": [
+          "Uygulamada rapor onayı denen işlem, işverenin çalışmadığına dair bildirimidir. İşveren, çalışanın raporlu günlerde çalışmadığını SGK'ya bildirir.",
+          "SGK geçici iş göremezlik ödeneğini bu bildirimden sonra öder. Bu ödenek, rapor süresinde çalışana verilen paradır.",
+          "Rapor SGK sistemine kendiliğinden düşer. Yine de işverenin bildirimi gerekir."
+        ]
+      },
+      {
+        "baslik": "Bildirim adımları",
+        "sirali": true,
+        "maddeler": [
+          "SGK'nın vizite uygulamasına işyeri bilgilerinizle girin.",
+          "Raporlu çalışanların listesini açın.",
+          "İlgili raporun ayrıntısını görüntüleyin.",
+          "Çalışan raporlu günlerde çalışmadıysa çalışmadığına dair bildirimi yapın.",
+          "Bildirimi kaydedin ve çıktısını alın.",
+          "Raporlu günleri aylık bildirimde eksik gün olarak gösterin."
+        ]
+      },
+      {
+        "baslik": "Çalışan raporluyken çalıştıysa",
+        "paragraflar": [
+          "Bu durumda çalışmadığına dair bildirim yapılmaz. İşveren bağlı olduğu SGK merkezine başvurur.",
+          "Gerçeğe aykırı bildirim yapmayın. Bu durum işvereni sorumlu tutabilir."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Raporun tarihlerini kontrol ettiniz.",
+          "Çalışanın raporlu günlerde çalışmadığını doğruladınız.",
+          "Bildirimi vizite uygulamasında yaptınız.",
+          "Eksik günleri aylık bildirimde gösterdiniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bildirimi ne kadar sürede yapmalıyım?",
+        "c": "Bildirimi rapor bitince gecikmeden yapın. Güncel süreyi SGK duyurularından öğrenin."
+      },
+      {
+        "s": "Ödenek hangi günden başlar?",
+        "c": "Hastalıkta ödenek raporun üçüncü gününden başlar. İş kazası ve meslek hastalığında her gün için ödenir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK vizite uygulaması",
+        "url": "https://uyg.sgk.gov.tr/vizite/welcome.do"
+      },
+      {
+        "ad": "5510 sayılı Kanun, 18. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "muhtasar-ve-prim-hizmet-beyannamesi-nedir",
+    "baslik": "Muhtasar ve prim hizmet beyannamesi nedir?",
+    "ozet": "Muhtasar ve prim hizmet beyannamesi, vergi kesintilerini ve SGK prim bilgilerini tek bildirimde toplar. Bu yazı temel kuralları anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "ik"
+    ],
+    "etiketler": [
+      "muhtasar ve prim hizmet beyannamesi",
+      "muhsgk",
+      "aylık bildirim"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Beyanname nedir?",
+        "paragraflar": [
+          "Muhtasar ve prim hizmet beyannamesi kısaca MUHSGK diye anılır. İşveren bu beyannameyle iki işi birlikte yapar.",
+          "Birincisi, ücretlerden kesilen vergileri bildirir. İkincisi, çalışanların gün sayısını ve prime esas kazancını SGK'ya bildirir.",
+          "Beyanname vergi dairesine elektronik ortamda verilir. Kâğıtla verilmez."
+        ]
+      },
+      {
+        "baslik": "Beyannamede neler olur?",
+        "maddeler": [
+          "Her çalışanın o ayki çalışma gün sayısı",
+          "Prime esas kazanç",
+          "Eksik gün varsa nedeni ve sayısı",
+          "Ücretlerden yapılan vergi kesintileri"
+        ]
+      },
+      {
+        "baslik": "Hazırlık adımları",
+        "sirali": true,
+        "maddeler": [
+          "Ayın puantajını kapatın.",
+          "Bordroyu hazırlayın.",
+          "Eksik günleri ve nedenlerini belgeleyin.",
+          "Beyannameyi mali müşavirinizle kontrol edin.",
+          "Beyannameyi süresi içinde gönderin.",
+          "Tahakkuk eden prim ve vergiyi süresinde ödeyin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Eksik gün nedeni yanlış seçilir.",
+          "Ay içinde işe giren çalışanın gün sayısı yanlış yazılır.",
+          "Beyanname son güne bırakılır.",
+          "Tahakkuk eden prim zamanında ödenmez."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Beyanname hangi gün verilir?",
+        "c": "Beyanname kural olarak ilgili ayı izleyen ayın belirli bir gününe kadar verilir. Süreler zaman zaman uzatılır. Güncel tarihi GİB ve SGK duyurularından öğrenin."
+      },
+      {
+        "s": "Eksik gün belgelerini saklamalı mıyım?",
+        "c": "Evet. SGK isterse eksik günü ispatlayan belgeleri göstermeniz gerekir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 86. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK e-Bildirge sistemi",
+        "url": "https://ebildirge.sgk.gov.tr/EBildirgeV2"
+      }
+    ]
+  },
+  {
+    "slug": "aylik-prim-ve-hizmet-belgesi-duzeltme",
+    "baslik": "Aylık prim ve hizmet bildirimindeki hata nasıl düzeltilir?",
+    "ozet": "Aylık bildirimde gün sayısı ya da kazanç yanlış olabilir. Bu yazı hatayı fark edince izlemeniz gereken adımları anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "ik"
+    ],
+    "etiketler": [
+      "aylık prim ve hizmet belgesi",
+      "düzeltme",
+      "muhsgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Hangi hatalar olur?",
+        "maddeler": [
+          "Çalışanın gün sayısı eksik ya da fazla yazılır.",
+          "Prime esas kazanç yanlış yazılır.",
+          "Eksik gün nedeni yanlış seçilir.",
+          "Bir çalışan hiç bildirilmez.",
+          "Belge türü yanlış seçilir."
+        ]
+      },
+      {
+        "baslik": "Düzeltme adımları",
+        "sirali": true,
+        "maddeler": [
+          "Hatayı ve hangi aya ait olduğunu belirleyin.",
+          "Doğru bilgiyi bordro ve puantajla karşılaştırın.",
+          "Mali müşavirinizle düzeltme yolunu seçin.",
+          "Eksik bildirim için ek belge, hatalı bildirim için iptal belge kullanılabilir.",
+          "Düzeltmeyi SGK sisteminden ya da SGK merkezine başvurarak yapın.",
+          "Doğan fark prim varsa ödeyin.",
+          "Düzeltme belgelerini saklayın."
+        ]
+      },
+      {
+        "baslik": "Neden hızlı düzeltmeli?",
+        "paragraflar": [
+          "Hatalı bildirim çalışanın hizmet kaydını etkiler. Bu kayıt emeklilik ve raporlu gün ödeneği için önemlidir.",
+          "Geç düzeltme gecikme zammı ve idari para cezası doğurabilir. Güncel uygulamayı SGK duyurularından öğrenin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Geçmiş yıllara ait hata düzeltilebilir mi?",
+        "c": "Düzeltme yolu ve sonucu hatanın türüne göre değişir. Bağlı olduğunuz SGK merkezine ve mali müşavirinize danışın."
+      },
+      {
+        "s": "Çalışan hatayı kendisi fark ederse ne olur?",
+        "c": "Çalışan SGK'ya başvurabilir. Hatayı siz düzeltirseniz anlaşmazlık büyümez."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 86. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK e-Bildirge sistemi",
+        "url": "https://ebildirge.sgk.gov.tr/EBildirgeV2"
+      }
+    ]
+  },
+  {
+    "slug": "sgk-gec-bildirim-sonuclari",
+    "baslik": "SGK bildirimini geç yaparsanız ne olur?",
+    "ozet": "SGK bildirimlerini süresinde yapmamak idari para cezası ve ek masraf doğurabilir. Bu yazı hangi bildirimin hangi sonucu doğurduğunu anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "ik"
+    ],
+    "etiketler": [
+      "geç bildirim",
+      "idari para cezası",
+      "sgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Temel sonuç",
+        "paragraflar": [
+          "SGK'ya verilmesi gereken bildirimler süresinde verilmezse idari para cezası uygulanır. Bu ceza 5510 sayılı Kanunun 102. maddesine göre verilir.",
+          "Ceza tutarları her yıl değişir. Güncel tutarları SGK duyurularından öğrenin."
+        ]
+      },
+      {
+        "baslik": "Sürelere dikkat edilecek bildirimler",
+        "maddeler": [
+          "İşe giriş bildirgesi çalışan başlamadan önce verilir.",
+          "İşten ayrılış bildirgesi 10 gün içinde verilir.",
+          "İş kazası kazadan sonraki 3 iş günü içinde bildirilir.",
+          "Meslek hastalığı öğrenildiği günden başlayarak 3 iş günü içinde bildirilir.",
+          "İşyeri adresi başka ile taşınırsa 10 gün içinde bildirilir.",
+          "Aylık bildirim yasal süresi içinde verilir."
+        ]
+      },
+      {
+        "baslik": "Ek sonuçlar",
+        "paragraflar": [
+          "Meslek hastalığı bildirilmezse SGK'nın yaptığı masraflar işverenden istenir.",
+          "İşyeri bildirgesinin geç verilmesi kanundaki hak ve yükümlülükleri ortadan kaldırmaz."
+        ]
+      },
+      {
+        "baslik": "Gecikmeyi önleme adımları",
+        "sirali": true,
+        "maddeler": [
+          "Bütün bildirim sürelerini bir takvime yazın.",
+          "İşe giriş ve çıkışları İK ile muhasebe arasında aynı gün paylaşın.",
+          "Kaza ve rapor durumları için sorumlu bir kişi belirleyin.",
+          "Her ay bildirimleri gönderimden önce kontrol edin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Geç bildirimde ceza indirimi var mı?",
+        "c": "Bu konuda özel kurallar olabilir. Bir mali müşavire danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 8., 9., 11., 13., 14. ve 102. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isyeri-adres-degisikligi-sgk-bildirimi",
+    "baslik": "İşyeri adresi değişirse SGK'ya ne zaman bildirilir?",
+    "ozet": "İşyeri başka bir ile taşınırsa işyeri bildirgesi 10 gün içinde verilir. Aynı il içindeki taşınmada yazıyla bildirmek yeterlidir.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "girisimci"
+    ],
+    "etiketler": [
+      "işyeri adres değişikliği",
+      "işyeri bildirgesi",
+      "sgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İki farklı durum",
+        "paragraflar": [
+          "İşyeri başka bir ildeki adrese taşınabilir. Bu durumda işveren taşındığı tarihten sonraki 10 gün içinde işyeri bildirgesi verir.",
+          "İşyeri aynı il içinde başka bir SGK biriminin bölgesine taşınabilir. Bu durumda adres değişikliğini yazıyla bildirmek yeterlidir.",
+          "Taşınma çalışanların sigorta haklarını değiştirmez."
+        ]
+      },
+      {
+        "baslik": "Başka ile taşınırken adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Taşınma tarihini kesinleştirin.",
+          "Yeni adresin bilgilerini hazırlayın.",
+          "Yeni ildeki SGK birimine işyeri bildirgesi verin.",
+          "Bildirgeyi taşınmadan sonraki 10 gün içinde verin.",
+          "Yeni işyeri sicil bilgilerini mali müşavirinizle paylaşın."
+        ]
+      },
+      {
+        "baslik": "İşyeri devredilirse",
+        "paragraflar": [
+          "İşyeri ya da iş başka bir işverene devredilebilir. Yeni işveren devraldığı tarihten sonraki 10 gün içinde işyeri bildirgesi verir.",
+          "İşyeri miras yoluyla geçerse mirasçılar ölüm tarihinden başlayarak en geç 3 ay içinde bildirgeyi verir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Vergi dairesine bildirmek SGK'ya bildirmek sayılır mı?",
+        "c": "Hayır. SGK bildirimini ayrıca yapın. Şirket kuruluşundaki ticaret sicili bildirimi bunun istisnasıdır."
+      },
+      {
+        "s": "Bildirimi yapmazsam ne olur?",
+        "c": "İdari para cezası uygulanabilir. Güncel tutarı SGK duyurularından öğrenin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 11. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isyeri-kapanisi-bildirimi",
+    "baslik": "İşyeri kapanınca hangi bildirimler yapılır?",
+    "ozet": "İşyerini kalıcı olarak kapatan işveren bazı bildirimleri önceden, bazılarını kapanıştan sonra yapar. Bu yazı sırayı anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "girisimci"
+    ],
+    "etiketler": [
+      "işyeri kapanışı",
+      "sgk",
+      "toplu işten çıkarma"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Önceden yapılacak bildirim",
+        "paragraflar": [
+          "İşveren işyerini tamamen ve kalıcı olarak kapatabilir. Bu durumda en az 30 gün önceden ilgili bölge müdürlüğüne bildirim yapar.",
+          "Aynı bildirimi İŞKUR'a da yapar. Durumu işyerinde de ilan eder."
+        ]
+      },
+      {
+        "baslik": "Kapanış adımları",
+        "sirali": true,
+        "maddeler": [
+          "Kapanış tarihini belirleyin.",
+          "En az 30 gün önce bölge müdürlüğüne ve İŞKUR'a yazılı bildirim yapın.",
+          "Kapanışı işyerinde ilan edin.",
+          "Çalışanların ihbar süresini ve haklarını hesaplayın.",
+          "Kıdem tazminatı ve izin ücretlerini ödeyin.",
+          "Her çalışan için işten ayrılış bildirgesini 10 gün içinde verin.",
+          "Son ayın aylık bildirimini verin ve primleri ödeyin.",
+          "İşyeri kaydının kapatılması için bağlı olduğunuz SGK merkezine başvurun."
+        ]
+      },
+      {
+        "baslik": "Kayıtları saklayın",
+        "paragraflar": [
+          "İşyeri kapansa da kayıtları saklama yükümlülüğü sürer. İşveren işyeri defter ve belgelerini 10 yıl saklar.",
+          "Süre, belgenin ait olduğu yılı izleyen yılın başından başlar."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kapanıştan sonra yeniden çalışan alırsam ne olur?",
+        "c": "İşveren 6 ay içinde aynı iş için çalışan alırsa uygun olanları öncelikle çağırır."
+      },
+      {
+        "s": "Vergi kaydını da kapatmalı mıyım?",
+        "c": "Evet, ancak bu ayrı bir işlemdir. Bir mali müşavire danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 29. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun, 9. ve 86. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "kimlik-bildirimi-emniyet-jandarma",
+    "baslik": "Çalışanın kimlik bildirimi emniyete ya da jandarmaya nasıl yapılır?",
+    "ozet": "Kimlik Bildirme Kanunu, işyerlerinin çalışanlarını kolluğa bildirmesini ister. Bu yazı süreleri ve adımları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "kimlik bildirimi",
+      "emniyet",
+      "jandarma"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kimlik bildirimi nedir?",
+        "paragraflar": [
+          "Kimlik bildirimi, işyerinde çalışan kişilerin kolluğa bildirilmesidir. Kolluk, bölgeye göre emniyet ya da jandarmadır.",
+          "Bu yükümlülük 1774 sayılı Kimlik Bildirme Kanununda yazılıdır. SGK bildiriminden ayrı bir yükümlülüktür."
+        ]
+      },
+      {
+        "baslik": "Süreler",
+        "maddeler": [
+          "Ticaret ve sanat amacı güden işyerlerinde bildirim 3 gün içinde yapılır.",
+          "Otel, pansiyon ve benzeri konaklama yerlerinde bildirim 24 saat içinde yapılır.",
+          "Çalışan işten ayrılınca da aynı süre içinde bildirim yapılır."
+        ]
+      },
+      {
+        "baslik": "Bildirim adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanın kimliğini resmî belgeyle doğrulayın.",
+          "Kimlik bildirme belgesini doldurun.",
+          "Belgeyi süresi içinde en yakın kolluk birimine verin.",
+          "Kâğıtla verecekseniz önce muhtara onaylatın.",
+          "İsterseniz bildirimi elektronik ortamda yapın.",
+          "Bildirim belgesini saklayın."
+        ]
+      },
+      {
+        "baslik": "Kimliği belirsiz kişi",
+        "paragraflar": [
+          "Kimliğini resmî belgeyle ispat edemeyen kişi işyerinde çalıştırılamaz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Elektronik bildirimde muhtar onayı gerekir mi?",
+        "c": "Hayır. Elektronik bildirimde muhtar onayı aranmaz. Kolluk bilgiyi muhtarla paylaşır."
+      },
+      {
+        "s": "Konaklama tesisi çalışanlarına kimlik kartı verilir mi?",
+        "c": "Evet. Kolluğa bildirilen çalışana işletici bir kimlik kartı verir."
+      },
+      {
+        "s": "SGK bildirimi kimlik bildiriminin yerine geçer mi?",
+        "c": "Hayır. Kimlik bildirimi ayrı bir kanuna dayanır. İki bildirimi de ayrı ayrı yapın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "1774 sayılı Kimlik Bildirme Kanunu, 4., 6. ve 9. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1774&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "iskur-aylik-isgucu-cizelgesi",
+    "baslik": "İŞKUR aylık işgücü çizelgesini kim, ne zaman verir?",
+    "ozet": "Aynı ilde en az 10 işçi çalıştıran özel sektör işvereni her ay işgücü çizelgesi verir. Süre takip eden ayın sonudur.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "işgücü çizelgesi",
+      "işkur",
+      "aylık bildirim"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kim vermek zorunda?",
+        "paragraflar": [
+          "Aynı il sınırları içinde en az 10 işçi çalıştıran özel sektör işvereni çizelge verir. En az 1 işçi çalıştıran kamu kurumları da çizelge verir.",
+          "Dayanak 4904 sayılı Kanunun 21. maddesidir. İŞKUR bu maddeye göre işverenlerden bilgi ister."
+        ]
+      },
+      {
+        "baslik": "Ne zaman verilir?",
+        "paragraflar": [
+          "Çizelge her ay verilir. İşveren ilgili aya ait çizelgeyi takip eden ayın sonuna kadar verir.",
+          "Örneğin Kasım ayının çizelgesi en geç Aralık ayının son gününe kadar verilir.",
+          "Çizelge İŞKUR'un internet sitesinden verilir."
+        ]
+      },
+      {
+        "baslik": "Çizelge verme adımları",
+        "sirali": true,
+        "maddeler": [
+          "İŞKUR sistemine işveren olarak giriş yapın.",
+          "İşyerinizi seçin.",
+          "Ayın işgücü bilgilerini girin.",
+          "Bilgileri SGK kayıtlarıyla karşılaştırın.",
+          "Çizelgeyi onaylayıp gönderin.",
+          "Gönderim kaydını saklayın."
+        ]
+      },
+      {
+        "baslik": "Neden önemli?",
+        "paragraflar": [
+          "Çizelge, engelli çalıştırma yükümlülüğünün takibinde de kullanılır. Bu yükümlülük 4857 sayılı Kanunun 30. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Aynı ildeki toplam işçi sayısını saydınız.",
+          "Çizelgeyi takip eden ayın sonuna kadar verdiniz.",
+          "Bilgileri SGK kayıtlarıyla karşılaştırdınız.",
+          "Gönderim kaydını sakladınız."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Birden fazla işyerim varsa ne olur?",
+        "c": "Aynı ildeki işyerlerinin toplam işçi sayısına bakılır. Ayrıntı için İŞKUR il müdürlüğüne danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İŞKUR işgücü çizelgesi sayfası",
+        "url": "https://www.iskur.gov.tr/isveren/isgucu-cizelgesi/"
+      },
+      {
+        "ad": "4904 sayılı Kanun, 21. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4904&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "iskur-acik-is-bildirimi",
+    "baslik": "İŞKUR'a açık iş bildirimi nasıl yapılır?",
+    "ozet": "İşveren boş pozisyonunu İŞKUR'a bildirerek aday bulabilir. Bu yazı kaydı ve işgücü istemi oluşturmayı anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "açık iş",
+      "işkur",
+      "eleman arama"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Açık iş nedir?",
+        "paragraflar": [
+          "Açık iş, işyerinde doldurulmayı bekleyen boş pozisyondur. İŞKUR'da bu ilana işgücü istemi denir.",
+          "İşveren açık işini İŞKUR'a bildirirse kurum uygun adayları önerebilir."
+        ]
+      },
+      {
+        "baslik": "Bildirim adımları",
+        "sirali": true,
+        "maddeler": [
+          "İŞKUR sistemine önce bireysel kullanıcı olarak üye olun.",
+          "Sonra işveren kaydınızı yapın.",
+          "Kayıtta güncel SGK ve vergi numaranızı kullanın.",
+          "İşveren olarak sisteme girin.",
+          "İşgücü istemi oluşturun.",
+          "Pozisyonun görevini, şartlarını ve çalışma yerini yazın.",
+          "Gelen adayları değerlendirin."
+        ]
+      },
+      {
+        "baslik": "İnternet kullanmak istemezseniz",
+        "paragraflar": [
+          "İşveren İŞKUR il müdürlüğü ya da hizmet merkezi aracılığıyla da talepte bulunabilir.",
+          "Kayıt işlemini kurum personeli de açabilir."
+        ]
+      },
+      {
+        "baslik": "Engelli çalıştırma yükümlülüğü",
+        "paragraflar": [
+          "50 ya da daha fazla işçi çalıştıran özel sektör işvereni engelli çalıştırmakla yükümlüdür.",
+          "Bu yükümlülük için İŞKUR'dan aday talep edebilirsiniz. Güncel oranları 4857 sayılı Kanunun 30. maddesinden kontrol edin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Açık iş bildirmek zorunlu mu?",
+        "c": "Yükümlülük işverenin durumuna göre değişebilir. Güncel kuralları İŞKUR il müdürlüğüne sorun."
+      },
+      {
+        "s": "İlanda nelere dikkat etmeliyim?",
+        "c": "İlanda ayrımcılık içeren şartlar yazmayın. Örneğin cinsiyet ya da din şartı koymayın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İŞKUR eleman arama sayfası",
+        "url": "https://www.iskur.gov.tr/isveren/eleman-arama/"
+      },
+      {
+        "ad": "İŞKUR işveren sıkça sorulan sorular",
+        "url": "https://www.iskur.gov.tr/sikca-sorulan-sorular/isveren/"
+      }
+    ]
+  },
+  {
+    "slug": "sgk-isyeri-borc-sorgulama",
+    "baslik": "SGK işyeri borcu nasıl sorgulanır?",
+    "ozet": "İşveren SGK'ya olan borcunu e-Devlet'ten ya da SGK İşveren Sistemi'nden sorgulayabilir. Bu yazı adımları anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "girisimci"
+    ],
+    "etiketler": [
+      "sgk borç sorgulama",
+      "borcu yoktur belgesi",
+      "e-devlet"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Sorgulama yolları",
+        "maddeler": [
+          "e-Devlet'teki \"İşyeri Kaydı / Borcu Yoktur Belgesi Sorgulama\" hizmeti",
+          "SGK'nın e-SGK portalındaki İşveren Sistemi uygulaması",
+          "Bağlı olduğunuz SGK merkezine başvuru"
+        ]
+      },
+      {
+        "baslik": "e-Devlet ile sorgulama adımları",
+        "sirali": true,
+        "maddeler": [
+          "e-Devlet'e kendi kimlik bilgilerinizle girin.",
+          "\"İşyeri Kaydı / Borcu Yoktur Belgesi Sorgulama\" hizmetini açın.",
+          "İşyerinizi seçin.",
+          "Tescil ve borç durumunu görüntüleyin.",
+          "Gerekirse barkodlu belgeyi indirin."
+        ]
+      },
+      {
+        "baslik": "İşveren Sistemi ne gösterir?",
+        "paragraflar": [
+          "İşveren Sistemi işyerinin sicil numarasını ve borç durumunu gösterir. Tahsilat ve teşvik bilgileri de burada görülür.",
+          "Bu sisteme e-SGK şifresiyle girilir. Şifreyi e-Bildirge kullanıcısı olan kişi kullanır."
+        ]
+      },
+      {
+        "baslik": "Neden düzenli sorgulamalı?",
+        "paragraflar": [
+          "Prim borcu gecikme zammı doğurur. Borç bazı teşviklerden yararlanmayı da engelleyebilir.",
+          "Kamu ihalelerinde borcu yoktur belgesi istenebilir. Her ay ödemeden sonra borç durumunu kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Her ay ödemeden sonra borç durumuna baktınız.",
+          "Gecikme zammı olup olmadığını kontrol ettiniz.",
+          "Gerekirse barkodlu belgeyi indirdiniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Borcu yoktur belgesi ne işe yarar?",
+        "c": "Belge, işyerinin SGK'ya borcu olmadığını gösterir. Örneğin ihalelerde istenebilir."
+      },
+      {
+        "s": "Borç tutarı yanlış görünüyorsa ne yapmalıyım?",
+        "c": "Bağlı olduğunuz SGK merkezine başvurun. Mali müşavirinizle ödeme kayıtlarını karşılaştırın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "e-Devlet İşyeri Kaydı / Borcu Yoktur Belgesi Sorgulama",
+        "url": "https://www.turkiye.gov.tr/sosyal-guvenlik-isyeri-kaydi-borcu-yoktur-belgesi-sorgulama"
+      },
+      {
+        "ad": "SGK İşveren Sistemi",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/Isveren-Sistemi-2026-11-12-02-05-30"
+      }
+    ]
+  },
+  {
+    "slug": "e-bildirge-sifresi-nasil-alinir",
+    "baslik": "e-Bildirge şifresi nasıl alınır?",
+    "ozet": "e-Bildirge şifresi, SGK bildirimlerini internetten yapmak için gerekir. Bu yazı şifrenin e-Devlet üzerinden nasıl alındığını anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "girisimci"
+    ],
+    "etiketler": [
+      "e-bildirge",
+      "e-sgk şifresi",
+      "sgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "e-Bildirge nedir?",
+        "paragraflar": [
+          "e-Bildirge, SGK bildirimlerinin internetten yapıldığı sistemdir. İşe giriş, işten ayrılış ve aylık bildirimler buradan yapılır.",
+          "Sisteme girmek için kullanıcı adı, sistem şifresi ve işyeri şifresi gerekir."
+        ]
+      },
+      {
+        "baslik": "Şifre alma adımları",
+        "sirali": true,
+        "maddeler": [
+          "İşyeri tescili sırasında e-Bildirge kullanıcısının bilgilerini girin.",
+          "İşveren ya da yönetici, e-Devlet'e gelen sözleşme onayını verir.",
+          "e-Bildirge kullanıcısı da e-Devlet'e gelen onayı verir.",
+          "Kullanıcı e-Devlet'te SGK e-SGK Şifre hizmetini açar.",
+          "Kullanıcı şifresini bu ekrandan görüntüler."
+        ]
+      },
+      {
+        "baslik": "Kullanıcıyı değiştirmek",
+        "paragraflar": [
+          "Şifreyi kullanan kişi değişebilir. Örneğin mali müşaviriniz değişebilir.",
+          "Kullanıcı değişikliği e-Devlet'teki işyeri bildirgesi uygulamasından yapılır.",
+          "Eski kullanıcının erişimini zamanında kapatın."
+        ]
+      },
+      {
+        "baslik": "Güvenlik",
+        "maddeler": [
+          "Şifreyi e-postayla ya da mesajla paylaşmayın.",
+          "Şifreyi yalnız yetkili kişi kullansın.",
+          "Kullanıcı değiştiğinde değişikliği hemen yapın."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Şifremi unutursam ne yapmalıyım?",
+        "c": "Şifreyi e-Devlet'teki e-SGK Şifre ekranından yeniden görüntüleyebilirsiniz. Sorun sürerse SGK merkezine başvurun."
+      },
+      {
+        "s": "Kâğıt başvuru hâlâ geçerli mi?",
+        "c": "Güncel yol e-Devlet'tir. Özel durumlar için bağlı olduğunuz SGK merkezine danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-SGK Uygulamaları ve e-SGK Şifre",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-SGK-Uygulamalari-ve-E-SGK-Sifre-2026-11-12-02-28-50"
+      },
+      {
+        "ad": "SGK e-Bildirge sistemi",
+        "url": "https://ebildirge.sgk.gov.tr/EBildirgeV2"
+      }
+    ]
+  },
+  {
+    "slug": "isyeri-bildirgesi-ne-zaman-verilir",
+    "baslik": "İşyeri bildirgesi ne zaman verilir?",
+    "ozet": "İşveren işyeri bildirgesini en geç ilk çalışanı başlattığı gün SGK'ya verir. Şirket kuruluşunda bu bildirim kendiliğinden yapılabilir.",
+    "kitle": [
+      "isveren",
+      "girisimci",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "işyeri bildirgesi",
+      "işyeri tescili",
+      "ilk çalışan"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Genel kural",
+        "paragraflar": [
+          "İşyeri bildirgesi, işyerinin SGK'ya kaydedilmesi için verilen belgedir. İşveren bildirgeyi en geç sigortalı çalıştırmaya başladığı gün verir.",
+          "Şirket kuruluşu ticaret siciline bildirilmiş olabilir. Bu bildirim SGK'ya yapılmış sayılır ve ayrıca bildirge gerekmez.",
+          "Ticaret sicili bu bilgiyi en geç 10 gün içinde SGK'ya iletir."
+        ]
+      },
+      {
+        "baslik": "Başka durumlar",
+        "maddeler": [
+          "Şirketin türü değişirse ya da şirket birleşirse bildirge verilir.",
+          "Adi şirkete yeni ortak alınırsa bildirge 10 gün içinde verilir.",
+          "İşyeri başka ile taşınırsa bildirge 10 gün içinde verilir.",
+          "İşyeri devredilirse yeni işveren 10 gün içinde bildirge verir."
+        ]
+      },
+      {
+        "baslik": "İlk çalışan öncesi adımlar",
+        "sirali": true,
+        "maddeler": [
+          "İşyerinizin SGK'da tescilli olup olmadığını kontrol edin.",
+          "Tescil yoksa işyeri bildirgesini verin.",
+          "İşyeri sicil numaranızı alın.",
+          "e-Bildirge şifrenizi alın.",
+          "Çalışanın işe giriş bildirgesini başlamadan önce verin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bildirge geç verilirse çalışanın hakları kaybolur mu?",
+        "c": "Hayır. Geç verilmesi kanundaki hak ve yükümlülükleri ortadan kaldırmaz. İdari para cezası ise uygulanabilir."
+      },
+      {
+        "s": "Alt işveren nasıl bildirim yapar?",
+        "c": "Alt işveren, sözleşmesini sunarak SGK'dan özel bir numara alır. Çalışanlarını asıl işverenin dosyasından bildirir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 11. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-bildirimi-ve-belgeleri",
+    "baslik": "Eksik gün nasıl bildirilir, hangi belgeler saklanır?",
+    "ozet": "Çalışan ay içinde bazı günler çalışmadıysa işveren eksik gün nedenini aylık bildirimde gösterir. Bu yazı belgeleri anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "eksik gün",
+      "aylık bildirim",
+      "sgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Eksik gün nedir?",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde çalışmadığı ve ücret almadığı gündür. Örneğin ücretsiz izin ve raporlu günler eksik gündür.",
+          "İşveren eksik gün nedenini ve sayısını o ayın bildiriminde gösterir. Bu bildirim muhtasar ve prim hizmet beyannamesiyle yapılır."
+        ]
+      },
+      {
+        "baslik": "Bildirim adımları",
+        "sirali": true,
+        "maddeler": [
+          "Ay içinde çalışılmayan günleri puantajdan belirleyin.",
+          "Her günün nedenini yazın.",
+          "Nedeni gösteren belgeyi toplayın.",
+          "Doğru eksik gün nedenini seçin.",
+          "Gün sayısını aylık bildirimde gösterin.",
+          "Belgeleri özlük dosyasında saklayın."
+        ]
+      },
+      {
+        "baslik": "Saklanacak belge örnekleri",
+        "maddeler": [
+          "Ücretsiz izin dilekçesi",
+          "Sağlık raporu",
+          "Devamsızlık tutanağı",
+          "Kısmi süreli iş sözleşmesi"
+        ]
+      },
+      {
+        "baslik": "Belge yoksa",
+        "paragraflar": [
+          "SGK eksik gün belgelerini isteyebilir. Belge verilmezse ya da geçerli sayılmazsa SGK eksik bildirilen günler için belgeyi kendisi düzenler.",
+          "Bu durumda o günlerin primi işverenden alınır."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Eksik gün nedenlerinin listesini nereden bulurum?",
+        "c": "Güncel listeyi SGK e-Bildirge sisteminden ya da SGK duyurularından öğrenin."
+      },
+      {
+        "s": "Belgeleri ne kadar saklamalıyım?",
+        "c": "İşyeri kayıtları ilgili yılı izleyen yıl başından başlayarak 10 yıl saklanır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 86. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK e-Bildirge sistemi",
+        "url": "https://ebildirge.sgk.gov.tr/EBildirgeV2"
+      }
+    ]
+  },
+  {
+    "slug": "sgk-kayitlarini-saklama-suresi",
+    "baslik": "SGK için işyeri kayıtları kaç yıl saklanır?",
+    "ozet": "İşveren işyeri defter, kayıt ve belgelerini 10 yıl saklar. SGK isterse 15 gün içinde gösterir. Bu yazı ayrıntıları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "kayıt saklama",
+      "sgk denetimi",
+      "özlük dosyası"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Saklama süresi",
+        "paragraflar": [
+          "İşveren işyeri defter, kayıt ve belgelerini 10 yıl saklar. Süre, kaydın ait olduğu yılı izleyen yılın başından başlar.",
+          "Örneğin 2026 yılına ait bir belge 1 Ocak 2027 tarihinden başlayarak 10 yıl saklanır.",
+          "Kamu idareleri için süre 30 yıldır."
+        ]
+      },
+      {
+        "baslik": "Gösterme süresi",
+        "paragraflar": [
+          "SGK denetim görevlisi bu belgeleri isteyebilir. İşveren belgeleri 15 gün içinde göstermek zorundadır."
+        ]
+      },
+      {
+        "baslik": "Saklanacak belge örnekleri",
+        "maddeler": [
+          "İşe giriş ve işten ayrılış bildirgeleri",
+          "Bordrolar ve puantaj kayıtları",
+          "Eksik gün belgeleri",
+          "İzin kayıtları",
+          "İş kazası bildirimleri",
+          "Aylık bildirim ve ödeme belgeleri"
+        ]
+      },
+      {
+        "baslik": "Düzenli arşiv için adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Belgeleri yıl ve aya göre ayırın.",
+          "Her çalışan için ayrı özlük dosyası tutun.",
+          "Elektronik kopyaları güvenli bir yerde saklayın.",
+          "Kişisel verilere yalnız yetkili kişilerin erişmesini sağlayın.",
+          "Saklama süresi dolan belgeleri kurallara uygun imha edin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "İşyeri kapanırsa belgeler ne olur?",
+        "c": "Saklama yükümlülüğü sürer. Belgeleri 10 yıl boyunca saklayın."
+      },
+      {
+        "s": "İmha ederken neye dikkat etmeliyim?",
+        "c": "Kişisel veri içeren belgeleri güvenli yöntemle yok edin. Ayrıntı için KVKK rehberlerine bakın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 86. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ilk-kez-isci-alan-isyeri-bildirim-suresi",
+    "baslik": "İlk kez işçi alan işyerinde işe giriş bildirimi için ek süre var mı?",
+    "ozet": "SGK'ya ilk kez işyeri bildirgesi veren işyerinde ilk bir ay içinde başlayan çalışanlar o ayın sonuna kadar bildirilebilir.",
+    "kitle": [
+      "girisimci",
+      "isveren",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "ilk çalışan",
+      "işe giriş bildirgesi",
+      "yeni işyeri"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "Normalde çalışan işe başlamadan önce SGK'ya bildirilir. Yeni açılan işyerleri için kanun ek süre tanır.",
+          "İşyeri SGK'ya ilk kez işyeri bildirgesi veriyor olabilir. Bu işyerinde ilk sigortalının başladığı tarihten başlayarak bir aylık süre işler.",
+          "Bu bir ay içinde başlayan çalışanlar, bu sürenin sonuna kadar bildirilebilir. Bildirim süresinde yapılırsa önceden yapılmış sayılır."
+        ]
+      },
+      {
+        "baslik": "Örnek",
+        "paragraflar": [
+          "Yeni bir işyeri ilk çalışanını 10 Ocak'ta başlatır. Bir aylık süre 10 Şubat'ta dolar.",
+          "Bu sürede başlayan bütün çalışanlar en geç bu tarihe kadar bildirilebilir."
+        ]
+      },
+      {
+        "baslik": "Yeni işveren için adımlar",
+        "sirali": true,
+        "maddeler": [
+          "İşyeri bildirgesini en geç ilk çalışanın başladığı gün verin.",
+          "İlk çalışanın başlama tarihini not edin.",
+          "Bir aylık sürenin bitiş tarihini hesaplayın.",
+          "Bu sürede başlayan herkesi sürenin bitişinden önce bildirin.",
+          "Sonraki çalışanları başlamadan önce bildirin."
+        ]
+      },
+      {
+        "baslik": "Dikkat edin",
+        "paragraflar": [
+          "Ek süre yalnız ilk bir ay için geçerlidir. Bir ay dolduktan sonra genel kural uygulanır.",
+          "Ek süreye güvenip bildirimi son güne bırakmayın. Sistem sorunu süreyi kaçırmanıza yol açabilir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "İnşaat işyerinde kural farklı mı?",
+        "c": "İnşaat, balıkçılık ve tarım işyerlerinde bildirim en geç çalışmaya başlanan gün yapılabilir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 8. ve 11. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  }
+]

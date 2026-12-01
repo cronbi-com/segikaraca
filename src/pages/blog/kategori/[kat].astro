@@ -1,0 +1,27 @@
+---
+import Taban from '../../../layouts/Taban.astro';
+import SayfaBasi from '../../../components/SayfaBasi.astro';
+import Listeleme from '../../../components/Listeleme.astro';
+import { blogYazilari, blogKategorileri, stokGorsel } from '../../../lib/icerik';
+import { blogKarti, blogKategoriListesi, kitleListesi } from '../../../lib/kartlar';
+
+export function getStaticPaths() {
+  return blogKategoriListesi().map((k) => ({ params: { kat: k.kod } }));
+}
+const kat = Astro.params.kat!;
+const bilgi = (blogKategorileri as Record<string, { ad: string; aciklama: string }>)[kat];
+const yazilar = blogYazilari.filter((b) => b.kategori === kat);
+---
+<Taban baslik={`${bilgi.ad}: blog yazıları`} aciklama={`${bilgi.aciklama} ${yazilar.length} yazı.`}>
+  <SayfaBasi baslik={bilgi.ad} etiket="Blog kategorisi" yollar={[{ ad: 'Blog', yol: '/blog/' }]} giris={bilgi.aciklama}>
+    <img class="kat-gorsel" src={stokGorsel(kat)} alt="" width="1200" height="675" />
+  </SayfaBasi>
+  <section class="bolum bolum--ince">
+    <div class="kap">
+      <Listeleme tur="blog" kartlar={yazilar.map(blogKarti)} kategoriler={blogKategoriListesi()} seciliKategori={kat} kitleler={kitleListesi(yazilar)} tumYol="/blog/tum-yazilar/" />
+    </div>
+  </section>
+</Taban>
+<style>
+  .kat-gorsel { display: block; width: 100%; max-width: 44rem; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-top: var(--b-5); border-radius: var(--r-panel); }
+</style>

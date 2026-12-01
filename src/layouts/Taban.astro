@@ -31,6 +31,7 @@ const kanonik = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:url" content={kanonik} />
     <meta name="theme-color" content="#10272a" />
     <link rel="icon" href={y('/favicon.svg')} type="image/svg+xml" />
+    <link rel="sitemap" type="application/xml" href={y("/sitemap.xml")} />
     <script is:inline>
       document.documentElement.setAttribute('data-js', '');
       // Betik yüklenmezse gizli içerik 2,5 saniye sonra görünür olur.

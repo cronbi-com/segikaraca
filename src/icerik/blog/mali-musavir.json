@@ -1,0 +1,1264 @@
+[
+  {
+    "slug": "yeni-musteri-devralirken-sgk-kontrol-listesi",
+    "baslik": "Yeni müşteri devralırken SGK tarafında neleri kontrol etmelisiniz?",
+    "ozet": "Başka bir müşavirden gelen müşteride eski hatalar size kalabilir. Bu kontrol listesi ilk ayda bakmanız gerekenleri sıralar.",
+    "kitle": [
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "müşteri devri",
+      "sgk",
+      "kontrol listesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden ilk ay önemli?",
+        "paragraflar": [
+          "Devraldığınız müşteride eski bildirimler eksik olabilir. Eksik fark edilmezse sonraki aylara taşınır.",
+          "İlk ay yapılan kontrol, sorumluluğun nerede başladığını da gösterir."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "İşyeri sicil bilgileri doğru mu?",
+          "Çalışan listesi SGK kayıtlarıyla aynı mı?",
+          "Her çalışanın işe giriş bildirgesi verilmiş mi?",
+          "Son 12 ayın aylık bildirimleri eksiksiz mi?",
+          "İşyerinin prim borcu var mı?",
+          "Bekleyen istirahat raporu bildirimi var mı?",
+          "Yıllık izin kayıt belgeleri tutuluyor mu?",
+          "Özlük dosyalarında sözleşme ve onay belgeleri var mı?"
+        ]
+      },
+      {
+        "baslik": "Adım adım devir",
+        "sirali": true,
+        "maddeler": [
+          "Müşteriden yazılı devir talebi alın.",
+          "Eski müşavirden belgeleri liste karşılığı teslim alın.",
+          "Yukarıdaki kontrolleri yapın.",
+          "Bulduğunuz eksikleri müşteriye yazılı bildirin.",
+          "Eksiklerin düzeltme planını birlikte yapın."
+        ]
+      },
+      {
+        "baslik": "Hatırlatma",
+        "paragraflar": [
+          "İşveren SGK belgelerini 10 yıl saklar. Eski belgelerin nerede durduğunu devirde netleştirin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Eski dönemin hatası bana mı kalır?",
+        "c": "Bu, sözleşmenize ve olayın durumuna bağlıdır. Devirde bulduğunuz eksikleri yazılı bildirmek sizi korur. Karmaşık bir durumda bir avukata danışın."
+      },
+      {
+        "s": "Eski müşavir belge vermezse ne yapmalıyım?",
+        "c": "Belgeler işverene aittir. Müşteriden belgeleri eski müşavirden yazılı istemesini rica edin."
+      }
+    ]
+  },
+  {
+    "slug": "cok-musterili-buroda-bildirim-takvimi",
+    "baslik": "Birçok müşterinin bildirim takvimi nasıl yönetilir?",
+    "ozet": "Müşteri sayısı arttıkça son günler karışır. Tek bir ana takvim ve müşteri bazında görev listesi bu işi kolaylaştırır.",
+    "kitle": [
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "bildirim takvimi",
+      "büro yönetimi",
+      "son gün"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Takvimin omurgası",
+        "paragraflar": [
+          "Bazı süreler her müşteride aynıdır. Bunları ana takvime bir kez yazın.",
+          "Bazı süreler olaya bağlıdır. Örneğin işten çıkış ya da iş kazası."
+        ],
+        "maddeler": [
+          "Aylık prim ve hizmet bilgisi izleyen ayın 26'sına kadar verilir.",
+          "İşe giriş bildirgesi çalışan işe başlamadan önce verilir.",
+          "İşten çıkış bildirgesi en geç 10 gün içinde verilir.",
+          "İş kazası SGK'ya en geç 3 iş günü içinde bildirilir.",
+          "Kâğıt defterlerin açılış onayı yeni dönemden önceki ayın sonuna kadar yapılır."
+        ]
+      },
+      {
+        "baslik": "Kurulum adımları",
+        "sirali": true,
+        "maddeler": [
+          "Sabit süreleri ana takvime yazın.",
+          "Her müşteri için ayrı bir görev listesi açın.",
+          "Her göreve bir sorumlu kişi atayın.",
+          "Son günden 5 gün önce hatırlatma kurun.",
+          "Ay sonunda tamamlanmayan görevleri gözden geçirin."
+        ]
+      },
+      {
+        "baslik": "Süre uzatmalarına dikkat",
+        "paragraflar": [
+          "Gelir İdaresi bazı aylarda beyanname süresini uzatabilir. Uzatma duyurusunu gördüğünüz gün takvimi güncelleyin.",
+          "Uzatmayı tahmin etmeyin. Resmî duyuruyu bekleyin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Takvimi hangi araçta tutmalıyım?",
+        "c": "Ekipteki herkesin görebildiği tek bir araç seçin. Aynı takvimin birden çok kopyası karışıklık yaratır."
+      },
+      {
+        "s": "Hatırlatma kaç gün önce gelmeli?",
+        "c": "Bu yazı 5 gün öneriyor. Müşterinin cevap hızına göre süreyi uzatabilirsiniz."
+      }
+    ]
+  },
+  {
+    "slug": "musteriden-ay-sonu-istenecek-veriler",
+    "baslik": "Müşteriden ay sonunda hangi veriler istenmeli?",
+    "ozet": "Doğru bordro ve bildirim için müşteriden düzenli veri almanız gerekir. Bu liste her ay sormanız gerekenleri toplar.",
+    "kitle": [
+      "mali-musavir",
+      "isveren"
+    ],
+    "etiketler": [
+      "ay sonu",
+      "bordro",
+      "veri toplama"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden liste?",
+        "paragraflar": [
+          "Aylık bildirimde her çalışanın gün sayısı ve kazancı yer alır. Eksik gün varsa nedeni de yazılır.",
+          "Bu bilgilerin kaynağı müşteridir. Liste olmadan bir kalem kolayca unutulur."
+        ]
+      },
+      {
+        "baslik": "Her ay istenecekler",
+        "maddeler": [
+          "Ay içinde işe giren ve işten çıkan çalışanlar",
+          "Her çalışanın çalıştığı gün sayısı",
+          "Ücretsiz izin ve devamsızlık günleri",
+          "İstirahat raporları",
+          "Fazla çalışma saatleri ve imzalı belgeleri",
+          "Prim, ikramiye ve yan ödemeler",
+          "Avans ve icra kesintileri",
+          "Kullanılan yıllık izinler"
+        ]
+      },
+      {
+        "baslik": "Toplama adımları",
+        "sirali": true,
+        "maddeler": [
+          "Müşteriye sabit bir form gönderin.",
+          "Formun son teslim gününü ayın son iş günü yapın.",
+          "Gelen veriyi önceki ayla karşılaştırın.",
+          "Tutarsızlık varsa müşteriyi hemen arayın.",
+          "Onaylanan veriyi tarihle birlikte saklayın."
+        ]
+      },
+      {
+        "baslik": "Not",
+        "paragraflar": [
+          "Formu her ay aynı tutun. Müşteri neyi ne zaman vereceğini öğrenir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Müşteri veriyi geç gönderirse ne yapmalıyım?",
+        "c": "Son günü baştan yazılı bildirin. Gecikmenin sonucunu da yazılı hatırlatın."
+      },
+      {
+        "s": "Eksik gün nedeni neden önemli?",
+        "c": "Aylık bildirimde eksik günün nedeni de yazılır. Yanlış neden, çalışanın haklarını ve teşvikleri etkileyebilir."
+      }
+    ]
+  },
+  {
+    "slug": "ise-giris-ve-cikis-bilgisini-zamaninda-almak",
+    "baslik": "Müşteriden işe giriş ve çıkış bilgisini zamanında nasıl alırsınız?",
+    "ozet": "İşe giriş bildirgesi işe başlamadan önce verilir. Müşteri haberi geç verirse süre kaçar. Bu yazı basit bir akış önerir.",
+    "kitle": [
+      "mali-musavir",
+      "isveren"
+    ],
+    "etiketler": [
+      "işe giriş",
+      "işten çıkış",
+      "müşteri iletişimi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Süreler",
+        "maddeler": [
+          "İşe giriş bildirgesi çalışan işe başlamadan önce verilir.",
+          "İnşaat, balıkçılık ve tarım işlerinde en geç işe başlanan gün verilir.",
+          "İşten çıkış bildirgesi en geç 10 gün içinde verilir."
+        ]
+      },
+      {
+        "baslik": "Sorun nerede çıkar?",
+        "paragraflar": [
+          "Müşteri çoğu zaman yeni çalışanı işe başladığı gün bildirir. O zaman giriş bildirgesi için süre geçmiş olur.",
+          "Geç bildirim idari para cezasına yol açabilir. Güncel tutarı SGK duyurularından öğrenin."
+        ]
+      },
+      {
+        "baslik": "Önerilen akış",
+        "sirali": true,
+        "maddeler": [
+          "Müşteriye tek sayfalık bir işe giriş formu verin.",
+          "Müşteri formu işe başlamadan en az bir gün önce gönderir.",
+          "Siz bildirgeyi verir ve onay belgesini müşteriye iletirsiniz.",
+          "Çıkışta müşteri son çalışma gününü ve çıkış nedenini yazılı bildirir.",
+          "Siz çıkış bildirgesini 10 gün dolmadan verirsiniz."
+        ]
+      },
+      {
+        "baslik": "Formda neler olmalı?",
+        "maddeler": [
+          "Ad, soyad ve kimlik numarası",
+          "İşe başlama tarihi",
+          "Görevi ve çalışma şekli",
+          "Ücret bilgisi"
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İlk kez işçi alan işyerinde süre farklı mı?",
+        "c": "Evet. İlk kez işyeri bildirgesi veren işyerinde ilk bir ayda başlayanlar için ayrı bir süre vardır. Ayrıntı için Kanunun 8. maddesine bakın."
+      },
+      {
+        "s": "Müşteri hafta sonu birini işe alırsa ne olur?",
+        "c": "Bildirge yine işe başlamadan önce verilir. Müşteriye hafta sonu işe alımları önceden bildirmesini söyleyin."
+      }
+    ]
+  },
+  {
+    "slug": "istirahat-raporu-bildirimini-musteriyle-yonetmek",
+    "baslik": "İstirahat raporu bildirimini müşteriyle nasıl yönetirsiniz?",
+    "ozet": "İşveren raporlu çalışanın çalışıp çalışmadığını SGK'ya elektronik ortamda bildirir. Bildirim süresi aylık bildirim süresine bağlıdır.",
+    "kitle": [
+      "mali-musavir",
+      "ik"
+    ],
+    "etiketler": [
+      "istirahat raporu",
+      "geçici iş göremezlik",
+      "sgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural nedir?",
+        "paragraflar": [
+          "Çalışan raporlu olunca SGK geçici iş göremezlik ödeneği öder. Bunun için işverenin bir bildirimi gerekir.",
+          "İşveren, çalışanın rapor süresinde çalışıp çalışmadığını bildirir. Bildirim elektronik ortamda yapılır.",
+          "Süre, raporun bittiği aya ait aylık bildirimin verilme süresidir."
+        ]
+      },
+      {
+        "baslik": "Bildirim yapılmazsa",
+        "paragraflar": [
+          "Bildirim yapılmaz ya da geç yapılırsa idari para cezası uygulanır. Güncel tutarı SGK duyurularından öğrenin.",
+          "Çalışanın ödeneği de gecikebilir."
+        ]
+      },
+      {
+        "baslik": "Müşteriyle iş akışı",
+        "sirali": true,
+        "maddeler": [
+          "Müşteri raporu aldığı gün size iletir.",
+          "Siz raporun başlangıç ve bitiş tarihini kaydedersiniz.",
+          "Müşteri çalışanın raporlu günlerde çalışmadığını yazılı onaylar.",
+          "Siz bildirimi süre dolmadan yaparsınız.",
+          "Bildirimin kaydını müşteriye gönderirsiniz."
+        ]
+      },
+      {
+        "baslik": "Rapor süreleri hakkında",
+        "paragraflar": [
+          "Ayakta tedavide tek hekim bir defada en çok 10 gün rapor verebilir. Kontrolle toplam süre 20 günü geçemez.",
+          "20 günü aşan raporu sağlık kurulu verir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan raporluyken çalıştıysa ne bildirilir?",
+        "c": "Bildirimde çalışanın çalıştığı belirtilir. Bu durum ödeneği etkiler. Emin değilseniz SGK birimine danışın."
+      },
+      {
+        "s": "Raporu kim düzenler?",
+        "c": "Rapor Sağlık Bakanlığınca yetkilendirilmiş hekim tarafından düzenlenir."
+      }
+    ]
+  },
+  {
+    "slug": "sgk-sistem-sifresi-ve-yetki-yonetimi",
+    "baslik": "SGK sistem şifresini ve yetkileri büroda nasıl yönetirsiniz?",
+    "ozet": "Müşterinin SGK şifresi büroda birden çok kişinin elinden geçebilir. Bu yazı şifreyi ve yetkiyi güvenli tutmanın yolunu anlatır.",
+    "kitle": [
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "e-bildirge",
+      "yetki",
+      "bilgi güvenliği"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden önemli?",
+        "paragraflar": [
+          "SGK'ya verilen belgeler elektronik ortamda gönderilir. Bu ortama e-sigorta denir.",
+          "Şifreyi kullanan kişi müşteri adına işlem yapar. Yanlış ellerde şifre ciddi zarar doğurur.",
+          "Aylık bildirimde meslek mensubunun adı ve oda kayıt numarası da yer alır."
+        ]
+      },
+      {
+        "baslik": "Temel kurallar",
+        "maddeler": [
+          "Şifreyi müşteriden yazılı yetkiyle alın.",
+          "Şifreyi e-posta ya da mesajla düz metin olarak saklamayın.",
+          "Şifreye kimin erişebildiğini bir listede tutun.",
+          "Çalışan bürodan ayrılınca şifreleri değiştirin.",
+          "Müşteriyle iş bitince şifrenin değiştirilmesini isteyin."
+        ]
+      },
+      {
+        "baslik": "Yetki işlemleri",
+        "paragraflar": [
+          "Yetki verme ve kaldırma yolu zamanla değişebilir. Güncel yolu SGK'nın işveren hizmetleri sayfasından öğrenin.",
+          "Emin olamadığınız durumda sosyal güvenlik merkezine sorun."
+        ]
+      },
+      {
+        "baslik": "Gerekçe",
+        "paragraflar": [
+          "KVKK 12. maddeye göre veri sorumlusu verinin güvenliği için önlem alır. Şifre güvenliği bu önlemlerin parçasıdır."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Şifreyi büroda kimler bilmeli?",
+        "c": "Yalnız işi yapan kişi ve yedeği bilmelidir. Erişim listesini her ay gözden geçirin."
+      },
+      {
+        "s": "Şifre çalınırsa ne yapmalıyım?",
+        "c": "Müşteriye hemen haber verin. Şifreyi değiştirin ve SGK birimine danışın."
+      }
+    ]
+  },
+  {
+    "slug": "muhsgk-hazirlik-adimlari",
+    "baslik": "Muhtasar ve prim hizmet beyannamesine nasıl hazırlanırsınız?",
+    "ozet": "MUHSGK genel olarak izleyen ayın 26'sına kadar verilir. Son güne bırakmamak için bu hazırlık adımlarını izleyin.",
+    "kitle": [
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "muhsgk",
+      "beyanname",
+      "bordro"
+    ],
+    "bolumler": [
+      {
+        "baslik": "MUHSGK nedir?",
+        "paragraflar": [
+          "MUHSGK, muhtasar ve prim hizmet beyannamesidir. Vergi kesintisi ile SGK prim ve hizmet bilgisi tek beyannamede verilir.",
+          "Özel işyerlerinde beyanname genel olarak izleyen ayın 26'sına kadar verilir. Gelir İdaresi bazı aylarda süreyi uzatabilir."
+        ]
+      },
+      {
+        "baslik": "Hazırlık adımları",
+        "sirali": true,
+        "maddeler": [
+          "Ay sonu verilerini müşteriden toplayın.",
+          "İşe giriş ve çıkışları SGK kayıtlarıyla karşılaştırın.",
+          "Eksik gün nedenlerini kontrol edin.",
+          "Bordroyu hazırlayın ve müşteriye onaylatın.",
+          "Teşvik uygunluğunu kontrol edin.",
+          "Beyannameyi son günden en az 3 gün önce gönderin.",
+          "Tahakkuku müşteriye ödeme günüyle birlikte iletin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Ay içinde çıkan çalışanı beyannameye yazmamak",
+          "Raporlu günleri eksik gün olarak işlememek",
+          "Geçen ayın düzeltmesini unutmak"
+        ]
+      },
+      {
+        "baslik": "Not",
+        "paragraflar": [
+          "Beyanname aylık prim ve hizmet belgesinin yerine geçer. Hata varsa düzeltme yolunu bir uzmanla birlikte değerlendirin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Beyanname son gün verilemezse ne olur?",
+        "c": "Geç verilen beyanname için idari para cezası uygulanabilir. Güncel tutarı SGK ve Gelir İdaresi duyurularından öğrenin."
+      },
+      {
+        "s": "Ayın 26'sı tatile denk gelirse ne olur?",
+        "c": "Süre uzatması olursa Gelir İdaresi duyurur. Tahmin yapmayın, duyuruyu izleyin."
+      }
+    ]
+  },
+  {
+    "slug": "musterinin-sgk-prim-borcunu-kontrol-etmek",
+    "baslik": "Müşterinin SGK prim borcunu neden her ay kontrol etmelisiniz?",
+    "ozet": "Ödenmemiş prim gecikme zammına yol açar. Teşvik ve bazı ödenekler de borçsuzluğa bağlı olabilir. Aylık kontrol bu riski azaltır.",
+    "kitle": [
+      "mali-musavir",
+      "isveren"
+    ],
+    "etiketler": [
+      "prim borcu",
+      "sgk",
+      "aylık kontrol"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "5510 sayılı Kanun 88. maddeye göre işveren primleri SGK'nın belirlediği son güne kadar öder.",
+          "İşveren çalışanın payını ücretten keser. Kendi payını da ekler ve birlikte öder."
+        ]
+      },
+      {
+        "baslik": "Borç neden önemli?",
+        "maddeler": [
+          "Geç ödenen prime gecikme cezası ve gecikme zammı eklenir.",
+          "Bazı teşviklerde borcun olmaması şartı aranır.",
+          "Borç büyüdükçe ödeme planı zorlaşır."
+        ]
+      },
+      {
+        "baslik": "Aylık kontrol adımları",
+        "sirali": true,
+        "maddeler": [
+          "Tahakkuku müşteriye ödeme günüyle iletin.",
+          "Ödeme gününden sonra ödemenin yapılıp yapılmadığını kontrol edin.",
+          "SGK sisteminde borç durumuna bakın.",
+          "Borç varsa müşteriye yazılı bildirin.",
+          "Bildirimin tarihini dosyada saklayın."
+        ]
+      },
+      {
+        "baslik": "Not",
+        "paragraflar": [
+          "Yapılandırma ya da taksit gibi konular karmaşık olabilir. Bu durumda SGK birimine danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Primi müşteri ödemezse müşavir sorumlu olur mu?",
+        "c": "Prim ödeme yükümlülüğü işverendedir. Sorumluluk sınırını müşteriyle yazılı sözleşmede belirleyin."
+      },
+      {
+        "s": "Borç kontrolünü ne zaman yapmalıyım?",
+        "c": "Ödeme gününden sonraki ilk iş gününde kontrol edin. Böylece gecikmeyi erken fark edersiniz."
+      },
+      {
+        "s": "İşyeri devredilirse eski borç ne olur?",
+        "c": "Kanunun 89. maddesine göre işyeri devralınırsa yeni işveren eski prim borcundan eski işverenle birlikte sorumludur."
+      }
+    ]
+  },
+  {
+    "slug": "tesvik-kontrolunu-aylik-rutine-eklemek",
+    "baslik": "Teşvik kontrolünü aylık rutine nasıl eklersiniz?",
+    "ozet": "Teşvik şartları değişebilir ve çalışana göre farklıdır. Her ay kısa bir kontrol, kaçan teşviki ve yanlış kullanımı önler.",
+    "kitle": [
+      "mali-musavir",
+      "isveren"
+    ],
+    "etiketler": [
+      "teşvik",
+      "sgk",
+      "aylık rutin"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden her ay?",
+        "paragraflar": [
+          "Teşvik şartları kanun değişikliğiyle değişebilir. Çalışanın durumu da ay içinde değişebilir.",
+          "Yanlış kullanılan teşvik geri istenebilir. Bu yüzden kontrol bir kerelik iş değildir."
+        ]
+      },
+      {
+        "baslik": "Aylık kontrol listesi",
+        "maddeler": [
+          "Yeni giren çalışanlar için uygun teşvik var mı?",
+          "Mevcut teşviklerin süresi doldu mu?",
+          "İşyerinin prim borcu var mı?",
+          "Bildirimler süresinde verildi mi?",
+          "Mevzuatta yeni bir değişiklik var mı?"
+        ]
+      },
+      {
+        "baslik": "Rutini kurma adımları",
+        "sirali": true,
+        "maddeler": [
+          "Her müşteri için teşvik tablosu açın.",
+          "Tabloya çalışanı, teşvik türünü ve bitiş ayını yazın.",
+          "Beyanname hazırlığından önce tabloyu gözden geçirin.",
+          "Değişikliği müşteriye yazılı bildirin."
+        ]
+      },
+      {
+        "baslik": "Güncel bilgi",
+        "paragraflar": [
+          "Teşviklerin güncel şartlarını SGK duyurularından öğrenin. Karmaşık bir durumda SGK birimine yazılı soru sorun."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Geçmiş aylar için teşvik kullanılabilir mi?",
+        "c": "Bu konu teşvikin türüne göre değişir. Karar vermeden önce SGK birimine yazılı danışın."
+      },
+      {
+        "s": "Teşvik tablosunu kim tutmalı?",
+        "c": "Müşteriden sorumlu kişi tutar. Yedek kişi de tabloyu okuyabilmelidir."
+      },
+      {
+        "s": "Teşvik bilgisini müşteriye nasıl anlatmalıyım?",
+        "c": "Kısa bir tabloyla anlatın. Tabloda çalışanı, teşviki ve bitiş ayını gösterin."
+      }
+    ]
+  },
+  {
+    "slug": "mali-musavir-burosunda-is-bolumu",
+    "baslik": "Mali müşavir bürosunda SGK işleri nasıl bölüşülür?",
+    "ozet": "Bir kişi her şeyi bilirse o kişi yokken iş durur. Net bir iş bölümü ve yedek kişi bu riski azaltır.",
+    "kitle": [
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "büro yönetimi",
+      "iş bölümü",
+      "verimlilik"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Sorun",
+        "paragraflar": [
+          "Küçük bürolarda işler çoğu zaman tek kişide toplanır. O kişi izne çıkınca süreler kaçabilir.",
+          "SGK sürelerinin çoğu kısadır. Örneğin işten çıkış bildirgesi 10 gün içinde verilir."
+        ]
+      },
+      {
+        "baslik": "Önerilen iş bölümü",
+        "maddeler": [
+          "Bir kişi müşteriden veri toplar.",
+          "Bir kişi bordro ve bildirimleri hazırlar.",
+          "Bir kişi gönderimden önce kontrol eder.",
+          "Müşavir son onayı verir."
+        ]
+      },
+      {
+        "baslik": "Kurulum adımları",
+        "sirali": true,
+        "maddeler": [
+          "Her müşteri için bir sorumlu ve bir yedek kişi belirleyin.",
+          "Her işin adımlarını kısa bir yönergeye yazın.",
+          "Yönergeyi herkesin erişebileceği yerde tutun.",
+          "Ayda bir yedek kişi işi bir kez kendisi yapsın.",
+          "Hataları ay sonunda birlikte konuşun."
+        ]
+      },
+      {
+        "baslik": "Gizlilik",
+        "paragraflar": [
+          "Herkes her müşterinin verisine erişmesin. Kişi yalnız işi için gereken veriyi görsün. KVKK 12. madde uygun güvenlik önlemi ister."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Küçük büroda dört kişi yoksa ne yapmalıyım?",
+        "c": "Bir kişi iki rolü üstlenebilir. Ama hazırlayan ve kontrol eden kişi farklı olsun."
+      },
+      {
+        "s": "Yönergeyi kim yazmalı?",
+        "c": "İşi en iyi bilen kişi yazsın. Yedek kişi yönergeyle işi bir kez deneyip eksikleri eklesin."
+      }
+    ]
+  },
+  {
+    "slug": "musteriye-hatirlatma-mesaji-ornekleri",
+    "baslik": "Müşteriye hatırlatma mesajı nasıl yazılır? Örneklerle",
+    "ozet": "Kısa ve net bir hatırlatma, müşterinin veriyi zamanında göndermesini sağlar. Bu yazıda kopyalayabileceğiniz örnekler var.",
+    "kitle": [
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "müşteri iletişimi",
+      "hatırlatma",
+      "örnek mesaj"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İyi bir hatırlatmanın özellikleri",
+        "maddeler": [
+          "Ne istendiğini tek cümleyle söyler.",
+          "Son günü açık yazar.",
+          "Neden gerekli olduğunu kısaca anlatır.",
+          "Nasıl gönderileceğini söyler."
+        ]
+      },
+      {
+        "baslik": "Örnek 1: Ay sonu verisi",
+        "paragraflar": [
+          "Merhaba. Kasım ayı bordrosu için çalışma gün bilgilerinize ihtiyacımız var. Lütfen formu 30 Kasım 2026 Pazartesi gününe kadar gönderin. Bilgi gelmezse bildirim gecikebilir."
+        ]
+      },
+      {
+        "baslik": "Örnek 2: Yeni çalışan",
+        "paragraflar": [
+          "Merhaba. Yeni çalışan alacaksanız bilgisini işe başlamadan önce gönderin. SGK bildirimi işe başlamadan önce yapılmalıdır. Form ektedir."
+        ]
+      },
+      {
+        "baslik": "Örnek 3: Rapor",
+        "paragraflar": [
+          "Merhaba. Raporlu çalışanınız varsa raporu bize iletin. Çalışanın rapor süresinde çalışmadığını da yazılı onaylayın. Bu bildirim süreye bağlıdır."
+        ]
+      },
+      {
+        "baslik": "Gönderim önerisi",
+        "paragraflar": [
+          "Mesajı son günden 5 gün önce gönderin. Cevap gelmezse son günden 2 gün önce arayın.",
+          "Mesajlarda kişisel veri paylaşmayın. Örneğin kimlik numarasını mesaja yazmayın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Mesajı hangi kanaldan göndermeliyim?",
+        "c": "Müşterinin en hızlı okuduğu kanalı seçin. Önemli hatırlatmanın yazılı kaydını saklayın."
+      },
+      {
+        "s": "Hatırlatmayı otomatik gönderebilir miyim?",
+        "c": "Gönderebilirsiniz. Mesajın içeriğini yine de her ay kontrol edin. Son gün değişmiş olabilir."
+      }
+    ]
+  },
+  {
+    "slug": "mali-musavir-musteri-verisi-ve-kvkk",
+    "baslik": "Mali müşavir müşteri verisini KVKK açısından nasıl korur?",
+    "ozet": "Büroda çalışanların kimlik, ücret ve sağlık bilgileri bulunur. KVKK bu verilerin güvenliği için önlem ister.",
+    "kitle": [
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "kvkk",
+      "veri güvenliği",
+      "müşteri verisi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Hangi veriler var?",
+        "paragraflar": [
+          "Bordro ve bildirim için çok kişisel veri gerekir. Kimlik numarası, ücret ve adres bunlardan bazılarıdır.",
+          "Rapor bilgisi sağlık verisidir. Sağlık verisi özel nitelikli kişisel veridir."
+        ]
+      },
+      {
+        "baslik": "Kanun ne ister?",
+        "paragraflar": [
+          "KVKK 12. maddeye göre veri sorumlusu teknik ve idari önlemleri alır. Amaç verinin hukuka aykırı işlenmesini ve erişilmesini önlemektir.",
+          "Veriyi başkası işlerse veri sorumlusu önlemler için o kişiyle birlikte sorumludur."
+        ]
+      },
+      {
+        "baslik": "Büro için kontrol listesi",
+        "maddeler": [
+          "Bilgisayarlarda güçlü parola ve ekran kilidi var mı?",
+          "Dosyalara yalnız yetkili kişiler erişebiliyor mu?",
+          "Yedekler düzenli alınıyor mu?",
+          "Kâğıt belgeler kilitli dolapta mı?",
+          "Süresi dolan veriler siliniyor mu?",
+          "Çalışanlar gizlilik konusunda bilgilendirildi mi?"
+        ]
+      },
+      {
+        "baslik": "Kaynak",
+        "paragraflar": [
+          "Kişisel Verileri Koruma Kurumu bir veri güvenliği rehberi yayımladı. Rehber önlemleri örneklerle anlatır.",
+          "Durumunuz karmaşıksa bir avukata danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "KVKK Kişisel Veri Güvenliği Rehberi",
+        "url": "https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/7512d0d4-f345-41cb-bc5b-8d5cf125e3a1.pdf"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Müşteri verisini e-postayla almak güvenli mi?",
+        "c": "Düz e-posta her zaman güvenli değildir. Şifreli dosya ya da güvenli paylaşım yolu kullanın."
+      },
+      {
+        "s": "Müşteriyle iş bitince veriyi ne yapmalıyım?",
+        "c": "Yasal saklama süresi devam ediyorsa belgeleri işverene teslim edin. Kendi kopyalarınızı güvenli şekilde silin."
+      }
+    ]
+  },
+  {
+    "slug": "is-kazasi-bildiriminde-mali-musavirin-rolu",
+    "baslik": "İş kazası bildiriminde mali müşavirin rolü nedir?",
+    "ozet": "İş kazası SGK'ya en geç 3 iş günü içinde bildirilir. Müşavir bu süreyi müşteriyle birlikte yakalamalıdır.",
+    "kitle": [
+      "mali-musavir",
+      "isveren"
+    ],
+    "etiketler": [
+      "iş kazası",
+      "sgk bildirimi",
+      "3 iş günü"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "5510 sayılı Kanun 13. maddeye göre işveren kazayı kolluğa hemen bildirir.",
+          "İşveren kazayı SGK'ya en geç kazadan sonraki 3 iş günü içinde bildirir.",
+          "Kaza işverenin kontrolü dışında olduysa süre kazanın öğrenildiği günden başlar."
+        ]
+      },
+      {
+        "baslik": "Müşavirin rolü",
+        "paragraflar": [
+          "Bildirim yükümlülüğü işverendedir. Müşavir çoğu zaman bildirimi işveren adına hazırlar.",
+          "Rolün sınırını müşteriyle yazılı olarak belirleyin."
+        ]
+      },
+      {
+        "baslik": "Kaza olunca adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Müşteri kazayı aynı gün size bildirir.",
+          "Siz kaza tarihini ve saatini kaydedersiniz.",
+          "Müşteri kazanın nasıl olduğunu yazılı anlatır.",
+          "Siz bildirimi 3 iş günü dolmadan hazırlar ve gönderirsiniz.",
+          "Bildirim kaydını müşteriye iletirsiniz."
+        ]
+      },
+      {
+        "baslik": "Sonrası",
+        "paragraflar": [
+          "Kazadan sonra risk değerlendirmesi yenilenir. Bunu müşteriye hatırlatın.",
+          "Kazanın iş kazası sayılıp sayılmayacağı tartışmalıysa bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16925&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Hafta sonu olan kaza için süre nasıl sayılır?",
+        "c": "Süre iş günüyle sayılır. Emin değilseniz bildirimi beklemeden hemen yapın."
+      },
+      {
+        "s": "Kaza işyeri dışında olursa süre ne zaman başlar?",
+        "c": "Kaza işverenin kontrolü dışındaki bir yerde olursa süre kazanın öğrenildiği günden başlar."
+      },
+      {
+        "s": "Bildirim nasıl yapılır?",
+        "c": "Kanun bildirimin iş kazası bildirgesiyle yapılmasını ister. Bildirim doğrudan ya da taahhütlü postayla da yapılabilir. Güncel elektronik yolu SGK'dan öğrenin."
+      }
+    ]
+  },
+  {
+    "slug": "mali-musavir-yil-sonu-kontrol-listesi",
+    "baslik": "Mali müşavir için yıl sonu SGK ve iş hukuku kontrol listesi",
+    "ozet": "Yıl sonunda defter onayı, fazla çalışma sınırı ve izin kayıtları gibi işler birikir. Bu liste aralık ayında bakılacakları toplar.",
+    "kitle": [
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "yıl sonu",
+      "kontrol listesi",
+      "defter onayı"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden aralık?",
+        "paragraflar": [
+          "Bazı sınırlar yıllıktır. Bazı onayların son günü de yıl sonudur.",
+          "Aralıkta yapılan kontrol yeni yılı temiz başlatır."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Kâğıt defterlerin açılış onayı yapıldı mı? Takvim yılı dönemde son gün 31 Aralık'tır.",
+          "Hiçbir çalışan yılda 270 saat fazla çalışma sınırını aştı mı?",
+          "Fazla çalışma onayları özlük dosyasında mı?",
+          "Yıllık izin kayıt belgeleri güncel mi?",
+          "Risk değerlendirmesinin yenileme tarihi yaklaştı mı?",
+          "İSG eğitimlerinin tekrar tarihi geldi mi?",
+          "Saklama süresi dolan belgeler belirlendi mi?"
+        ]
+      },
+      {
+        "baslik": "Uygulama adımları",
+        "sirali": true,
+        "maddeler": [
+          "Aralığın ilk haftasında listeyi müşterilere gönderin.",
+          "Eksikleri müşteri bazında bir tabloya yazın.",
+          "Acil olanları önce çözün.",
+          "Yeni yılın takvimini hazırlayın."
+        ]
+      },
+      {
+        "baslik": "Not",
+        "paragraflar": [
+          "Vergi tarafındaki yıl sonu işleri ayrıca vardır. Bu liste SGK ve iş hukuku tarafına odaklanır."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Elektronik defter tutan müşteride açılış onayı gerekir mi?",
+        "c": "Hayır. Ticaret Kanununa göre elektronik defterlerde açılış onayı aranmaz."
+      },
+      {
+        "s": "270 saat aşıldıysa ne yapmalıyım?",
+        "c": "Bu durum kanuna aykırıdır. Müşteriye yazılı bildirin ve bir iş hukuku avukatına danışmasını önerin."
+      }
+    ]
+  },
+  {
+    "slug": "sgk-denetiminde-hazir-olunmasi-gereken-belgeler",
+    "baslik": "SGK denetiminde hangi belgeler hazır olmalı?",
+    "ozet": "SGK denetim memuru istediğinde işveren belgeleri 15 gün içinde gösterir. Bu liste hazır tutmanız gerekenleri sayar.",
+    "kitle": [
+      "mali-musavir",
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "sgk denetimi",
+      "belge ibrazı",
+      "kontrol listesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "5510 sayılı Kanun 86. maddeye göre işveren işyeri belgelerini 10 yıl saklar.",
+          "SGK denetim memuru isterse belgeler 15 gün içinde gösterilir.",
+          "Elektronik kayıtlar için gerekli sistem ve şifreler de denetime açılır."
+        ]
+      },
+      {
+        "baslik": "Hazır tutulacak belgeler",
+        "maddeler": [
+          "İşe giriş ve çıkış bildirgeleri",
+          "Aylık bildirimler ve tahakkuklar",
+          "Ücret bordroları ve ödeme kayıtları",
+          "İş sözleşmeleri",
+          "Puantaj ve fazla çalışma belgeleri",
+          "Yıllık izin kayıt belgeleri",
+          "İstirahat raporları ve bildirimleri"
+        ]
+      },
+      {
+        "baslik": "Hazırlık adımları",
+        "sirali": true,
+        "maddeler": [
+          "Belgeleri yıla ve aya göre sıralayın.",
+          "Eksik belgeleri listeleyin.",
+          "Eksikleri müşteriyle tamamlayın.",
+          "Denetim yazısını alınca 15 günlük süreyi takvime yazın."
+        ]
+      },
+      {
+        "baslik": "Not",
+        "paragraflar": [
+          "Denetimde bir aykırılık bulunursa itiraz yolları vardır. Bu konuda bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Belgeler elektronik ortamda saklanabilir mi?",
+        "c": "Evet, elektronik kayıt tutulabilir. Denetimde bu kayıtlar ve okumak için gereken şifreler gösterilir."
+      },
+      {
+        "s": "15 gün ne zaman başlar?",
+        "c": "Süre, denetim memurunun belgeyi istediği günden başlar. Yazının tarihini hemen kaydedin."
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikista-musteriden-istenecek-bilgiler",
+    "baslik": "İşten çıkışta müşteriden hangi bilgileri istemelisiniz?",
+    "ozet": "Çıkış bildirgesi 10 gün içinde verilir. Doğru bildirim için çıkış tarihi ve nedeni başta olmak üzere birkaç bilgi gerekir.",
+    "kitle": [
+      "mali-musavir",
+      "ik"
+    ],
+    "etiketler": [
+      "işten çıkış",
+      "çıkış bildirgesi",
+      "müşteri iletişimi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Süre",
+        "paragraflar": [
+          "5510 sayılı Kanun 9. maddeye göre çıkış SGK'ya en geç 10 gün içinde bildirilir.",
+          "Aylık bildirimde de işten ayrılan çalışanın çıkış nedeni yer alır."
+        ]
+      },
+      {
+        "baslik": "İstenecek bilgiler",
+        "maddeler": [
+          "Son çalışma günü",
+          "Çıkış nedeni ve varsa yazılı belgesi",
+          "Kullanılmayan yıllık izin günleri",
+          "Ay içinde çalışılan gün sayısı",
+          "Son aya ait ek ödemeler"
+        ]
+      },
+      {
+        "baslik": "Adım adım",
+        "sirali": true,
+        "maddeler": [
+          "Müşteri çıkışı son çalışma gününden sonra hemen bildirir.",
+          "Siz çıkış nedenini belgeyle karşılaştırırsınız.",
+          "Siz çıkış bildirgesini 10 gün dolmadan verirsiniz.",
+          "Müşteri çalışana çalışma belgesi verir.",
+          "Siz son bordroyu hazırlarsınız."
+        ]
+      },
+      {
+        "baslik": "Dikkat",
+        "paragraflar": [
+          "Çıkış nedeni çalışanın haklarını etkileyebilir. Neden belirsizse müşteriyi bir iş hukuku avukatına yönlendirin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan haber vermeden işe gelmezse ne olur?",
+        "c": "Bu durumda çıkış tarihi ve nedeni tartışmalı olabilir. Bildirimden önce bir iş hukuku avukatına danışın."
+      },
+      {
+        "s": "Çıkış bildirgesi geç verilirse ne olur?",
+        "c": "Geç bildirim idari para cezasına yol açabilir. Güncel tutarı SGK duyurularından öğrenin."
+      },
+      {
+        "s": "Kullanılmayan izin ne olur?",
+        "c": "İş sözleşmesi bitince kullanılmayan yıllık izin ücreti ödenir. Hesap için izin kayıt belgesini kullanın."
+      }
+    ]
+  },
+  {
+    "slug": "musterinin-isg-surelerini-takip-etmek",
+    "baslik": "Müşterinin İSG sürelerini takip etmek müşavirin işi mi?",
+    "ozet": "İSG yükümlülüğü işverendedir. Ama risk değerlendirmesi ve eğitim süreleri müşavirin takviminde de durabilir.",
+    "kitle": [
+      "mali-musavir",
+      "isveren"
+    ],
+    "etiketler": [
+      "isg",
+      "takip",
+      "risk değerlendirmesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Sorumluluk kimde?",
+        "paragraflar": [
+          "İSG, iş sağlığı ve güvenliği demektir. 6331 sayılı Kanun bu yükümlülükleri işverene verir.",
+          "Müşavir bu işi yapmak zorunda değildir. Yine de hatırlatma müşteriye fayda sağlar."
+        ]
+      },
+      {
+        "baslik": "Takvime eklenebilecek süreler",
+        "maddeler": [
+          "Risk değerlendirmesi tehlike sınıfına göre 2, 4 veya 6 yılda bir yenilenir.",
+          "Acil durum planı da aynı sürelerle yenilenir.",
+          "Tatbikat genel olarak en geç yılda bir yapılır.",
+          "Temel İSG eğitimi işe başlamadan sonra en geç 3 ay içinde verilir.",
+          "Eğitim tehlike sınıfına göre 1, 2 veya 3 yılda bir tekrarlanır."
+        ]
+      },
+      {
+        "baslik": "Takip adımları",
+        "sirali": true,
+        "maddeler": [
+          "Müşteriden işyerinin tehlike sınıfını öğrenin.",
+          "Son risk değerlendirmesinin tarihini kaydedin.",
+          "Yenileme tarihinden 2 ay önce hatırlatma kurun.",
+          "Hatırlatmayı yazılı gönderin."
+        ]
+      },
+      {
+        "baslik": "Sınır",
+        "paragraflar": [
+          "Teknik İSG işlerini iş güvenliği uzmanı ve işyeri hekimi yapar. Müşavir yalnız takvim desteği verir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Çalışanların İSG Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=45087&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Tehlike sınıfı değişebilir mi?",
+        "c": "Faaliyet değişirse sınıf da değişebilir. Bu durumda süreleri yeniden hesaplayın."
+      },
+      {
+        "s": "Hatırlatmayı kime göndermeliyim?",
+        "c": "İşverene ve varsa iş güvenliği uzmanına gönderin. Gönderim tarihini kaydedin."
+      }
+    ]
+  },
+  {
+    "slug": "musteri-ozluk-dosyasi-eksiklerini-bulmak",
+    "baslik": "Müşterinin özlük dosyalarındaki eksikleri nasıl bulursunuz?",
+    "ozet": "Özlük dosyası denetimde ve anlaşmazlıkta ilk bakılan yerdir. Bu kontrol listesi en sık eksik kalan belgeleri sayar.",
+    "kitle": [
+      "mali-musavir",
+      "ik"
+    ],
+    "etiketler": [
+      "özlük dosyası",
+      "kontrol listesi",
+      "denetim"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "İş Kanunu 75. maddeye göre işveren her çalışan için özlük dosyası tutar.",
+          "Dosyada kanunların istediği bütün belge ve kayıtlar saklanır. Yetkili memur isterse dosya gösterilir."
+        ]
+      },
+      {
+        "baslik": "En sık eksik kalan belgeler",
+        "maddeler": [
+          "İmzalı iş sözleşmesi",
+          "Fazla çalışma onayı",
+          "İmzalı fazla çalışma belgesi",
+          "İSG işe başlama eğitimi tutanağı",
+          "Temel İSG eğitimi belgesi",
+          "KVKK aydınlatma kaydı",
+          "Yıllık izin kayıtları"
+        ]
+      },
+      {
+        "baslik": "Kontrol adımları",
+        "sirali": true,
+        "maddeler": [
+          "Müşteriden çalışan listesini alın.",
+          "Her çalışan için listeyi tek tek işaretleyin.",
+          "Eksikleri müşteriye tek bir tabloyla gönderin.",
+          "Bir ay sonra tabloyu yeniden kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Gizlilik",
+        "paragraflar": [
+          "İşveren çalışan hakkındaki bilgileri dürüstlük kuralına göre kullanır. Gizli kalması gereken bilgiyi açıklamaz. Kontrolü bu kurala uyarak yapın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Kanununa İlişkin Fazla Çalışma ve Fazla Sürelerle Çalışma Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6249&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "Bakanlık İSG eğitimleri uygulama rehberi",
+        "url": "https://www.csgb.gov.tr/Media/5cgjmjgo/%C3%A7al%C4%B1%C5%9Fanlar%C4%B1n-i%C5%9F-sa%C4%9Fl%C4%B1%C4%9F%C4%B1-ve-g%C3%BCvenli%C4%9Fi-e%C4%9Fitimleri-uygulama-rehberi.pdf"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Özlük dosyası elektronik tutulabilir mi?",
+        "c": "Bakanlığın İSG eğitim rehberi eğitim belgelerinin elektronik arşivlenebileceğini söyler. Diğer belgeler için bir uzmana danışın."
+      },
+      {
+        "s": "Kontrolü ne sıklıkla yapmalıyım?",
+        "c": "Yılda en az bir kez yapın. Yeni çalışan girişlerinde de dosyayı hemen kontrol edin."
+      },
+      {
+        "s": "Eksik fazla çalışma onayı sonradan alınabilir mi?",
+        "c": "Yönetmelik onayın ihtiyaç doğduğunda alınabileceğini söyler. Geçmiş dönem için bir iş hukuku avukatına danışın."
+      }
+    ]
+  }
+]

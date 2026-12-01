@@ -1,0 +1,15 @@
+---
+import Taban from '../../layouts/Taban.astro';
+import SayfaBasi from '../../components/SayfaBasi.astro';
+import Listeleme from '../../components/Listeleme.astro';
+import { blogYazilari } from '../../lib/icerik';
+import { blogKarti, blogKategoriListesi, kitleListesi } from '../../lib/kartlar';
+---
+<Taban baslik="Bütün blog yazıları" aciklama={`İşveren, İK ve mali müşavirler için ${blogYazilari.length} rehber yazısı. Kategoriye, okura ve konuya göre süzün.`}>
+  <SayfaBasi baslik="Bütün blog yazıları" yollar={[{ ad: 'Blog', yol: '/blog/' }]} giris="Kategoriyi ve okuru seçin. Ya da aradığınız kelimeyi yazın." />
+  <section class="bolum bolum--ince">
+    <div class="kap">
+      <Listeleme tur="blog" kartlar={blogYazilari.map(blogKarti)} kategoriler={blogKategoriListesi()} kitleler={kitleListesi()} tumYol="/blog/tum-yazilar/" />
+    </div>
+  </section>
+</Taban>

@@ -1,0 +1,1756 @@
+[
+  {
+    "slug": "is-sozlesmesi",
+    "terim": "İş sözleşmesi",
+    "kisa": "İş sözleşmesi, işçinin bağımlı olarak çalışmayı, işverenin de ücret ödemeyi üstlendiği sözleşmedir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 8. madde iş sözleşmesini tanımlar. Bağımlı çalışma, işçinin işverenin talimatıyla iş görmesi demektir.",
+          "Kanunda aksi yazmıyorsa sözleşme özel bir şekle bağlı değildir. Sözlü anlaşma da iş sözleşmesi kurar."
+        ]
+      },
+      {
+        "baslik": "Yazılı sözleşme ne zaman zorunlu?",
+        "maddeler": [
+          "Süresi bir yıl ya da daha uzun olan sözleşme yazılı yapılmalıdır.",
+          "Belirli süreli sözleşme yazılı yapılmalıdır.",
+          "Uzaktan çalışma ve çağrı üzerine çalışma sözleşmesi yazılı yapılmalıdır."
+        ]
+      },
+      {
+        "baslik": "Yazılı sözleşme yoksa",
+        "paragraflar": [
+          "İşveren en geç iki ay içinde işçiye yazılı bir belge verir. Belgede çalışma koşulları, çalışma süresi ve temel ücret yazılır. Ücret ödeme dönemi ve fesih kuralları da yazılır.",
+          "Süresi bir ayı geçmeyen belirli süreli sözleşmede bu kural uygulanmaz.",
+          "İş sözleşmesi belgeleri damga vergisinden ve harçlardan muaftır."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Her çalışanla yazılı sözleşme yapmalı mıyım?",
+        "c": "Her durumda zorunlu değildir. Yine de yazılı sözleşme anlaşmazlığı önler. Sözleşmeyi yazılı yapmanızı öneririz."
+      }
+    ],
+    "ilgili": [
+      "belirli-sureli-is-sozlesmesi",
+      "belirsiz-sureli-is-sozlesmesi",
+      "deneme-suresi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 8. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belirli-sureli-is-sozlesmesi",
+    "terim": "Belirli süreli iş sözleşmesi",
+    "kisa": "Belirli süreli iş sözleşmesi, belli bir sürenin dolması ya da belli bir işin bitmesi gibi nesnel bir koşula bağlı sözleşmedir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 11. madde bu sözleşmeyi düzenler. Sözleşme nesnel bir koşula bağlanır. Örneğin bir inşaatın bitmesi ya da belli bir projenin tamamlanması böyle bir koşuldur.",
+          "Belirli süreli sözleşme yazılı yapılmalıdır."
+        ]
+      },
+      {
+        "baslik": "Zincirleme sözleşme",
+        "paragraflar": [
+          "Zincirleme sözleşme, belirli süreli sözleşmelerin üst üste yenilenmesidir. Esaslı bir neden yoksa bu yapılamaz.",
+          "Esaslı neden olmadan sözleşme yenilenirse sözleşme baştan belirsiz süreli sayılır. Esaslı nedene dayanan zincirleme sözleşme belirli süreli kalır."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "maddeler": [
+          "Belirli süreli çalışana, belirsiz süreli çalışana göre esaslı neden olmadan farklı davranılamaz.",
+          "Süre dolunca sözleşme kendiliğinden biter.",
+          "Esaslı nedenin olup olmadığı tartışmalıysa bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belirsiz-sureli-is-sozlesmesi",
+      "is-sozlesmesi",
+      "esit-davranma-ilkesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 5. ve 11. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belirsiz-sureli-is-sozlesmesi",
+    "terim": "Belirsiz süreli iş sözleşmesi",
+    "kisa": "Belirsiz süreli iş sözleşmesi, bir bitiş süresine bağlı olmayan sözleşmedir. İş hayatında en sık görülen sözleşme türüdür.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 11. maddeye göre iş ilişkisi bir süreye bağlı değilse sözleşme belirsiz sürelidir.",
+          "Taraflar süre konusunda bir şey yazmazsa sözleşme belirsiz süreli sayılır."
+        ]
+      },
+      {
+        "baslik": "Sözleşme nasıl biter?",
+        "maddeler": [
+          "Taraflardan biri bildirim süresine uyarak feshedebilir.",
+          "Taraflardan biri haklı nedenle hemen feshedebilir.",
+          "Taraflar anlaşarak sözleşmeyi bitirebilir.",
+          "İşçinin ölümüyle sözleşme sona erer."
+        ]
+      },
+      {
+        "baslik": "İş güvencesi",
+        "paragraflar": [
+          "İş güvencesi yalnız belirsiz süreli sözleşmeyle çalışanlara uygulanır. Şartları sağlanırsa işveren sözleşmeyi geçerli bir nedene dayanarak feshetmelidir.",
+          "İşveren fesih bildirimini yazılı yapmalı ve nedeni açıkça yazmalıdır."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Sözleşmede süre yazmazsa ne olur?",
+        "c": "Sözleşme belirsiz süreli sayılır. Fesih için bildirim süreleri uygulanır."
+      }
+    ],
+    "ilgili": [
+      "belirli-sureli-is-sozlesmesi",
+      "ihbar-suresi",
+      "is-guvencesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 11., 17. ve 18. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "deneme-suresi",
+    "terim": "Deneme süresi",
+    "kisa": "Deneme süresi, işçi ile işverenin birbirini tanıdığı ilk dönemdir. En çok iki ay olabilir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 15. madde deneme süresini düzenler. Taraflar sözleşmeye deneme kaydı koyabilir.",
+          "Deneme süresi en çok iki aydır. Toplu iş sözleşmesi bu süreyi dört aya kadar uzatabilir."
+        ]
+      },
+      {
+        "baslik": "Deneme süresinde fesih",
+        "maddeler": [
+          "İki taraf da sözleşmeyi bildirim süresi beklemeden feshedebilir.",
+          "Bu fesihte tazminat ödenmez.",
+          "İşçinin çalıştığı günlerin ücreti ve diğer hakları ödenir."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "paragraflar": [
+          "Deneme kaydını sözleşmeye yazılı koyun. Kayıt yoksa deneme süresi uygulanmaz.",
+          "Deneme süresi yıllık izin hesabında çalışılmış sayılır. Çünkü kanun yıllık izin için süreyi işe başlama gününden başlatır."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Deneme süresinde SGK girişi yapılır mı?",
+        "c": "Evet. Deneme süresi de çalışmadır. Çalışanı işe başladığı gün sigortalı yapın."
+      }
+    ],
+    "ilgili": [
+      "is-sozlesmesi",
+      "ihbar-suresi",
+      "yillik-ucretli-izin"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 15. ve 53. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ihbar-suresi",
+    "terim": "İhbar süresi (bildirim süresi)",
+    "kisa": "İhbar süresi, belirsiz süreli sözleşmeyi bitirmek isteyen tarafın diğer tarafa önceden haber vermesi gereken süredir.",
+    "bolumler": [
+      {
+        "baslik": "Süreler",
+        "paragraflar": [
+          "İş Kanunu 17. madde süreleri işçinin kıdemine göre belirler. Kıdem, işçinin o işyerinde çalıştığı süredir."
+        ],
+        "maddeler": [
+          "İşi altı aydan az sürmüşse süre iki haftadır.",
+          "İşi altı aydan bir buçuk yıla kadar sürmüşse süre dört haftadır.",
+          "İşi bir buçuk yıldan üç yıla kadar sürmüşse süre altı haftadır.",
+          "İşi üç yıldan fazla sürmüşse süre sekiz haftadır."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "maddeler": [
+          "Bu süreler en az sürelerdir. Sözleşmeyle artırılabilir.",
+          "Süreye uymayan taraf ihbar tazminatı öder.",
+          "İşveren sürenin ücretini peşin ödeyerek sözleşmeyi hemen bitirebilir.",
+          "Bildirim süresinde işçiye yeni iş arama izni verilir."
+        ]
+      },
+      {
+        "baslik": "Kimler için geçerli?",
+        "paragraflar": [
+          "İhbar süresi hem işçi hem işveren için geçerlidir. İstifa eden işçi de bu süreye uymalıdır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ihbar-tazminati",
+      "yeni-is-arama-izni",
+      "belirsiz-sureli-is-sozlesmesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 17. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ihbar-tazminati",
+    "terim": "İhbar tazminatı",
+    "kisa": "İhbar tazminatı, bildirim süresine uymadan sözleşmeyi bitiren tarafın, bu sürenin ücreti kadar ödediği tazminattır.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 17. madde bu tazminatı düzenler. Bildirim şartına uymayan taraf, bildirim süresinin ücreti kadar tazminat öder.",
+          "Bu kural iki taraf için de geçerlidir. Süreye uymadan ayrılan işçi de işverene ihbar tazminatı öder."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "sirali": true,
+        "maddeler": [
+          "İşçinin kıdemine göre bildirim süresini bulun.",
+          "Bu sürenin gün sayısını hesaplayın.",
+          "Gün sayısını günlük ücretle çarpın.",
+          "Sonuçtan gelir vergisi ve damga vergisini düşün."
+        ]
+      },
+      {
+        "baslik": "Ne zaman ödenmez?",
+        "maddeler": [
+          "Haklı nedenle hemen fesihte ödenmez.",
+          "Deneme süresindeki fesihte ödenmez.",
+          "Belirli süreli sözleşme süresi dolup bittiğinde ödenmez."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "İhbar tazminatında zamanaşımı ne kadardır?",
+        "c": "Beş yıldır. Bu süre İş Kanunu ek 3. maddede yazar."
+      }
+    ],
+    "ilgili": [
+      "ihbar-suresi",
+      "kidem-tazminati",
+      "kotuniyet-tazminati"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 17. madde ve ek 3. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "kidem-tazminati",
+    "terim": "Kıdem tazminatı",
+    "kisa": "Kıdem tazminatı, sözleşme kanunda sayılan bir nedenle bitince işçiye her tam çalışma yılı için ödenen tazminattır.",
+    "bolumler": [
+      {
+        "baslik": "Hangi kanunda?",
+        "paragraflar": [
+          "Kıdem tazminatı eski 1475 sayılı İş Kanunu 14. maddededir. Bu madde hâlâ yürürlüktedir.",
+          "İşveren her tam yıl için işçiye otuz günlük ücreti tutarında tazminat öder. Bir yıldan artan süre için de aynı orandan ödeme yapılır."
+        ]
+      },
+      {
+        "baslik": "Ne zaman ödenir?",
+        "maddeler": [
+          "İşveren sözleşmeyi ahlak ve iyiniyete aykırı haller dışında bir nedenle feshederse ödenir.",
+          "İşçi sözleşmeyi haklı nedenle feshederse ödenir.",
+          "İşçi askerlik için ayrılırsa ödenir.",
+          "İşçi emeklilik için ayrılırsa ödenir.",
+          "Kadın işçi evlendikten sonra bir yıl içinde ayrılırsa ödenir.",
+          "İşçi ölürse mirasçılarına ödenir."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "paragraflar": [
+          "Hesap son ücret üzerinden yapılır. Düzenli yardımlar ücrete eklenir. Buna giydirilmiş ücret denir.",
+          "Kıdem tazminatının bir tavanı vardır. Güncel tavanı Çalışma ve Sosyal Güvenlik Bakanlığı duyurularından öğrenin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "İstifa eden işçi kıdem tazminatı alır mı?",
+        "c": "Haklı bir nedeni yoksa çoğunlukla alamaz. Emeklilik ve askerlik gibi kanundaki istisnalar ayrıdır. Bir iş hukuku avukatına danışın."
+      }
+    ],
+    "ilgili": [
+      "ihbar-tazminati",
+      "isci-icin-hakli-neden",
+      "isveren-icin-hakli-neden"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "1475 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "is-guvencesi",
+    "terim": "İş güvencesi",
+    "kisa": "İş güvencesi, şartları sağlayan işçinin sözleşmesinin yalnız geçerli bir nedenle feshedilebilmesidir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler yararlanır?",
+        "paragraflar": [
+          "İş Kanunu 18. madde iş güvencesini düzenler. Üç şartın birlikte sağlanması gerekir."
+        ],
+        "maddeler": [
+          "İşyerinde otuz ya da daha fazla işçi çalışmalıdır.",
+          "İşçinin en az altı aylık kıdemi olmalıdır.",
+          "İşçi belirsiz süreli sözleşmeyle çalışmalıdır."
+        ]
+      },
+      {
+        "baslik": "İşverenin yükümlülükleri",
+        "maddeler": [
+          "İşveren feshi geçerli bir nedene dayandırmalıdır.",
+          "Fesih bildirimini yazılı yapmalıdır.",
+          "Fesih nedenini açık ve kesin yazmalıdır.",
+          "Davranış veya verim nedeniyle fesihte önce işçinin savunmasını almalıdır."
+        ]
+      },
+      {
+        "baslik": "İstisna",
+        "paragraflar": [
+          "Yer altı işlerinde çalışan işçilerde altı aylık kıdem şartı aranmaz.",
+          "İş güvencesi olan işçi feshe itiraz edebilir. İşe iade için önce arabulucuya başvurur."
+        ]
+      }
+    ],
+    "ilgili": [
+      "gecerli-neden",
+      "ise-iade",
+      "savunma-alma"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 18., 19. ve 20. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Otuz işçi sayısına hangi işyerleri girer?",
+        "c": "Kanun, işverenin aynı iş kolundaki işyerlerinde çalışan toplam işçi sayısına bakar. Hesaptan emin olmazsanız bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "gecerli-neden",
+    "terim": "Geçerli neden",
+    "kisa": "Geçerli neden, iş güvencesi olan işçinin sözleşmesini feshetmek için işverenin dayanması gereken nedendir.",
+    "bolumler": [
+      {
+        "baslik": "Geçerli neden türleri",
+        "paragraflar": [
+          "İş Kanunu 18. madde üç tür geçerli neden sayar."
+        ],
+        "maddeler": [
+          "İşçinin yeterliliğinden kaynaklanan neden. Örneğin işin gerektirdiği verimi gösterememek.",
+          "İşçinin davranışından kaynaklanan neden. Örneğin uyarıya rağmen işi aksatmak.",
+          "İşletmenin, işyerinin veya işin gereklerinden kaynaklanan neden. Örneğin bir bölümün kapanması."
+        ]
+      },
+      {
+        "baslik": "Geçerli neden sayılmayanlar",
+        "maddeler": [
+          "Sendikaya üye olmak ya da sendikal faaliyete katılmak.",
+          "Haklarını aramak için resmî makamlara başvurmak.",
+          "Irk, renk, cinsiyet, medeni hal ve aile yükümlülükleri.",
+          "Hamilelik, doğum, din ve siyasi görüş."
+        ]
+      },
+      {
+        "baslik": "İspat",
+        "paragraflar": [
+          "Feshin geçerli nedene dayandığını işveren ispat eder. İşçi feshin başka bir nedene dayandığını iddia ederse bunu işçi ispat eder. Nedeni ve kanıtları yazılı saklayın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "is-guvencesi",
+      "ise-iade",
+      "isveren-icin-hakli-neden"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 18. ve 20. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "savunma-alma",
+    "terim": "Savunma alma ve yazılı fesih bildirimi",
+    "kisa": "İşveren, davranış veya verim nedeniyle fesihten önce işçinin savunmasını almalı ve feshi yazılı bildirmelidir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 19. madde fesih usulünü düzenler. İşveren fesih bildirimini yazılı yapmak zorundadır. Fesih nedenini açık ve kesin yazmalıdır.",
+          "İşçinin davranışı veya verimiyle ilgili nedenle fesihte önce savunma alınır. Savunma alınmadan belirsiz süreli sözleşme bu nedenlerle feshedilemez."
+        ]
+      },
+      {
+        "baslik": "Adım adım",
+        "sirali": true,
+        "maddeler": [
+          "İddiaları yazılı olarak işçiye bildirin.",
+          "İşçiye savunma için makul bir süre verin.",
+          "Savunmayı yazılı alın ve özlük dosyasına koyun.",
+          "Fesih kararı verirseniz bildirimi yazılı yapın.",
+          "Bildirime fesih nedenini açıkça yazın."
+        ]
+      },
+      {
+        "baslik": "İstisna",
+        "paragraflar": [
+          "Ahlak ve iyiniyete aykırı hallerde işveren haklı nedenle hemen feshedebilir. Bu hak 19. maddeye rağmen saklıdır. Durum karmaşıksa bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "gecerli-neden",
+      "is-guvencesi",
+      "ozluk-dosyasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 19. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isci-icin-hakli-neden",
+    "terim": "İşçi için haklı neden",
+    "kisa": "İşçi için haklı neden, işçinin sözleşmeyi bildirim süresi beklemeden hemen feshedebildiği durumlardır.",
+    "bolumler": [
+      {
+        "baslik": "Kanunda sayılan nedenler",
+        "paragraflar": [
+          "İş Kanunu 24. madde bu nedenleri üç grupta toplar."
+        ],
+        "maddeler": [
+          "Sağlık nedenleri. Örneğin iş, işçinin sağlığı için tehlikeli hale gelirse.",
+          "Ahlak ve iyiniyete aykırı haller. Örneğin işveren işçiyi yanıltırsa ya da şerefine dokunursa.",
+          "İşveren işçiye cinsel tacizde bulunursa ya da tacize karşı önlem almazsa.",
+          "Ücret kanuna veya sözleşmeye uygun hesaplanmaz ya da ödenmezse.",
+          "Zorlayıcı nedenler. İşyerinde iş bir haftadan fazla durursa."
+        ]
+      },
+      {
+        "baslik": "Sonuçları",
+        "paragraflar": [
+          "Haklı nedenle fesheden işçi kıdem tazminatı alabilir. İşçi bildirim süresine uymak zorunda değildir.",
+          "Ahlak ve iyiniyete aykırı hallerde fesih hakkının bir kullanma süresi vardır."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ücretim geç ödendi, hemen ayrılabilir miyim?",
+        "c": "Ücretin ödenmemesi kanunda haklı neden olarak sayılır. Her olayın koşulu farklıdır. Ayrılmadan önce bir iş hukuku avukatına danışın."
+      }
+    ],
+    "ilgili": [
+      "isveren-icin-hakli-neden",
+      "hakli-nedenle-fesih-suresi",
+      "kidem-tazminati"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 24. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isveren-icin-hakli-neden",
+    "terim": "İşveren için haklı neden",
+    "kisa": "İşveren için haklı neden, işverenin sözleşmeyi bildirim süresi beklemeden hemen feshedebildiği durumlardır.",
+    "bolumler": [
+      {
+        "baslik": "Kanunda sayılan nedenler",
+        "paragraflar": [
+          "İş Kanunu 25. madde bu nedenleri dört grupta toplar."
+        ],
+        "maddeler": [
+          "Sağlık nedenleri. Örneğin işçinin kendi kusuruyla uzun süre hastalanması.",
+          "Ahlak ve iyiniyete aykırı haller. Örneğin hırsızlık ya da işverenin güvenini kötüye kullanma.",
+          "Zorlayıcı nedenler. İşçiyi bir haftadan fazla çalışmaktan alıkoyan durum.",
+          "İşçinin gözaltı veya tutukluluğu bildirim süresini aşarsa."
+        ]
+      },
+      {
+        "baslik": "Devamsızlık",
+        "paragraflar": [
+          "İzinsiz devamsızlık da ahlak ve iyiniyete aykırı haller arasındadır. İşçi izinsiz ve haklı nedeni olmadan ardı ardına iki iş günü gelmezse bu neden doğar.",
+          "Bir ayda iki kez tatil sonrası iş gününe gelmemek de sayılır. Bir ayda üç iş günü gelmemek de sayılır."
+        ]
+      },
+      {
+        "baslik": "Kıdem tazminatına etkisi",
+        "paragraflar": [
+          "Ahlak ve iyiniyete aykırı hallerle fesihte kıdem tazminatı ödenmez. Diğer haklı nedenlerde kıdem tazminatı ödenir. İşçi feshe itiraz ederek dava açabilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isci-icin-hakli-neden",
+      "hakli-nedenle-fesih-suresi",
+      "kidem-tazminati"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 25. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "hakli-nedenle-fesih-suresi",
+    "terim": "Haklı nedenle fesih hakkının kullanma süresi",
+    "kisa": "Ahlak ve iyiniyete aykırı bir davranışa dayanan fesih hakkı, öğrenmeden itibaren altı iş günü içinde kullanılmalıdır.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 26. madde süreyi belirler. Bu süre yalnız ahlak ve iyiniyete aykırı haller için geçerlidir.",
+          "Fesih hakkı iki süreden biri dolunca kullanılamaz."
+        ],
+        "maddeler": [
+          "Diğer tarafın davranışı öğrenildikten sonra altı iş günü geçerse.",
+          "Davranışın gerçekleşmesinden itibaren bir yıl geçerse."
+        ]
+      },
+      {
+        "baslik": "İstisna",
+        "paragraflar": [
+          "İşçi olaydan maddi çıkar sağlamışsa bir yıllık süre uygulanmaz. Altı iş günlük süre yine geçerlidir."
+        ]
+      },
+      {
+        "baslik": "Ne yapmalısınız?",
+        "maddeler": [
+          "Olayı öğrendiğiniz tarihi yazılı kaydedin.",
+          "Gerekirse savunma alın ve kararınızı hızlı verin.",
+          "Süreyi kaçırırsanız haklı nedenle fesih hakkınızı kaybedebilirsiniz.",
+          "Süre hesabında emin olmazsanız bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isveren-icin-hakli-neden",
+      "isci-icin-hakli-neden",
+      "savunma-alma"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 26. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Altı iş günü hangi günden başlar?",
+        "c": "Süre, diğer tarafın davranışı öğrenildiği günden başlar. Bu yüzden öğrenme tarihini yazılı kaydedin."
+      }
+    ]
+  },
+  {
+    "slug": "toplu-isci-cikarma",
+    "terim": "Toplu işçi çıkarma",
+    "kisa": "Toplu işçi çıkarma, işverenin bir ay içinde kanunda yazan sayıda işçinin sözleşmesini işletme gereği feshetmesidir.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman toplu sayılır?",
+        "paragraflar": [
+          "İş Kanunu 29. madde sınırları belirler. Fesihler bir aylık süre içinde aynı ya da farklı tarihlerde olabilir."
+        ],
+        "maddeler": [
+          "İşyerinde 20 ile 100 işçi varsa, en az 10 işçinin çıkarılması.",
+          "İşyerinde 101 ile 300 işçi varsa, en az yüzde on oranında işçinin çıkarılması.",
+          "İşyerinde 301 ya da daha fazla işçi varsa, en az 30 işçinin çıkarılması."
+        ]
+      },
+      {
+        "baslik": "İşverenin yapacakları",
+        "sirali": true,
+        "maddeler": [
+          "En az otuz gün önce yazılı bildirim yapın.",
+          "Bildirimi işyeri sendika temsilcilerine, bölge müdürlüğüne ve Türkiye İş Kurumuna gönderin.",
+          "Bildirime çıkarma nedenlerini ve etkilenecek işçi sayısını yazın.",
+          "Sendika temsilcileriyle görüşün ve toplantı belgesi düzenleyin."
+        ]
+      },
+      {
+        "baslik": "Fesih ne zaman hüküm doğurur?",
+        "paragraflar": [
+          "Fesih bildirimleri, bölge müdürlüğüne bildirimden otuz gün sonra hüküm doğurur. Süreç karmaşıktır. Bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "gecerli-neden",
+      "ihbar-suresi",
+      "is-guvencesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 29. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ibraname",
+    "terim": "İbraname",
+    "kisa": "İbraname, işçinin işverenden alacağının ödendiğini ve işvereni borçtan kurtardığını gösteren yazılı belgedir.",
+    "bolumler": [
+      {
+        "baslik": "Geçerlilik şartları",
+        "paragraflar": [
+          "Türk Borçlar Kanunu 420. madde şartları sayar. Şartlardan biri eksikse ibraname kesin olarak hükümsüzdür."
+        ],
+        "maddeler": [
+          "İbraname yazılı olmalıdır.",
+          "Sözleşme bittikten sonra en az bir ay geçmiş olmalıdır.",
+          "Alacağın türü ve miktarı açıkça yazılmalıdır.",
+          "Ödeme hak edilen tutarın tamamı olmalıdır.",
+          "Ödeme banka aracılığıyla yapılmalıdır."
+        ]
+      },
+      {
+        "baslik": "Eksik ödeme varsa",
+        "paragraflar": [
+          "Gerçek tutar ödenmemişse belge ibraname sayılmaz. Belge yalnız içindeki miktar kadar makbuz yerine geçer. Bu durumda da ödemenin bankadan yapılması zorunludur."
+        ]
+      },
+      {
+        "baslik": "Ne yapmalısınız?",
+        "paragraflar": [
+          "Çıkış günü ibraname imzalatmayın. Bir aylık süreyi bekleyin. Bütün ödemeleri bankadan yapın ve belgeleri saklayın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kidem-tazminati",
+      "arabuluculuk",
+      "zamanasimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6098 sayılı Türk Borçlar Kanunu, 420. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İşe girişte imzalatılan ibraname geçerli mi?",
+        "c": "Hayır. Kanun, sözleşmenin bitmesinden sonra en az bir ay geçmesini ister. Önceden imzalatılan belge bu şartı sağlamaz."
+      }
+    ]
+  },
+  {
+    "slug": "arabuluculuk",
+    "terim": "Arabuluculuk (iş uyuşmazlıklarında)",
+    "kisa": "Arabuluculuk, işçi ile işverenin dava açmadan önce tarafsız bir kişi yardımıyla anlaşmaya çalıştığı yoldur.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman zorunlu?",
+        "paragraflar": [
+          "7036 sayılı İş Mahkemeleri Kanunu 3. madde bu yolu düzenler. Bazı davalarda arabulucuya başvurmak dava şartıdır. Dava şartı, dava açmadan önce yapılması gereken iş demektir."
+        ],
+        "maddeler": [
+          "Kanuna veya sözleşmeye dayanan işçi ya da işveren alacağı davaları.",
+          "Tazminat davaları.",
+          "İşe iade davaları."
+        ]
+      },
+      {
+        "baslik": "Süreç",
+        "sirali": true,
+        "maddeler": [
+          "Taraflardan biri arabuluculuk bürosuna başvurur.",
+          "Arabulucu tarafları görüşmeye çağırır.",
+          "Taraflar anlaşırsa anlaşma tutanağı imzalanır.",
+          "Anlaşma olmazsa son tutanak düzenlenir.",
+          "Dava açacak kişi son tutanağı dava dilekçesine ekler."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "paragraflar": [
+          "Arabulucuya gitmeden açılan dava usulden reddedilir. Görüşmeye hazırlıklı gidin. Bordro ve ödeme kayıtlarını yanınıza alın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ise-iade",
+      "ibraname",
+      "zamanasimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "7036 sayılı İş Mahkemeleri Kanunu, 3. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7036&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Arabuluculuk sürerken zamanaşımı işler mi?",
+        "c": "Hayır. Büroya başvurudan son tutanağa kadar zamanaşımı durur. Hak düşürücü süre de işlemez."
+      }
+    ]
+  },
+  {
+    "slug": "ise-iade",
+    "terim": "İşe iade",
+    "kisa": "İşe iade, geçerli neden olmadan işten çıkarılan iş güvenceli işçinin işine dönmek için başvurduğu yoldur.",
+    "bolumler": [
+      {
+        "baslik": "Süreler",
+        "sirali": true,
+        "maddeler": [
+          "İşçi fesih bildiriminin tebliğinden itibaren bir ay içinde arabulucuya başvurur.",
+          "Anlaşma olmazsa son tutanaktan itibaren iki hafta içinde iş mahkemesinde dava açar.",
+          "Fesih geçersiz bulunursa işçi kesin karar tebliğinden itibaren on iş günü içinde işverene başvurur.",
+          "İşveren işçiyi bir ay içinde işe başlatır."
+        ]
+      },
+      {
+        "baslik": "İşveren işçiyi başlatmazsa",
+        "maddeler": [
+          "İşveren en az dört, en çok sekiz aylık ücret tutarında tazminat öder. Buna işe başlatmama tazminatı denir.",
+          "Karar kesinleşene kadar çalışılmayan süre için en çok dört aya kadar ücret ve diğer haklar ödenir.",
+          "Tutarları mahkeme ya da özel hakem belirler."
+        ]
+      },
+      {
+        "baslik": "İşçi başvurmazsa",
+        "paragraflar": [
+          "İşçi on iş günü içinde işverene başvurmazsa fesih geçerli sayılır. İşveren yalnız geçerli feshin sonuçlarından sorumlu olur."
+        ]
+      }
+    ],
+    "ilgili": [
+      "is-guvencesi",
+      "arabuluculuk",
+      "gecerli-neden"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 20. ve 21. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "kotuniyet-tazminati",
+    "terim": "Kötüniyet tazminatı",
+    "kisa": "Kötüniyet tazminatı, iş güvencesi olmayan işçinin sözleşmesi fesih hakkı kötüye kullanılarak bitirilirse ödenen tazminattır.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 17. madde bu tazminatı düzenler. Tazminat, iş güvencesi kapsamı dışında kalan işçiler içindir.",
+          "Fesih hakkı kötüye kullanılarak sözleşme bitirilirse işveren tazminat öder. Tazminat bildirim süresi ücretinin üç katıdır."
+        ]
+      },
+      {
+        "baslik": "Kimler için geçerli?",
+        "maddeler": [
+          "Otuzdan az işçi çalışan işyerlerindeki işçiler için geçerlidir.",
+          "Altı aydan az kıdemi olan işçiler için geçerlidir.",
+          "İş güvencesi kapsamındaki işçi bu tazminatı değil, işe iadeyi ister."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "paragraflar": [
+          "Bildirim süresine uyulmamışsa ihbar tazminatı ayrıca ödenir. Kötüniyet tazminatında zamanaşımı beş yıldır.",
+          "Kötüniyetin varlığı her olayda ayrı değerlendirilir. Bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ihbar-tazminati",
+      "is-guvencesi",
+      "zamanasimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 17. madde ve ek 3. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kötüniyet tazminatı ile ihbar tazminatı birlikte istenebilir mi?",
+        "c": "Kanun, bildirim süresine uyulmamışsa ihbar tazminatının ayrıca ödeneceğini yazar. Her olay için bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "yillik-ucretli-izin",
+    "terim": "Yıllık ücretli izin",
+    "kisa": "Yıllık ücretli izin, en az bir yıl çalışan işçinin her yıl hak ettiği ücretli dinlenme süresidir.",
+    "bolumler": [
+      {
+        "baslik": "İzin süreleri",
+        "paragraflar": [
+          "İş Kanunu 53. madde süreleri belirler. Deneme süresi de hizmet süresine dahildir."
+        ],
+        "maddeler": [
+          "Bir yıldan beş yıla kadar (beş yıl dahil) çalışana en az 14 gün verilir.",
+          "Beş yıldan fazla, on beş yıldan az çalışana en az 20 gün verilir.",
+          "On beş yıl ve daha fazla çalışana en az 26 gün verilir.",
+          "On sekiz yaş ve altı ile elli yaş ve üstü işçiye en az 20 gün verilir.",
+          "Yer altı işlerinde süreler dörder gün artırılır."
+        ]
+      },
+      {
+        "baslik": "Kullanma kuralları",
+        "maddeler": [
+          "İşçi bu haktan vazgeçemez.",
+          "İzin taraflar anlaşırsa bölünebilir. Bir bölümü on günden az olamaz.",
+          "İzne denk gelen hafta tatili, bayram ve genel tatil günleri izinden sayılmaz.",
+          "İzni başka yerde geçiren işçiye istek ve belge üzerine dört güne kadar ücretsiz yol izni verilir."
+        ]
+      },
+      {
+        "baslik": "Sözleşme biterse",
+        "paragraflar": [
+          "Kullanılmayan izinlerin ücreti işçiye ödenir. Süreler sözleşme veya toplu sözleşmeyle artırılabilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "mazeret-izni",
+      "ucretsiz-izin",
+      "deneme-suresi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 53., 56. ve 59. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "mazeret-izni",
+    "terim": "Mazeret izni",
+    "kisa": "Mazeret izni, evlilik, ölüm, eşin doğumu gibi durumlarda işçiye kanunla verilen ücretli izindir.",
+    "bolumler": [
+      {
+        "baslik": "Kanundaki mazeret izinleri",
+        "paragraflar": [
+          "İş Kanunu ek 2. madde bu izinleri sayar. İzinler ücretlidir."
+        ],
+        "maddeler": [
+          "İşçi evlenirse 3 gün izin alır.",
+          "İşçi çocuk evlat edinirse 3 gün izin alır.",
+          "Ana, baba, eş, kardeş ya da çocuğu ölürse 3 gün izin alır.",
+          "Eşi doğum yaparsa 10 gün izin alır."
+        ]
+      },
+      {
+        "baslik": "Engelli ya da süreğen hastalığı olan çocuk",
+        "paragraflar": [
+          "Çocuğun en az yüzde yetmiş oranında engeli ya da süreğen hastalığı olabilir. Süreğen hastalık, uzun süren hastalık demektir.",
+          "Bu durumda çocuğun tedavisi için yılda on güne kadar ücretli izin verilir. İzin rapora dayanır. İzni çalışan ebeveynlerden yalnız biri kullanır."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "paragraflar": [
+          "Mazeret izni yıllık izinden düşülmez. Bu izin günleri hafta tatili hesabında çalışılmış sayılır. Sözleşme daha fazla izin verebilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "yillik-ucretli-izin",
+      "ucretsiz-izin",
+      "analik-izni"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, ek 2. madde ve 46. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ucretsiz-izin",
+    "terim": "Ücretsiz izin",
+    "kisa": "Ücretsiz izin, işçinin işe gelmediği ve bu süre için ücret almadığı izindir. Bazı durumlarda kanun bu izni hak olarak tanır.",
+    "bolumler": [
+      {
+        "baslik": "Kanunun tanıdığı ücretsiz izinler",
+        "maddeler": [
+          "Doğum sonrası analık izni bitince kadın işçi isterse altı aya kadar ücretsiz izin alır. Bu hak 4857 sayılı Kanunun 74. maddesindedir.",
+          "Üç yaşını doldurmamış çocuğu evlat edinen eşlerden biri de bu izni alabilir.",
+          "Yıllık iznini başka yerde geçiren işçi dört güne kadar ücretsiz yol izni alabilir.",
+          "Koruyucu aile olan işçi isterse on gün ücretsiz izin alır."
+        ]
+      },
+      {
+        "baslik": "Diğer durumlar",
+        "paragraflar": [
+          "Kanunda sayılmayan durumlarda ücretsiz izin için iki tarafın anlaşması gerekir. İşçinin isteğini ve işverenin onayını yazılı alın.",
+          "Ücretsiz izin süresi SGK’ya eksik gün olarak bildirilir."
+        ]
+      },
+      {
+        "baslik": "Dikkat",
+        "paragraflar": [
+          "İşveren işçiyi tek taraflı olarak ücretsiz izne çıkaramaz. Bu durum çalışma koşulunda esaslı değişiklik olabilir. Bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "analik-izni",
+      "yillik-ucretli-izin",
+      "calisma-kosullarinda-esasli-degisiklik"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 22., 56. ve 74. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "analik-izni",
+    "terim": "Analık izni (doğum izni)",
+    "kisa": "Analık izni, kadın işçinin doğumdan önce ve sonra toplam yirmi dört hafta çalıştırılmadığı süredir.",
+    "bolumler": [
+      {
+        "baslik": "Süreler",
+        "paragraflar": [
+          "İş Kanunu 74. madde analık iznini düzenler."
+        ],
+        "maddeler": [
+          "Doğumdan önce sekiz hafta çalıştırılmaz.",
+          "Doğumdan sonra on altı hafta çalıştırılmaz.",
+          "Çoğul gebelikte doğum öncesi süreye iki hafta eklenir.",
+          "Doktor onay verirse kadın işçi doğumdan önceki iki haftaya kadar çalışabilir. Çalıştığı süre doğum sonrasına eklenir."
+        ]
+      },
+      {
+        "baslik": "Özel durumlar",
+        "maddeler": [
+          "Erken doğumda kullanılamayan doğum öncesi süre doğum sonrasına eklenir.",
+          "Anne doğumda ya da sonrasında ölürse kalan süreyi baba kullanır.",
+          "Üç yaşını doldurmamış çocuğu evlat edinen eşlerden birine sekiz hafta izin verilir."
+        ]
+      },
+      {
+        "baslik": "İzin sonrası",
+        "paragraflar": [
+          "İzin bitince kadın işçi isterse altı aya kadar ücretsiz izin alır. Ayrıca belirli süre boyunca yarım çalışma hakkı da vardır. Ayrıntılar için kanuna bakın ya da bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ucretsiz-izin",
+      "mazeret-izni",
+      "esit-davranma-ilkesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 74. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "yeni-is-arama-izni",
+    "terim": "Yeni iş arama izni",
+    "kisa": "Yeni iş arama izni, bildirim süresi içinde işverenin işçiye yeni iş bulması için verdiği ücretli izindir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 27. madde bu izni düzenler. İzin iş saatleri içinde verilir. İzin için ücretten kesinti yapılmaz.",
+          "İzin süresi günde iki saatten az olamaz."
+        ]
+      },
+      {
+        "baslik": "Toplu kullanma",
+        "paragraflar": [
+          "İşçi isterse izin saatlerini birleştirip toplu kullanabilir. Bu durumda izni işten ayrılacağı günden önceki günlere denk getirir. İşçi bu isteğini işverene bildirmelidir."
+        ]
+      },
+      {
+        "baslik": "İşveren izni vermezse",
+        "maddeler": [
+          "İşveren izni vermez ya da eksik verirse o sürenin ücretini öder.",
+          "İşveren izin sırasında işçiyi çalıştırırsa, çalıştırdığı sürenin ücretini ayrıca öder.",
+          "Bildirim süresi ve iş arama izni yıllık izinle iç içe kullanılamaz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "İstifa eden işçi de iş arama izni alır mı?",
+        "c": "Kanun izni bildirim süreleri içinde verilecek izin olarak düzenler. Durumunuz için bir iş hukuku avukatına danışın."
+      }
+    ],
+    "ilgili": [
+      "ihbar-suresi",
+      "yillik-ucretli-izin"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 27. ve 59. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "haftalik-calisma-suresi",
+    "terim": "Haftalık çalışma süresi",
+    "kisa": "Haftalık çalışma süresi genel olarak en çok kırk beş saattir. Bu süre haftanın çalışılan günlerine bölünür.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 63. madde çalışma süresini düzenler. Genel olarak haftalık süre en çok kırk beş saattir.",
+          "Aksi kararlaştırılmazsa bu süre haftanın çalışılan günlerine eşit bölünür. Örneğin altı gün çalışılan işyerinde günlük süre yedi buçuk saattir."
+        ]
+      },
+      {
+        "baslik": "Farklı dağıtım",
+        "maddeler": [
+          "Taraflar anlaşırsa haftalık süre günlere farklı dağıtılabilir.",
+          "Bu durumda günlük çalışma on bir saati aşamaz.",
+          "Haftalık ortalama, denkleştirme süresi içinde kırk beş saati aşamaz."
+        ]
+      },
+      {
+        "baslik": "Özel durumlar",
+        "paragraflar": [
+          "Yer altı maden işlerinde süre günde en çok yedi buçuk saattir. Haftalık süre en çok otuz yedi buçuk saattir.",
+          "Kırk beş saati aşan çalışma fazla çalışmadır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "denklestirme",
+      "fazla-calisma",
+      "telafi-calismasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 63. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "denklestirme",
+    "terim": "Denkleştirme",
+    "kisa": "Denkleştirme, haftalık çalışma süresinin haftalara farklı dağıtılması ve belli bir dönemde ortalamanın kırk beş saati aşmamasıdır.",
+    "bolumler": [
+      {
+        "baslik": "Nasıl işler?",
+        "paragraflar": [
+          "İş Kanunu 63. madde denkleştirmeyi düzenler. Taraflar anlaşırsa bazı haftalar çok, bazı haftalar az çalışılabilir.",
+          "Önemli olan, iki aylık süre içinde haftalık ortalamanın normal süreyi aşmamasıdır."
+        ]
+      },
+      {
+        "baslik": "Sınırlar",
+        "maddeler": [
+          "Günlük çalışma on bir saati aşamaz.",
+          "Denkleştirme süresi iki aydır.",
+          "Toplu iş sözleşmesi bu süreyi dört aya kadar uzatabilir.",
+          "Turizm sektöründe denkleştirme süresi dört aydır. Toplu iş sözleşmesiyle altı aya kadar uzatılabilir."
+        ]
+      },
+      {
+        "baslik": "Örnek",
+        "paragraflar": [
+          "Bir işçi bir hafta elli saat çalışır. Ertesi hafta kırk saat çalışır. Ortalama kırk beş saattir. Bu durumda fazla çalışma ücreti doğmaz.",
+          "Denkleştirme anlaşmasını yazılı yapın. Puantajı dikkatle tutun."
+        ]
+      }
+    ],
+    "ilgili": [
+      "haftalik-calisma-suresi",
+      "fazla-calisma",
+      "telafi-calismasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 41. ve 63. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "fazla-calisma",
+    "terim": "Fazla çalışma",
+    "kisa": "Fazla çalışma, haftalık kırk beş saati aşan çalışmadır. Her saati yüzde elli zamlı ödenir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 41. madde fazla çalışmayı düzenler. Fazla çalışmanın her saati, normal saat ücretinin yüzde elli fazlasıyla ödenir.",
+          "Denkleştirme uygulanıyorsa ortalama aşılmadıkça fazla çalışma doğmaz."
+        ]
+      },
+      {
+        "baslik": "Sınırlar ve şartlar",
+        "maddeler": [
+          "Fazla çalışma için işçinin onayı alınmalıdır.",
+          "Bir yıldaki toplam fazla çalışma iki yüz yetmiş saati geçemez.",
+          "Gece çalışmasında fazla çalışma yapılamaz.",
+          "Sağlık kuralları gereği kısa süreli işlerde fazla çalışma yapılamaz."
+        ]
+      },
+      {
+        "baslik": "Serbest zaman",
+        "paragraflar": [
+          "İşçi isterse zamlı ücret yerine serbest zaman kullanır. Her fazla saat için bir saat otuz dakika serbest zaman alır. Bu zamanı altı ay içinde kullanır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "haftalik-calisma-suresi",
+      "denklestirme",
+      "telafi-calismasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 41. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İşçi fazla çalışmayı reddedebilir mi?",
+        "c": "Kanun fazla çalışma için işçinin onayını ister. Onayı yazılı alın ve özlük dosyasında saklayın."
+      }
+    ]
+  },
+  {
+    "slug": "telafi-calismasi",
+    "terim": "Telafi çalışması",
+    "kisa": "Telafi çalışması, çalışılmayan sürelerin sonradan çalışılarak karşılanmasıdır. Fazla çalışma sayılmaz.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman yapılır?",
+        "paragraflar": [
+          "İş Kanunu 64. madde telafi çalışmasını düzenler. İşveren şu durumlarda telafi çalışması yaptırabilir."
+        ],
+        "maddeler": [
+          "Zorunlu nedenlerle iş durursa.",
+          "Bayram ve genel tatillerden önce ya da sonra işyeri tatil edilirse.",
+          "İşyerinde normal sürenin çok altında çalışılırsa.",
+          "İşçinin isteğiyle ona izin verilirse."
+        ]
+      },
+      {
+        "baslik": "Kurallar",
+        "maddeler": [
+          "Telafi çalışması dört ay içinde yaptırılır. Cumhurbaşkanı bu süreyi iki katına kadar artırabilir.",
+          "Günde üç saatten fazla telafi çalışması yaptırılamaz.",
+          "Günlük en çok çalışma süresi aşılamaz.",
+          "Tatil günlerinde telafi çalışması yaptırılamaz."
+        ]
+      },
+      {
+        "baslik": "Ücret",
+        "paragraflar": [
+          "Telafi çalışması fazla çalışma ya da fazla sürelerle çalışma sayılmaz. Bu yüzden zamlı ücret ödenmez. Çalışılmayan süreleri ve telafi saatlerini puantajda ayrı işaretleyin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "fazla-calisma",
+      "haftalik-calisma-suresi",
+      "kisa-calisma"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 64. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "kisa-calisma",
+    "terim": "Kısa çalışma",
+    "kisa": "Kısa çalışma, kriz ya da zorlayıcı nedenle işyerinde çalışmanın geçici olarak azaltılması veya durdurulmasıdır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman yapılır?",
+        "paragraflar": [
+          "Kısa çalışma 4447 sayılı İşsizlik Sigortası Kanunu ek 2. maddededir. Genel ekonomik, sektörel ya da bölgesel kriz bu nedenler arasındadır. Genel salgın ve zorlayıcı nedenler de sayılır.",
+          "Bu durumlarda haftalık çalışma geçici olarak önemli ölçüde azalabilir. İş tamamen ya da kısmen durabilir de."
+        ]
+      },
+      {
+        "baslik": "Süreç",
+        "sirali": true,
+        "maddeler": [
+          "İşveren talebini gerekçesiyle Türkiye İş Kurumuna yazılı bildirir.",
+          "Toplu iş sözleşmesi varsa taraf sendikaya da bildirir.",
+          "Kurum talebin uygun olup olmadığına karar verir.",
+          "Uygun bulunursa şartları sağlayan işçiye kısa çalışma ödeneği ödenir."
+        ]
+      },
+      {
+        "baslik": "Süre",
+        "paragraflar": [
+          "Kısa çalışma üç ayı aşamaz. Cumhurbaşkanı ödenek süresini altı aya kadar uzatabilir. Güncel uygulamayı Türkiye İş Kurumundan öğrenin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "telafi-calismasi",
+      "haftalik-calisma-suresi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu, ek 2. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "kismi-sureli-calisma",
+    "terim": "Kısmi süreli çalışma (part-time)",
+    "kisa": "Kısmi süreli çalışma, işçinin haftalık çalışma süresinin tam süreli emsaline göre önemli ölçüde az olmasıdır.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 13. madde kısmi süreli çalışmayı düzenler. Günlük dilde buna part-time çalışma denir.",
+          "Emsal işçi, aynı işyerinde aynı ya da benzer işte tam süreli çalışan işçidir. İşyerinde böyle biri yoksa o iş kolundaki benzer işçiye bakılır."
+        ]
+      },
+      {
+        "baslik": "İşçinin hakları",
+        "maddeler": [
+          "Haklı bir neden yoksa kısmi süreli işçiye farklı davranılamaz.",
+          "Ücret ve bölünebilir parasal haklar çalışılan süreyle orantılı ödenir.",
+          "Kısmi süreli işçi de yıllık izin ve kıdem gibi haklardan yararlanır."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "paragraflar": [
+          "Çalışma süresini sözleşmeye açıkça yazın. SGK bildiriminde çalışılan gün sayısını doğru bildirin.",
+          "Hangi sürenin önemli ölçüde az sayıldığı yönetmelikte yazar. Emin olmazsanız bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "cagri-uzerine-calisma",
+      "esit-davranma-ilkesi",
+      "haftalik-calisma-suresi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 5. ve 13. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "cagri-uzerine-calisma",
+    "terim": "Çağrı üzerine çalışma",
+    "kisa": "Çağrı üzerine çalışma, işçinin yalnız işveren ihtiyaç duyup çağırdığında çalıştığı kısmi süreli iş ilişkisidir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 14. madde bu çalışmayı düzenler. Sözleşme yazılı yapılmalıdır.",
+          "Taraflar çalışma süresini belirlemeyebilir. Bu durumda haftalık süre yirmi saat kararlaştırılmış sayılır."
+        ]
+      },
+      {
+        "baslik": "Kurallar",
+        "maddeler": [
+          "İşçi, belirlenen sürede çalıştırılsın ya da çalıştırılmasın ücrete hak kazanır.",
+          "İşveren çağrıyı çalışma zamanından en az dört gün önce yapar. Sözleşme aksini yazabilir.",
+          "Süreye uygun çağrıda işçi çalışmakla yükümlüdür.",
+          "Günlük süre yazmıyorsa işveren her çağrıda işçiyi en az dört saat üst üste çalıştırır."
+        ]
+      },
+      {
+        "baslik": "Ne zaman uygundur?",
+        "paragraflar": [
+          "Bu model, işin yoğunluğu belirsiz işlerde kullanılır. Örneğin bazı günler yoğunlaşan bir mağaza için uygun olabilir. Sözleşmeyi yazılı yapın ve çağrıları kayıt altına alın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kismi-sureli-calisma",
+      "uzaktan-calisma",
+      "is-sozlesmesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "uzaktan-calisma",
+    "terim": "Uzaktan çalışma",
+    "kisa": "Uzaktan çalışma, işçinin işini evinde ya da teknolojik araçlarla işyeri dışında yaptığı, yazılı kurulan iş ilişkisidir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 14. madde uzaktan çalışmayı tanımlar. İşçi, işverenin kurduğu iş düzeni içinde çalışır. Fark, işin yapıldığı yerdir.",
+          "Uzaktan çalışma ilişkisi yazılı olarak kurulur."
+        ]
+      },
+      {
+        "baslik": "Sözleşmede neler yazmalı?",
+        "maddeler": [
+          "İşin tanımı ve yapılma şekli.",
+          "İşin süresi ve yeri.",
+          "Ücret ve ücretin ödenmesi.",
+          "İşverenin verdiği ekipman ve ekipmanın korunması.",
+          "İşverenin işçiyle nasıl iletişim kuracağı.",
+          "Genel ve özel çalışma şartları."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "paragraflar": [
+          "Uzaktan çalışan işçiye, haklı bir neden olmadan işyerinde çalışan emsalinden farklı davranılmaz. Ayrıntılı kurallar yönetmelikte yazar. İşçinin kişisel verilerini korumak için de önlem alın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "cagri-uzerine-calisma",
+      "is-sozlesmesi",
+      "esit-davranma-ilkesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Uzaktan çalışana ekipman vermek zorunlu mu?",
+        "c": "Kanun, sözleşmede işverenin sağladığı ekipmanın yazılmasını ister. Hangi ekipmanın verileceğini sözleşmede açıkça belirleyin."
+      }
+    ]
+  },
+  {
+    "slug": "alt-isverenlik",
+    "terim": "Alt işverenlik (taşeron)",
+    "kisa": "Alt işverenlik, bir işverenin işyerindeki yardımcı bir işi ya da uzmanlık isteyen bir bölümü başka bir işverene vermesidir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 2. madde asıl işveren ile alt işveren ilişkisini tanımlar. Günlük dilde alt işverene taşeron denir.",
+          "Alt işveren, işçilerini yalnız o işyerindeki işte çalıştırır."
+        ]
+      },
+      {
+        "baslik": "Hangi işler verilebilir?",
+        "maddeler": [
+          "Mal veya hizmet üretimine ilişkin yardımcı işler verilebilir. Örneğin temizlik ya da yemek hizmeti.",
+          "Asıl işin bir bölümü ancak işletmenin gereği ve teknolojik nedenle uzmanlık isterse verilebilir.",
+          "Bu durum dışında asıl iş bölünüp alt işverene verilemez."
+        ]
+      },
+      {
+        "baslik": "Sorumluluk ve muvazaa",
+        "paragraflar": [
+          "Asıl işveren, alt işverenin işçilerine karşı alt işverenle birlikte sorumludur.",
+          "Muvazaa, gerçeği gizleyen göstermelik işlem demektir. Asıl işverenin işçisi alt işverene geçirilip hakları kısıtlanırsa ilişki muvazaalı sayılır. Bu durumda işçiler baştan asıl işverenin işçisi sayılır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "is-sozlesmesi",
+      "esit-davranma-ilkesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 2. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "mobbing",
+    "terim": "Mobbing (psikolojik taciz)",
+    "kisa": "Mobbing, işyerinde bir çalışanın sistemli biçimde yıldırılması, dışlanması ya da aşağılanmasıdır.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "Türk Borçlar Kanunu 417. madde işverene görev verir. İşveren işçinin kişiliğini korumak ve saygı göstermekle yükümlüdür.",
+          "İşveren, işçilerin psikolojik ve cinsel tacize uğramaması için önlem almalıdır. Tacize uğrayanın daha fazla zarar görmemesi için de önlem almalıdır."
+        ]
+      },
+      {
+        "baslik": "Örnek davranışlar",
+        "maddeler": [
+          "Çalışanı sürekli olarak herkesin önünde aşağılamak.",
+          "Çalışanı toplantılardan ve bilgiden sürekli dışlamak.",
+          "Çalışana anlamsız ya da yapılamayacak işler vermek.",
+          "Çalışanı istifaya zorlamak için baskı kurmak."
+        ]
+      },
+      {
+        "baslik": "Sonuçları",
+        "paragraflar": [
+          "İşveren yükümlülüğüne aykırı davranırsa işçinin zararını öder. Şeref ve namusa dokunan davranışlar işçiye haklı nedenle fesih hakkı da verebilir.",
+          "İşyerinde bir şikâyet yolu kurun. Durum karmaşıksa bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isci-icin-hakli-neden",
+      "esit-davranma-ilkesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6098 sayılı Türk Borçlar Kanunu, 417. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu, 24. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "esit-davranma-ilkesi",
+    "terim": "Eşit davranma ilkesi",
+    "kisa": "Eşit davranma ilkesi, işverenin iş ilişkisinde dil, ırk, cinsiyet, din gibi nedenlerle ayrım yapamamasıdır.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 5. madde bu ilkeyi düzenler. İş ilişkisinde dil, ırk, renk, cinsiyet ve engellilik nedeniyle ayrım yapılamaz. Siyasal düşünce, felsefi inanç, din ve mezhep nedeniyle de ayrım yapılamaz."
+        ]
+      },
+      {
+        "baslik": "Kanundaki diğer kurallar",
+        "maddeler": [
+          "Esaslı neden yoksa kısmi süreli işçiye, tam süreli işçiye göre farklı davranılamaz.",
+          "Esaslı neden yoksa belirli süreli işçiye, belirsiz süreli işçiye göre farklı davranılamaz.",
+          "Cinsiyet veya gebelik nedeniyle farklı işlem yapılamaz.",
+          "Aynı ya da eşit değerdeki iş için cinsiyet nedeniyle daha düşük ücret verilemez."
+        ]
+      },
+      {
+        "baslik": "Sonuçları ve ispat",
+        "paragraflar": [
+          "İlkeye aykırılık varsa işçi en çok dört aylık ücreti tutarında tazminat isteyebilir. Yoksun kaldığı hakları da isteyebilir.",
+          "Kural olarak aykırılığı işçi ispat eder. İşçi güçlü bir ihtimal gösterirse ihlalin olmadığını işveren ispat eder."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kismi-sureli-calisma",
+      "belirli-sureli-is-sozlesmesi",
+      "mobbing"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 5. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ozluk-dosyasi",
+    "terim": "Özlük dosyası",
+    "kisa": "Özlük dosyası, işverenin her işçi için tuttuğu ve işçinin kimlik bilgilerini ve zorunlu belgelerini sakladığı dosyadır.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 75. madde özlük dosyasını düzenler. İşveren çalıştırdığı her işçi için bir özlük dosyası düzenler.",
+          "Dosyada işçinin kimlik bilgileri bulunur. Kanunlara göre düzenlenmesi gereken bütün belge ve kayıtlar da bulunur. İşveren dosyayı istendiğinde yetkili memurlara gösterir."
+        ]
+      },
+      {
+        "baslik": "Dosyada neler bulunabilir?",
+        "maddeler": [
+          "İş sözleşmesi ve ekleri.",
+          "Kimlik ve adres bilgileri.",
+          "SGK işe giriş bildirgesi.",
+          "Yıllık izin kayıtları.",
+          "Savunma tutanakları ve yazılı uyarılar.",
+          "Sağlık raporları ve eğitim belgeleri."
+        ]
+      },
+      {
+        "baslik": "Bilgilerin korunması",
+        "paragraflar": [
+          "İşveren işçi hakkındaki bilgileri dürüstlük kuralına ve hukuka uygun kullanır. İşçinin gizli kalmasında haklı çıkarı olan bilgiler açıklanmaz. Dosyaya yalnız yetkili kişiler erişmelidir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "savunma-alma",
+      "is-sozlesmesi",
+      "isyeri-ic-yonetmeligi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 75. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isyeri-ic-yonetmeligi",
+    "terim": "İşyeri iç yönetmeliği (personel yönetmeliği)",
+    "kisa": "İşyeri iç yönetmeliği, işverenin işyerindeki çalışma kurallarını yazılı olarak topladığı belgedir.",
+    "bolumler": [
+      {
+        "baslik": "Kanunda nasıl geçer?",
+        "paragraflar": [
+          "İş Kanunu bu belgeyi ayrıca tanımlamaz. 22. madde personel yönetmeliğini iş sözleşmesinin eki niteliğinde sayar.",
+          "Yönetmelikle oluşan çalışma koşulları da sözleşmenin parçası gibi korunur."
+        ]
+      },
+      {
+        "baslik": "Yönetmelikte neler yazabilir?",
+        "maddeler": [
+          "Çalışma saatleri ve mola düzeni.",
+          "İzin isteme yöntemi.",
+          "Disiplin kuralları ve ücret kesme cezası nedenleri.",
+          "Kıyafet ve iş güvenliği kuralları.",
+          "Şikâyet ve öneri yolu."
+        ]
+      },
+      {
+        "baslik": "Değişiklik yaparken",
+        "paragraflar": [
+          "Yönetmelikteki bir koşulu esaslı biçimde değiştirmek isteyebilirsiniz. Bunu işçiye yazılı bildirin. İşçi altı iş günü içinde yazılı kabul etmezse değişiklik onu bağlamaz.",
+          "Yönetmeliği kanuna ve sözleşmeye aykırı yazmayın. Emin olmazsanız bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "calisma-kosullarinda-esasli-degisiklik",
+      "ozluk-dosyasi",
+      "is-sozlesmesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 22. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İç yönetmelik hazırlamak zorunlu mu?",
+        "c": "İş Kanunu genel bir zorunluluk koymaz. Yine de yazılı kurallar anlaşmazlığı azaltır."
+      }
+    ]
+  },
+  {
+    "slug": "calisma-kosullarinda-esasli-degisiklik",
+    "terim": "Çalışma koşullarında esaslı değişiklik",
+    "kisa": "Çalışma koşullarında esaslı değişiklik, işçinin ücret, görev veya çalışma yeri gibi temel koşullarının önemli biçimde değiştirilmesidir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 22. madde bu değişikliği düzenler. İşveren esaslı değişikliği ancak işçiye yazılı bildirerek yapabilir."
+        ]
+      },
+      {
+        "baslik": "Süreç",
+        "sirali": true,
+        "maddeler": [
+          "İşveren değişikliği işçiye yazılı bildirir.",
+          "İşçi altı iş günü içinde yazılı olarak kabul ya da ret eder.",
+          "İşçi kabul etmezse değişiklik onu bağlamaz.",
+          "İşveren geçerli neden varsa bunu yazılı açıklar ve bildirim süresine uyarak feshedebilir.",
+          "İşçi bu feshe karşı dava açabilir."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "maddeler": [
+          "Taraflar anlaşarak çalışma koşullarını her zaman değiştirebilir.",
+          "Değişiklik geçmişe etkili olarak uygulanamaz.",
+          "Örneğin işçiyi başka bir şehre göndermek esaslı değişiklik olabilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isyeri-ic-yonetmeligi",
+      "gecerli-neden",
+      "ihbar-suresi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 22. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İşçi sessiz kalırsa değişikliği kabul etmiş sayılır mı?",
+        "c": "Hayır. Kanun yazılı kabul ister. İşçi altı iş günü içinde yazılı kabul etmezse değişiklik onu bağlamaz."
+      }
+    ]
+  },
+  {
+    "slug": "zamanasimi",
+    "terim": "Zamanaşımı (işçilik alacaklarında)",
+    "kisa": "Zamanaşımı, bir alacağın mahkemede istenebileceği süredir. İşçilik alacaklarının çoğunda bu süre beş yıldır.",
+    "bolumler": [
+      {
+        "baslik": "Beş yıllık zamanaşımı",
+        "paragraflar": [
+          "İş Kanunu ek 3. madde bazı alacaklar için beş yıllık süre koyar. Bu kural, alacak iş sözleşmesinden doğuyorsa hangi kanuna bağlı olursa olsun uygulanır."
+        ],
+        "maddeler": [
+          "Yıllık izin ücreti.",
+          "Kıdem tazminatı.",
+          "İhbar tazminatı.",
+          "Kötüniyet tazminatı.",
+          "Eşit davranma ilkesine aykırı fesihten doğan tazminat."
+        ]
+      },
+      {
+        "baslik": "Ücret alacağı",
+        "paragraflar": [
+          "İş Kanunu 32. maddeye göre ücret alacaklarında zamanaşımı da beş yıldır."
+        ]
+      },
+      {
+        "baslik": "Ne yapmalısınız?",
+        "maddeler": [
+          "Bordro, puantaj ve banka kayıtlarını en az beş yıl saklayın.",
+          "Bir alacak talebi gelirse hemen kayıtlarınızı kontrol edin.",
+          "Sürenin başladığı tarih alacağa göre değişebilir. Bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kidem-tazminati",
+      "ihbar-tazminati",
+      "arabuluculuk"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 32. madde ve ek 3. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Zamanaşımı dolan alacak ödenebilir mi?",
+        "c": "İşveren isterse öder. Zamanaşımı, alacağı mahkemede istemeyi zorlaştırır. Ayrıntı için bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "isveren-vekili",
+    "terim": "İşveren vekili",
+    "kisa": "İşveren vekili, işveren adına hareket eden ve iş, işyeri ya da işletmenin yönetiminde görev alan kişidir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 2. madde işveren vekilini tanımlar. Örneğin bir fabrika müdürü ya da İK müdürü işveren vekili olabilir.",
+          "İşveren vekilinin bu sıfatla işçilere karşı yaptığı işlemlerden doğrudan işveren sorumludur."
+        ]
+      },
+      {
+        "baslik": "Sorumluluklar",
+        "maddeler": [
+          "Kanunda işveren için yazılan sorumluluklar işveren vekiline de uygulanır.",
+          "İşveren vekili de çoğunlukla bir iş sözleşmesiyle çalışan işçidir.",
+          "İşveren vekilliği, işçi olarak sahip olduğu hakları ortadan kaldırmaz."
+        ]
+      },
+      {
+        "baslik": "Pratik bilgi",
+        "paragraflar": [
+          "İşveren vekillerinin yetkilerini yazılı belirleyin. Örneğin kimin işe alım, izin ve disiplin kararı vereceğini yazın. Böylece yanlış ya da yetkisiz işlem riski azalır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "is-sozlesmesi",
+      "alt-isverenlik",
+      "isyeri-ic-yonetmeligi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 2. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İşveren vekili iş güvencesinden yararlanır mı?",
+        "c": "İşletmenin bütününü yöneten işveren vekili ve yardımcıları iş güvencesi dışındadır. İşyerinin bütününü yöneten ve işe alma ile çıkarma yetkisi olan vekil de dışındadır. Durumunuzu bir iş hukuku avukatına sorun."
+      }
+    ]
+  }
+]

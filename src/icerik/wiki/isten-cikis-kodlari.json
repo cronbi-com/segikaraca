@@ -1,0 +1,2950 @@
+[
+  {
+    "slug": "isten-cikis-kodu-01",
+    "terim": "İşten çıkış kodu 01: Deneme süresi içinde işverence fesih",
+    "kod": "01",
+    "kisa": "İşveren, iş sözleşmesini deneme süresi içinde bitirirse çıkış bildirgesinde 01 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Deneme süresi, işe yeni başlayan çalışanın tanındığı süredir. Bu süre sözleşmede yazılı olmalıdır.",
+          "Deneme süresi en çok 2 aydır. Toplu iş sözleşmesi bu süreyi 4 aya kadar uzatabilir.",
+          "İşveren bu süre içinde sözleşmeyi bitirirse 01 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 4857 sayılı İş Kanunu 15. maddeye göre deneme süresindeki fesih tazminatsızdır. Bu yüzden kıdem tazminatı ödenmez.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Deneme süresinde taraflar bildirim süresi beklemeden sözleşmeyi bitirebilir. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde deneme süresindeki feshi ayrıca saymaz. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Deneme süresi bittikten sonra 01 kodu seçilir. Bu yanlıştır. Süre bittiyse fesih nedenine uyan kodu seçin.",
+          "Sözleşmede deneme süresi yazmıyorsa da 01 kodu seçilmez. Çalışanın günlük ücreti ve diğer hakları yine ödenir."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 15. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-02",
+      "isten-cikis-kodu-04",
+      "isten-cikis-kodu-03"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-02",
+    "terim": "İşten çıkış kodu 02: Deneme süresi içinde işçinin feshi",
+    "kod": "02",
+    "kisa": "Çalışan, iş sözleşmesini deneme süresi içinde kendisi bitirirse çıkış bildirgesinde 02 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Deneme süresi, işe yeni başlayan çalışanın tanındığı süredir. Bu süre sözleşmede yazılı olmalıdır.",
+          "Çalışan bu süre içinde işten ayrılmak isteyebilir. Bu durumda 02 kodunu seçin.",
+          "Çalışandan ayrılma isteğini yazılı olarak alın."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 4857 sayılı İş Kanunu 15. maddeye göre deneme süresindeki fesih tazminatsızdır. Bu yüzden kıdem tazminatı ödenmez.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Deneme süresinde taraflar bildirim süresi beklemeden sözleşmeyi bitirebilir. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Deneme süresi bittikten sonra 02 kodu seçilir. Bu yanlıştır. Süre bittiyse ve çalışan istifa ettiyse 03 kodunu seçin.",
+          "Çalışanın çalıştığı günlerin ücreti ve diğer hakları yine ödenir. Bunu unutmayın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 15. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-01",
+      "isten-cikis-kodu-03"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-03",
+    "terim": "İşten çıkış kodu 03: İstifa",
+    "kod": "03",
+    "kisa": "Çalışan, belirsiz süreli iş sözleşmesini kendi isteğiyle bitirirse çıkış bildirgesinde 03 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Belirsiz süreli sözleşme, bitiş tarihi olmayan iş sözleşmesidir. Çalışan bu sözleşmeyi kendi isteğiyle bitirirse 03 kodunu seçin.",
+          "Çalışandan istifa dilekçesini yazılı ve imzalı olarak alın."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu durumu saymaz. Bu yüzden çalışan kıdem tazminatı alamaz. Emeklilik, askerlik ve evlilik gibi durumlar için ayrı kodlar vardır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Çalışan bildirim süresine uymadan ayrılırsa işverene ihbar tazminatı öder. Bu kural 4857 sayılı İş Kanunu 17. maddede yazar.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Çalışan bazen haklı bir nedenle ayrılır. Örneğin ücreti ödenmemiştir. Bu durumda 03 değil, uygun haklı fesih kodu seçilir.",
+          "Yanlış kod çalışanın tazminat ve ödenek hakkını etkileyebilir. Emin değilseniz danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 17. madde ve 1475 sayılı İş Kanunu 14. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-02",
+      "isten-cikis-kodu-04",
+      "isten-cikis-kodu-25",
+      "isten-cikis-kodu-24"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-04",
+    "terim": "İşten çıkış kodu 04: İşverenin haklı sebep bildirmeden feshi",
+    "kod": "04",
+    "kisa": "İşveren, belirsiz süreli iş sözleşmesini haklı bir sebep göstermeden bitirirse çıkış bildirgesinde 04 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "İşveren sözleşmeyi bitirir ve çalışanın ağır bir kusuru yoktur. Bu durumda 04 kodunu seçin.",
+          "Mevsim, kampanya ya da vize bitiminde iş yeniden başlamayacaksa da SGK 04 kodunu ister."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu durumu sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. İşveren bildirim süresini vermediyse ihbar tazminatı öder. Bildirim süresi kıdeme göre 2 ile 8 hafta arasıdır.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu sayar. Çalışan prim günü şartlarını sağlarsa ödenek alabilir. Kararı İŞKUR verir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "İşyerinde 30 ya da daha çok işçi olabilir. Bu durumda en az 6 ay kıdemi olan işçi için geçerli sebep gerekir. Bu kural 4857 sayılı İş Kanunu 18. maddededir.",
+          "Geçerli sebep olmadan yapılan fesih dava konusu olabilir. Emin değilseniz bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 17. madde ve 1475 sayılı İş Kanunu 14. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-03",
+      "isten-cikis-kodu-05",
+      "isten-cikis-kodu-15",
+      "isten-cikis-kodu-17"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-05",
+    "terim": "İşten çıkış kodu 05: Belirli süreli iş sözleşmesinin sona ermesi",
+    "kod": "05",
+    "kisa": "Bitiş tarihi yazılı iş sözleşmesi o tarihte sona ererse çıkış bildirgesinde 05 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Belirli süreli sözleşme, bitiş tarihi ya da bitiş olayı yazılı iş sözleşmesidir. Sözleşme bu tarihte biterse 05 kodunu seçin.",
+          "Bu tür sözleşme ancak esaslı bir neden varsa yapılır. Örneğin belli bir projenin bitmesi esaslı nedendir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde sürenin bitmesini ayrıca saymaz. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Bildirim süreleri belirsiz süreli sözleşmeler için geçerlidir. Bu yüzden sürenin bitmesiyle ihbar tazminatı doğmaz.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu sayar. Çalışan prim günü şartlarını sağlarsa ödenek alabilir. Kararı İŞKUR verir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Esaslı neden olmadan art arda belirli süreli sözleşme yapılır. Bu yanlıştır. Bu durumda sözleşme baştan belirsiz süreli sayılabilir.",
+          "Sözleşme süresi bitmeden işveren fesih yaparsa 05 kodu seçilmez. Fesih nedenine uyan kodu seçin."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 11. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-04",
+      "isten-cikis-kodu-18",
+      "isten-cikis-kodu-03"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-08",
+    "terim": "İşten çıkış kodu 08: Emeklilik ya da toptan ödeme",
+    "kod": "08",
+    "kisa": "Çalışan, yaşlılık aylığı ya da toptan ödeme almak için işten ayrılırsa çıkış bildirgesinde 08 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Yaşlılık aylığı, emeklilik aylığıdır. Toptan ödeme, aylık bağlanmayan kişiye primlerinin toplu ödenmesidir.",
+          "Çalışan bu haklardan birini almak için ayrılırsa 08 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu durumu sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır. Çalışan, aylığa hak kazandığını ve SGK'ya başvurduğunu belgelemelidir.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Çalışan SGK'ya başvurmadan 08 kodu seçilir. Bu yanlıştır. Önce başvuru belgesini isteyin.",
+          "Yaş şartı dolmamış ama diğer şartları dolmuş çalışan için 14 kodu vardır. İki kodu karıştırmayın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 1475 sayılı İş Kanunu 14. maddedir. Yaşlılık aylığı 5510 sayılı Kanunda düzenlenir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-09",
+      "isten-cikis-kodu-14",
+      "isten-cikis-kodu-03"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-09",
+    "terim": "İşten çıkış kodu 09: Malulen emeklilik",
+    "kod": "09",
+    "kisa": "Çalışan, malullük aylığı almak için işten ayrılırsa çıkış bildirgesinde 09 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Malullük, hastalık ya da kaza yüzünden çalışma gücünün büyük ölçüde kaybedilmesidir. Bu durumda SGK malullük aylığı bağlayabilir.",
+          "Çalışan bu aylığı almak için ayrılırsa 09 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu durumu sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır. Çalışan, aylığa hak kazandığını ve SGK'ya başvurduğunu belgelemelidir.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Malullük kararı alınmadan 09 kodu seçilir. Bu yanlıştır. Önce SGK kararını ya da başvuru belgesini görün.",
+          "Yaşlılık aylığı için ayrılan çalışana 08 kodu seçilir. İki kodu karıştırmayın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 1475 sayılı İş Kanunu 14. maddedir. Malullük aylığı 5510 sayılı Kanunda düzenlenir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-08",
+      "isten-cikis-kodu-28",
+      "isten-cikis-kodu-24"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-10",
+    "terim": "İşten çıkış kodu 10: Ölüm",
+    "kod": "10",
+    "kisa": "Çalışan öldüğü için iş sözleşmesi biterse çıkış bildirgesinde 10 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan iş kazası dışındaki bir nedenle ölürse 10 kodunu seçin.",
+          "Ölüm iş kazası sonucu olduysa 11 kodu seçilir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde ölümü sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı yasal mirasçılarına ödenir.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Çalışan öldüğü için işsizlik ödeneği söz konusu olmaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "İş kazası sonucu ölümde 10 kodu seçilir. Bu yanlıştır. Bu durumda 11 kodunu seçin.",
+          "Mirasçılara ödenecek haklar için bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 1475 sayılı İş Kanunu 14. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-11",
+      "isten-cikis-kodu-09"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-11",
+    "terim": "İşten çıkış kodu 11: İş kazası sonucu ölüm",
+    "kod": "11",
+    "kisa": "Çalışan iş kazası sonucu öldüğü için iş sözleşmesi biterse çıkış bildirgesinde 11 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "İş kazası, çalışanın iş sırasında ya da işi yüzünden uğradığı kazadır. Çalışan bu kaza sonucu ölürse 11 kodunu seçin.",
+          "İşveren kazayı ayrıca SGK'ya bildirir. İş kazası bildirimi, çıkış bildirgesinden ayrı bir iştir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde ölümü sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı yasal mirasçılarına ödenir.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Çalışan öldüğü için işsizlik ödeneği söz konusu olmaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "İş kazası bildirgesi unutulur. İşveren kazayı, kazadan sonraki 3 iş günü içinde SGK'ya bildirmelidir.",
+          "Bu kural 5510 sayılı Kanun 13. maddede yazar. Hukuki sonuçlar için bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 1475 sayılı İş Kanunu 14. madde ve 5510 sayılı Kanun 13. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-10",
+      "isten-cikis-kodu-09"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-12",
+    "terim": "İşten çıkış kodu 12: Askerlik",
+    "kod": "12",
+    "kisa": "Çalışan askerlik görevi için işten ayrılırsa çıkış bildirgesinde 12 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan askere gideceği için sözleşmeyi bitirirse 12 kodunu seçin.",
+          "Çalışandan askere gideceğini gösteren belgeyi isteyin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde muvazzaf askerliği sayar. Muvazzaf askerlik, zorunlu askerlik görevidir. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Askerlik belgesi alınmadan 12 kodu seçilir. Bu yanlıştır. Önce belgeyi isteyin.",
+          "Bedelli askerlik gibi özel durumlar olabilir. Bu durumlarda bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 1475 sayılı İş Kanunu 14. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-13",
+      "isten-cikis-kodu-08",
+      "isten-cikis-kodu-03"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-13",
+    "terim": "İşten çıkış kodu 13: Kadın işçinin evlenmesi",
+    "kod": "13",
+    "kisa": "Kadın çalışan, evlendiği tarihten sonraki 1 yıl içinde kendi isteğiyle ayrılırsa çıkış bildirgesinde 13 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Kadın çalışan evlenebilir ve evlilik tarihinden sonraki 1 yıl içinde işten ayrılabilir. Bu durumda 13 kodunu seçin.",
+          "Çalışandan evlilik tarihini gösteren belgeyi isteyin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu durumu sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Evlilikten 1 yıl geçtikten sonra 13 kodu seçilir. Bu yanlıştır. Bu durumda kanundaki hak doğmaz.",
+          "Çalışan 1 yıl geçtikten sonra ayrılırsa genelde 03 kodu seçilir. Emin değilseniz danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 1475 sayılı İş Kanunu 14. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-12",
+      "isten-cikis-kodu-03",
+      "isten-cikis-kodu-38"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-14",
+    "terim": "İşten çıkış kodu 14: Emeklilik için yaş dışındaki şartların dolması",
+    "kod": "14",
+    "kisa": "Çalışan, yaş dışındaki emeklilik şartlarını tamamlayıp kendi isteğiyle ayrılırsa çıkış bildirgesinde 14 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Emeklilik için sigortalılık süresi ve prim günü şartları vardır. Çalışan bu şartları tamamlamış ama yaşı dolmamış olabilir.",
+          "Bu çalışan kendi isteğiyle ayrılırsa 14 kodunu seçin. Çalışan bu durumu SGK'dan alacağı yazıyla gösterir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu durumu sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "SGK yazısı görülmeden 14 kodu seçilir. Bu yanlıştır. Önce çalışandan SGK yazısını isteyin.",
+          "Yaşı da dolmuş ve aylık için başvurmuş çalışana 08 kodu seçilir. İki kodu karıştırmayın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 1475 sayılı İş Kanunu 14. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-08",
+      "isten-cikis-kodu-09",
+      "isten-cikis-kodu-03"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-15",
+    "terim": "İşten çıkış kodu 15: Toplu işçi çıkarma",
+    "kod": "15",
+    "kisa": "İşveren ekonomik, teknolojik ya da yapısal nedenlerle çok sayıda işçiyi çıkarırsa çıkış bildirgesinde 15 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Toplu işçi çıkarma, kanunda sayılan sayıda işçinin aynı dönemde çıkarılmasıdır. Bu durumda 15 kodunu seçin.",
+          "İşveren çıkarmadan en az 30 gün önce yazılı bildirim yapmalıdır. Bildirim sendika temsilcilerine, bölge müdürlüğüne ve İŞKUR'a yapılır."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu durumu sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. İşveren bildirim süresini vermediyse ihbar tazminatı öder. Bildirim süresi kıdeme göre 2 ile 8 hafta arasıdır.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu sayar. Çalışan prim günü şartlarını sağlarsa ödenek alabilir. Kararı İŞKUR verir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "30 günlük bildirim yapılmadan işçiler çıkarılır. Bu yanlıştır. Bildirim, 4857 sayılı İş Kanunu 29. maddede yazar.",
+          "Toplu çıkarma karmaşık bir iştir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 29. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-04",
+      "isten-cikis-kodu-17",
+      "isten-cikis-kodu-18"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-16",
+    "terim": "İşten çıkış kodu 16: Aynı işverenin başka işyerine nakil",
+    "kod": "16",
+    "kisa": "Çalışan, sözleşmesi bitmeden aynı işverenin başka işyerine geçerse çıkış bildirgesinde 16 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Nakil, çalışanın aynı işverene ait başka bir işyerinde çalışmaya devam etmesidir. Sözleşme bitmez.",
+          "Önce eski işyerinden 16 kodlu çıkış bildirgesi verin. Bildirgede gidilecek işyerinin 26 haneli sicil numarasını yazın.",
+          "Sonra yeni işyerinden işe giriş bildirgesi verin. İşe giriş tarihi, çıkış tarihinden sonraki gün olmalıdır."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Sözleşme bitmediği için kıdem tazminatı ödenmez. Kıdem süresi yeni işyerinde devam eder.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Sözleşme bitmediği için ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Çalışan işini kaybetmediği için işsizlik ödeneği söz konusu olmaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "İki işyerinin işvereni farklı olabilir. SGK vergi kimlik numarasını ya da T.C. kimlik numarasını karşılaştırır.",
+          "Numaralar uyuşmazsa SGK bunu nakil saymaz. Bu durumda geç işe giriş bildirgesi için idari para cezası uygulanır."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı SGK'nın nakil duyurusu ve 5510 sayılı Kanun 9. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-17",
+      "isten-cikis-kodu-34",
+      "isten-cikis-kodu-21"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK nakil duyurusu",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/include/duyuru11.html"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-17",
+    "terim": "İşten çıkış kodu 17: İşyerinin kapanması",
+    "kod": "17",
+    "kisa": "İşyeri kapandığı için iş sözleşmesi biterse çıkış bildirgesinde 17 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "İşveren işyerini kapatır ve çalışanların sözleşmesini bitirir. Bu durumda 17 kodunu seçin.",
+          "Kapanış KHK ile olduysa 36 kodu ayrıca vardır."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu durumu sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. İşveren bildirim süresini vermediyse ihbar tazminatı öder. Bildirim süresi kıdeme göre 2 ile 8 hafta arasıdır.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu sayar. Çalışan prim günü şartlarını sağlarsa ödenek alabilir. Kararı İŞKUR verir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Kapanıştan sonra çıkış bildirgeleri geç verilir. Bu yanlıştır. Her çalışan için bildirgeyi 10 gün içinde verin.",
+          "Çalışanların tazminatları işyeri kapansa da ödenir. Hesap için bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 1475 sayılı İş Kanunu 14. madde ve 4447 sayılı Kanun 51. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-15",
+      "isten-cikis-kodu-18",
+      "isten-cikis-kodu-36",
+      "isten-cikis-kodu-34"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-18",
+    "terim": "İşten çıkış kodu 18: İşin sona ermesi",
+    "kod": "18",
+    "kisa": "Çalışanın yaptığı iş bittiği için iş sözleşmesi sona ererse çıkış bildirgesinde 18 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Bazı sözleşmeler belli bir iş için yapılır. Örneğin bir inşaatın bitmesi işin sona ermesidir.",
+          "İş bittiği için sözleşme sona ererse 18 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde belirli süreli sözleşmenin bitmesini sayar. Çalışan prim günü şartlarını sağlarsa ödenek alabilir. Kararı İŞKUR verir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "İş devam ettiği hâlde 18 kodu seçilir. Bu yanlıştır. Bu durumda fesih nedenine uyan kodu seçin.",
+          "Sözleşmenin türü sonucu değiştirir. Emin değilseniz danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 11. madde ve 4447 sayılı Kanun 51. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-05",
+      "isten-cikis-kodu-17",
+      "isten-cikis-kodu-15"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-19",
+    "terim": "İşten çıkış kodu 19: Mevsim bitimi",
+    "kod": "19",
+    "kisa": "Mevsim bitimi nedeniyle iş sözleşmesi askıya alınırsa çıkış bildirgesinde 19 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Bazı işler yılın belli döneminde yapılır. Örneğin bir tatil otelinde sezon biter.",
+          "Sözleşme askıya alınır ve iş yeniden başlayınca çalışan geri döner. Bu durumda bu kodu seçin.",
+          "İş yeniden başlamayacaksa SGK 04 kodunu ister."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Çalışan bir daha işe alınmayacağı hâlde 19 kodu seçilir. Bu yanlıştır. Bu durumda 04 kodunu seçin.",
+          "Askıya alma kararını yazılı yapın. Emin değilseniz bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kod SGK işten ayrılış bildirgesi formunda yer alır.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-20",
+      "isten-cikis-kodu-30",
+      "isten-cikis-kodu-04"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-20",
+    "terim": "İşten çıkış kodu 20: Kampanya bitimi",
+    "kod": "20",
+    "kisa": "Kampanya bitimi nedeniyle iş sözleşmesi askıya alınırsa çıkış bildirgesinde 20 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Bazı işler yılın belli döneminde yapılır. Örneğin şeker fabrikasında kampanya dönemi biter.",
+          "Sözleşme askıya alınır ve iş yeniden başlayınca çalışan geri döner. Bu durumda bu kodu seçin.",
+          "İş yeniden başlamayacaksa SGK 04 kodunu ister."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Çalışan bir daha işe alınmayacağı hâlde 20 kodu seçilir. Bu yanlıştır. Bu durumda 04 kodunu seçin.",
+          "Askıya alma kararını yazılı yapın. Emin değilseniz bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kod SGK işten ayrılış bildirgesi formunda yer alır.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-19",
+      "isten-cikis-kodu-30",
+      "isten-cikis-kodu-04"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-21",
+    "terim": "İşten çıkış kodu 21: Statü değişikliği",
+    "kod": "21",
+    "kisa": "Çalışanın sigortalılık statüsü değişirse çıkış bildirgesinde 21 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Statü, kişinin hangi sigorta türüne bağlı olduğunu gösterir. Örneğin hizmet akdiyle çalışan 4/a statüsündedir.",
+          "Çalışanın statüsü değişirse 21 kodunu seçin.",
+          "SGK formu bu kodu ayrıca açıklamaz. Hangi durumların bu koda girdiğini SGK'ya sorun."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Çalışan gerçekten işten ayrıldığı hâlde 21 kodu seçilir. Bu yanlıştır. Bu durumda ayrılış nedenine uyan kodu seçin.",
+          "Statü değişikliği karmaşık olabilir. Bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı SGK işten ayrılış bildirgesi formu ve 5510 sayılı Kanun 4. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-16",
+      "isten-cikis-kodu-22",
+      "isten-cikis-kodu-35"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-22",
+    "terim": "İşten çıkış kodu 22: Diğer nedenler",
+    "kod": "22",
+    "kisa": "Ayrılış nedeni listedeki kodların hiçbirine uymazsa çıkış bildirgesinde 22 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Önce listedeki bütün kodları okuyun. Hiçbir kod uymuyorsa 22 kodunu seçin.",
+          "Bu kod son seçenektir. Önce ayrılışın gerçek nedenini belirleyin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "22 kodu kolay bir seçenek gibi kullanılır. Bu yanlıştır. Yanlış kod, çalışanın tazminat ve ödenek hakkını etkileyebilir.",
+          "Hangi kodun uyduğundan emin değilseniz bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kod SGK işten ayrılış bildirgesi formunda yer alır.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-21",
+      "isten-cikis-kodu-04",
+      "isten-cikis-kodu-03"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-23",
+    "terim": "İşten çıkış kodu 23: İşçinin zorunlu nedenle feshi",
+    "kod": "23",
+    "kisa": "Çalışan, işyerinde bir haftadan uzun süren zorlayıcı bir neden yüzünden sözleşmeyi bitirirse 23 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Zorlayıcı neden, işi yapmayı engelleyen ve kimsenin önleyemediği olaydır. Örneğin sel yüzünden iş bir haftadan uzun durabilir.",
+          "Bu durumda çalışan sözleşmeyi bildirim süresi beklemeden bitirebilir. Bu fesih 4857 sayılı İş Kanunu 24. madde III. bende dayanır."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Çalışanın haklı nedenle feshini 1475 sayılı İş Kanunu 14. madde sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu sayar. Çalışan prim günü şartlarını sağlarsa ödenek alabilir. Kararı İŞKUR verir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Haklı nedenle ayrılan çalışana 03 kodu seçilir. Bu yanlıştır. 03 kodu istifadır ve çalışanın haklarını kaybettirebilir.",
+          "Çalışandan fesih nedenini yazılı olarak alın. Haklı nedenin olup olmadığı tartışmalıysa bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 24. madde III. bent ile 1475 sayılı İş Kanunu 14. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-24",
+      "isten-cikis-kodu-25",
+      "isten-cikis-kodu-27"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-24",
+    "terim": "İşten çıkış kodu 24: İşçinin sağlık nedeniyle feshi",
+    "kod": "24",
+    "kisa": "Çalışan, işin sağlığını ya da yaşayışını tehlikeye soktuğu için sözleşmeyi bitirirse 24 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Örneğin iş, çalışanın sağlığı için tehlikeli olabilir. Ya da birlikte çalışılan kişide bulaşıcı bir hastalık olabilir.",
+          "Bu durumda çalışan sözleşmeyi bildirim süresi beklemeden bitirebilir. Bu fesih 4857 sayılı İş Kanunu 24. madde I. bende dayanır."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Çalışanın haklı nedenle feshini 1475 sayılı İş Kanunu 14. madde sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu sayar. Çalışan prim günü şartlarını sağlarsa ödenek alabilir. Kararı İŞKUR verir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Haklı nedenle ayrılan çalışana 03 kodu seçilir. Bu yanlıştır. 03 kodu istifadır ve çalışanın haklarını kaybettirebilir.",
+          "Çalışandan fesih nedenini yazılı olarak alın. Haklı nedenin olup olmadığı tartışmalıysa bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 24. madde I. bent ile 1475 sayılı İş Kanunu 14. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-23",
+      "isten-cikis-kodu-25",
+      "isten-cikis-kodu-28"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-25",
+    "terim": "İşten çıkış kodu 25: İşçinin, işverenin kötü davranışı nedeniyle feshi",
+    "kod": "25",
+    "kisa": "Çalışan, işverenin ahlak ve iyi niyet kurallarına aykırı davranışı yüzünden sözleşmeyi bitirirse 25 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Örneğin işveren ücreti ödemeyebilir. Ya da işveren çalışana hakaret edebilir. Kanun bu durumları tek tek sayar.",
+          "Bu durumda çalışan sözleşmeyi bildirim süresi beklemeden bitirebilir. Bu fesih 4857 sayılı İş Kanunu 24. madde II. bende dayanır."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Çalışanın haklı nedenle feshini 1475 sayılı İş Kanunu 14. madde sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu durumu sayar. Çalışan prim günü şartlarını sağlarsa ödenek alabilir. Kararı İŞKUR verir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Haklı nedenle ayrılan çalışana 03 kodu seçilir. Bu yanlıştır. 03 kodu istifadır ve çalışanın haklarını kaybettirebilir.",
+          "Çalışandan fesih nedenini yazılı olarak alın. Haklı nedenin olup olmadığı tartışmalıysa bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 24. madde II. bent ile 1475 sayılı İş Kanunu 14. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-23",
+      "isten-cikis-kodu-24",
+      "isten-cikis-kodu-03"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-26",
+    "terim": "İşten çıkış kodu 26: Disiplin kurulu kararı ile fesih",
+    "kod": "26",
+    "kisa": "Sözleşme, işyerindeki disiplin kurulunun kararıyla bitirilirse çıkış bildirgesinde 26 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Bazı işyerlerinde disiplin kurulu vardır. Kurulun yetkisi işyerinin yazılı kurallarına bağlıdır.",
+          "Kurul fesih kararı verirse 26 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın. Fesih nedeni sonucu değiştirir.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Fesih nedeni kanunda ayrı bir koda uyuyorsa yine de 26 seçilir. Bu, çalışanın haklarını belirsiz bırakabilir.",
+          "Kurul kararını ve gerekçesini yazılı saklayın. Emin değilseniz bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kod SGK işten ayrılış bildirgesi formunda yer alır. Formda kod ayrıca açıklanmaz.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-29",
+      "isten-cikis-kodu-27",
+      "isten-cikis-kodu-28"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-27",
+    "terim": "İşten çıkış kodu 27: İşverenin zorunlu nedenle ya da tutukluluk nedeniyle feshi",
+    "kod": "27",
+    "kisa": "İşveren, zorlayıcı bir neden ya da çalışanın gözaltı veya tutukluluğu yüzünden sözleşmeyi bitirirse 27 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Zorlayıcı neden, çalışanı bir haftadan uzun süre işten alıkoyan olaydır. Bu durum 4857 sayılı İş Kanunu 25. madde III. bentte yazar.",
+          "Çalışan gözaltına alınabilir ya da tutuklanabilir. Devamsızlık bildirim süresini aşarsa işveren fesih yapabilir. Bu durum aynı maddenin IV. bendindedir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde, ahlak ve iyi niyet dışındaki işveren fesihlerini sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde zorlayıcı nedenle feshi sayar. Tutukluluk nedeniyle fesih için çalışan İŞKUR'a danışmalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Bir haftalık süre dolmadan fesih yapılır. Bu yanlıştır. Önce sürenin dolduğunu belgeleyin.",
+          "Tutukluluk durumunda resmî belgeyi saklayın. Emin değilseniz bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 25. madde III. ve IV. bentleridir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-28",
+      "isten-cikis-kodu-23",
+      "isten-cikis-kodu-29"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-28",
+    "terim": "İşten çıkış kodu 28: İşverenin sağlık nedeniyle feshi",
+    "kod": "28",
+    "kisa": "İşveren, çalışanın sağlık durumu yüzünden sözleşmeyi bitirirse çıkış bildirgesinde 28 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Kanun bazı sağlık durumlarını sayar. Örneğin çalışanın kendi kastı ya da derli toplu olmayan yaşayışı yüzünden hastalanması bunlardandır.",
+          "Hastalığın tedavi edilemez olduğu sağlık kurulu raporuyla belirlenebilir. Bu durumlar 4857 sayılı İş Kanunu 25. madde I. bentte yazar."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde, ahlak ve iyi niyet dışındaki işveren fesihlerini sayar. Çalışan en az bir tam yıl çalıştıysa kıdem tazminatı alır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde sağlık nedeniyle işveren feshini sayar. Çalışan prim günü şartlarını sağlarsa ödenek alabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Kanundaki bekleme süreleri dolmadan fesih yapılır. Bu yanlıştır. Kanun, bazı hastalıklarda işverenin belli bir süre beklemesini ister.",
+          "Rapor ve tarihleri dikkatle hesaplayın. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 25. madde I. benttir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-24",
+      "isten-cikis-kodu-27",
+      "isten-cikis-kodu-09"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-29",
+    "terim": "İşten çıkış kodu 29: İşverenin, işçinin kötü davranışı nedeniyle feshi",
+    "kod": "29",
+    "kisa": "İşveren, çalışanın ahlak ve iyi niyet kurallarına aykırı davranışı yüzünden sözleşmeyi bitirirse 29 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Bu kod SGK işten ayrılış bildirgesi formunda yer alır. Kod, 4857 sayılı İş Kanunu 25. madde II. bende dayanır.",
+          "SGK'nın güncel işten ayrılış nedenleri listesinde 29 kodu görünmez. O listede bu bent için 42 ile 50 arası kodlar vardır.",
+          "e-Sigorta ekranında hangi kodun açık olduğunu kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu fesih türünü kıdem dışında tutar. Bu yüzden çalışan kıdem tazminatı alamaz.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu fesih türünü saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Davranışın hangi alt bende girdiği belirlenmeden kod seçilir. Bu yanlıştır. Önce olayı 42 ile 50 arası kodlarla karşılaştırın.",
+          "İşveren olayı öğrendiği günden başlayarak 6 iş günü içinde fesih yapmalı. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 25. madde II. bent ve 26. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-42",
+      "isten-cikis-kodu-46",
+      "isten-cikis-kodu-48",
+      "isten-cikis-kodu-26"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-30",
+    "terim": "İşten çıkış kodu 30: Vize süresinin bitimi",
+    "kod": "30",
+    "kisa": "Yabancı çalışanın vize süresi bittiği için sözleşme askıya alınırsa çıkış bildirgesinde 30 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Bu kod yabancı çalışanlar için kullanılır. Çalışanın vize süresi biter ve sözleşme askıya alınır.",
+          "Vize yenilenince çalışan işe dönebilir. Bu durumda 30 kodunu seçin.",
+          "Sözleşme yeniden başlamayacaksa SGK 04 kodunu ister."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Çalışan bir daha işe dönmeyecekken 30 kodu seçilir. Bu yanlıştır. Bu durumda 04 kodunu seçin.",
+          "Yabancı çalışanın çalışma izni ayrı bir konudur. Bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kod SGK işten ayrılış bildirgesi formunda yer alır.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-19",
+      "isten-cikis-kodu-20",
+      "isten-cikis-kodu-04"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-31",
+    "terim": "İşten çıkış kodu 31: Kendi istek ve kusuru dışında fesih (Borçlar ve Sendikalar Kanunu)",
+    "kod": "31",
+    "kisa": "İş Kanunu kapsamında olmayan çalışanın sözleşmesi, kendi isteği ve kusuru dışında biterse 31 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Bazı çalışanlar 4857 sayılı İş Kanununa tabi değildir. Bu çalışanların sözleşmesi Borçlar Kanununa ya da toplu iş sözleşmesine göre yürür.",
+          "Sözleşme çalışanın isteği ve kusuru olmadan biterse 31 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde (g) bendi bu durumu sayar. Çalışan prim günü şartlarını sağlarsa ödenek alabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "İş Kanunu kapsamındaki çalışan için 31 kodu seçilir. Bu yanlıştır. Bu çalışan için fesih nedenine uyan kodu seçin.",
+          "Kapsamı belirlemek zor olabilir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4447 sayılı Kanun 51. madde (g) bendidir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-32",
+      "isten-cikis-kodu-33",
+      "isten-cikis-kodu-22"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-32",
+    "terim": "İşten çıkış kodu 32: Özelleştirme nedeniyle fesih",
+    "kod": "32",
+    "kisa": "Çalışanın sözleşmesi 4046 sayılı Kanun 21. maddeye göre özelleştirme nedeniyle biterse 32 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Özelleştirme, devlete ait bir kuruluşun özel sektöre geçmesidir. Bu süreçte bazı çalışanların sözleşmesi bitebilir.",
+          "Sözleşme 4046 sayılı Kanun 21. maddeye göre biterse 32 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde (f) bendi bu durumu sayar. Çalışan prim günü şartlarını sağlarsa ödenek alabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Özelleştirme dışında bir nedenle fesih yapıldığı hâlde 32 kodu seçilir. Bu yanlıştır.",
+          "4046 sayılı Kanun ayrıca iş kaybı tazminatı öngörür. Bu konuda bir mali müşavire ya da avukata danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4046 sayılı Kanun 21. madde ve 4447 sayılı Kanun 51. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-31",
+      "isten-cikis-kodu-34",
+      "isten-cikis-kodu-17"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4046 sayılı Özelleştirme Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4046&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-33",
+    "terim": "İşten çıkış kodu 33: Gazetecinin sözleşmeyi feshi",
+    "kod": "33",
+    "kisa": "Gazeteci, iş sözleşmesini kendisi bitirirse çıkış bildirgesinde 33 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Gazeteciler 5953 sayılı Basın Mesleğinde Çalışanlar Kanununa tabidir. Bu kanun gazetecinin haklarını ayrıca düzenler.",
+          "Gazeteci sözleşmeyi kendisi bitirirse 33 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın. Gazetecinin hakları 5953 sayılı Kanuna göre belirlenir.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde, 5953 sayılı Kanundaki bazı fesih hallerini sayar. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Gazeteci olmayan basın çalışanı için 33 kodu seçilir. Bu yanlıştır. Önce çalışanın 5953 sayılı Kanuna tabi olduğunu doğrulayın.",
+          "Fesih nedenini yazılı olarak alın. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 5953 sayılı Kanun ve 4447 sayılı Kanun 51. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-31",
+      "isten-cikis-kodu-03",
+      "isten-cikis-kodu-25"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5953 sayılı Basın Mesleğinde Çalışanlar Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5953&MevzuatTur=1&MevzuatTertip=3"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-34",
+    "terim": "İşten çıkış kodu 34: İşyerinin devri ya da niteliğinin değişmesi",
+    "kod": "34",
+    "kisa": "İşyerinin devri ya da işin veya işyerinin niteliğinin değişmesi yüzünden sözleşme biterse 34 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "İşyeri başka bir işverene devredilebilir. Ya da işin türü değişebilir.",
+          "Bu nedenlerle sözleşme biterse 34 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın. Devirde kıdem süresi iki işverendeki çalışma süresi toplanarak hesaplanır.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde (e) bendi bu durumu sayar. Çalışan prim günü şartlarını sağlarsa ödenek alabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "İşveren sözleşmeyi yalnız devir yüzünden bitirir. Bu yanlıştır. 4857 sayılı İş Kanunu 6. madde buna izin vermez.",
+          "Devirde sözleşmeler genelde yeni işverene geçer. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 6. madde ve 4447 sayılı Kanun 51. maddedir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-16",
+      "isten-cikis-kodu-17",
+      "isten-cikis-kodu-32"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-35",
+    "terim": "İşten çıkış kodu 35: Devlet memurluğuna geçiş (6495 sayılı Kanun)",
+    "kod": "35",
+    "kisa": "Çalışan 6495 sayılı Kanun nedeniyle devlet memurluğuna geçerse çıkış bildirgesinde 35 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Bu kod kamu işyerleri içindir. SGK formunda kodun adı \"6495 SK nedeniyle devlet memurluğuna geçenler\" şeklindedir.",
+          "SGK'nın kamu listesinde kodun adı \"Devlet memurluğuna geçiş yapma\" şeklindedir.",
+          "Çalışan bu kanun kapsamında memur olursa 35 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Kanun kapsamı dışındaki memurluğa geçişte 35 kodu seçilir. Bu yanlıştır. Önce kapsamı doğrulayın.",
+          "Bu kod özel bir kanuna bağlıdır. İşyerinizin bağlı olduğu SGK müdürlüğüne danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı SGK işten ayrılış bildirgesi formu ve 6495 sayılı Kanundur.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-21",
+      "isten-cikis-kodu-37",
+      "isten-cikis-kodu-39"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi (kamu)",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenlerkamu.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-36",
+    "terim": "İşten çıkış kodu 36: KHK ile işyerinin kapatılması",
+    "kod": "36",
+    "kisa": "İşyeri kanun hükmünde kararname ile kapatıldığı için sözleşme biterse çıkış bildirgesinde 36 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Kanun hükmünde kararname, kısaca KHK, kanun gücünde bir düzenlemedir. Bazı işyerleri KHK ile kapatılmıştır.",
+          "İşyeri bu yolla kapandıysa 36 kodunu seçin. Bu kod SGK işten ayrılış bildirgesi formunda yer alır."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Olağan kapanışta 36 kodu seçilir. Bu yanlıştır. İşveren işyerini kendisi kapattıysa 17 kodunu seçin.",
+          "Bu kod özel durumlar içindir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı SGK işten ayrılış bildirgesi formudur.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-17",
+      "isten-cikis-kodu-37"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-37",
+    "terim": "İşten çıkış kodu 37: KHK ile kamu görevinden çıkarma",
+    "kod": "37",
+    "kisa": "Çalışan kanun hükmünde kararname ile kamu görevinden çıkarılırsa çıkış bildirgesinde 37 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Kanun hükmünde kararname, kısaca KHK, kanun gücünde bir düzenlemedir. Bazı kişiler KHK ile kamu görevinden çıkarılmıştır.",
+          "Çalışan bu yolla görevden çıkarıldıysa 37 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "KHK dışındaki bir nedenle çıkarmada 37 kodu seçilir. Bu yanlıştır. Fesih nedenine uyan kodu seçin.",
+          "Bu kod özel durumlar içindir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kod SGK işten ayrılış bildirgesi formunda yer alır.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-36",
+      "isten-cikis-kodu-35",
+      "isten-cikis-kodu-26"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi (kamu)",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenlerkamu.html"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-38",
+    "terim": "İşten çıkış kodu 38: Doğum nedeniyle ayrılma",
+    "kod": "38",
+    "kisa": "Çalışan doğum nedeniyle işten ayrılırsa çıkış bildirgesinde 38 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan doğum yaptıktan sonra işten ayrılmak isteyebilir. Bu durumda 38 kodunu seçin.",
+          "Doğumdan sonra ücretsiz izin hakkı da vardır. Ücretsiz izinde sözleşme bitmez ve çıkış bildirgesi verilmez."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Ücretsiz izne ayrılan çalışan için çıkış bildirgesi verilir. Bu yanlıştır. İzin, aylık bildirgede eksik gün olarak bildirilir.",
+          "Hakları belirlemek için bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kod SGK işten ayrılış bildirgesi formunda yer alır. Doğum izinleri 4857 sayılı İş Kanunu 74. maddededir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-13",
+      "isten-cikis-kodu-03"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-39",
+    "terim": "İşten çıkış kodu 39: 696 sayılı KHK ile kamu işçiliğine geçiş",
+    "kod": "39",
+    "kisa": "Alt işveren çalışanı 696 sayılı KHK ile kamu işçisi kadrosuna geçerse çıkış bildirgesinde 39 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Alt işveren, kamu kurumuna hizmet veren şirkettir. 696 sayılı KHK bu şirketlerin bazı çalışanlarını kamu işçisi yaptı.",
+          "Çalışan bu yolla kamu işçisi olursa eski işyerinden 39 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Geçiş olmadığı hâlde 39 kodu seçilir. Bu yanlıştır. Geçemeyen çalışan için 40 kodu vardır.",
+          "Bu kod kamu işyerleri içindir. İşyerinizin bağlı olduğu SGK müdürlüğüne danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kod SGK işten ayrılış bildirgesi formunda yer alır.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-40",
+      "isten-cikis-kodu-35",
+      "isten-cikis-kodu-37"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi (kamu)",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenlerkamu.html"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-40",
+    "terim": "İşten çıkış kodu 40: 696 sayılı KHK ile kamu işçiliğine geçilememesi",
+    "kod": "40",
+    "kisa": "Alt işveren çalışanı 696 sayılı KHK ile kamu işçisi olamadığı için işten çıkarsa çıkış bildirgesinde 40 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "696 sayılı KHK bazı alt işveren çalışanlarını kamu işçisi yaptı. Bazı çalışanlar bu geçişi yapamadı.",
+          "Çalışan geçiş yapamadığı için işten çıkarsa 40 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Geçiş yapan çalışan için 40 kodu seçilir. Bu yanlıştır. Geçiş yapan çalışan için 39 kodu vardır.",
+          "Bu kod kamu işyerleri içindir. İşyerinizin bağlı olduğu SGK müdürlüğüne danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kod SGK işten ayrılış bildirgesi formunda yer alır.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-39",
+      "isten-cikis-kodu-17"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi (kamu)",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenlerkamu.html"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-41",
+    "terim": "İşten çıkış kodu 41: Re'sen işten ayrılış bildirgesi",
+    "kod": "41",
+    "kisa": "SGK'nın işten ayrılış bildirgesi formunda 41 kodu re'sen düzenlenen bildirgeler için yer alır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Re'sen, işlemin ilgilinin başvurusu olmadan kurum tarafından yapılması demektir.",
+          "Bu kod SGK formunda \"Re'sen işten ayrılış bildirgesi düzenlenenler\" adıyla geçer.",
+          "Formda kodun ne zaman kullanılacağı ayrıca açıklanmaz."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Duruma göre değişir. Bir mali müşavire ya da iş hukuku avukatına danışın.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. Duruma göre değişir. Çalışan İŞKUR'a başvurup durumunu sormalı."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "İşveren kendi verdiği bildirgede bu kodu seçer. Bu kod normal ayrılışlar için değildir. Ayrılış nedenine uyan kodu seçin.",
+          "Bu kodu gördüyseniz işyerinizin bağlı olduğu SGK müdürlüğüne danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı SGK işten ayrılış bildirgesi formudur.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-22",
+      "isten-cikis-kodu-21"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-42",
+    "terim": "İşten çıkış kodu 42: İşçinin işvereni yanıltması",
+    "kod": "42",
+    "kisa": "Çalışan işe girerken işvereni yanıltmışsa ve işveren bu yüzden fesih yaparsa 42 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Örneğin çalışan, işin gerektirdiği niteliği taşıdığını söyler ama bu doğru değildir. Ya da gerçeğe uymayan bilgi verir.",
+          "Bu kod, 4857 sayılı İş Kanunu 25. madde II. bendin bir alt bendidir. Bu bent ahlak ve iyi niyet kurallarına aykırı davranışları sayar.",
+          "Bu tür fesihte işveren bildirim süresi beklemeden sözleşmeyi bitirebilir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu fesih türünü kıdem dışında tutar. Bu yüzden çalışan kıdem tazminatı alamaz.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu fesih türünü saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Yanıltmanın işin esaslı bir noktasıyla ilgili olması gerekir. Küçük bir eksik bu bende girmeyebilir.",
+          "İşveren, olayı öğrendiği günden başlayarak 6 iş günü içinde fesih yapmalı. Olaydan sonra 1 yıl geçerse de fesih hakkı düşer. Bu süreler 4857 sayılı İş Kanunu 26. maddede yazar.",
+          "Olayı tutanak ve tanıkla belgeleyin. Kod yanlış seçilirse çalışanın hakları zarar görebilir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 25. madde II. bendin (a) alt bendidir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-43",
+      "isten-cikis-kodu-29",
+      "isten-cikis-kodu-04"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-43",
+    "terim": "İşten çıkış kodu 43: Şeref ve namusa dokunan söz ya da davranış",
+    "kod": "43",
+    "kisa": "Çalışan işverenin ya da ailesinin şerefine dokunan söz veya davranışta bulunursa 43 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Örneğin çalışan işverene ağır bir hakaret eder. Ya da işveren hakkında asılsız suçlama yapar.",
+          "Bu kod, 4857 sayılı İş Kanunu 25. madde II. bendin bir alt bendidir. Bu bent ahlak ve iyi niyet kurallarına aykırı davranışları sayar.",
+          "Bu tür fesihte işveren bildirim süresi beklemeden sözleşmeyi bitirebilir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu fesih türünü kıdem dışında tutar. Bu yüzden çalışan kıdem tazminatı alamaz.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu fesih türünü saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Sıradan bir tartışma her zaman bu bende girmez. Sözün ağırlığını ve tanıkları değerlendirin.",
+          "İşveren, olayı öğrendiği günden başlayarak 6 iş günü içinde fesih yapmalı. Olaydan sonra 1 yıl geçerse de fesih hakkı düşer. Bu süreler 4857 sayılı İş Kanunu 26. maddede yazar.",
+          "Olayı tutanak ve tanıkla belgeleyin. Kod yanlış seçilirse çalışanın hakları zarar görebilir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 25. madde II. bendin (b) alt bendidir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-42",
+      "isten-cikis-kodu-44",
+      "isten-cikis-kodu-29",
+      "isten-cikis-kodu-04"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-44",
+    "terim": "İşten çıkış kodu 44: Başka işçiye cinsel taciz",
+    "kod": "44",
+    "kisa": "Çalışan işverenin başka bir işçisine cinsel tacizde bulunursa ve işveren fesih yaparsa 44 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Taciz, işyerindeki başka bir çalışana yönelmiştir. İşveren bu durumda sözleşmeyi bitirebilir.",
+          "Bu kod, 4857 sayılı İş Kanunu 25. madde II. bendin bir alt bendidir. Bu bent ahlak ve iyi niyet kurallarına aykırı davranışları sayar.",
+          "Bu tür fesihte işveren bildirim süresi beklemeden sözleşmeyi bitirebilir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu fesih türünü kıdem dışında tutar. Bu yüzden çalışan kıdem tazminatı alamaz.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu fesih türünü saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Şikâyeti gizlilikle ve dikkatle inceleyin. Mağdurun güvenliğini önce sağlayın.",
+          "İşveren, olayı öğrendiği günden başlayarak 6 iş günü içinde fesih yapmalı. Olaydan sonra 1 yıl geçerse de fesih hakkı düşer. Bu süreler 4857 sayılı İş Kanunu 26. maddede yazar.",
+          "Olayı tutanak ve tanıkla belgeleyin. Kod yanlış seçilirse çalışanın hakları zarar görebilir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 25. madde II. bendin (c) alt bendidir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-43",
+      "isten-cikis-kodu-45",
+      "isten-cikis-kodu-29",
+      "isten-cikis-kodu-04"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-45",
+    "terim": "İşten çıkış kodu 45: Sataşma, sarhoş ya da uyuşturucu etkisinde gelme",
+    "kod": "45",
+    "kisa": "Çalışan sataşırsa ya da işe sarhoş veya uyuşturucu etkisinde gelirse ve işveren fesih yaparsa 45 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Örneğin çalışan işverene ya da başka bir işçiye sataşır. Ya da işyerinde uyuşturucu kullanır.",
+          "Bu kod, 4857 sayılı İş Kanunu 25. madde II. bendin bir alt bendidir. Bu bent ahlak ve iyi niyet kurallarına aykırı davranışları sayar.",
+          "Bu tür fesihte işveren bildirim süresi beklemeden sözleşmeyi bitirebilir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu fesih türünü kıdem dışında tutar. Bu yüzden çalışan kıdem tazminatı alamaz.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu fesih türünü saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Sarhoşluk ya da uyuşturucu iddiası mutlaka belgeyle desteklenmeli. Tutanak ve tanık önemlidir.",
+          "İşveren, olayı öğrendiği günden başlayarak 6 iş günü içinde fesih yapmalı. Olaydan sonra 1 yıl geçerse de fesih hakkı düşer. Bu süreler 4857 sayılı İş Kanunu 26. maddede yazar.",
+          "Olayı tutanak ve tanıkla belgeleyin. Kod yanlış seçilirse çalışanın hakları zarar görebilir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 25. madde II. bendin (d) alt bendidir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-44",
+      "isten-cikis-kodu-46",
+      "isten-cikis-kodu-29",
+      "isten-cikis-kodu-04"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-46",
+    "terim": "İşten çıkış kodu 46: Doğruluk ve bağlılığa aykırı davranış",
+    "kod": "46",
+    "kisa": "Çalışan hırsızlık yaparsa ya da işverenin güvenini kötüye kullanırsa ve işveren fesih yaparsa 46 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Örneğin çalışan hırsızlık yapar. Ya da işverenin meslek sırlarını dışarıya verir.",
+          "Bu kod, 4857 sayılı İş Kanunu 25. madde II. bendin bir alt bendidir. Bu bent ahlak ve iyi niyet kurallarına aykırı davranışları sayar.",
+          "Bu tür fesihte işveren bildirim süresi beklemeden sözleşmeyi bitirebilir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu fesih türünü kıdem dışında tutar. Bu yüzden çalışan kıdem tazminatı alamaz.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu fesih türünü saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Güven kaybını somut olaylarla gösterin. Yalnız şüphe yeterli olmayabilir.",
+          "İşveren, olayı öğrendiği günden başlayarak 6 iş günü içinde fesih yapmalı. Olaydan sonra 1 yıl geçerse de fesih hakkı düşer. Bu süreler 4857 sayılı İş Kanunu 26. maddede yazar.",
+          "Olayı tutanak ve tanıkla belgeleyin. Kod yanlış seçilirse çalışanın hakları zarar görebilir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 25. madde II. bendin (e) alt bendidir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-45",
+      "isten-cikis-kodu-47",
+      "isten-cikis-kodu-29",
+      "isten-cikis-kodu-04"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-47",
+    "terim": "İşten çıkış kodu 47: İşyerinde suç işleme",
+    "kod": "47",
+    "kisa": "Çalışan işyerinde yedi günden fazla hapis cezası gerektiren ve ertelenmeyen bir suç işlerse 47 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Suç işyerinde işlenmiş olmalıdır. Ceza yedi günden fazla hapis olmalı ve ertelenmemiş olmalıdır.",
+          "Bu kod, 4857 sayılı İş Kanunu 25. madde II. bendin bir alt bendidir. Bu bent ahlak ve iyi niyet kurallarına aykırı davranışları sayar.",
+          "Bu tür fesihte işveren bildirim süresi beklemeden sözleşmeyi bitirebilir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu fesih türünü kıdem dışında tutar. Bu yüzden çalışan kıdem tazminatı alamaz.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu fesih türünü saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Ceza kesinleşmeden bu bende dayanmak risklidir. Mahkeme sürecini takip edin.",
+          "İşveren, olayı öğrendiği günden başlayarak 6 iş günü içinde fesih yapmalı. Olaydan sonra 1 yıl geçerse de fesih hakkı düşer. Bu süreler 4857 sayılı İş Kanunu 26. maddede yazar.",
+          "Olayı tutanak ve tanıkla belgeleyin. Kod yanlış seçilirse çalışanın hakları zarar görebilir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 25. madde II. bendin (f) alt bendidir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-46",
+      "isten-cikis-kodu-48",
+      "isten-cikis-kodu-29",
+      "isten-cikis-kodu-04"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-48",
+    "terim": "İşten çıkış kodu 48: Devamsızlık",
+    "kod": "48",
+    "kisa": "Çalışan izinsiz ve haklı nedeni olmadan kanunda sayılan sürelerde işe gelmezse 48 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Kanun üç durumu sayar. Ardı ardına iki iş günü gelmemek bunlardan biridir. Bir ayda iki kez tatilden sonraki iş günü gelmemek de sayılır. Bir ayda üç iş günü gelmemek de bu bende girer.",
+          "Bu kod, 4857 sayılı İş Kanunu 25. madde II. bendin bir alt bendidir. Bu bent ahlak ve iyi niyet kurallarına aykırı davranışları sayar.",
+          "Bu tür fesihte işveren bildirim süresi beklemeden sözleşmeyi bitirebilir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu fesih türünü kıdem dışında tutar. Bu yüzden çalışan kıdem tazminatı alamaz.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu fesih türünü saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Her devamsızlık günü için tutanak tutun. Çalışana mazeretini sorun ve cevabını yazılı alın.",
+          "İşveren, olayı öğrendiği günden başlayarak 6 iş günü içinde fesih yapmalı. Olaydan sonra 1 yıl geçerse de fesih hakkı düşer. Bu süreler 4857 sayılı İş Kanunu 26. maddede yazar.",
+          "Olayı tutanak ve tanıkla belgeleyin. Kod yanlış seçilirse çalışanın hakları zarar görebilir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 25. madde II. bendin (g) alt bendidir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-47",
+      "isten-cikis-kodu-49",
+      "isten-cikis-kodu-29",
+      "isten-cikis-kodu-04"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-49",
+    "terim": "İşten çıkış kodu 49: Görevi yapmamakta ısrar",
+    "kod": "49",
+    "kisa": "Çalışan, görevi kendisine hatırlatıldığı hâlde yapmamakta ısrar ederse ve işveren fesih yaparsa 49 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Görev çalışanın iş tanımında olmalıdır. İşveren görevi çalışana hatırlatmalıdır.",
+          "Bu kod, 4857 sayılı İş Kanunu 25. madde II. bendin bir alt bendidir. Bu bent ahlak ve iyi niyet kurallarına aykırı davranışları sayar.",
+          "Bu tür fesihte işveren bildirim süresi beklemeden sözleşmeyi bitirebilir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu fesih türünü kıdem dışında tutar. Bu yüzden çalışan kıdem tazminatı alamaz.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu fesih türünü saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Hatırlatmayı yazılı yapın. Israrı gösteren tutanakları saklayın.",
+          "İşveren, olayı öğrendiği günden başlayarak 6 iş günü içinde fesih yapmalı. Olaydan sonra 1 yıl geçerse de fesih hakkı düşer. Bu süreler 4857 sayılı İş Kanunu 26. maddede yazar.",
+          "Olayı tutanak ve tanıkla belgeleyin. Kod yanlış seçilirse çalışanın hakları zarar görebilir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 25. madde II. bendin (h) alt bendidir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-48",
+      "isten-cikis-kodu-50",
+      "isten-cikis-kodu-29",
+      "isten-cikis-kodu-04"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikis-kodu-50",
+    "terim": "İşten çıkış kodu 50: İş güvenliğini tehlikeye düşürme ya da ağır zarar",
+    "kod": "50",
+    "kisa": "Çalışan isteği ya da ihmali ile iş güvenliğini tehlikeye düşürürse veya ağır zarar verirse 50 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Örneğin çalışan makineye otuz günlük ücretiyle ödeyemeyeceği kadar zarar verir. Ya da iş güvenliğini bile bile tehlikeye atar.",
+          "Bu kod, 4857 sayılı İş Kanunu 25. madde II. bendin bir alt bendidir. Bu bent ahlak ve iyi niyet kurallarına aykırı davranışları sayar.",
+          "Bu tür fesihte işveren bildirim süresi beklemeden sözleşmeyi bitirebilir."
+        ]
+      },
+      {
+        "baslik": "Tazminat ve işsizlik ödeneği",
+        "maddeler": [
+          "Kıdem tazminatı, çalışılan her tam yıl için işverenin ödediği paradır. 1475 sayılı İş Kanunu 14. madde bu fesih türünü kıdem dışında tutar. Bu yüzden çalışan kıdem tazminatı alamaz.",
+          "İhbar tazminatı, önceden haber vermeden sözleşmeyi bitiren tarafın ödediği paradır. Haklı nedenle fesihte bildirim süresi beklenmez. Bu yüzden ihbar tazminatı ödenmez.",
+          "İşsizlik ödeneği, işini kaybeden kişiye İŞKUR'un ödediği paradır. 4447 sayılı Kanun 51. madde bu fesih türünü saymaz. Bu yüzden çalışan işsizlik ödeneği alamaz."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Zararın tutarını ve nedenini belgeleyin. Kaza mı, ihmal mi olduğunu ayırın.",
+          "İşveren, olayı öğrendiği günden başlayarak 6 iş günü içinde fesih yapmalı. Olaydan sonra 1 yıl geçerse de fesih hakkı düşer. Bu süreler 4857 sayılı İş Kanunu 26. maddede yazar.",
+          "Olayı tutanak ve tanıkla belgeleyin. Kod yanlış seçilirse çalışanın hakları zarar görebilir. Bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Dayanak ve süre",
+        "paragraflar": [
+          "Bu kodun dayanağı 4857 sayılı İş Kanunu 25. madde II. bendin (ı) alt bendidir.",
+          "İşten ayrılış bildirgesinin süresi 5510 sayılı Kanun 9. maddede yazar. Bildirgeyi ayrılış tarihinden başlayarak 10 gün içinde verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isten-cikis-kodu-49",
+      "isten-cikis-kodu-29",
+      "isten-cikis-kodu-04"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK işten ayrılış nedenleri listesi",
+        "url": "https://uyg.sgk.gov.tr/SigortaliTescil/jsp/nedenleryeni.html"
+      },
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve açıklamaları",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu (14. madde)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  }
+]

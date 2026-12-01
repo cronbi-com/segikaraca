@@ -1,0 +1,1722 @@
+[
+  {
+    "slug": "ucret",
+    "terim": "Ücret",
+    "kisa": "Ücret, bir iş karşılığında işverenin ya da üçüncü kişilerin sağladığı ve parayla ödenen tutardır.",
+    "bolumler": [
+      {
+        "baslik": "Ücret nedir?",
+        "paragraflar": [
+          "İş Kanunu ücreti 32. maddede tanımlar. Ücret, yapılan işin karşılığıdır. İşveren ücreti parayla öder.",
+          "Gelir Vergisi Kanunu da ücreti tanımlar. Bu kanuna göre ücretin adı önemli değildir. Prim, ikramiye, zam ve avans da ücret sayılabilir.",
+          "Bordroda ücret çoğunlukla brüt olarak yazılır. Brüt ücret, kesintilerden önceki ücrettir. Çalışanın eline geçen tutar ise net ücrettir."
+        ]
+      },
+      {
+        "baslik": "Ücretle ilgili temel kurallar",
+        "maddeler": [
+          "Ücret Türk parasıyla ödenir. Yabancı parayla kararlaştırılırsa ödeme günündeki kurla Türk parasına çevrilir.",
+          "Ücret işyerinde ya da özel açılan banka hesabına ödenir.",
+          "Ücret bono, kupon veya benzeri senetle ödenemez.",
+          "Ücret alacağı beş yılda zamanaşımına uğrar."
+        ]
+      }
+    ],
+    "ilgili": [
+      "brut-ucret",
+      "net-ucret",
+      "ucret-odeme-suresi",
+      "ucret-alacagi-zamanasimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 32. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu, 61. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "brut-ucret",
+    "terim": "Brüt ücret",
+    "kisa": "Brüt ücret, vergi ve sigorta kesintileri yapılmadan önceki ücrettir. Bordro hesabı brüt ücretten başlar.",
+    "bolumler": [
+      {
+        "baslik": "Brüt ücret nedir?",
+        "paragraflar": [
+          "Brüt ücret, işverenin çalışana tahakkuk ettirdiği toplam ücrettir. Tahakkuk, ödenecek tutarın hesaplanıp kayda geçmesi demektir.",
+          "Brüt ücrete temel ücret girer. Fazla çalışma ücreti, prim ve ikramiye gibi ekler de girer.",
+          "Brüt ücretten kesintiler düşülür. Kalan tutar net ücrettir."
+        ]
+      },
+      {
+        "baslik": "Brüt ücretten hangi kesintiler düşülür?",
+        "maddeler": [
+          "SGK işçi payı düşülür.",
+          "İşsizlik sigortası işçi payı düşülür.",
+          "Gelir vergisi düşülür.",
+          "Damga vergisi düşülür.",
+          "Varsa avans, icra veya nafaka gibi kesintiler düşülür."
+        ]
+      },
+      {
+        "baslik": "İşveren için brüt ücret",
+        "paragraflar": [
+          "İşverenin maliyeti brüt ücretten de yüksektir. İşveren, brüt ücretin üstüne SGK işveren payını ve işsizlik sigortası işveren payını öder.",
+          "Sözleşmede ücretin brüt mü net mi olduğunu açıkça yazın. Böylece sonradan anlaşmazlık çıkmaz."
+        ]
+      }
+    ],
+    "ilgili": [
+      "net-ucret",
+      "netten-brute-hesaplama",
+      "sgk-isci-payi",
+      "sgk-isveren-payi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 32. ve 37. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu, 61. ve 63. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "net-ucret",
+    "terim": "Net ücret",
+    "kisa": "Net ücret, brüt ücretten vergi ve sigorta kesintileri düşüldükten sonra çalışanın eline geçen tutardır.",
+    "bolumler": [
+      {
+        "baslik": "Net ücret nasıl bulunur?",
+        "sirali": true,
+        "maddeler": [
+          "Brüt ücreti alın.",
+          "SGK işçi payını ve işsizlik sigortası işçi payını düşün.",
+          "Kalan tutar gelir vergisi matrahıdır. Bu matrahtan gelir vergisini hesaplayın.",
+          "Brüt ücret üzerinden damga vergisini hesaplayın.",
+          "Asgari ücret istisnasını vergilere uygulayın.",
+          "Brüt ücretten bütün kesintileri düşün. Kalan tutar net ücrettir."
+        ]
+      },
+      {
+        "baslik": "Net ücret neden ay ay değişebilir?",
+        "paragraflar": [
+          "Gelir vergisi dilimli bir vergidir. Yıl içinde toplam matrah arttıkça üst dilime geçilebilir. Bu durumda aynı brüt ücretle net ücret düşebilir.",
+          "Ücrete eklenen prim veya fazla çalışma da net ücreti değiştirir. Avans ya da icra kesintisi de eline geçen tutarı azaltır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "brut-ucret",
+      "kumulatif-vergi-matrahi",
+      "gelir-vergisi-matrahi",
+      "netten-brute-hesaplama"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu, 63. ve 103. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu, 37. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Net ücret ile ele geçen tutar aynı mıdır?",
+        "c": "Çoğunlukla aynıdır. Avans, icra veya nafaka kesintisi varsa ele geçen tutar net ücretten azdır. Bu kesintiler pusulada ayrı satırda görünür."
+      }
+    ]
+  },
+  {
+    "slug": "netten-brute-hesaplama",
+    "terim": "Netten brüte hesaplama",
+    "kisa": "Netten brüte hesaplama, çalışanın eline geçecek tutardan geriye giderek brüt ücreti bulma işidir.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman gerekir?",
+        "paragraflar": [
+          "Bazı işverenler çalışanla net ücret üzerinden anlaşır. Bordro ise brüt ücretten başlar. Bu yüzden net tutardan brüt ücret bulunur.",
+          "Bu hesap tek bir bölme işlemiyle yapılmaz. Gelir vergisi dilimlidir ve istisnalar vardır. Bordro programları hesabı deneme yoluyla yapar."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecek noktalar",
+        "maddeler": [
+          "Aynı net ücret için gereken brüt ücret yıl içinde artabilir. Bunun nedeni vergi diliminin değişmesidir.",
+          "Net anlaşmada vergi dilimi farkını kimin üstleneceğini yazılı olarak belirleyin.",
+          "Sözleşmede ücretin net olduğunu açıkça yazın.",
+          "Hesaptan emin olmazsanız bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Örnek",
+        "paragraflar": [
+          "Bir çalışanla aylık net ücret üzerinde anlaştığınızı düşünün. Yılın son aylarında matrah üst dilime geçebilir. Net ücret aynı kalsın isterseniz brüt ücreti artırmanız gerekir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "brut-ucret",
+      "net-ucret",
+      "kumulatif-vergi-matrahi",
+      "gelir-vergisi-dilimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu, 103. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "bordro",
+    "terim": "Bordro",
+    "kisa": "Bordro, çalışanların bir dönemlik ücretini, eklerini ve kesintilerini gösteren hesap çizelgesidir.",
+    "bolumler": [
+      {
+        "baslik": "Bordro nedir?",
+        "paragraflar": [
+          "Bordro, ücret hesabının yazılı kaydıdır. İşveren bordroyu çoğunlukla her ay hazırlar.",
+          "Bordroda her çalışan için brüt ücret yazılır. Ücrete eklenenler ve ücretten düşülenler ayrı ayrı gösterilir. En sonda net ücret yer alır.",
+          "Çalışana verilen ücret hesap pusulası bordronun kişiye özel özetidir."
+        ]
+      },
+      {
+        "baslik": "Bordroda neler bulunur?",
+        "maddeler": [
+          "Çalışanın kimlik bilgileri ve çalıştığı gün sayısı bulunur.",
+          "Temel ücret, fazla çalışma, tatil ücretleri, prim ve ikramiye bulunur.",
+          "SGK ve işsizlik sigortası primleri bulunur.",
+          "Gelir vergisi ve damga vergisi bulunur.",
+          "Avans, icra ve nafaka gibi diğer kesintiler bulunur.",
+          "Net ödenecek tutar bulunur."
+        ]
+      },
+      {
+        "baslik": "Bordronun önemi",
+        "paragraflar": [
+          "Bordro, ücretin doğru ödendiğini gösteren temel belgedir. Bir anlaşmazlıkta iki taraf da bordroya bakar. Bordroyu puantaja dayanarak hazırlayın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ucret-hesap-pusulasi",
+      "puantaj",
+      "brut-ucret",
+      "net-ucret"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 37. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ucret-hesap-pusulasi",
+    "terim": "Ücret hesap pusulası (ücret pusulası)",
+    "kisa": "Ücret hesap pusulası, işverenin her ödemede çalışana verdiği ve ücretin nasıl hesaplandığını gösteren belgedir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 37. madde bu belgeyi düzenler. İşveren, işyerinde veya bankaya yaptığı her ödemede çalışana pusula vermek zorundadır.",
+          "Pusula imzalı olmalı ya da işyerinin özel işaretini taşımalı. Pusula damga vergisinden ve harçlardan muaftır."
+        ]
+      },
+      {
+        "baslik": "Pusulada neler yazılır?",
+        "maddeler": [
+          "Ödeme günü ve ödemenin ait olduğu dönem yazılır.",
+          "Fazla çalışma ücreti ayrı yazılır.",
+          "Hafta tatili, bayram ve genel tatil ücretleri ayrı yazılır.",
+          "Vergi ve sigorta primi kesintileri ayrı yazılır.",
+          "Avans, nafaka ve icra kesintileri ayrı yazılır."
+        ]
+      },
+      {
+        "baslik": "Pratik bilgi",
+        "paragraflar": [
+          "Günlük dilde bu belgeye ücret pusulası ya da maaş bordrosu da denir. Çalışan pusulayı kontrol ederek hesabın doğruluğunu görebilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "bordro",
+      "ucret-ekleri",
+      "avans"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 37. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "gelir-vergisi-matrahi",
+    "terim": "Gelir vergisi matrahı",
+    "kisa": "Gelir vergisi matrahı, ücretten verginin hesaplandığı tutardır. Brüt ücretten bazı indirimler düşülerek bulunur.",
+    "bolumler": [
+      {
+        "baslik": "Matrah nedir?",
+        "paragraflar": [
+          "Matrah, verginin üzerinden hesaplandığı tutar demektir. Ücrette matrah brüt ücretin tamamı değildir.",
+          "Gelir Vergisi Kanunu 63. madde ücretin safi değerini anlatır. Safi değer, indirimler düşüldükten sonra kalan tutardır."
+        ]
+      },
+      {
+        "baslik": "Brüt ücretten neler düşülür?",
+        "maddeler": [
+          "Çalışanın ödediği sigorta primleri düşülür.",
+          "Çalışanın ödediği işsizlik sigortası primi düşülür.",
+          "Sendika aidatı belgeyle kanıtlanırsa düşülür.",
+          "Kanundaki sınırlar içinde bazı şahıs sigortası primleri düşülür."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "paragraflar": [
+          "Önce brüt ücretten bu indirimleri düşün. Kalan tutar o ayın gelir vergisi matrahıdır. Vergiyi bu matraha dilim oranlarını uygulayarak bulun.",
+          "Gelir vergisi, çalışanın kendi vergisi olduğu için matrahtan düşülmez."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kumulatif-vergi-matrahi",
+      "gelir-vergisi-dilimi",
+      "sgk-isci-payi",
+      "issizlik-sigortasi-primi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu, 63. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Matrah her ay aynı mı olur?",
+        "c": "Brüt ücret değişmezse matrah da çoğunlukla değişmez. Prim, ikramiye veya fazla çalışma ödenirse o ayın matrahı artar."
+      }
+    ]
+  },
+  {
+    "slug": "kumulatif-vergi-matrahi",
+    "terim": "Kümülatif vergi matrahı",
+    "kisa": "Kümülatif vergi matrahı, yılın başından o aya kadar biriken toplam gelir vergisi matrahıdır.",
+    "bolumler": [
+      {
+        "baslik": "Neden tutulur?",
+        "paragraflar": [
+          "Kümülatif, birikerek artan demektir. Gelir vergisi yıllık dilimlere göre hesaplanır. Bu yüzden her ay yılbaşından beri biriken matrah izlenir.",
+          "Biriken matrah bir dilim sınırını aşarsa o aydan sonra üst dilim oranı uygulanır."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "sirali": true,
+        "maddeler": [
+          "Önceki ayların matrah toplamını alın.",
+          "Bu ayın matrahını bu toplama ekleyin.",
+          "Yeni toplamın hangi dilimde olduğuna bakın.",
+          "Bu ayın vergisini ilgili dilim oranlarıyla hesaplayın."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "paragraflar": [
+          "Kümülatif matrah her takvim yılı başında sıfırlanır.",
+          "Çalışan yıl içinde işyeri değiştirebilir. Bu durumda yeni işveren önceki işyerindeki matrahı dikkate alabilir. Uygulamayı bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "gelir-vergisi-matrahi",
+      "gelir-vergisi-dilimi",
+      "net-ucret"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu, 103. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kümülatif matrahı nerede görürüm?",
+        "c": "Ücret hesap pusulasında çoğunlukla ayrı bir satırda yazar. Göremezseniz işvereninize ya da mali müşavirinize sorun."
+      }
+    ]
+  },
+  {
+    "slug": "gelir-vergisi-dilimi",
+    "terim": "Gelir vergisi dilimi",
+    "kisa": "Gelir vergisi dilimi, matrahın belirli aralıklara bölünmesi ve her aralığa ayrı oran uygulanmasıdır.",
+    "bolumler": [
+      {
+        "baslik": "Dilim sistemi nasıl işler?",
+        "paragraflar": [
+          "Gelir Vergisi Kanunu 103. madde dilimleri ve oranları gösterir. Gelir arttıkça üst dilimlere geçilir. Üst dilimlerin oranı daha yüksektir.",
+          "Üst oran yalnız o dilime düşen kısma uygulanır. Gelirin tamamına uygulanmaz."
+        ]
+      },
+      {
+        "baslik": "Ücretlerde dilim",
+        "paragraflar": [
+          "Kanun ücret gelirleri için ayrı dilim sınırları da belirler. Bordroda bu sınırlar kullanılır.",
+          "Dilim tutarları her yıl güncellenir. Güncel tutarları Gelir İdaresi Başkanlığı duyurularından öğrenin."
+        ]
+      },
+      {
+        "baslik": "Bordroya etkisi",
+        "maddeler": [
+          "Yılın ilk aylarında matrah düşük dilimde kalır.",
+          "Biriken matrah arttıkça üst dilime geçilir.",
+          "Üst dilime geçen ayda aynı brüt ücretle net ücret düşebilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kumulatif-vergi-matrahi",
+      "gelir-vergisi-matrahi",
+      "netten-brute-hesaplama"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu, 103. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Üst dilime geçince bütün ücretim mi yüksek oranla vergilenir?",
+        "c": "Hayır. Yüksek oran yalnız üst dilime düşen kısma uygulanır. Alt dilimdeki kısım eski oranla vergilenir."
+      }
+    ]
+  },
+  {
+    "slug": "damga-vergisi",
+    "terim": "Damga vergisi (ücretlerde)",
+    "kisa": "Ücretlerde damga vergisi, ücret ödemesine ait kâğıtlardan alınan vergidir. Brüt ücret üzerinden hesaplanır.",
+    "bolumler": [
+      {
+        "baslik": "Damga vergisi nedir?",
+        "paragraflar": [
+          "Damga Vergisi Kanunu bazı kâğıtlardan vergi alır. Maaş, ücret, ikramiye ve tazminat ödemeleri de bu kâğıtlar arasındadır.",
+          "Ücrette damga vergisi brüt tutar üzerinden hesaplanır. Bu vergi bordroda ayrı satırda gösterilir."
+        ]
+      },
+      {
+        "baslik": "Asgari ücret istisnası",
+        "paragraflar": [
+          "Ücretin brüt asgari ücrete denk gelen kısmı damga vergisinden istisnadır. İstisna, vergi alınmayan kısım demektir.",
+          "Bu yüzden asgari ücretle çalışanın ücretinden damga vergisi kesilmez. Asgari ücretten yüksek ücrette yalnız aşan kısımdan vergi alınır."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "sirali": true,
+        "maddeler": [
+          "Brüt ücreti alın.",
+          "Brüt asgari ücrete denk gelen kısmı düşün.",
+          "Kalan tutara damga vergisi oranını uygulayın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "asgari-ucret-istisnasi",
+      "brut-ucret",
+      "net-ucret"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "488 sayılı Damga Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=488&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Asgari ücretle çalışan damga vergisi öder mi?",
+        "c": "Hayır. Ücretin brüt asgari ücrete denk gelen kısmı damga vergisinden istisnadır. Bu yüzden asgari ücretten damga vergisi kesilmez."
+      }
+    ]
+  },
+  {
+    "slug": "asgari-ucret",
+    "terim": "Asgari ücret",
+    "kisa": "Asgari ücret, bir işçiye ödenebilecek en düşük ücrettir. Asgari Ücret Tespit Komisyonu belirler.",
+    "bolumler": [
+      {
+        "baslik": "Kim belirler?",
+        "paragraflar": [
+          "İş Kanunu 39. madde asgari ücreti düzenler. Çalışma ve Sosyal Güvenlik Bakanlığı, Asgari Ücret Tespit Komisyonu aracılığıyla belirler.",
+          "Kanuna göre asgari ücret en geç iki yılda bir belirlenir. Komisyonun kararları kesindir. Kararlar Resmî Gazete’de yayımlanınca yürürlüğe girer."
+        ]
+      },
+      {
+        "baslik": "Bordroda asgari ücret",
+        "maddeler": [
+          "Hiçbir işçiye asgari ücretten düşük ücret ödenemez.",
+          "Asgari ücret, vergi istisnalarının hesabında ölçü olarak kullanılır.",
+          "Kısmi süreli çalışanın ücreti çalıştığı süreye göre orantılanır."
+        ]
+      },
+      {
+        "baslik": "Güncel tutar",
+        "paragraflar": [
+          "Asgari ücret tutarı sık değişir. Güncel tutarı Çalışma ve Sosyal Güvenlik Bakanlığı duyurularından öğrenin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "asgari-ucret-istisnasi",
+      "damga-vergisi",
+      "kismi-sureli-calisanin-ucreti"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 39. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Asgari ücretin altında ücret kararlaştırılabilir mi?",
+        "c": "Hayır. İşçi kabul etse bile asgari ücretin altında ücret ödenemez. Kısmi süreli çalışmada ücret çalışılan süreyle orantılı hesaplanır."
+      },
+      {
+        "s": "Asgari ücret hangi çalışanlara uygulanır?",
+        "c": "Kanuna göre iş sözleşmesiyle çalışan her türlü işçiye uygulanır. İş Kanunu kapsamında olmayan işçiler de buna dahildir."
+      }
+    ]
+  },
+  {
+    "slug": "asgari-ucret-istisnasi",
+    "terim": "Asgari ücret istisnası",
+    "kisa": "Asgari ücret istisnası, ücretin asgari ücrete denk gelen kısmının gelir vergisi ve damga vergisi dışında tutulmasıdır.",
+    "bolumler": [
+      {
+        "baslik": "İstisna nedir?",
+        "paragraflar": [
+          "Gelir Vergisi Kanunu 23. maddeye 18 numaralı bent eklendi. Bu bent 22 Aralık 2021 tarihli 7349 sayılı Kanunla geldi.",
+          "Bu kurala göre asgari ücrete denk gelen ücret kısmından gelir vergisi alınmaz. Damga Vergisi Kanunu da aynı kısım için istisna tanır."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanın gelir vergisini normal yolla hesaplayın.",
+          "Brüt asgari ücretten işçi SGK primini ve işsizlik primini düşün.",
+          "Kalan tutar için çıkacak vergiyi ayrıca hesaplayın.",
+          "Bu vergiyi çalışanın vergisinden düşün."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "maddeler": [
+          "Asgari ücretle çalışan gelir vergisi ve damga vergisi ödemez.",
+          "Daha yüksek ücret alan da istisnadan yararlanır.",
+          "Birden fazla işverenden ücret alanda istisna yalnız en yüksek ücrete uygulanır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "asgari-gecim-indirimi",
+      "asgari-ucret",
+      "damga-vergisi",
+      "gelir-vergisi-matrahi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu, 23. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      },
+      {
+        "ad": "488 sayılı Damga Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=488&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "asgari-gecim-indirimi",
+    "terim": "Asgari geçim indirimi (AGİ, kaldırıldı)",
+    "kisa": "Asgari geçim indirimi, ücretlinin gelir vergisinden düşülen eski bir indirimdi. 7349 sayılı Kanunla kaldırıldı.",
+    "bolumler": [
+      {
+        "baslik": "AGİ neydi?",
+        "paragraflar": [
+          "AGİ, Gelir Vergisi Kanunu 32. maddede düzenlenen bir indirimdi. Ücretlinin hesaplanan gelir vergisinden belli bir tutar düşülürdü.",
+          "İndirim tutarı çalışanın medeni durumuna ve çocuk sayısına göre değişirdi. Bu yüzden bordrolarda ayrı satırda görünürdü."
+        ]
+      },
+      {
+        "baslik": "Ne değişti?",
+        "paragraflar": [
+          "22 Aralık 2021 tarihli 7349 sayılı Kanun 32. maddeyi yürürlükten kaldırdı. Aynı kanun asgari ücret istisnasını getirdi.",
+          "Bugün bordroda AGİ satırı yer almaz. Bunun yerine asgari ücret istisnası uygulanır."
+        ]
+      },
+      {
+        "baslik": "Eski kayıtlar",
+        "maddeler": [
+          "Eski yıllara ait bordrolarda AGİ satırını görebilirsiniz.",
+          "Geçmiş dönem hesabı yaparken o yılın kurallarına bakın.",
+          "Eski bir alacak hesabında emin olmazsanız bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "asgari-ucret-istisnasi",
+      "gelir-vergisi-matrahi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu, 32. madde (mülga)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "sgk-isci-payi",
+    "terim": "SGK işçi payı",
+    "kisa": "SGK işçi payı, sigorta priminin çalışanın ücretinden kesilen kısmıdır. İşveren keser ve SGK’ya öder.",
+    "bolumler": [
+      {
+        "baslik": "İşçi payı nedir?",
+        "paragraflar": [
+          "Sigorta primi iki kısımdan oluşur. Bir kısmını çalışan, bir kısmını işveren öder. Çalışanın ödediği kısma işçi payı denir.",
+          "5510 sayılı Kanun 81. madde prim oranlarını ve payları gösterir. İşveren işçi payını ücretten keser ve SGK’ya yatırır."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "maddeler": [
+          "Prim, prime esas kazanç üzerinden hesaplanır. Prime esas kazanç, primin hesaplandığı ücret tutarıdır.",
+          "Prime esas kazancın bir alt sınırı ve bir üst sınırı vardır.",
+          "Bazı yardımlar prime esas kazanca katılmaz.",
+          "İşçi payı gelir vergisi matrahından düşülür."
+        ]
+      },
+      {
+        "baslik": "Güncel bilgi",
+        "paragraflar": [
+          "Oranlar ve sınırlar değişebilir. Güncel bilgiyi SGK duyurularından öğrenin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "sgk-isveren-payi",
+      "issizlik-sigortasi-primi",
+      "gelir-vergisi-matrahi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu, 81. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İşçi payını kim yatırır?",
+        "c": "İşveren yatırır. İşveren işçi payını ücretten keser. Sonra kendi payıyla birlikte SGK’ya öder."
+      }
+    ]
+  },
+  {
+    "slug": "sgk-isveren-payi",
+    "terim": "SGK işveren payı",
+    "kisa": "SGK işveren payı, sigorta priminin işverenin kendi cebinden ödediği kısmıdır. Çalışanın ücretinden kesilmez.",
+    "bolumler": [
+      {
+        "baslik": "İşveren payı nedir?",
+        "paragraflar": [
+          "Sigorta priminin bir kısmını işveren üstlenir. Bu kısım çalışanın brüt ücretine eklenen bir maliyettir.",
+          "5510 sayılı Kanun 81. madde bazı primlerin tamamını işverene yükler. Örneğin kısa vadeli sigorta kolları priminin tamamını işveren öder."
+        ]
+      },
+      {
+        "baslik": "İşveren maliyeti nasıl bulunur?",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanın brüt ücretini alın.",
+          "SGK işveren payını ekleyin.",
+          "İşsizlik sigortası işveren payını ekleyin.",
+          "Toplam, o çalışanın aylık işveren maliyetidir."
+        ]
+      },
+      {
+        "baslik": "Teşvikler",
+        "paragraflar": [
+          "Bazı teşvikler işveren payının bir kısmını azaltır. Teşviklerin şartları sık değişir. Güncel şartları SGK duyurularından öğrenin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "sgk-isci-payi",
+      "issizlik-sigortasi-primi",
+      "brut-ucret"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu, 81. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İşveren payı çalışanın ücretinden kesilir mi?",
+        "c": "Hayır. İşveren payını işveren kendi öder. Bu pay çalışanın net ücretini etkilemez."
+      },
+      {
+        "s": "İşveren payı nerede görünür?",
+        "c": "Bordroda ve işveren maliyet raporunda görünür. Ücret hesap pusulasında da bilgi olarak yazılabilir."
+      }
+    ]
+  },
+  {
+    "slug": "issizlik-sigortasi-primi",
+    "terim": "İşsizlik sigortası primi",
+    "kisa": "İşsizlik sigortası primi, işini kaybedenlere ödenecek yardımlar için çalışan, işveren ve devletin ödediği primdir.",
+    "bolumler": [
+      {
+        "baslik": "Kim öder?",
+        "paragraflar": [
+          "4447 sayılı İşsizlik Sigortası Kanunu 49. madde primi düzenler. Primi üç taraf öder. Bunlar sigortalı, işveren ve devlettir.",
+          "Sigortalının payı ücretinden kesilir. İşveren kendi payını ayrıca öder. Devlet payını devlet karşılar."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "maddeler": [
+          "Prim, prime esas aylık brüt kazanç üzerinden hesaplanır.",
+          "Bordroda işçi payı ve işveren payı ayrı satırlarda gösterilir.",
+          "İşçi payı gelir vergisi matrahından düşülür."
+        ]
+      },
+      {
+        "baslik": "Prim ne işe yarar?",
+        "paragraflar": [
+          "Primler İşsizlik Sigortası Fonunda toplanır. İşini kendi kusuru olmadan kaybeden kişi şartları sağlarsa işsizlik ödeneği alır. Kısa çalışma ödeneği de bu fondan ödenir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "sgk-isci-payi",
+      "sgk-isveren-payi",
+      "kisa-calisma-odenegi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu, 49. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Her çalışan işsizlik primi öder mi?",
+        "c": "Kanunun kapsadığı sigortalılar öder. Kapsamı 4447 sayılı Kanun belirler. Emin olmazsanız SGK ya da İŞKUR’a sorun."
+      }
+    ]
+  },
+  {
+    "slug": "fazla-calisma-ucreti",
+    "terim": "Fazla çalışma ücreti",
+    "kisa": "Fazla çalışma ücreti, haftalık kırk beş saati aşan her saat için zamlı ödenen ücrettir.",
+    "bolumler": [
+      {
+        "baslik": "Fazla çalışma nedir?",
+        "paragraflar": [
+          "İş Kanunu 41. madde fazla çalışmayı düzenler. Haftalık kırk beş saati aşan çalışma fazla çalışmadır.",
+          "Denkleştirme uygulanabilir. Bu durumda bazı haftalar kırk beş saati aşsa da ortalama aşılmazsa fazla çalışma doğmaz."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "sirali": true,
+        "maddeler": [
+          "Aylık ücreti aylık çalışma saatine bölerek saatlik ücreti bulun.",
+          "Saatlik ücrete kanundaki zammı ekleyin.",
+          "Zamlı saatlik ücreti fazla çalışma saatiyle çarpın.",
+          "Sonucu bordroda ayrı satırda gösterin."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "maddeler": [
+          "Fazla çalışma için çalışanın onayını alın.",
+          "Bir yıldaki toplam fazla çalışmanın üst sınırı vardır.",
+          "Çalışan isterse zamlı ücret yerine serbest zaman kullanabilir.",
+          "Fazla çalışma ücreti pusulada ayrı yazılır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "fazla-surelerle-calisma-ucreti",
+      "serbest-zaman",
+      "puantaj"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 41. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Fazla çalışma için onay nasıl alınır?",
+        "c": "Çalışandan yazılı onay alın. Onay belgesini özlük dosyasında saklayın."
+      }
+    ]
+  },
+  {
+    "slug": "fazla-surelerle-calisma-ucreti",
+    "terim": "Fazla sürelerle çalışma ücreti",
+    "kisa": "Fazla sürelerle çalışma, sözleşmedeki haftalık süreyi aşıp kırk beş saate kadar yapılan çalışmadır. Zamlı ödenir.",
+    "bolumler": [
+      {
+        "baslik": "Fazla çalışmadan farkı",
+        "paragraflar": [
+          "Bazı sözleşmelerde haftalık çalışma süresi kırk beş saatten azdır. Örneğin sözleşmede haftalık kırk saat yazabilir.",
+          "Bu çalışan kırk saati aşıp kırk beş saate kadar çalışabilir. Bu aradaki çalışmaya fazla sürelerle çalışma denir. Kırk beş saati aşan kısım ise fazla çalışmadır."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "maddeler": [
+          "Fazla sürelerle çalışmanın zammı, fazla çalışma zammından düşüktür.",
+          "Saatlik ücrete kanundaki zammı ekleyin. Sonra çalışılan saatle çarpın.",
+          "Çalışan isterse zamlı ücret yerine serbest zaman kullanabilir."
+        ]
+      },
+      {
+        "baslik": "Kaynak",
+        "paragraflar": [
+          "Bu kural İş Kanunu 41. maddededir. Hesapta zam oranını kanundan doğrulayın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "fazla-calisma-ucreti",
+      "serbest-zaman"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 41. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Haftalık kırk beş saat çalışan için fazla sürelerle çalışma olur mu?",
+        "c": "Hayır. Sözleşmedeki süre zaten kırk beş saatse bu ara bölge yoktur. Kırk beş saati aşan her saat fazla çalışmadır."
+      }
+    ]
+  },
+  {
+    "slug": "serbest-zaman",
+    "terim": "Serbest zaman (fazla çalışma karşılığı)",
+    "kisa": "Serbest zaman, çalışanın fazla çalışma için zamlı ücret yerine ücretli boş zaman kullanmasıdır.",
+    "bolumler": [
+      {
+        "baslik": "Nasıl hesaplanır?",
+        "paragraflar": [
+          "İş Kanunu 41. madde serbest zaman hakkını tanır. Seçim çalışana aittir.",
+          "Fazla çalışılan her saat için bir saat otuz dakika serbest zaman verilir. Fazla sürelerle çalışılan her saat için bir saat on beş dakika verilir."
+        ]
+      },
+      {
+        "baslik": "Kullanma kuralları",
+        "maddeler": [
+          "Çalışan serbest zamanı altı ay içinde kullanır.",
+          "Serbest zaman çalışma saatleri içinde kullanılır.",
+          "Serbest zaman için ücretten kesinti yapılmaz."
+        ]
+      },
+      {
+        "baslik": "Bordroya etkisi",
+        "paragraflar": [
+          "Çalışan serbest zamanı seçerse o saatler için zamlı ücret ödenmez. Bu seçimi yazılı alın. Puantajda serbest zaman günlerini ayrıca işaretleyin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "fazla-calisma-ucreti",
+      "fazla-surelerle-calisma-ucreti",
+      "puantaj"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 41. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İşveren serbest zamanı zorla verebilir mi?",
+        "c": "Kanun seçimi çalışana bırakır. Çalışan isterse zamlı ücret yerine serbest zaman kullanır. Seçimi yazılı alın."
+      }
+    ]
+  },
+  {
+    "slug": "hafta-tatili-ucreti",
+    "terim": "Hafta tatili ücreti",
+    "kisa": "Hafta tatili ücreti, çalışılmayan hafta tatili günü için işverenin iş karşılığı olmadan ödediği tam günlük ücrettir.",
+    "bolumler": [
+      {
+        "baslik": "Hafta tatili nedir?",
+        "paragraflar": [
+          "İş Kanunu 46. madde hafta tatilini düzenler. Çalışana yedi günlük süre içinde kesintisiz en az yirmi dört saat dinlenme verilir.",
+          "Çalışan, tatilden önceki iş günlerinde çalışmış olmalıdır. Çalışılmayan hafta tatili günü için o günün ücreti tam ödenir."
+        ]
+      },
+      {
+        "baslik": "Çalışılmış sayılan günler",
+        "maddeler": [
+          "Kanunen çalışma süresinden sayılan zamanlar çalışılmış sayılır.",
+          "Kanundan veya sözleşmeden doğan tatil günleri çalışılmış sayılır.",
+          "Ek 2. maddedeki mazeret izinleri çalışılmış sayılır.",
+          "Hekim raporuyla verilen hastalık izni bir hafta içinde kalırsa çalışılmış sayılır."
+        ]
+      },
+      {
+        "baslik": "Bordroda",
+        "paragraflar": [
+          "Aylık ücretlide hafta tatili ücreti aylık ücretin içindedir. Hafta tatili ücreti pusulada ayrıca gösterilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "genel-tatil-ucreti",
+      "puantaj",
+      "ucret-hesap-pusulasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 46. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "genel-tatil-ucreti",
+    "terim": "Genel tatil ücreti",
+    "kisa": "Genel tatil ücreti, ulusal bayram ve genel tatil günleri için çalışana ödenen ücrettir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 47. madde bu ücreti düzenler. Çalışan genel tatil gününde çalışmazsa o günün ücreti tam ödenir.",
+          "Çalışan bu günde çalışırsa ayrıca bir günlük ücret daha alır. Yani çalıştığı her genel tatil günü için ek bir gündelik hak eder."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "maddeler": [
+          "Günlük ücreti bulun. Aylık ücretlide aylık ücreti otuza bölün.",
+          "Genel tatilde çalışılan gün sayısını puantajdan alın.",
+          "Bu gün sayısını günlük ücretle çarpın.",
+          "Sonucu bordroda ayrı satırda gösterin."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "paragraflar": [
+          "Hangi günlerin genel tatil olduğunu kanunlar belirler. Toplu iş sözleşmesi daha iyi şartlar getirebilir. Emin olmazsanız bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "hafta-tatili-ucreti",
+      "puantaj"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 47. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "prim-ve-ikramiye",
+    "terim": "Prim ve ikramiye",
+    "kisa": "Prim ve ikramiye, temel ücrete ek olarak ödenen paralardır. Vergi ve sigorta açısından ücret gibi işlem görür.",
+    "bolumler": [
+      {
+        "baslik": "Farkları",
+        "paragraflar": [
+          "Prim çoğunlukla bir başarıya bağlıdır. Örneğin satış hedefini aşan çalışana prim ödenir.",
+          "İkramiye çoğunlukla belirli dönemlerde ödenen ek ücrettir. Sözleşmede veya toplu iş sözleşmesinde yazabilir."
+        ]
+      },
+      {
+        "baslik": "Bordroda nasıl işlenir?",
+        "maddeler": [
+          "Prim ve ikramiye ödendiği ayın brüt ücretine eklenir.",
+          "Bu ödemelerden SGK primi kesilir.",
+          "Gelir vergisi ve damga vergisi de hesaplanır.",
+          "Ödeme pusulada ayrı satırda gösterilir."
+        ]
+      },
+      {
+        "baslik": "Dikkat",
+        "paragraflar": [
+          "Yüksek bir prim, çalışanı o ay üst vergi dilimine taşıyabilir. Ödeme ayını planlarken bunu hesaba katın.",
+          "Prim ve ikramiye de banka yoluyla ödenmelidir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ucret-ekleri",
+      "giydirilmis-ucret",
+      "gelir-vergisi-dilimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 32. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu, 61. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Prim ve ikramiye kıdem tazminatına girer mi?",
+        "c": "Düzenli ödenen prim ve ikramiye çoğunlukla hesaba girer. Buna giydirilmiş ücret denir. Durum karmaşıksa bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "yol-ve-yemek-yardimi",
+    "terim": "Yol ve yemek yardımı",
+    "kisa": "Yol ve yemek yardımı, işverenin çalışanın ulaşım ve yemek giderleri için sağladığı ödeme ya da hizmettir.",
+    "bolumler": [
+      {
+        "baslik": "Nasıl verilir?",
+        "maddeler": [
+          "İşyerinde yemek verilebilir.",
+          "Yemek kartı ya da yemek fişi verilebilir.",
+          "Servis aracı sağlanabilir.",
+          "Nakit yol ve yemek parası ödenebilir."
+        ]
+      },
+      {
+        "baslik": "Vergi ve prim açısından",
+        "paragraflar": [
+          "Yardımın biçimi vergi ve prim hesabını değiştirir. Bazı yardımlar belirli sınırlar içinde vergiden veya primden istisnadır.",
+          "Nakit ödenen yardım çoğunlukla ücrete eklenir. Bu durumda vergi ve prim kesilir.",
+          "İstisna sınırları her yıl değişebilir. Güncel sınırları Gelir İdaresi Başkanlığı ve SGK duyurularından öğrenin."
+        ]
+      },
+      {
+        "baslik": "Tazminat hesabına etkisi",
+        "paragraflar": [
+          "Düzenli verilen yol ve yemek yardımı kıdem tazminatı hesabına katılabilir. Buna giydirilmiş ücret denir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "giydirilmis-ucret",
+      "ucret-ekleri",
+      "brut-ucret"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu, 23. ve 61. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Yemek kartı ile nakit yemek parası aynı mıdır?",
+        "c": "Hayır. Vergi ve prim açısından farklı işlem görebilirler. Hangi yöntemin daha uygun olduğunu bir mali müşavire sorun."
+      }
+    ]
+  },
+  {
+    "slug": "ucret-ekleri",
+    "terim": "Ücret ekleri",
+    "kisa": "Ücret ekleri, temel ücrete eklenen fazla çalışma, tatil ücreti, prim ve ikramiye gibi ödemelerdir.",
+    "bolumler": [
+      {
+        "baslik": "Temel ücret ve ekler",
+        "paragraflar": [
+          "Temel ücret, çalışanın normal çalışması karşılığı aldığı ücrettir. Ücret ekleri bu ücretin üstüne gelir.",
+          "İş Kanunu 8. madde yazılı sözleşme yoksa bir belge ister. Bu belgede temel ücret ve varsa ücret ekleri yazılır."
+        ]
+      },
+      {
+        "baslik": "Başlıca ücret ekleri",
+        "maddeler": [
+          "Fazla çalışma ücreti.",
+          "Hafta tatili, bayram ve genel tatil ücreti.",
+          "Prim ve ikramiye.",
+          "Yol, yemek ve benzeri yardımlar."
+        ]
+      },
+      {
+        "baslik": "Bordroda",
+        "paragraflar": [
+          "İş Kanunu 37. madde her eklemenin pusulada ayrı gösterilmesini ister. Ekleri tek satırda toplamayın. Böylece çalışan her kalemi ayrı görür."
+        ]
+      }
+    ],
+    "ilgili": [
+      "prim-ve-ikramiye",
+      "fazla-calisma-ucreti",
+      "ucret-hesap-pusulasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 8. ve 37. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ücret ekleri vergilendirilir mi?",
+        "c": "Çoğu ücret eki ücret sayılır ve vergilendirilir. Bazı yardımlar belirli sınırlar içinde istisnadır. Güncel sınırları Gelir İdaresi Başkanlığından öğrenin."
+      }
+    ]
+  },
+  {
+    "slug": "giydirilmis-ucret",
+    "terim": "Giydirilmiş ücret",
+    "kisa": "Giydirilmiş ücret, kıdem tazminatı hesabında çıplak ücrete düzenli parasal yardımlar eklenerek bulunan ücrettir.",
+    "bolumler": [
+      {
+        "baslik": "Çıplak ücret ve giydirilmiş ücret",
+        "paragraflar": [
+          "Çıplak ücret, eklenmiş yardımlar olmadan temel ücrettir. Giydirilmiş ücret ise bu ücrete bazı yardımların eklenmesiyle bulunur.",
+          "1475 sayılı İş Kanunu 14. madde kuralı koyar. Kıdem tazminatı hesabında çalışana sağlanan para ve parayla ölçülebilen menfaatler de dikkate alınır."
+        ]
+      },
+      {
+        "baslik": "Hangi ödemeler eklenir?",
+        "maddeler": [
+          "Düzenli ödenen yol ve yemek yardımı eklenebilir.",
+          "Sözleşmeden doğan düzenli ikramiye eklenebilir.",
+          "Kanundan veya sözleşmeden doğan diğer düzenli menfaatler eklenebilir."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "paragraflar": [
+          "Hesap son ücret üzerinden yapılır. Yıllık düzenli ödemeler aylık tutara çevrilip ücrete eklenir.",
+          "Hangi ödemenin ekleneceği tartışmalı olabilir. Bir iş hukuku avukatına ya da mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "yol-ve-yemek-yardimi",
+      "prim-ve-ikramiye",
+      "ucret-ekleri"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "1475 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Giydirilmiş ücret ihbar tazminatında da kullanılır mı?",
+        "c": "1475 sayılı Kanunun 14. maddesi bu kuralı kıdem tazminatı için koyar. Diğer tazminatlar için bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "avans",
+    "terim": "Avans (ücret avansı)",
+    "kisa": "Avans, ücretin ödeme gününden önce çalışana peşin verilen kısmıdır. Sonraki ücretten düşülür.",
+    "bolumler": [
+      {
+        "baslik": "Avans nasıl işler?",
+        "paragraflar": [
+          "Çalışan ay ortasında ücretinin bir kısmını isteyebilir. İşveren kabul ederse avans verir.",
+          "Avans ücretin önceden ödenmesidir. Bu yüzden ücret ödendiğinde avans tutarı düşülür. Buna avans mahsubu denir."
+        ]
+      },
+      {
+        "baslik": "Bordroda",
+        "maddeler": [
+          "Avans mahsubu pusulada ayrı satırda gösterilir.",
+          "Avansı banka yoluyla verin.",
+          "Avansı yazılı belgeye bağlayın.",
+          "Yıllık izin ücreti de avans olarak verilebilir."
+        ]
+      },
+      {
+        "baslik": "Vergi açısından",
+        "paragraflar": [
+          "Gelir Vergisi Kanunu avansı da ücret sayar. Damga Vergisi Kanunu da avans olarak ödenen ücreti kapsar. Kesintiyi ödeme dönemine göre doğru yapın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ucret-hesap-pusulasi",
+      "ucret-odeme-suresi",
+      "yillik-izin-ucreti"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 37. ve 57. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu, 61. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Avans en çok ne kadar verilebilir?",
+        "c": "Kanunda genel bir avans sınırı yazmaz. Avansı işveren ile çalışan kararlaştırır."
+      },
+      {
+        "s": "Çalışan avansı aldıktan sonra işten ayrılırsa ne olur?",
+        "c": "Avans son ücretten düşülür. Düşülemeyen kısım için bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "ucret-kesme-cezasi",
+    "terim": "Ücret kesme cezası",
+    "kisa": "Ücret kesme cezası, işverenin sözleşmede yazan nedenlerle çalışanın ücretinden ceza olarak kesinti yapmasıdır.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 38. madde bu cezayı sınırlar. İşveren yalnız iş sözleşmesinde veya toplu iş sözleşmesinde yazan nedenlerle ceza verebilir.",
+          "Kesinti nedenleriyle birlikte çalışana hemen bildirilmelidir."
+        ]
+      },
+      {
+        "baslik": "Sınırlar",
+        "maddeler": [
+          "Bir ayda kesilen ceza iki günlük ücreti geçemez.",
+          "Parça başı ücrette sınır, çalışanın iki günlük kazancıdır.",
+          "Kesilen para çalışanların eğitimi ve sosyal hizmetleri için kullanılır."
+        ]
+      },
+      {
+        "baslik": "Bordroda",
+        "paragraflar": [
+          "Ceza kesintisi pusulada ayrı gösterilmelidir. Kesintinin nedenini yazılı bildirin. Bildirimin bir örneğini özlük dosyasında saklayın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ucret-hesap-pusulasi",
+      "ucretin-sakli-kismi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 38. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Sözleşmede ceza nedeni yazmıyorsa ceza kesilebilir mi?",
+        "c": "Hayır. İşveren yalnız iş sözleşmesinde ya da toplu iş sözleşmesinde yazan nedenlerle ücret kesme cezası verebilir."
+      },
+      {
+        "s": "Ceza parası işverene mi kalır?",
+        "c": "Hayır. Kesilen para çalışanların eğitimi ve sosyal hizmetleri için kullanılır."
+      }
+    ]
+  },
+  {
+    "slug": "ucret-odeme-suresi",
+    "terim": "Ücret ödeme süresi",
+    "kisa": "Ücret en geç ayda bir ödenir. Sözleşmeyle bu süre bir haftaya kadar kısaltılabilir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 32. madde ödeme süresini belirler. Ücret en geç ayda bir ödenir.",
+          "İş sözleşmesi veya toplu iş sözleşmesi bu süreyi bir haftaya kadar indirebilir. Yani ücret haftalık da ödenebilir."
+        ]
+      },
+      {
+        "baslik": "İş sözleşmesi biterse",
+        "paragraflar": [
+          "Sözleşme sona erince çalışanın ücreti tam ödenir. Sözleşmeden ve kanundan doğan diğer parasal haklar da tam ödenir."
+        ]
+      },
+      {
+        "baslik": "Ücret geç ödenirse",
+        "maddeler": [
+          "Gününde ödenmeyen ücrete mevduata uygulanan en yüksek faiz işler.",
+          "Ücret ödeme gününden itibaren yirmi gün içinde ödenmezse çalışan çalışmaktan kaçınabilir.",
+          "Zorlayıcı bir neden varsa bu kural uygulanmaz.",
+          "Ücretin hiç ya da eksik ödenmesi, çalışana haklı nedenle fesih hakkı verebilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ucretin-odenmemesi",
+      "ucretin-banka-ile-odenmesi",
+      "ucret"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 32. ve 34. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ücret ayın kaçında ödenmeli?",
+        "c": "Kanun gün belirtmez. Ücret en geç ayda bir ödenir. Ödeme gününü sözleşmede yazın."
+      }
+    ]
+  },
+  {
+    "slug": "ucretin-odenmemesi",
+    "terim": "Ücretin ödenmemesi ve çalışmaktan kaçınma",
+    "kisa": "Ücreti ödeme gününden itibaren yirmi gün içinde ödenmeyen çalışan, işi yapmaktan kaçınabilir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 34. madde bu hakkı tanır. Ücret ödeme gününden itibaren yirmi gün içinde ödenmezse çalışan çalışmayabilir.",
+          "Zorlayıcı bir neden varsa bu hak doğmaz. Zorlayıcı neden, işverenin elinde olmayan durum demektir."
+        ]
+      },
+      {
+        "baslik": "Çalışanı koruyan kurallar",
+        "maddeler": [
+          "Çok sayıda çalışan aynı anda çalışmasa bile bu durum grev sayılmaz.",
+          "İşveren bu nedenle çalışanın sözleşmesini feshedemez.",
+          "İşveren bu çalışanların yerine yeni çalışan alamaz.",
+          "Gününde ödenmeyen ücrete mevduata uygulanan en yüksek faiz işler."
+        ]
+      },
+      {
+        "baslik": "Ne yapmalısınız?",
+        "paragraflar": [
+          "İşveren olarak ücreti zamanında ödeyin. Ödeme gecikecekse çalışanlara yazılı bilgi verin. Durum karmaşıksa bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ucret-odeme-suresi",
+      "ucret-alacagi-zamanasimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 34. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İşveren bu çalışanı işten çıkarabilir mi?",
+        "c": "Bu nedenle çıkaramaz. Kanun, ücreti ödenmediği için çalışmayan çalışanın sözleşmesinin bu yüzden feshedilmesini yasaklar. Ayrıntı için bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "ucretin-banka-ile-odenmesi",
+    "terim": "Ücretin banka ile ödenmesi",
+    "kisa": "Ücretin banka ile ödenmesi, ücretin çalışan adına özel açılan banka hesabına yatırılmasıdır.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 32. madde ücretin banka hesabına ödenmesini düzenler. Ücret, prim ve ikramiye bu hesaba yatırılabilir.",
+          "Bakanlıklar bazı işverenleri banka ile ödemeye zorunlu tutabilir. Ölçüt olarak işçi sayısı, işletme büyüklüğü ve il gibi bilgiler kullanılır."
+        ]
+      },
+      {
+        "baslik": "Zorunluluk kapsamındaysanız",
+        "maddeler": [
+          "Ücreti yalnız özel açılan banka hesabına ödeyin.",
+          "Elden ödeme yapmayın.",
+          "Prim ve ikramiyeyi de aynı hesaba yatırın."
+        ]
+      },
+      {
+        "baslik": "Neden önemli?",
+        "paragraflar": [
+          "Banka kaydı, ödemenin kanıtıdır. İbranamenin geçerli olması için de ödemenin banka aracılığıyla yapılması gerekir.",
+          "Usul ve esaslar yönetmelikte yazar. Kapsamda olup olmadığınızı bir mali müşavire sorun."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ucret-odeme-suresi",
+      "ucret",
+      "prim-ve-ikramiye"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 32. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "6098 sayılı Türk Borçlar Kanunu, 420. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Banka masrafını kim öder?",
+        "c": "Kanun maddesi bunu açıkça yazmaz. Usulü yönetmelik belirler. Güncel kuralı Çalışma ve Sosyal Güvenlik Bakanlığından öğrenin."
+      }
+    ]
+  },
+  {
+    "slug": "puantaj",
+    "terim": "Puantaj",
+    "kisa": "Puantaj, çalışanların her gün işe gelip gelmediğini ve kaç saat çalıştığını gösteren devam çizelgesidir.",
+    "bolumler": [
+      {
+        "baslik": "Puantaj nedir?",
+        "paragraflar": [
+          "Puantaj kanunda geçen resmî bir ad değildir. İşyerlerinde kullanılan bir kayıt yöntemidir.",
+          "Bordro puantaja göre hazırlanır. Bu yüzden puantaj hatası bordro hatasına yol açar."
+        ]
+      },
+      {
+        "baslik": "Puantajda neler işaretlenir?",
+        "maddeler": [
+          "Çalışılan günler işaretlenir.",
+          "Hafta tatili ve genel tatil günleri işaretlenir.",
+          "Yıllık izin, mazeret izni ve rapor günleri işaretlenir.",
+          "Ücretsiz izin ve devamsızlık günleri işaretlenir.",
+          "Fazla çalışma saatleri işaretlenir."
+        ]
+      },
+      {
+        "baslik": "Neden önemli?",
+        "paragraflar": [
+          "Puantaj, eksik gün bildirimine de temel olur. Fazla çalışma tartışmasında da kanıt olarak kullanılabilir.",
+          "Puantajı her gün güncel tutun. Ay sonunda çalışana kontrol ettirin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "bordro",
+      "fazla-calisma-ucreti",
+      "hafta-tatili-ucreti"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 41., 46. ve 63. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Puantajı kim tutar?",
+        "c": "İşveren ya da işverenin görevlendirdiği kişi tutar. Örneğin İK çalışanı ya da bölüm sorumlusu puantajı tutabilir."
+      }
+    ]
+  },
+  {
+    "slug": "ucretin-sakli-kismi",
+    "terim": "Ücretin saklı kısmı (ücret haczi)",
+    "kisa": "Ücretin saklı kısmı, haczedilemeyen kısımdır. Aylık ücretin dörtte birinden fazlası haczedilemez.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 35. madde ücreti korur. Aylık ücretin dörtte birinden fazlası haczedilemez.",
+          "Ücretin dörtte birinden fazlası başkasına devredilemez de."
+        ]
+      },
+      {
+        "baslik": "İstisnalar",
+        "maddeler": [
+          "Çalışanın bakmakla yükümlü olduğu aile üyeleri için hâkim bir tutar belirler. Bu tutar hesaba girmez.",
+          "Nafaka alacaklılarının hakları saklıdır. Yani nafaka için farklı kural uygulanabilir."
+        ]
+      },
+      {
+        "baslik": "Bordroda",
+        "paragraflar": [
+          "İcra dairesinden gelen yazıya göre kesinti yapın. Kesintiyi pusulada ayrı satırda gösterin. Kesilen parayı icra dairesine zamanında yatırın.",
+          "Birden fazla haciz varsa sırayı icra dairesine sorun."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ucret-hesap-pusulasi",
+      "ucret-kesme-cezasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 35. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ücretin tamamına haciz konabilir mi?",
+        "c": "Hayır. Aylık ücretin dörtte birinden fazlası haczedilemez. Nafaka borcu için farklı kural uygulanabilir."
+      },
+      {
+        "s": "Haciz yazısı gelince ne yapmalıyım?",
+        "c": "Yazıyı hemen bordro sorumlusuna verin. Kesintiyi yazıdaki talimata göre yapın."
+      }
+    ]
+  },
+  {
+    "slug": "yillik-izin-ucreti",
+    "terim": "Yıllık izin ücreti",
+    "kisa": "Yıllık izin ücreti, çalışanın yıllık ücretli izindeyken aldığı ücrettir. İzinden önce peşin ödenir.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman ödenir?",
+        "paragraflar": [
+          "İş Kanunu 57. madde bu ücreti düzenler. İşveren izin ücretini çalışan izne başlamadan önce öder. Ücret peşin ya da avans olarak verilebilir.",
+          "Hesapta 50. madde kuralı uygulanır. Fazla çalışma ücreti, prim ve sosyal yardımlar hesaba katılmaz."
+        ]
+      },
+      {
+        "baslik": "Sözleşme biterse",
+        "paragraflar": [
+          "İş Kanunu 59. maddeye göre kullanılmayan izinlerin ücreti ödenir. Hesap, sözleşmenin bittiği tarihteki ücret üzerinden yapılır."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "maddeler": [
+          "İzin ücreti bordroda normal ücret gibi vergilendirilir.",
+          "Kullanılmayan izin ücretinin zamanaşımı sözleşmenin bittiği tarihten başlar.",
+          "Bu ücretin zamanaşımı süresi beş yıldır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "avans",
+      "ucret-alacagi-zamanasimi",
+      "puantaj"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 50., 57., 59. ve ek 3. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İzin ücretine prim ve fazla çalışma eklenir mi?",
+        "c": "Hayır. Kanun bunları izin ücretinin hesabına katmaz. Sosyal yardımlar da katılmaz."
+      },
+      {
+        "s": "İzin ücreti hangi ayın bordrosunda görünür?",
+        "c": "İzin ücreti izin dönemine ait ücrettir. Bordroya o dönemin ücreti olarak işlenir."
+      }
+    ]
+  },
+  {
+    "slug": "ucret-alacagi-zamanasimi",
+    "terim": "Ücret alacağında zamanaşımı",
+    "kisa": "Ücret alacağı beş yılda zamanaşımına uğrar. Süre geçerse işveren zamanaşımını ileri sürebilir.",
+    "bolumler": [
+      {
+        "baslik": "Zamanaşımı nedir?",
+        "paragraflar": [
+          "Zamanaşımı, bir alacağın mahkemede istenebileceği süredir. Süre geçerse karşı taraf zamanaşımını ileri sürebilir.",
+          "İş Kanunu 32. maddeye göre ücret alacaklarında zamanaşımı beş yıldır."
+        ]
+      },
+      {
+        "baslik": "Beş yıllık süreye giren alacaklar",
+        "maddeler": [
+          "Ücret, prim ve ikramiye alacakları.",
+          "Yıllık izin ücreti.",
+          "Kıdem tazminatı.",
+          "İhbar tazminatı ve kötüniyet tazminatı.",
+          "Eşit davranma ilkesine aykırı fesihten doğan tazminat."
+        ]
+      },
+      {
+        "baslik": "İşveren olarak",
+        "paragraflar": [
+          "Bordro ve banka kayıtlarını en az bu süre boyunca saklayın. Bir alacak talebinde bu kayıtlar sizin kanıtınızdır. Durum karmaşıksa bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ucret",
+      "yillik-izin-ucreti",
+      "ucretin-odenmemesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 32. madde ve ek 3. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Zamanaşımı ne zaman başlar?",
+        "c": "Ücret alacağında süre çoğunlukla alacağın ödenmesi gereken günden başlar. Kullanılmayan izin ücretinde süre sözleşme bitince başlar."
+      },
+      {
+        "s": "Zamanaşımı dolan alacak tamamen silinir mi?",
+        "c": "Karşı taraf zamanaşımını ileri sürerse mahkeme alacağı reddedebilir. Ayrıntı için bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "kismi-sureli-calisanin-ucreti",
+    "terim": "Kısmi süreli çalışanın ücreti",
+    "kisa": "Kısmi süreli çalışanın ücreti ve parayla ölçülen hakları, tam süreli emsaline göre çalıştığı süreyle orantılı ödenir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "İş Kanunu 13. madde kısmi süreli çalışmayı düzenler. Kısmi süreli çalışan, tam süreli emsaline göre daha az saat çalışır.",
+          "Emsal çalışan, aynı işyerinde aynı ya da benzer işte tam süreli çalışan kişidir."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "sirali": true,
+        "maddeler": [
+          "Tam süreli emsal çalışanın ücretini bulun.",
+          "Kısmi süreli çalışanın çalışma süresini emsalin süresine oranlayın.",
+          "Ücreti bu orana göre hesaplayın.",
+          "Prim ve ikramiye gibi bölünebilir hakları da aynı orana göre hesaplayın."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "paragraflar": [
+          "Haklı bir neden yoksa kısmi süreli çalışana farklı davranılamaz. SGK bildiriminde de çalışılan gün sayısını doğru bildirin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "asgari-ucret",
+      "puantaj",
+      "ucret"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 5. ve 13. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kısmi süreli çalışan yıllık izin alır mı?",
+        "c": "Evet. Kısmi süreli çalışan da yıllık ücretli izin hakkı kazanır. İzin ücreti kendi ücretine göre hesaplanır."
+      }
+    ]
+  },
+  {
+    "slug": "parca-basi-ucret",
+    "terim": "Parça başı ücret",
+    "kisa": "Parça başı ücret, çalışılan süreye göre değil, yapılan iş miktarına göre ödenen ücrettir.",
+    "bolumler": [
+      {
+        "baslik": "Nasıl işler?",
+        "paragraflar": [
+          "Parça başı ücrette çalışan ürettiği her birim için ücret alır. Örneğin diktiği her ürün için belirli bir ücret alır.",
+          "Bu ücret biçimi de İş Kanunu kurallarına bağlıdır. Ücret asgari ücretin altına düşemez."
+        ]
+      },
+      {
+        "baslik": "Çalışanı koruyan kurallar",
+        "maddeler": [
+          "İşveren çalışana yapabileceğinden az iş verebilir. Bu durumda ücret farkını zaman esasına göre öder.",
+          "Fark ödenmezse çalışan sözleşmeyi haklı nedenle feshedebilir.",
+          "Ücret kesme cezası, çalışanın iki günlük kazancını geçemez."
+        ]
+      },
+      {
+        "baslik": "Tazminat hesabı",
+        "paragraflar": [
+          "Ücret sabit değilse kıdem tazminatı ortalama ücretle hesaplanır. Son bir yılda ödenen ücret o yılda çalışılan günlere bölünür."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ucret-kesme-cezasi",
+      "giydirilmis-ucret",
+      "asgari-ucret"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 24. ve 38. maddeler",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Parça başı çalışan fazla çalışma ücreti alır mı?",
+        "c": "Kanundaki fazla çalışma kuralları bu çalışan için de geçerlidir. Hesap yöntemi için bir mali müşavire danışın."
+      }
+    ]
+  },
+  {
+    "slug": "kisa-calisma-odenegi",
+    "terim": "Kısa çalışma ödeneği",
+    "kisa": "Kısa çalışma ödeneği, işyerinde çalışma geçici olarak azalınca çalışana İşsizlik Sigortası Fonundan ödenen paradır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman ödenir?",
+        "paragraflar": [
+          "4447 sayılı Kanun ek 2. madde kısa çalışmayı düzenler. Kriz, salgın veya zorlayıcı bir neden çalışmayı geçici olarak azaltabilir.",
+          "Bu durumda işveren Türkiye İş Kurumuna başvurur. Başvuru uygun bulunursa çalışana ödenek verilir."
+        ]
+      },
+      {
+        "baslik": "Çalışanın şartları",
+        "maddeler": [
+          "Kısa çalışmadan önceki son yüz yirmi gün hizmet akdine bağlı çalışmış olmalı.",
+          "Son üç yılda en az dört yüz elli gün işsizlik sigortası primi ödenmiş olmalı."
+        ]
+      },
+      {
+        "baslik": "Hesap mantığı",
+        "paragraflar": [
+          "Ödenek, çalışanın son on iki aylık prime esas kazancına göre hesaplanır. Ödeneğin bir üst sınırı vardır.",
+          "Oran ve tutarlar değişebilir. Güncel bilgiyi Türkiye İş Kurumundan öğrenin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "issizlik-sigortasi-primi",
+      "puantaj"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu, ek 2. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ödeneği kim öder?",
+        "c": "Ödeneği Türkiye İş Kurumu, İşsizlik Sigortası Fonundan öder. İşveren bu süre için ödenek ödemez."
+      }
+    ]
+  }
+]

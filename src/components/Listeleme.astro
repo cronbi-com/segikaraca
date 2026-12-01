@@ -1,0 +1,298 @@
+---
+// Blog ve wiki listeleme sayfası. E-ticaret listesi gibi çalışır.
+// Solda süzgeç paneli vardır: arama, kategori, okur ve sıralama. Telefonda panel açılır kapanır.
+// JavaScript yoksa bütün kartlar görünür. Kategori bağlantıları yine çalışır.
+// Süzgeç seçimi adres satırına yazılır. Böylece süzülmüş liste paylaşılabilir.
+import { y } from '../lib/yol';
+
+import type { Kart } from '../lib/kartlar';
+interface Props {
+  tur: 'blog' | 'wiki';
+  kartlar: Kart[];
+  kategoriler: { kod: string; ad: string; sayi: number; yol: string }[];
+  seciliKategori?: string; // kategori sayfasında bu kategori sabittir
+  kitleler?: { kod: string; ad: string; sayi: number }[];
+  harfler?: string[];
+  tumYol: string;
+}
+const { tur, kartlar, kategoriler, seciliKategori, kitleler = [], harfler = [], tumYol } = Astro.props;
+const kimlik = `lf-${tur}`;
+const aramaEtiketi = tur === 'blog' ? 'Yazılarda arayın' : 'Maddelerde arayın';
+const kucuk = (s: string) => s.toLocaleLowerCase('tr-TR');
+---
+<div class="lf" data-listeleme data-tur={tur} data-sayfa-boyu="24">
+  <details class="lf__panel" data-lf-panel>
+    <summary class="lf__panel-baslik">
+      <span>Süzgeç ve arama</span>
+      <span class="lf__secim-sayisi" data-lf-secim-sayisi hidden></span>
+      <span class="lf__ok" aria-hidden="true"></span>
+    </summary>
+    <form class="lf__form" role="search" data-lf-form onsubmit="return false">
+      <div class="lf__grup">
+        <label class="lf__grup-baslik" for={`${kimlik}-ara`}>{aramaEtiketi}</label>
+        <input class="lf__ara" id={`${kimlik}-ara`} type="search" name="q" autocomplete="off" placeholder={tur === 'blog' ? 'Örnek: yıllık izin' : 'Örnek: kıdem tazminatı'} />
+      </div>
+
+      <fieldset class="lf__grup">
+        <legend class="lf__grup-baslik">Kategori</legend>
+        {seciliKategori ? (
+          <ul class="lf__bag-listesi">
+            <li><a href={y(tumYol)}>Bütün kategoriler</a></li>
+            {kategoriler.map((k) => (
+              <li><a href={y(k.yol)} aria-current={k.kod === seciliKategori ? 'page' : undefined}><span>{k.ad}</span><span class="lf__sayi">{k.sayi}</span></a></li>
+            ))}
+          </ul>
+        ) : (
+          <div class="lf__secenekler">
+            {kategoriler.map((k) => (
+              <label class="lf__kutu"><input type="checkbox" name="kategori" value={k.kod} /><span class="lf__kutu-ad">{k.ad}</span><span class="lf__sayi">{k.sayi}</span></label>
+            ))}
+          </div>
+        )}
+      </fieldset>
+
+      {kitleler.length > 0 && (
+        <fieldset class="lf__grup">
+          <legend class="lf__grup-baslik">Kimin için</legend>
+          <div class="lf__cipler">
+            {kitleler.map((k) => (
+              <label class="lf__cip"><input type="checkbox" name="kitle" value={k.kod} /><span>{k.ad}</span></label>
+            ))}
+          </div>
+        </fieldset>
+      )}
+
+      {harfler.length > 0 && (
+        <fieldset class="lf__grup">
+          <legend class="lf__grup-baslik">Baş harf</legend>
+          <div class="lf__harfler">
+            <label class="lf__cip lf__cip--harf"><input type="radio" name="harf" value="" checked /><span>Tümü</span></label>
+            {harfler.map((h) => (
+              <label class="lf__cip lf__cip--harf"><input type="radio" name="harf" value={h} /><span>{h}</span></label>
+            ))}
+          </div>
+        </fieldset>
+      )}
+
+      <fieldset class="lf__grup">
+        <legend class="lf__grup-baslik">Sıralama</legend>
+        <div class="lf__cipler">
+          <label class="lf__cip"><input type="radio" name="sira" value="oneri" checked /><span>Önerilen</span></label>
+          <label class="lf__cip"><input type="radio" name="sira" value="az" /><span>A’dan Z’ye</span></label>
+          {tur === 'blog' && <label class="lf__cip"><input type="radio" name="sira" value="kisa" /><span>Kısa okuma önce</span></label>}
+        </div>
+      </fieldset>
+
+      <button class="dugme dugme--ikincil lf__temizle" type="button" data-lf-temizle>Süzgeçleri temizleyin</button>
+    </form>
+  </details>
+
+  <div class="lf__sonuc">
+    <p class="lf__durum" data-lf-durum aria-live="polite">{kartlar.length} {tur === 'blog' ? 'yazı' : 'madde'}</p>
+    <ul class:list={['lf__kartlar', `lf__kartlar--${tur}`]} data-lf-kartlar>
+      {kartlar.map((k, i) => (
+        <li
+          class="lf__kart"
+          data-kategori={k.kategori}
+          data-kitle={(k.kitle ?? []).join(' ')}
+          data-harf={k.harf ?? ''}
+          data-dakika={k.dakika ?? 0}
+          data-sira={i}
+          data-ad={kucuk(k.baslik)}
+          data-metin={kucuk([k.baslik, k.ozet, k.kod ?? '', ...(k.etiketler ?? [])].join(' '))}
+        >
+          {k.gorsel && <img class="lf__gorsel" src={k.gorsel} alt="" width="640" height="360" loading="lazy" decoding="async" />}
+          <div class="lf__kart-govde">
+            <p class="lf__kart-ust">
+              {k.kod && <span class="lf__kod">{k.kod}</span>}
+              <span>{k.kategoriAdi}</span>
+            </p>
+            <h3 class="lf__kart-baslik"><a href={y(k.yol)}>{k.baslik}</a></h3>
+            <p class="lf__kart-ozet">{k.ozet}</p>
+            {k.dakika ? <p class="lf__kart-alt">{k.dakika} dakikalık okuma</p> : null}
+          </div>
+        </li>
+      ))}
+    </ul>
+    <p class="lf__bos" data-lf-bos hidden>Bu süzgeçle sonuç çıkmadı. Süzgeçleri temizleyin ya da başka bir kelimeyle arayın.</p>
+    <div class="lf__daha">
+      <button class="dugme dugme--ana" type="button" data-lf-daha hidden>Daha fazla gösterin</button>
+    </div>
+  </div>
+</div>
+
+<style>
+  .lf { display: grid; gap: var(--b-5); align-items: start; }
+  @media (min-width: 64rem) { .lf { grid-template-columns: 18rem minmax(0, 1fr); gap: var(--b-6); } }
+
+  .lf__panel { background: var(--renk-yuzey); border-radius: var(--r-panel); box-shadow: var(--golge-1); interpolate-size: allow-keywords; }
+  @media (min-width: 64rem) { .lf__panel { position: sticky; top: 5.5rem; max-height: calc(100dvh - 7rem); overflow: auto; } }
+  .lf__panel-baslik { display: flex; align-items: center; gap: var(--b-3); min-height: var(--dokunma); padding: var(--b-4) var(--b-5); cursor: pointer; list-style: none; font-weight: 600; font-size: var(--boy-orta); }
+  .lf__panel-baslik::-webkit-details-marker { display: none; }
+  .lf__secim-sayisi { display: inline-grid; place-items: center; min-width: 1.75rem; height: 1.75rem; padding-inline: var(--b-2); border-radius: var(--r-tam); background: var(--renk-gece); color: var(--renk-gece-yazi); font-size: var(--boy-kucuk); }
+  .lf__secim-sayisi[hidden] { display: none; }
+  .lf__ok { margin-left: auto; width: 0.6rem; height: 0.6rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform var(--sure-orta) var(--egri); }
+  .lf__panel[open] .lf__ok { transform: rotate(-135deg); }
+  .lf__panel::details-content { block-size: 0; overflow: hidden; transition: block-size var(--sure-orta) var(--egri), content-visibility var(--sure-orta) var(--egri); transition-behavior: allow-discrete; }
+  .lf__panel[open]::details-content { block-size: auto; }
+
+  .lf__form { display: grid; gap: var(--b-5); padding: 0 var(--b-5) var(--b-5); }
+  .lf__grup { margin: 0; padding: 0; border: 0; min-width: 0; display: grid; gap: var(--b-2); }
+  .lf__grup-baslik { padding: 0; font-weight: 600; font-size: var(--boy-kucuk); color: var(--renk-soluk); letter-spacing: 0.02em; }
+  .lf__ara { width: 100%; min-height: 3rem; padding: var(--b-3) var(--b-4); border: 1px solid var(--renk-cizgi); border-radius: var(--r-control); background: var(--renk-zemin); color: var(--renk-murekkep); font: inherit; font-size: var(--boy-govde); }
+  .lf__ara:hover { border-color: var(--renk-turkuaz); }
+
+  .lf__secenekler { display: grid; gap: var(--b-1); }
+  .lf__kutu { display: flex; align-items: center; gap: var(--b-3); min-height: 2.75rem; padding: var(--b-1) var(--b-2); border-radius: var(--r-control); cursor: pointer; transition: background-color var(--sure-kisa) var(--egri); }
+  .lf__kutu:hover { background: var(--renk-yuzey-2); }
+  .lf__kutu input { flex: none; width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--renk-yesil-koyu); }
+  .lf__kutu-ad { flex: 1; min-width: 0; }
+  .lf__sayi { flex: none; min-width: 2rem; text-align: right; font-size: var(--boy-kucuk); color: var(--renk-soluk); font-variant-numeric: tabular-nums; }
+
+  .lf__bag-listesi { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-1); }
+  .lf__bag-listesi a { display: flex; align-items: center; gap: var(--b-3); min-height: 2.75rem; padding: var(--b-2) var(--b-3); border-radius: var(--r-control); color: var(--renk-murekkep); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
+  .lf__bag-listesi a span:first-child { flex: 1; }
+  .lf__bag-listesi a:hover { background: var(--renk-yuzey-2); }
+  .lf__bag-listesi a[aria-current='page'] { background: var(--renk-gece); color: var(--renk-gece-yazi); font-weight: 600; }
+  .lf__bag-listesi a[aria-current='page'] .lf__sayi { color: var(--renk-gece-soluk); }
+
+  .lf__cipler, .lf__harfler { display: flex; flex-wrap: wrap; gap: var(--b-2); }
+  .lf__cip { position: relative; cursor: pointer; }
+  .lf__cip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .lf__cip span { display: inline-flex; align-items: center; justify-content: center; min-height: var(--dokunma); padding: var(--b-2) var(--b-3); border-radius: var(--r-control); background: var(--renk-zemin); box-shadow: inset 0 0 0 1px var(--renk-cizgi); font-weight: 500; font-size: var(--boy-kucuk); transition: background-color var(--sure-kisa) var(--egri), color var(--sure-kisa) var(--egri), box-shadow var(--sure-kisa) var(--egri); }
+  .lf__cip--harf span { min-width: var(--dokunma); padding-inline: var(--b-2); }
+  .lf__cip:hover span { box-shadow: inset 0 0 0 1px var(--renk-turkuaz); }
+  .lf__cip input:checked + span { background: var(--renk-gece); color: var(--renk-gece-yazi); box-shadow: none; }
+  :global(html[data-klavye]) .lf__cip input:focus-visible + span { box-shadow: 0 var(--odak-kalinlik) 0 0 var(--renk-odak); border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+  .lf__temizle { justify-self: start; }
+
+  .lf__sonuc { min-width: 0; }
+  .lf__durum { margin: 0 0 var(--b-4); font-weight: 600; color: var(--renk-soluk); }
+  .lf__kartlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-4); }
+  @media (min-width: 40rem) { .lf__kartlar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 90rem) { .lf__kartlar--wiki { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .lf__kart { position: relative; display: flex; flex-direction: column; overflow: hidden; border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); transition: box-shadow var(--sure-orta) var(--egri), transform var(--sure-orta) var(--egri); }
+  .lf__kart:hover { box-shadow: var(--golge-2); transform: translateY(-2px); }
+  .lf__kart[hidden] { display: none; }
+  .lf__gorsel { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--renk-yuzey-2); }
+  .lf__kart-govde { display: flex; flex-direction: column; gap: var(--b-2); padding: var(--b-4) var(--b-5) var(--b-5); flex: 1; }
+  .lf__kart-ust { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b-2); margin: 0; font-size: var(--boy-kucuk); color: var(--renk-turkuaz-koyu); font-weight: 600; }
+  .lf__kod { display: inline-grid; place-items: center; min-width: 2.25rem; padding: 0 var(--b-2); border-radius: var(--r-micro); background: var(--renk-gece); color: var(--renk-gece-yazi); font-family: var(--yazi-es); }
+  .lf__kart-baslik { margin: 0; font-size: var(--boy-orta); line-height: 1.3; }
+  .lf__kart-baslik a { color: var(--renk-murekkep); text-decoration: none; }
+  .lf__kart-baslik a::after { content: ''; position: absolute; inset: 0; }
+  .lf__kart-baslik a:hover { color: var(--renk-yesil-koyu); }
+  .lf__kart-ozet { margin: 0; color: var(--renk-soluk); }
+  .lf__kart-alt { margin: auto 0 0; padding-top: var(--b-2); font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+  .lf__bos { padding: var(--b-6); border-radius: var(--r-panel); background: var(--renk-yuzey); text-align: center; color: var(--renk-soluk); }
+  .lf__daha { display: flex; justify-content: center; margin-top: var(--b-6); }
+  .lf__daha .dugme[hidden] { display: none; }
+</style>
+
+<script>
+  type Durum = { q: string; kategori: string[]; kitle: string[]; harf: string; sira: string };
+  const masaustu = window.matchMedia('(min-width: 64rem)');
+
+  document.querySelectorAll<HTMLElement>('[data-listeleme]').forEach((kok) => {
+    const form = kok.querySelector<HTMLFormElement>('[data-lf-form]')!;
+    const panel = kok.querySelector<HTMLDetailsElement>('[data-lf-panel]')!;
+    const liste = kok.querySelector<HTMLUListElement>('[data-lf-kartlar]')!;
+    const kartlar = [...liste.querySelectorAll<HTMLLIElement>('.lf__kart')];
+    const durumYazi = kok.querySelector<HTMLElement>('[data-lf-durum]')!;
+    const bos = kok.querySelector<HTMLElement>('[data-lf-bos]')!;
+    const daha = kok.querySelector<HTMLButtonElement>('[data-lf-daha]')!;
+    const secimSayisi = kok.querySelector<HTMLElement>('[data-lf-secim-sayisi]')!;
+    const boy = Number(kok.dataset.sayfaBoyu) || 24;
+    const birim = kok.dataset.tur === 'blog' ? 'yazı' : 'madde';
+    let gorunen = boy;
+
+    // Masaüstünde panel açık başlar. Telefonda kapalı başlar.
+    const paneliAyarla = () => { panel.open = masaustu.matches; };
+    paneliAyarla();
+    masaustu.addEventListener('change', paneliAyarla);
+
+    const oku = (): Durum => {
+      const v = new FormData(form);
+      return {
+        q: String(v.get('q') ?? '').trim().toLocaleLowerCase('tr-TR'),
+        kategori: v.getAll('kategori').map(String),
+        kitle: v.getAll('kitle').map(String),
+        harf: String(v.get('harf') ?? ''),
+        sira: String(v.get('sira') ?? 'oneri'),
+      };
+    };
+
+    const adreseYaz = (d: Durum) => {
+      const p = new URLSearchParams();
+      if (d.q) p.set('q', d.q);
+      if (d.kategori.length) p.set('kategori', d.kategori.join(','));
+      if (d.kitle.length) p.set('kitle', d.kitle.join(','));
+      if (d.harf) p.set('harf', d.harf);
+      if (d.sira !== 'oneri') p.set('sira', d.sira);
+      const s = p.toString();
+      history.replaceState(null, '', s ? `?${s}` : location.pathname);
+    };
+
+    const adrestenOku = () => {
+      const p = new URLSearchParams(location.search);
+      const ara = form.elements.namedItem('q') as HTMLInputElement;
+      ara.value = p.get('q') ?? '';
+      const isaretle = (ad: string, degerler: string[]) =>
+        form.querySelectorAll<HTMLInputElement>(`input[name="${ad}"]`).forEach((i) => { i.checked = degerler.includes(i.value); });
+      isaretle('kategori', (p.get('kategori') ?? '').split(',').filter(Boolean));
+      isaretle('kitle', (p.get('kitle') ?? '').split(',').filter(Boolean));
+      if (p.has('harf')) isaretle('harf', [p.get('harf')!]);
+      if (p.has('sira')) isaretle('sira', [p.get('sira')!]);
+    };
+
+    const uygula = (sayfayiSifirla = true) => {
+      const d = oku();
+      if (sayfayiSifirla) gorunen = boy;
+      const uyan = kartlar.filter((k) =>
+        (!d.q || k.dataset.metin!.includes(d.q)) &&
+        (!d.kategori.length || d.kategori.includes(k.dataset.kategori!)) &&
+        (!d.kitle.length || d.kitle.some((x) => k.dataset.kitle!.split(' ').includes(x))) &&
+        (!d.harf || k.dataset.harf === d.harf));
+      const sirali = [...uyan].sort((a, b) => {
+        if (d.sira === 'az') return a.dataset.ad!.localeCompare(b.dataset.ad!, 'tr');
+        if (d.sira === 'kisa') return Number(a.dataset.dakika) - Number(b.dataset.dakika) || Number(a.dataset.sira) - Number(b.dataset.sira);
+        return Number(a.dataset.sira) - Number(b.dataset.sira);
+      });
+      kartlar.forEach((k) => { k.hidden = true; });
+      sirali.forEach((k, i) => { liste.appendChild(k); k.hidden = i >= gorunen; });
+      const kalan = Math.max(0, sirali.length - gorunen);
+      daha.hidden = kalan === 0;
+      daha.textContent = `Daha fazla gösterin (${kalan} ${birim} daha)`;
+      bos.hidden = sirali.length > 0;
+      durumYazi.textContent = `${sirali.length} ${birim}`;
+      const secim = d.kategori.length + d.kitle.length + (d.harf ? 1 : 0) + (d.q ? 1 : 0);
+      secimSayisi.hidden = secim === 0;
+      secimSayisi.textContent = String(secim);
+      adreseYaz(d);
+    };
+
+    let bekle = 0;
+    form.addEventListener('input', (e) => {
+      const hedef = e.target as HTMLInputElement;
+      window.clearTimeout(bekle);
+      if (hedef.type === 'search') bekle = window.setTimeout(() => uygula(), 200);
+      else uygula();
+    });
+    kok.querySelector('[data-lf-temizle]')!.addEventListener('click', () => {
+      form.reset();
+      uygula();
+      (form.elements.namedItem('q') as HTMLInputElement).focus();
+    });
+    daha.addEventListener('click', () => {
+      const ilkYeni = gorunen;
+      gorunen += boy;
+      uygula(false);
+      // Odak yeni gelen ilk kartın bağlantısına geçer. Klavye kullanıcısı yerini kaybetmez.
+      const gorunur = [...liste.querySelectorAll<HTMLLIElement>('.lf__kart:not([hidden])')];
+      gorunur[ilkYeni]?.querySelector<HTMLAnchorElement>('a')?.focus();
+    });
+
+    adrestenOku();
+    uygula();
+  });
+</script>

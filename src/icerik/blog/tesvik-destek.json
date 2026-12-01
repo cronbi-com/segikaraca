@@ -1,0 +1,1283 @@
+[
+  {
+    "slug": "sgk-tesviki-nedir",
+    "baslik": "SGK teşviki nedir, işverene ne kazandırır?",
+    "ozet": "SGK teşviki, işverenin ödediği primin bir kısmını devletin üstlenmesidir. Bu yazı teşvikin mantığını ve nereden takip edileceğini anlatır.",
+    "kitle": [
+      "isveren",
+      "girisimci",
+      "ik"
+    ],
+    "etiketler": [
+      "sgk teşviki",
+      "prim desteği",
+      "işveren"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Teşvik ne demek?",
+        "paragraflar": [
+          "Her ay çalışan için SGK'ya prim ödersiniz. Primin bir kısmı çalışanın payıdır. Bir kısmı ise işverenin payıdır. Bu paya işveren hissesi denir.",
+          "Teşvik, işveren hissesinin bir kısmını devletin ödemesidir. Bu para Hazine ya da İşsizlik Sigortası Fonu gibi kaynaklardan gelir. Böylece sizin ödediğiniz prim azalır.",
+          "Devlet teşviki bazı amaçlarla verir. Örneğin yeni kişilerin işe alınmasını ister. Engelli kişilerin çalışmasını da destekler. Bazı teşvikler ise belirli bölgeleri ya da sektörleri destekler."
+        ]
+      },
+      {
+        "baslik": "Teşvik size ne kazandırır?",
+        "maddeler": [
+          "Her ay ödediğiniz prim azalır.",
+          "Yeni çalışan almanın maliyeti düşer.",
+          "Kayıtlı ve düzenli çalışmanın değeri artar.",
+          "Nakit akışınız biraz rahatlar."
+        ]
+      },
+      {
+        "baslik": "Teşvikten nasıl yararlanırsınız?",
+        "sirali": true,
+        "maddeler": [
+          "İşyerinizin ve çalışanınızın hangi teşvike uyduğunu öğrenin.",
+          "Teşvikin şartlarını tek tek kontrol edin.",
+          "Aylık prim ve hizmet belgesinde doğru teşvik kanun numarasını seçin.",
+          "Belgeyi ve primi yasal süresinde verin ve ödeyin.",
+          "Her ay teşvikin doğru uygulandığını kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Dikkat edin",
+        "paragraflar": [
+          "Teşvik şartları sık değişir. Bir teşvikin süresi dolabilir. Oranı da değişebilir. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin. Durumunuz karmaşıksa bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Teşvik için ayrıca para mı alırım?",
+        "c": "Genellikle hayır. Teşvik çoğu zaman ödemeniz gereken primden düşülür. Elinize ayrı bir para geçmez."
+      },
+      {
+        "s": "Her işveren teşvikten yararlanabilir mi?",
+        "c": "Her işveren otomatik olarak yararlanamaz. Her teşvikin kendi şartları vardır. Şartları sağlarsanız yararlanırsınız."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK duyurular",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      }
+    ]
+  },
+  {
+    "slug": "tesvikten-yararlanmanin-genel-sartlari",
+    "baslik": "Teşvikten yararlanmak için hangi genel şartlar aranır?",
+    "ozet": "Çoğu SGK teşviki aynı temel şartları arar. Borç, belgenin süresinde verilmesi ve primin ödenmesi bunların başındadır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "ik"
+    ],
+    "etiketler": [
+      "teşvik şartları",
+      "sgk borcu",
+      "aylık prim ve hizmet belgesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Ortak şartlar neden önemli?",
+        "paragraflar": [
+          "Her teşvikin kendi kuralları vardır. Ama çoğu teşvik bazı ortak şartları arar. Bu şartlardan biri bozulursa teşviki kaybedebilirsiniz.",
+          "Örneğin 5510 sayılı Kanun 81. maddenin (ı) bendi bu şartları açıkça sayar. Diğer teşviklerde de benzer şartlar vardır."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Aylık prim ve hizmet belgesini yasal süresinde verin.",
+          "Muhtasar ve prim hizmet beyannamesini yasal süresinde verin.",
+          "Primin size düşen kısmını yasal süresinde ödeyin.",
+          "SGK'ya prim borcunuz olmasın.",
+          "SGK'ya idari para cezası borcunuz olmasın.",
+          "Bu borçların gecikme cezası ve gecikme zammı da olmasın.",
+          "Çalışanı sigortasız çalıştırmayın."
+        ]
+      },
+      {
+        "baslik": "Borcunuz varsa ne olur?",
+        "paragraflar": [
+          "Borcunuz varsa teşvikten genellikle yararlanamazsınız. Ama borcunuzu tecil ettirmiş olabilirsiniz. Tecil, borcun ödemesinin ertelenmesi demektir. Borcunuzu taksitlendirmiş ya da yapılandırmış da olabilirsiniz.",
+          "Bu durumda taksitler sürdükçe bazı teşviklerden yararlanabilirsiniz. Taksiti aksatırsanız teşvik hakkınız etkilenebilir."
+        ]
+      },
+      {
+        "baslik": "Kayıt dışı çalıştırma",
+        "paragraflar": [
+          "Sigortasız çalışan tespit edilirse birçok teşvik bir süre kullanılamaz. Bu süre teşvike göre değişir. Her çalışanı işe başlamadan önce SGK'ya bildirin. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bir gün geç verilen belge teşviki bozar mı?",
+        "c": "Birçok teşvikte belgenin yasal süresinde verilmesi şarttır. Geç verilen belge için teşvik kaybedilebilir. Durumu bir mali müşavirle değerlendirin."
+      },
+      {
+        "s": "Borcumu öğrenmek için nereye bakarım?",
+        "c": "e-SGK işveren ekranlarından borç durumunuzu görebilirsiniz. Emin olamazsanız bağlı olduğunuz SGK müdürlüğüne sorun."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 81. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK duyurular",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      }
+    ]
+  },
+  {
+    "slug": "bes-puanlik-prim-indirimi",
+    "baslik": "5 puanlık prim indirimi nedir, bugün kaç puan uygulanır?",
+    "ozet": "Halk arasında 5 puanlık teşvik denen indirim kanunda değişti. Bu yazı indirimin bugünkü mantığını ve şartlarını anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "ik"
+    ],
+    "etiketler": [
+      "5 puanlık teşvik",
+      "5510 sayılı kanun",
+      "prim indirimi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Bu indirim nedir?",
+        "paragraflar": [
+          "Bu indirim 5510 sayılı Kanun 81. maddenin (ı) bendinde yazılıdır. Özel sektör işverenleri bu indirimden yararlanır.",
+          "İndirim, malullük, yaşlılık ve ölüm sigortası primine uygulanır. Bu primin işveren hissesinden bir kısmını Hazine öder.",
+          "Uzun yıllar bu indirim 5 puandı. Bu yüzden adı 5 puanlık teşvik olarak kaldı."
+        ]
+      },
+      {
+        "baslik": "Oran nasıl değişti?",
+        "paragraflar": [
+          "Kanun metni bugün iki puanlık indirim yazar. İmalat sektöründe çalışan işverenler için geçici bir kural vardır. Bu kurala göre imalat sektöründe indirim beş puan olarak uygulanır.",
+          "Bu geçici kural 31 Aralık 2026 tarihine kadar geçerlidir. Cumhurbaşkanı bu süreyi 31 Aralık 2027 tarihine kadar uzatabilir. Sektörünüzü işyeri tescilindeki faaliyet kodu belirler."
+        ]
+      },
+      {
+        "baslik": "Şartlar",
+        "maddeler": [
+          "Aylık prim ve hizmet belgesi yasal süresinde verilmeli.",
+          "Primin işverene düşen kalan kısmı süresinde ödenmeli.",
+          "SGK'ya prim ve idari para cezası borcu olmamalı.",
+          "Borç varsa taksitlendirme ya da yapılandırma sürmeli.",
+          "Kamu işyerleri ve kamu ihalesi işleri bu indirimden yararlanamaz.",
+          "Sosyal güvenlik destek primine tabi emekli çalışanlar kapsam dışıdır."
+        ]
+      },
+      {
+        "baslik": "Sonuç",
+        "paragraflar": [
+          "Oran sık değişti. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bu indirim başka teşvikle birlikte kullanılır mı?",
+        "c": "Kanun, bazı desteklerle aynı dönemde birlikte uygulanmasına izin verir. Bu durumda önce bu indirim uygulanır. Hangi teşviklerle birleştiğini SGK'dan kontrol edin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 81. madde ve geçici 108. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK duyurular",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      }
+    ]
+  },
+  {
+    "slug": "genc-ve-kadin-istihdami-tesviki-mantigi",
+    "baslik": "Genç ve kadın istihdamı teşvikleri nasıl çalışır?",
+    "ozet": "Genç ve kadın çalışan alana verilen teşvikler genellikle ek istihdam şartı arar. Bu yazı bu teşviklerin ortak mantığını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "genç istihdamı",
+      "kadın istihdamı",
+      "ek istihdam"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Bu teşviklerin amacı",
+        "paragraflar": [
+          "Devlet, işsizliğin yüksek olduğu grupları desteklemek ister. Gençler ve kadınlar bu grupların başında gelir. Bu yüzden bu kişileri işe alan işverene zaman zaman teşvik verilir.",
+          "Bu teşviklerin adı, süresi ve oranı yıllar içinde değişti. Bazılarının süresi doldu. Bu yazı oranları değil, ortak mantığı anlatır."
+        ]
+      },
+      {
+        "baslik": "Sık görülen şartlar",
+        "maddeler": [
+          "Yeni çalışan belirli bir yaş aralığında olmalı.",
+          "Yeni çalışan işe girmeden önce İŞKUR'a kayıtlı işsiz olmalı.",
+          "Yeni çalışan son aylarda sigortalı olmamalı.",
+          "İşe alım, işyerindeki çalışan sayısını artırmalı.",
+          "İşveren genel teşvik şartlarını sağlamalı."
+        ]
+      },
+      {
+        "baslik": "Ek istihdam ne demek?",
+        "paragraflar": [
+          "Ek istihdam, çalışan sayınızın gerçekten artması demektir. SGK bunu bir önceki dönemin ortalama çalışan sayısına göre ölçer.",
+          "Örneğin bir çalışanı çıkarıp yerine genç birini alırsanız sayı artmaz. Bu durumda teşvik çoğu zaman uygulanmaz."
+        ]
+      },
+      {
+        "baslik": "Ne yapmalısınız?",
+        "sirali": true,
+        "maddeler": [
+          "Adayın İŞKUR kaydını işe almadan önce kontrol edin.",
+          "Adayın sigortalılık geçmişini kontrol edin.",
+          "Çalışan sayınızın artacağından emin olun.",
+          "Teşviki aylık belgede doğru kanun numarasıyla seçin."
+        ]
+      },
+      {
+        "baslik": "Güncel durum",
+        "paragraflar": [
+          "Hangi teşvikin bugün yürürlükte olduğu değişebilir. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK duyurular",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Yarı zamanlı çalışan için de teşvik alınır mı?",
+        "c": "Bu, teşvikin kendi kuralına bağlıdır. Bazı teşvikler gün sayısına göre işler. Teşvikin şartlarını resmî kaynaktan okuyun."
+      },
+      {
+        "s": "Çalışan erken ayrılırsa ne olur?",
+        "c": "Çalışan ayrılınca o çalışan için teşvik genellikle durur. Yeni bir çalışan için şartları yeniden kontrol edin."
+      }
+    ]
+  },
+  {
+    "slug": "engelli-istihdami-tesviki",
+    "baslik": "Engelli çalışan alırsanız hangi destekten yararlanırsınız?",
+    "ozet": "Engelli çalışan için işveren hissesi primin tamamını Hazine öder. Bu yazı engelli çalıştırma zorunluluğunu ve desteği anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "engelli istihdamı",
+      "4857 sayılı iş kanunu",
+      "teşvik"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Engelli çalıştırma zorunluluğu",
+        "paragraflar": [
+          "4857 sayılı İş Kanunu 30. madde bir zorunluluk getirir. Elli ya da daha fazla işçisi olan özel sektör işyerleri yüzde üç engelli çalıştırır.",
+          "Aynı ilde birden fazla işyeriniz olabilir. Bu durumda sayı, o ildeki toplam işçi sayısına göre hesaplanır.",
+          "Kısmi süreli çalışanlar, çalışma sürelerine göre tam süreliye çevrilerek sayılır. Yarımdan az kesir dikkate alınmaz."
+        ]
+      },
+      {
+        "baslik": "Prim desteği nasıl işler?",
+        "paragraflar": [
+          "Kontenjan içinde çalıştırdığınız engelli için destek vardır. Hazine, işveren hissesi primin tamamını öder. Bu hesap prime esas kazanç alt sınırı üzerinden yapılır.",
+          "Kontenjandan fazla engelli çalıştırırsanız da destek alırsınız. Zorunluluğunuz olmadan engelli çalıştırırsanız da destek alırsınız."
+        ]
+      },
+      {
+        "baslik": "Desteğin şartları",
+        "maddeler": [
+          "Aylık prim ve hizmet belgesi yasal süresinde verilmeli.",
+          "Çalışanın payı ve kalan işveren payı ödenmiş olmalı.",
+          "Çalışanın engelli olduğunu gösteren geçerli bir rapor olmalı."
+        ]
+      },
+      {
+        "baslik": "Engelli çalışanı nasıl bulursunuz?",
+        "paragraflar": [
+          "Kanuna göre işverenler zorunlu engelli işçiyi İŞKUR aracılığıyla sağlar. İŞKUR'a talep bildirin. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Engelli çalışan işe uygun bir işte mi çalışmalı?",
+        "c": "Evet. Kanun, engelli çalışanın mesleğine, beden ve ruh durumuna uygun işte çalıştırılmasını ister."
+      },
+      {
+        "s": "Engelli kontenjanını doldurmazsam ne olur?",
+        "c": "Kontenjanı doldurmayan işverene idari para cezası uygulanır. Tutar her yıl değişir. Güncel tutarı resmî kaynaklardan öğrenin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 30. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK duyurular",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      }
+    ]
+  },
+  {
+    "slug": "iskur-isbasi-egitim-programi",
+    "baslik": "İŞKUR işbaşı eğitim programı işverene ne sağlar?",
+    "ozet": "İşbaşı eğitim programı, işsiz bir kişinin işyerinizde çalışarak öğrenmesini sağlar. Bu yazı programın işleyişini ve yükümlülükleri anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "işbaşı eğitim programı",
+      "işkur",
+      "aktif işgücü"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Program nedir?",
+        "paragraflar": [
+          "İşbaşı eğitim programı İŞKUR'un bir aktif işgücü programıdır. İşsiz bir kişi işyerinizde mesleki deneyim kazanır. Programın kısa adı İEP'tir.",
+          "Programa katılan kişi işçi sayılmaz. Bu kişiye katılımcı denir. Katılımcıya ödemeyi İŞKUR yapar.",
+          "İŞKUR katılımcının genel sağlık sigortası primini de öder. İş kazası ve meslek hastalığı primini de İŞKUR öder."
+        ]
+      },
+      {
+        "baslik": "İşverenin yükümlülükleri",
+        "maddeler": [
+          "Katılımcıya program boyunca gerçek bir iş öğretin.",
+          "Katılımcının devamını takip edin.",
+          "İş sağlığı ve güvenliği önlemlerini alın.",
+          "Program bitince taahhüt ettiğiniz istihdamı sağlayın.",
+          "İşe alınan kişiyi programın yapıldığı meslekte çalıştırın."
+        ]
+      },
+      {
+        "baslik": "Kimler katılamaz?",
+        "paragraflar": [
+          "İşverenin yakınları o işverenin programına katılamaz. Program başlamadan önceki 3 ay içinde o işverende çalışan kişi de katılamaz."
+        ]
+      },
+      {
+        "baslik": "Başvuru adımları",
+        "sirali": true,
+        "maddeler": [
+          "İŞKUR e-Şube üzerinden başvurun.",
+          "Meslek, süre ve katılımcı sayısını belirtin.",
+          "İŞKUR'un onayını bekleyin.",
+          "Sözleşmeyi imzalayın ve programı başlatın."
+        ]
+      },
+      {
+        "baslik": "Güncel kurallar",
+        "paragraflar": [
+          "Program süresi, katılımcı sayısı ve istihdam oranı zaman zaman değişir. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İŞKUR işbaşı eğitim programında işverenin hakları ve yükümlülükleri",
+        "url": "https://media.iskur.gov.tr/93640/isbasi-egitim-programi-kapsaminda-isverenlerin-temel-haklari-ve-yukumlulukleri.pdf"
+      },
+      {
+        "ad": "Aktif İşgücü Hizmetleri Yönetmeliği",
+        "url": "https://media.iskur.gov.tr/49999/aktif-isgucu-hizmetleri-yonetmeligi.pdf"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Katılımcıya ücret ödemem gerekir mi?",
+        "c": "Katılımcıya ödemeyi İŞKUR yapar. Katılımcı işçi sayılmaz. Program bitince işe aldığınız kişi ise normal işçi olur ve ona ücret ödersiniz."
+      },
+      {
+        "s": "Program bitince katılımcıyı hemen işe almalı mıyım?",
+        "c": "İşe alma taahhüdünüz varsa evet. İŞKUR belgelerine göre katılımcı ya da yerine alınan kişi program bitince en geç 30 gün içinde işe başlamalıdır."
+      }
+    ]
+  },
+  {
+    "slug": "iskur-mesleki-egitim-kursu",
+    "baslik": "İŞKUR mesleki eğitim kursu ile nasıl eleman yetiştirirsiniz?",
+    "ozet": "Aradığınız nitelikte eleman bulamıyorsanız İŞKUR ile kurs açabilirsiniz. Bu yazı istihdam garantili kursun mantığını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "mesleki eğitim kursu",
+      "işkur",
+      "eleman yetiştirme"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Mesleki eğitim kursu nedir?",
+        "paragraflar": [
+          "Mesleki eğitim kursu, işsiz kişilere bir meslek öğretir. Kursu İŞKUR düzenler ya da destekler. Kurs bir işverenle birlikte de açılabilir.",
+          "Bazı kurslar istihdam garantilidir. Bu kurslarda işveren, kursu bitiren kişilerin bir kısmını işe almayı taahhüt eder."
+        ]
+      },
+      {
+        "baslik": "İşverene faydası",
+        "maddeler": [
+          "Eleman sizin işinize uygun eğitim alır.",
+          "Eğitim masrafının önemli kısmını İŞKUR üstlenir.",
+          "Kursiyerleri işe almadan önce tanırsınız.",
+          "Piyasada bulamadığınız beceriyi yetiştirebilirsiniz."
+        ]
+      },
+      {
+        "baslik": "İşbaşı eğitimden farkı",
+        "paragraflar": [
+          "İşbaşı eğitim programında kişi işyerinde çalışarak öğrenir. Mesleki eğitim kursunda ise önce sınıfta ya da atölyede eğitim alır. Bazı kurslarda uygulama da işyerinde yapılır."
+        ]
+      },
+      {
+        "baslik": "Kurs açmak için adımlar",
+        "sirali": true,
+        "maddeler": [
+          "İhtiyacınız olan mesleği ve kişi sayısını belirleyin.",
+          "İl müdürlüğündeki iş ve meslek danışmanıyla görüşün.",
+          "Kurs programını ve istihdam taahhüdünü netleştirin.",
+          "İŞKUR ile sözleşmeyi imzalayın.",
+          "Kurs bitince taahhüt ettiğiniz kişileri işe alın."
+        ]
+      },
+      {
+        "baslik": "Dikkat edin",
+        "paragraflar": [
+          "Taahhüdü yerine getirmezseniz yaptırım uygulanabilir. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Aktif İşgücü Hizmetleri Yönetmeliği",
+        "url": "https://media.iskur.gov.tr/49999/aktif-isgucu-hizmetleri-yonetmeligi.pdf"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kursiyer kursta iken işçi sayılır mı?",
+        "c": "Hayır. Kursiyer kurs süresince işçi sayılmaz. Kursiyerin haklarını İŞKUR'un kurs kuralları belirler."
+      },
+      {
+        "s": "Her meslek için kurs açılabilir mi?",
+        "c": "İŞKUR, işgücü piyasasında ihtiyaç olan meslekleri önceler. Talebinizi il müdürlüğüyle görüşün."
+      }
+    ]
+  },
+  {
+    "slug": "kosgeb-destekleri-nereden-ogrenilir",
+    "baslik": "KOSGEB desteklerini nereden ve nasıl öğrenirsiniz?",
+    "ozet": "KOSGEB küçük ve orta ölçekli işletmelere destek verir. Bu yazı güncel destekleri nereden öğreneceğinizi adım adım anlatır.",
+    "kitle": [
+      "girisimci",
+      "isveren"
+    ],
+    "etiketler": [
+      "kosgeb",
+      "kobi desteği",
+      "girişimci"
+    ],
+    "bolumler": [
+      {
+        "baslik": "KOSGEB nedir?",
+        "paragraflar": [
+          "KOSGEB, küçük ve orta ölçekli işletmeleri destekleyen bir kamu kurumudur. Kısa adı KOBİ olan bu işletmelere programlar açar.",
+          "Destekler SGK teşviklerinden farklıdır. SGK teşviki primi azaltır. KOSGEB ise proje, yatırım ya da girişimcilik için destek verir."
+        ]
+      },
+      {
+        "baslik": "Destekleri nereden öğrenirsiniz?",
+        "sirali": true,
+        "maddeler": [
+          "KOSGEB sitesindeki destekler listesini açın.",
+          "Size uyan programı seçin ve başvuru şartlarını okuyun.",
+          "Açık çağrıları ve son başvuru tarihlerini kontrol edin.",
+          "KOSGEB e-Hizmetler ekranından işletme kaydınızı yapın.",
+          "Sorunuz varsa ilinizdeki KOSGEB müdürlüğüyle görüşün."
+        ]
+      },
+      {
+        "baslik": "Başvurudan önce hazırlayın",
+        "maddeler": [
+          "İşletmenizin KOBİ beyannamesi",
+          "Vergi ve SGK kayıtlarınız",
+          "Projenizin kısa ve açık bir anlatımı",
+          "Gerekiyorsa teklif ve fiyat belgeleri"
+        ]
+      },
+      {
+        "baslik": "Dikkat edin",
+        "paragraflar": [
+          "Destek programları ve oranları sık değişir. Sosyal medyadaki eski bilgilere güvenmeyin. Bilgiyi yalnız KOSGEB'in resmî sitesinden alın.",
+          "SGK teşvikleri ayrı bir konudur. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "KOSGEB desteği için aracı firmaya ödeme yapmam gerekir mi?",
+        "c": "Başvuru için aracı zorunlu değildir. Başvuruyu kendiniz yapabilirsiniz. Gerekirse KOSGEB müdürlüğünden bilgi alın."
+      },
+      {
+        "s": "KOSGEB desteği geri ödenir mi?",
+        "c": "Bazı destekler hibedir. Bazıları ise geri ödemelidir. Hangi türde olduğunu program şartlarından okuyun."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "KOSGEB destekler listesi",
+        "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
+      }
+    ]
+  },
+  {
+    "slug": "yatirim-tesvik-belgesi-ve-sgk",
+    "baslik": "Yatırım teşvik belgesi SGK primlerini nasıl etkiler?",
+    "ozet": "Yatırım teşvik belgesi bazı durumlarda sigorta primi desteği sağlar. Bu yazı belge ile SGK arasındaki bağı anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "girisimci"
+    ],
+    "etiketler": [
+      "yatırım teşvik belgesi",
+      "sigorta primi desteği",
+      "sgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Yatırım teşvik belgesi nedir?",
+        "paragraflar": [
+          "Yatırım teşvik belgesi, devletin bir yatırımı desteklediğini gösteren belgedir. Belgeyi Sanayi ve Teknoloji Bakanlığı verir.",
+          "Belgede hangi desteklerden yararlanacağınız yazar. Bu destekler arasında sigorta primi işveren hissesi desteği olabilir."
+        ]
+      },
+      {
+        "baslik": "Prim desteği nasıl işler?",
+        "paragraflar": [
+          "Belgede prim desteği yazıyorsa, yatırımla yeni işe alınan çalışanlar için destek alırsınız. İşveren hissesinin bir kısmını devlet karşılar.",
+          "Desteğin süresi ve oranı belgeye ve yatırımın bölgesine göre değişir. Bu yüzden belgenizi dikkatle okuyun."
+        ]
+      },
+      {
+        "baslik": "SGK tarafında yapmanız gerekenler",
+        "sirali": true,
+        "maddeler": [
+          "Teşvik belgesinin bir örneğini saklayın.",
+          "Belgedeki bilgileri SGK sistemine tanımlatın.",
+          "Desteğe giren çalışanları belirleyin.",
+          "Aylık belgede doğru teşvik kanun numarasını seçin.",
+          "Belgenin bitiş tarihini takip edin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Yatırımdan önce de çalışan kişiler için destek almak",
+          "Belgenin süresi bitince desteği sürdürmek",
+          "Başka bir teşvikle çakışmayı kontrol etmemek"
+        ]
+      },
+      {
+        "baslik": "Güncel durum",
+        "paragraflar": [
+          "Yatırım teşvik sistemi zaman zaman değişir. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin. Ayrıntı için bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK duyurular",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Teşvik belgem varsa başka SGK teşviki kullanabilir miyim?",
+        "c": "Bu, teşviklerin birlikte uygulanıp uygulanamayacağına bağlıdır. Aynı çalışan için iki desteği birlikte almadan önce kuralı kontrol edin."
+      },
+      {
+        "s": "Yatırım bitmeden destek başlar mı?",
+        "c": "Destek, belgede yazan şartlara ve tarihlere göre başlar. Belgenizi ve SGK'ya yaptığınız tanımlamayı birlikte kontrol edin."
+      }
+    ]
+  },
+  {
+    "slug": "hatali-tesvik-kullaniminin-sonucu",
+    "baslik": "Teşviki hatalı kullanırsanız ne olur?",
+    "ozet": "Şartı sağlamadan teşvik kullanırsanız SGK teşviki geri ister. Bu yazı sonuçları ve hatayı nasıl düzelteceğinizi anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "ik"
+    ],
+    "etiketler": [
+      "yersiz teşvik",
+      "sgk",
+      "gecikme zammı"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Hatalı teşvik nedir?",
+        "paragraflar": [
+          "Şartını sağlamadığınız bir teşviki kullanırsanız buna yersiz teşvik denir. Örneğin borcunuz varken teşvik kullanmak böyledir.",
+          "Yanlış çalışan için teşvik seçmek de hatadır. Süresi dolmuş bir teşviki sürdürmek de hatadır."
+        ]
+      },
+      {
+        "baslik": "Sonuçları",
+        "maddeler": [
+          "SGK, yersiz kullanılan teşvik tutarını geri ister.",
+          "Bu tutara gecikme cezası ve gecikme zammı eklenir.",
+          "Borç oluşunca diğer teşvikleriniz de etkilenebilir.",
+          "Geriye dönük düzeltme için ek belge vermeniz gerekebilir."
+        ]
+      },
+      {
+        "baslik": "Hatayı fark ederseniz",
+        "sirali": true,
+        "maddeler": [
+          "Hatanın hangi ay ve hangi çalışanla ilgili olduğunu bulun.",
+          "Mali müşavirinizle birlikte düzeltme yolunu belirleyin.",
+          "Gerekiyorsa iptal ya da ek aylık belge verin.",
+          "Çıkan farkı en kısa sürede ödeyin.",
+          "Aynı hatayı önlemek için aylık kontrol listesi kullanın."
+        ]
+      },
+      {
+        "baslik": "Önlemek için",
+        "paragraflar": [
+          "Her ay belge vermeden önce teşvik şartlarını kontrol edin. Bir teşvik sistemde görünse de şartı sağlamayabilirsiniz. Sistem her durumu yakalamaz.",
+          "Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin. Karmaşık durumda bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK duyurular",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Hatayı SGK bulmadan düzeltirsem ne olur?",
+        "c": "Hatayı kendiniz düzeltirseniz sorunu büyümeden çözersiniz. Yine de gecikme cezası ve gecikme zammı oluşabilir."
+      },
+      {
+        "s": "Hatalı teşvik için mali müşavir sorumlu mu?",
+        "c": "Bu, aranızdaki sözleşmeye ve olayın ayrıntısına bağlıdır. Karmaşık durumda bir mali müşavire ya da iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "geriye-donuk-tesvik-almak",
+    "baslik": "Kullanmadığınız teşviki geriye dönük alabilir misiniz?",
+    "ozet": "Geçmiş aylarda unuttuğunuz bir teşviki bazen sonradan kullanabilirsiniz. Bu yazı genel mantığı ve dikkat edilecek noktaları anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "geriye dönük teşvik",
+      "sgk",
+      "iade"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Geriye dönük teşvik ne demek?",
+        "paragraflar": [
+          "Bazen işveren hakkı olduğu halde bir teşviki kullanmaz. Sonra bunu fark eder. Geçmiş aylar için teşviki sonradan istemeye geriye dönük teşvik denir.",
+          "Bu mümkün olabilir. Ama her teşvik için aynı kural geçerli değildir."
+        ]
+      },
+      {
+        "baslik": "Genel mantık",
+        "maddeler": [
+          "Bazı teşvikler geçmiş aylar için sonradan kullanılabilir.",
+          "Bazı teşviklerde başvuru ya da belge süresi kaçırılırsa hak kaybolur.",
+          "O aylarda teşvikin bütün şartları sağlanmış olmalı.",
+          "Kullanılan tutar genellikle iade ya da mahsup yoluyla geri alınır."
+        ]
+      },
+      {
+        "baslik": "Ne yapmalısınız?",
+        "sirali": true,
+        "maddeler": [
+          "Hangi ayları ve hangi çalışanları kapsadığını belirleyin.",
+          "O aylarda borcunuz olup olmadığını kontrol edin.",
+          "Teşvikin geriye dönük kullanıma izin verip vermediğini öğrenin.",
+          "Gerekli düzeltme belgelerini hazırlayın.",
+          "İade ya da mahsup için SGK'ya başvurun."
+        ]
+      },
+      {
+        "baslik": "Dikkat edin",
+        "paragraflar": [
+          "Geriye dönük işlemler karmaşıktır. Yanlış yapılırsa yersiz teşvik borcu doğabilir. Bu işi bir mali müşavire danışarak yapın.",
+          "Bazı firmalar geriye dönük teşvik için yüksek ücret ister. Önce hakkınızın olup olmadığını kendiniz kontrol edin. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK duyurular",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kaç yıl geriye gidebilirim?",
+        "c": "Bu süre teşvike ve iade kurallarına göre değişir. Kesin bilgi için SGK'ya ya da bir mali müşavire danışın."
+      }
+    ]
+  },
+  {
+    "slug": "tesvikler-cakisirsa-hangisi-secilir",
+    "baslik": "Bir çalışan birden fazla teşvike uyuyorsa hangisini seçmelisiniz?",
+    "ozet": "Aynı çalışan birkaç teşvike uyabilir. Bu yazı teşviklerin çakışmasını ve seçim yaparken neye bakacağınızı anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "ik"
+    ],
+    "etiketler": [
+      "teşvik çakışması",
+      "teşvik seçimi",
+      "sgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Çakışma ne demek?",
+        "paragraflar": [
+          "Bir çalışan aynı anda birkaç teşvikin şartını sağlayabilir. Buna teşvik çakışması denir.",
+          "Çoğu durumda aynı çalışan için aynı ayda yalnız bir istihdam teşviki seçilir. Bazı destekler ise birlikte uygulanabilir."
+        ]
+      },
+      {
+        "baslik": "Birlikte uygulanan destek örneği",
+        "paragraflar": [
+          "5510 sayılı Kanun 81. maddenin (ı) bendindeki prim indirimi bir örnektir. Kanun, bu indirimin başka desteklerle aynı dönemde uygulanabileceğini söyler. Bu durumda önce bu indirim uygulanır."
+        ]
+      },
+      {
+        "baslik": "Seçim yaparken neye bakın?",
+        "maddeler": [
+          "Hangi teşvik size daha çok prim desteği sağlar?",
+          "Hangi teşvik daha uzun sürer?",
+          "Bir teşviki seçmek diğerini kalıcı olarak kapatır mı?",
+          "Teşvikin şartlarını süre boyunca sağlayabilir misiniz?",
+          "Teşvikin ek istihdam şartı var mı?"
+        ]
+      },
+      {
+        "baslik": "Adım adım seçim",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanın uyduğu bütün teşvikleri listeleyin.",
+          "Her teşvikin aylık etkisini ve süresini yazın.",
+          "Birlikte uygulanabilecek destekleri ayırın.",
+          "En uygun teşviki aylık belgede seçin.",
+          "Seçiminizin gerekçesini kayıt altına alın."
+        ]
+      },
+      {
+        "baslik": "Dikkat edin",
+        "paragraflar": [
+          "Kurallar teşvike göre değişir. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 81. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK duyurular",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Seçtiğim teşviki sonra değiştirebilir miyim?",
+        "c": "Bazı durumlarda değiştirebilirsiniz. Bazı teşviklerde seçim sonradan değiştirilemez. Değiştirmeden önce SGK kurallarını okuyun."
+      },
+      {
+        "s": "En yüksek teşvik her zaman en iyisi mi?",
+        "c": "Her zaman değil. Kısa süreli yüksek teşvik, uzun süreli düşük teşvikten az tutabilir. Toplam etkiyi hesaplayın."
+      }
+    ]
+  },
+  {
+    "slug": "myk-belgesi-ve-tesvik",
+    "baslik": "MYK belgesi nedir, hangi işlerde zorunludur?",
+    "ozet": "Bazı tehlikeli işlerde çalışanın MYK belgesi olmalıdır. Bu yazı belgeyi, zorunluluğu ve sınav ücreti desteğini anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "myk belgesi",
+      "mesleki yeterlilik",
+      "tehlikeli işler"
+    ],
+    "bolumler": [
+      {
+        "baslik": "MYK belgesi nedir?",
+        "paragraflar": [
+          "MYK, Mesleki Yeterlilik Kurumu demektir. MYK belgesi, bir kişinin mesleğini bildiğini gösterir. Belge, yetkili bir kuruluşun sınavını geçen kişiye verilir.",
+          "Sınavda kişinin bilgisi ve becerisi ölçülür. Bu yüzden belge, diplomadan farklı olarak uygulamayı da gösterir."
+        ]
+      },
+      {
+        "baslik": "Hangi işlerde zorunlu?",
+        "paragraflar": [
+          "Bakanlık, tehlikeli ve çok tehlikeli işlerde bazı meslekleri tebliğle belirler. Bu mesleklerde çalışanların MYK belgesi olmalıdır.",
+          "Belgesi olmayan kişiyi bu işlerde çalıştırmayın. Meslek listesini MYK sitesinden kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Sınav ücreti desteği",
+        "paragraflar": [
+          "4447 sayılı Kanun ek 3. madde bir destek tanımlar. Zorunlu mesleklerde sınavı geçen kişinin sınav ücreti ve belge masrafı fondan karşılanır. Bu destekten bir kişi bir kez yararlanır.",
+          "Kanunda bu desteğe bir son tarih yazılıdır. Desteğin bugün sürüp sürmediğini MYK'dan öğrenin."
+        ]
+      },
+      {
+        "baslik": "Ne yapmalısınız?",
+        "sirali": true,
+        "maddeler": [
+          "İşyerinizdeki meslekleri listeleyin.",
+          "Bu mesleklerde belge zorunluluğu olup olmadığını kontrol edin.",
+          "Belgesi olmayan çalışanları sınava yönlendirin.",
+          "Belgelerin bir örneğini özlük dosyasında saklayın.",
+          "Belgelerin geçerlilik süresini takip edin."
+        ]
+      },
+      {
+        "baslik": "Güncel durum",
+        "paragraflar": [
+          "Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin. Belge listesi için MYK sitesine bakın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu, ek 3. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Mesleki Yeterlilik Kurumu",
+        "url": "https://www.myk.gov.tr/"
+      }
+    ],
+    "sss": [
+      {
+        "s": "MYK belgesi süresiz mi geçerlidir?",
+        "c": "Belgelerin bir geçerlilik süresi olabilir. Süreyi belgenin üzerinden ya da MYK sitesinden kontrol edin."
+      }
+    ]
+  },
+  {
+    "slug": "kisa-calisma-odenegi",
+    "baslik": "Kısa çalışma ödeneği nedir, işveren nasıl başvurur?",
+    "ozet": "Kriz ya da zorlayıcı bir nedenle işler azalırsa kısa çalışma yapabilirsiniz. Bu yazı şartları ve başvuru adımlarını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "kısa çalışma ödeneği",
+      "işkur",
+      "4447 sayılı kanun"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kısa çalışma nedir?",
+        "paragraflar": [
+          "Bazen işyerinde işler geçici olarak çok azalır. Bunun nedeni genel, sektörel ya da bölgesel bir kriz olabilir. Genel salgın ya da zorlayıcı bir sebep de olabilir.",
+          "Bu durumda haftalık çalışma süresini geçici olarak önemli ölçüde azaltabilirsiniz. İşi tamamen ya da kısmen geçici olarak da durdurabilirsiniz. Buna kısa çalışma denir.",
+          "Kısa çalışma en çok üç ay sürer. Kısa çalışma sırasında çalışana İşsizlik Sigortası Fonundan ödenek ödenir."
+        ]
+      },
+      {
+        "baslik": "Çalışanın ödenek şartları",
+        "maddeler": [
+          "Kısa çalışma başlamadan önceki son 120 gün hizmet akdiyle çalışmış olmalı.",
+          "Son üç yılda en az 450 gün işsizlik sigortası primi ödenmiş olmalı."
+        ]
+      },
+      {
+        "baslik": "Başvuru adımları",
+        "sirali": true,
+        "maddeler": [
+          "Kısa çalışma gerekçenizi yazılı olarak hazırlayın.",
+          "Talebinizi derhal İŞKUR'a bildirin.",
+          "Toplu iş sözleşmesi varsa sendikaya da yazıyla bildirin.",
+          "İŞKUR'un uygunluk incelemesini bekleyin.",
+          "Onay gelirse çalışanlara kısa çalışmayı duyurun."
+        ]
+      },
+      {
+        "baslik": "Ödenek nasıl hesaplanır?",
+        "paragraflar": [
+          "Günlük ödenek, çalışanın son on iki aylık kazancından hesaplanan günlük ortalama brüt kazancın yüzde altmışıdır. Ödenek için kanunda bir üst sınır da vardır.",
+          "Ödenek her ayın beşinde çalışana ödenir. İşveren hatalı bilgi verirse fazla ödeme faiziyle işverenden alınır."
+        ]
+      },
+      {
+        "baslik": "Güncel durum",
+        "paragraflar": [
+          "Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu, ek 2. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kısa çalışmada çalışanın sigortası sürer mi?",
+        "c": "Evet, sağlık hizmetinden yararlanma sürer. Ayrıntılı kural için İŞKUR'a danışın."
+      }
+    ]
+  },
+  {
+    "slug": "ucret-garanti-fonu",
+    "baslik": "Ücret Garanti Fonu nedir, çalışana ne zaman ödeme yapar?",
+    "ozet": "İşveren ödeme güçlüğüne düşerse çalışanın ödenmeyen ücretinin bir kısmı fondan ödenir. Bu yazı şartları ve işleyişi anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "ücret garanti fonu",
+      "işkur",
+      "ödenmeyen ücret"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Fon ne işe yarar?",
+        "paragraflar": [
+          "Ücret Garanti Fonu, İşsizlik Sigortası Fonunun bir parçasıdır. İşveren ödeme güçlüğüne düşerse çalışanın ödenmeyen ücretini karşılar.",
+          "Fon, çalışanın en çok üç aylık ödenmeyen ücretini karşılar. Ödeme temel ücret üzerinden yapılır. Ödeme için kanunda bir üst sınır vardır."
+        ]
+      },
+      {
+        "baslik": "Hangi durumlarda ödeme yapılır?",
+        "maddeler": [
+          "İşveren konkordato ilan ederse",
+          "İşveren için aciz vesikası alınırsa",
+          "İşveren iflas ederse",
+          "İşverenin iflası ertelenirse"
+        ]
+      },
+      {
+        "baslik": "Çalışanın şartı",
+        "paragraflar": [
+          "Çalışan, işverenin ödeme güçlüğüne düşmesinden önceki son bir yıl içinde aynı işyerinde çalışmış olmalıdır."
+        ]
+      },
+      {
+        "baslik": "Süreç nasıl işler?",
+        "sirali": true,
+        "maddeler": [
+          "Çalışan, ödenmeyen ücreti için İŞKUR'a başvurur.",
+          "İşveren ya da iflas idaresi istenen bilgileri İŞKUR'a verir.",
+          "İŞKUR şartları inceler.",
+          "Şartlar sağlanırsa ödeme çalışana yapılır."
+        ]
+      },
+      {
+        "baslik": "İşveren olarak bilmeniz gerekenler",
+        "paragraflar": [
+          "Fon, çalışanın ücret alacağını korur. Ama işverenin borcunu kendiliğinden silmez. Karmaşık durumda bir iş hukuku avukatına danışın.",
+          "Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu, ek 1. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Fon, kıdem tazminatını öder mi?",
+        "c": "Kanun, fonun üç aylık ödenmeyen ücret alacağını karşıladığını yazar. Diğer alacaklar için bir iş hukuku avukatına danışın."
+      },
+      {
+        "s": "Başvuruyu kim yapar?",
+        "c": "Başvuruyu ücreti ödenmeyen çalışan yapar. İşveren istenen bilgileri vermekle sorumludur."
+      }
+    ]
+  },
+  {
+    "slug": "ar-ge-personeli-destegi",
+    "baslik": "Ar-Ge personeli için hangi SGK desteği vardır?",
+    "ozet": "Ar-Ge merkezlerinde ve desteklenen projelerde çalışan personel için prim desteği vardır. Bu yazı desteğin mantığını anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "girisimci"
+    ],
+    "etiketler": [
+      "ar-ge desteği",
+      "5746 sayılı kanun",
+      "sigorta primi desteği"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Hangi kanun düzenler?",
+        "paragraflar": [
+          "Ar-Ge desteklerini 5746 sayılı Kanun düzenler. Ar-Ge, araştırma ve geliştirme demektir. Kanun, Ar-Ge ve tasarım işlerini destekler.",
+          "Kanunda gelir vergisi, damga vergisi ve sigorta primi için destekler vardır. Bu yazı sigorta primi desteğini anlatır."
+        ]
+      },
+      {
+        "baslik": "Sigorta primi desteği nasıl işler?",
+        "paragraflar": [
+          "Desteğe giren personelin ücreti üzerinden işveren hissesi prim hesaplanır. Bu primin yarısını devlet karşılar.",
+          "Destek yalnız Ar-Ge ya da tasarım işi karşılığı alınan ücret için geçerlidir. Personelin başka işler için aldığı ücret desteğe girmez."
+        ]
+      },
+      {
+        "baslik": "Kimler yararlanır?",
+        "maddeler": [
+          "Ar-Ge merkezlerinde çalışan Ar-Ge ve destek personeli",
+          "Tasarım merkezlerinde çalışan tasarım ve destek personeli",
+          "Kamu kurumlarınca desteklenen Ar-Ge projelerinde çalışanlar",
+          "TÜBİTAK'ın yürüttüğü ya da desteklediği projelerde çalışanlar"
+        ]
+      },
+      {
+        "baslik": "Ne yapmalısınız?",
+        "sirali": true,
+        "maddeler": [
+          "İşletmenizin ya da projenizin kapsama girip girmediğini kontrol edin.",
+          "Desteğe giren personeli listeleyin.",
+          "Her personelin Ar-Ge çalışma süresini kayıt altına alın.",
+          "Aylık belgede doğru teşvik kanun numarasını seçin."
+        ]
+      },
+      {
+        "baslik": "Dikkat edin",
+        "paragraflar": [
+          "Ar-Ge destekleri ayrıntılı kurallara bağlıdır. Bir mali müşavire danışın. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5746 sayılı Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesi Hakkında Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5746&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Destek bütün çalışanlarım için geçerli mi?",
+        "c": "Hayır. Destek yalnız kapsama giren Ar-Ge, tasarım ve destek personeli için geçerlidir."
+      }
+    ]
+  },
+  {
+    "slug": "hangi-tesvikten-yararlanabileceginizi-ogrenmek",
+    "baslik": "Hangi teşvikten yararlanabileceğinizi nasıl öğrenirsiniz?",
+    "ozet": "SGK'nın sorgulama ekranları ve resmî duyurular teşvik hakkınızı görmenize yardım eder. Bu yazı adım adım yolu anlatır.",
+    "kitle": [
+      "isveren",
+      "girisimci",
+      "ik"
+    ],
+    "etiketler": [
+      "teşvik sorgulama",
+      "sgk",
+      "e-sgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden kontrol etmelisiniz?",
+        "paragraflar": [
+          "Birçok işveren hakkı olan teşviki kullanmaz. Çünkü teşviklerin varlığından haberi olmaz. Bazı işverenler ise şartı sağlamadığı teşviki kullanır.",
+          "İki durum da size zarar verir. Bu yüzden teşvik hakkınızı düzenli kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Adım adım kontrol",
+        "sirali": true,
+        "maddeler": [
+          "e-SGK işveren sistemine giriş yapın.",
+          "Teşvik tanımlama ve sorgulama ekranlarını açın.",
+          "Hangi çalışan için hangi teşvikin göründüğünü not edin.",
+          "SGK'nın DestekAL ekranından olası teşvikleri sorgulayın.",
+          "Her teşvikin şartlarını resmî kaynaktan okuyun.",
+          "Sonucu mali müşavirinizle birlikte değerlendirin."
+        ]
+      },
+      {
+        "baslik": "Ekranda görünmesi yeterli mi?",
+        "paragraflar": [
+          "Hayır. Sistem bazı şartları otomatik kontrol eder. Ama her şartı kontrol edemez. Örneğin ek istihdam ya da kayıt dışı çalıştırma durumu sonradan ortaya çıkabilir.",
+          "Bu yüzden ekranda görünen teşviki de kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Hangi kaynakları takip edin?",
+        "maddeler": [
+          "SGK duyuruları ve genelgeleri",
+          "İŞKUR'un işveren programları",
+          "Mevzuat sitesindeki kanun metinleri"
+        ]
+      },
+      {
+        "baslik": "Güncel durum",
+        "paragraflar": [
+          "Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK duyurular",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      },
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "e-SGK şifresini kim alır?",
+        "c": "İşveren ya da yetkilendirdiği kişi alır. Mali müşaviriniz de yetki ile işlem yapabilir."
+      },
+      {
+        "s": "Sorgulama yapmak teşviki başlatır mı?",
+        "c": "Hayır. Sorgulama yalnız bilgi verir. Teşvik, aylık belgede seçilince uygulanır."
+      }
+    ]
+  },
+  {
+    "slug": "mali-musavir-aylik-tesvik-kontrolu",
+    "baslik": "Mali müşavir teşvik kontrolünü her ay nasıl yapar?",
+    "ozet": "Teşvik hataları çoğu zaman aylık kontrol yapılmadığı için olur. Bu yazı mali müşavirler için kısa bir aylık kontrol listesi verir.",
+    "kitle": [
+      "mali-musavir",
+      "ik"
+    ],
+    "etiketler": [
+      "mali müşavir",
+      "teşvik kontrolü",
+      "aylık prim ve hizmet belgesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Aylık kontrol neden gerekli?",
+        "paragraflar": [
+          "Teşvik şartları ay ay değişebilir. İşverenin borcu oluşabilir. Bir çalışanın teşvik süresi dolabilir. Yeni çalışan yeni bir teşvike uyabilir.",
+          "Kontrol yapılmazsa yersiz teşvik borcu doğabilir. Hak edilen teşvik de kaçabilir."
+        ]
+      },
+      {
+        "baslik": "Belge vermeden önce kontrol listesi",
+        "sirali": true,
+        "maddeler": [
+          "İşverenin SGK borcu var mı, kontrol edin.",
+          "Taksit ya da yapılandırma varsa taksitlerin ödendiğini kontrol edin.",
+          "Önceki ayın belgesinin süresinde verildiğini kontrol edin.",
+          "Yeni çalışanların uyduğu teşvikleri sorgulayın.",
+          "Süresi dolan teşvikleri listeden çıkarın.",
+          "Çakışan teşvikleri karşılaştırın.",
+          "Ek istihdam şartının sağlandığını kontrol edin.",
+          "Belgeyi ve beyannameyi yasal süresinde verin."
+        ]
+      },
+      {
+        "baslik": "Kayıt tutun",
+        "paragraflar": [
+          "Her müşteri için bir teşvik tablosu tutun. Tabloda çalışan, teşvik, başlangıç ve bitiş tarihi olsun. Seçim gerekçesini de yazın.",
+          "Bu tablo denetimde işinizi kolaylaştırır. Çalışan bir bordro yazılımı da bu takibi düzenli tutmanıza yardım edebilir."
+        ]
+      },
+      {
+        "baslik": "Güncel durum",
+        "paragraflar": [
+          "Teşvik mevzuatı sık değişir. Güncel şartları SGK ve İŞKUR sayfalarından kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK duyurular",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kontrolü ayın hangi günü yapmalıyım?",
+        "c": "Belge verme süresinden birkaç gün önce yapın. Böylece hatayı düzeltmeye zamanınız kalır."
+      },
+      {
+        "s": "Müşteri borcunu bana bildirmezse ne yapmalıyım?",
+        "c": "Borcu müşteriye sormakla yetinmeyin. e-SGK ekranlarından kendiniz kontrol edin."
+      }
+    ]
+  }
+]

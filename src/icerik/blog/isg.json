@@ -1,0 +1,1316 @@
+[
+  {
+    "slug": "risk-degerlendirmesi-kim-yapar",
+    "baslik": "Risk değerlendirmesini kim yapar, ne zaman yenilenir?",
+    "ozet": "Her işveren risk değerlendirmesi yapmak ya da yaptırmak zorundadır. Bu yazı ekibi, adımları ve yenileme sürelerini anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "risk değerlendirmesi",
+      "6331 sayılı kanun",
+      "iş güvenliği"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Risk değerlendirmesi nedir?",
+        "paragraflar": [
+          "Risk değerlendirmesi, işyerindeki tehlikeleri bulma işidir. Sonra bu tehlikelerin ne kadar zarar verebileceği ölçülür. En sonda önlemler belirlenir.",
+          "6331 sayılı İş Sağlığı ve Güvenliği Kanunu 10. madde bu işi işverene verir. İşveren risk değerlendirmesini yapar ya da yaptırır. Sorumluluk her durumda işverendedir."
+        ]
+      },
+      {
+        "baslik": "Ekipte kimler olur?",
+        "maddeler": [
+          "İşveren ya da işveren vekili",
+          "İş güvenliği uzmanı",
+          "İşyeri hekimi",
+          "Çalışan temsilcisi",
+          "Destek elemanı",
+          "İşyerindeki riskleri bilen çalışanlar"
+        ]
+      },
+      {
+        "baslik": "Adım adım risk değerlendirmesi",
+        "sirali": true,
+        "maddeler": [
+          "Ekibi kurun ve görevleri yazılı hale getirin.",
+          "İşyerini gezin ve tehlikeleri listeleyin.",
+          "Her tehlikenin kimi etkileyeceğini yazın.",
+          "Riskin büyüklüğünü ölçün.",
+          "Önlemleri ve sorumluları belirleyin.",
+          "Sonucu çalışanlara duyurun.",
+          "Önlemlerin uygulandığını takip edin."
+        ]
+      },
+      {
+        "baslik": "Ne zaman yenilenir?",
+        "paragraflar": [
+          "Risk değerlendirmesi tehlike sınıfına göre yenilenir. Çok tehlikeli işyerlerinde en geç iki yılda bir yenilenir. Tehlikeli işyerlerinde en geç dört yılda bir yenilenir. Az tehlikeli işyerlerinde en geç altı yılda bir yenilenir.",
+          "Bazı durumlarda süre beklenmez. Örneğin yeni bir makine gelirse risk değerlendirmesi hemen gözden geçirilir. İş kazası ya da ramak kala olay da yenileme nedenidir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Risk değerlendirmesini tek başına uzman yapabilir mi?",
+        "c": "Hayır. Uzman ekibin bir parçasıdır. İşveren ekibi kurar ve sonuçtan sorumludur."
+      },
+      {
+        "s": "Özel gruplar için ayrıca bakılır mı?",
+        "c": "Evet. Kanun genç, yaşlı, engelli, gebe ve emziren çalışanların durumuna ayrıca bakılmasını ister. Kadın çalışanların durumu da dikkate alınır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Çalışma ve Sosyal Güvenlik Bakanlığı risk değerlendirmesi sunumu",
+        "url": "https://www.csgb.gov.tr/Media/liyknpbm/ri-sk-deg-erlendi-rmesi.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "tehlike-sinifi-nasil-ogrenilir",
+    "baslik": "İşyerinizin tehlike sınıfını nasıl öğrenirsiniz?",
+    "ozet": "Tehlike sınıfı, İSG yükümlülüklerinizin çoğunu belirler. Bu yazı tehlike sınıfının nereden geldiğini ve nasıl öğrenileceğini anlatır.",
+    "kitle": [
+      "isveren",
+      "girisimci",
+      "ik"
+    ],
+    "etiketler": [
+      "tehlike sınıfı",
+      "nace kodu",
+      "isg-katip"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Tehlike sınıfı nedir?",
+        "paragraflar": [
+          "Her işyeri üç tehlike sınıfından birine girer. Bunlar az tehlikeli, tehlikeli ve çok tehlikeli sınıflardır.",
+          "Sınıfı, işyerinde yapılan asıl iş belirler. Bu işi gösteren koda NACE kodu denir. NACE kodu, ekonomik faaliyetleri sınıflayan bir koddur.",
+          "Bakanlık, her NACE kodunun tehlike sınıfını bir tebliğle belirler. Bu tebliğin adı İş Sağlığı ve Güvenliğine İlişkin İşyeri Tehlike Sınıfları Tebliğidir."
+        ]
+      },
+      {
+        "baslik": "Tehlike sınıfı neleri etkiler?",
+        "maddeler": [
+          "Risk değerlendirmesinin yenilenme süresi",
+          "İSG eğitiminin süresi ve tekrar aralığı",
+          "Acil durum planının yenilenme süresi",
+          "İş güvenliği uzmanının belge sınıfı",
+          "Uzman ve hekimin çalışma süresi",
+          "Sağlık raporunun kimden alınacağı"
+        ]
+      },
+      {
+        "baslik": "Adım adım öğrenme",
+        "sirali": true,
+        "maddeler": [
+          "İşyeri tescil belgenizdeki NACE kodunu bulun.",
+          "Kodun asıl işinizi doğru anlattığını kontrol edin.",
+          "Tehlike sınıfları tebliğinde bu kodu arayın.",
+          "İSG-KATİP sisteminde işyerinizin sınıfını kontrol edin.",
+          "Kod yanlışsa SGK'ya düzeltme için başvurun."
+        ]
+      },
+      {
+        "baslik": "Dikkat edin",
+        "paragraflar": [
+          "Yanlış NACE kodu yanlış tehlike sınıfı demektir. Bu durumda eğitim süreleri ve uzman belgesi de yanlış olur. Kodun doğru olduğundan emin olun. Emin değilseniz iş güvenliği uzmanınıza danışın."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ofis işi yapan bir şirket hangi sınıftadır?",
+        "c": "Ofis işleri çoğu zaman az tehlikeli sınıftadır. Ama kesin sonuç NACE koduna bağlıdır. Kodunuzu tebliğde kontrol edin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İSG-KATİP",
+        "url": "https://isgkatip.csgb.gov.tr/"
+      }
+    ]
+  },
+  {
+    "slug": "is-guvenligi-uzmani-ve-isyeri-hekimi-zorunlulugu",
+    "baslik": "İş güvenliği uzmanı ve işyeri hekimi zorunlu mu?",
+    "ozet": "6331 sayılı Kanun işverenden uzman ve hekim görevlendirmesini ister. Bu yazı kimin görevlendirileceğini ve hizmetin nasıl alınacağını anlatır.",
+    "kitle": [
+      "isveren",
+      "girisimci",
+      "ik"
+    ],
+    "etiketler": [
+      "iş güvenliği uzmanı",
+      "işyeri hekimi",
+      "osgb"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "6331 sayılı Kanun 6. madde iş sağlığı ve güvenliği hizmetlerini düzenler. İşveren bu hizmet için iş güvenliği uzmanı ve işyeri hekimi görevlendirir.",
+          "On ve daha fazla çalışanı olan çok tehlikeli işyerlerinde diğer sağlık personeli de görevlendirilir. Örneğin hemşire bu personeldir."
+        ]
+      },
+      {
+        "baslik": "Hizmeti nasıl alırsınız?",
+        "maddeler": [
+          "Çalışanlarınız arasında belgeli kişi varsa onu görevlendirebilirsiniz.",
+          "Belgeli kişi yoksa hizmeti OSGB'den alabilirsiniz.",
+          "Belgeniz varsa hizmeti kendiniz üstlenebilirsiniz.",
+          "Küçük ve az tehlikeli işyerlerinde eğitimle bir kısım hizmeti kendiniz yürütebilirsiniz."
+        ]
+      },
+      {
+        "baslik": "Görevlendirme adımları",
+        "sirali": true,
+        "maddeler": [
+          "Tehlike sınıfınızı ve çalışan sayınızı belirleyin.",
+          "Gereken uzman belgesi sınıfını öğrenin.",
+          "Uzman, hekim ya da OSGB ile sözleşme yapın.",
+          "Sözleşmeyi İSG-KATİP üzerinden onaylayın.",
+          "Uzmana ve hekime gerekli araç, yer ve zamanı sağlayın.",
+          "Onaylı deftere yazılan önerileri uygulayın."
+        ]
+      },
+      {
+        "baslik": "Onaylı defter",
+        "paragraflar": [
+          "Uzman ve hekim tespitlerini onaylı deftere yazar. Deftere yazılan öneri işverene bildirilmiş sayılır. Defterin düzenli tutulmasından işveren sorumludur. İş müfettişi istediğinde defteri gösterirsiniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çırak ve stajyer çalışan sayısına girer mi?",
+        "c": "Görevlendirme süresi hesaplanırken öğrenci statüsündeki çırak ve stajyerler çalışan sayısına katılmaz."
+      },
+      {
+        "s": "Uzmanın önerisini uygulamazsam ne olur?",
+        "c": "Deftere yazılan öneri size bildirilmiş sayılır. Öneriyi uygulamazsanız sorumluluk sizde kalır. Denetimde bu durum yaptırıma yol açabilir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 6. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İSG-KATİP",
+        "url": "https://isgkatip.csgb.gov.tr/"
+      }
+    ]
+  },
+  {
+    "slug": "kucuk-isyerinde-isg-hizmetini-isveren-yurutebilir-mi",
+    "baslik": "Küçük işyerinde İSG hizmetini işveren kendisi yürütebilir mi?",
+    "ozet": "50'den az çalışanı olan az tehlikeli işyerlerinde işveren bazı İSG hizmetlerini kendisi yürütebilir. Bu yazı şartları anlatır.",
+    "kitle": [
+      "isveren",
+      "girisimci"
+    ],
+    "etiketler": [
+      "küçük işyeri",
+      "isg hizmeti",
+      "az tehlikeli"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kanunun izin verdiği durum",
+        "paragraflar": [
+          "6331 sayılı Kanun 6. madde küçük işyerlerine bir kolaylık tanır. 50'den az çalışanı olan ve az tehlikeli sınıftaki işyerleri bu kolaylıktan yararlanır.",
+          "Bu işyerlerinde işveren ya da işveren vekili Bakanlığın ilan ettiği eğitimi tamamlar. Böylece İSG hizmetlerini kendisi yürütebilir."
+        ]
+      },
+      {
+        "baslik": "Kendiniz yapamayacağınız işler",
+        "paragraflar": [
+          "İşe giriş muayenesi ve periyodik muayeneler bu kolaylığın dışındadır. Tetkikler de dışındadır. Bu işler için sağlık hizmeti almanız gerekir.",
+          "Bu işyerlerinde sağlık raporu işyeri hekiminden alınabilir. Aile hekiminden ya da diğer kamu sağlık kuruluşlarından da alınabilir."
+        ]
+      },
+      {
+        "baslik": "Şartlar",
+        "maddeler": [
+          "İşyeriniz az tehlikeli sınıfta olmalı.",
+          "Çalışan sayınız 50'den az olmalı.",
+          "Bakanlığın ilan ettiği eğitimi tamamlamalısınız.",
+          "Görevi üstlendiğinizi İSG-KATİP'te kayda geçirmelisiniz."
+        ]
+      },
+      {
+        "baslik": "Adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Tehlike sınıfınızı ve çalışan sayınızı kontrol edin.",
+          "Bakanlığın ilan ettiği eğitimi alın.",
+          "İSG-KATİP üzerinden gerekli kaydı yapın.",
+          "Risk değerlendirmesini ve acil durum planını hazırlayın.",
+          "Muayeneler için bir sağlık kuruluşuyla anlaşın."
+        ]
+      },
+      {
+        "baslik": "Dikkat edin",
+        "paragraflar": [
+          "Çalışan sayınız 50'ye ulaşırsa bu kolaylık sona erer. Tehlike sınıfınız değişirse de sona erer. Bu durumda uzman ve hekim görevlendirin. Yürürlük tarihleri değişmiş olabilir. Güncel durumu Bakanlıktan kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 6. ve 15. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İSG-KATİP",
+        "url": "https://isgkatip.csgb.gov.tr/"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Eğitimi kim verir?",
+        "c": "Eğitimi Bakanlığın ilan ettiği şekilde alırsınız. Güncel eğitim duyurusunu Bakanlığın sitesinden takip edin."
+      }
+    ]
+  },
+  {
+    "slug": "isg-egitimi-ne-zaman-verilir",
+    "baslik": "İSG eğitimi ne zaman ve kaç saat verilir?",
+    "ozet": "Çalışan işe başlamadan önce İSG eğitimi alır. Bu yazı 2026 yönetmeliğine göre eğitim türlerini, sürelerini ve tekrar aralıklarını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "isg eğitimi",
+      "işe başlama eğitimi",
+      "temel eğitim"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Yeni yönetmelik",
+        "paragraflar": [
+          "Çalışanların İSG eğitimlerini yeni bir yönetmelik düzenler. Yönetmelik 2 Nisan 2026 tarihinde Resmî Gazete'de yayımlandı.",
+          "6331 sayılı Kanun 17. madde de eğitimi işverene yükler. Eğitimin maliyeti çalışana yansıtılamaz. Eğitimde geçen süre çalışma süresinden sayılır."
+        ]
+      },
+      {
+        "baslik": "İşe başlama eğitimi",
+        "paragraflar": [
+          "Çalışan fiilen işe başlamadan önce bu eğitimi alır. Eğitim yüz yüze ve uygulamalı verilir. Her çalışan için en az iki saattir.",
+          "Eğitim tutanağa bağlanır. Tutanağı eğitimi veren, çalışan ve işveren imzalar. Tutanak özlük dosyasında saklanır."
+        ]
+      },
+      {
+        "baslik": "Temel eğitim süreleri",
+        "maddeler": [
+          "Az tehlikeli işyerinde en az sekiz ders saati",
+          "Tehlikeli işyerinde en az on iki ders saati",
+          "Çok tehlikeli işyerinde en az on altı ders saati"
+        ]
+      },
+      {
+        "baslik": "Temel eğitim ne sıklıkla tekrarlanır?",
+        "maddeler": [
+          "Çok tehlikeli işyerinde yılda en az bir kez",
+          "Tehlikeli işyerinde iki yılda en az bir kez",
+          "Az tehlikeli işyerinde üç yılda en az bir kez"
+        ]
+      },
+      {
+        "baslik": "Ek eğitim gereken durumlar",
+        "maddeler": [
+          "Çalışanın yeri ya da işi değişirse",
+          "Yeni ekipman ya da teknoloji gelirse",
+          "Çalışan altı aydan uzun işten uzak kalırsa",
+          "Çalışan iş kazası geçirirse ya da meslek hastalığına yakalanırsa"
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Temel eğitim uzaktan verilebilir mi?",
+        "c": "Yeni yönetmelik bazı konularda uzaktan eğitime izin verir. Tehlikeli ve çok tehlikeli işyerlerinde bazı konular yüz yüze verilir. Ayrıntıyı yönetmelikten kontrol edin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 17. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Çalışma ve Sosyal Güvenlik Bakanlığı İSG eğitimleri rehberi",
+        "url": "https://csgb.gov.tr/Media/5cgjmjgo/çalışanların-iş-sağlığı-ve-güvenliği-eğitimleri-uygulama-rehberi.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "acil-durum-plani-nasil-hazirlanir",
+    "baslik": "Acil durum planı nasıl hazırlanır?",
+    "ozet": "Her işyeri yangın, deprem gibi acil durumlara karşı plan hazırlar. Bu yazı planın içeriğini ve hazırlık adımlarını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "acil durum planı",
+      "tahliye",
+      "destek elemanı"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Acil durum planı nedir?",
+        "paragraflar": [
+          "Acil durum, işyerinde ani gelişen tehlikeli olaydır. Yangın, deprem, patlama ve sel buna örnektir. Kimyasal sızıntı da bir acil durumdur.",
+          "Acil durum planı bu olaylarda kimin ne yapacağını yazar. 6331 sayılı Kanun 11. madde bu planı işverenden ister."
+        ]
+      },
+      {
+        "baslik": "Planda neler olur?",
+        "maddeler": [
+          "İşyerinde olabilecek acil durumların listesi",
+          "Her acil durumda yapılacak işler",
+          "Söndürme, kurtarma ve ilk yardım ekipleri",
+          "Toplanma yeri ve kaçış yolları",
+          "Dış kurumlarla iletişim bilgileri",
+          "Tatbikat planı"
+        ]
+      },
+      {
+        "baslik": "Hazırlık adımları",
+        "sirali": true,
+        "maddeler": [
+          "Risk değerlendirmesinden acil durumları çıkarın.",
+          "Her acil durum için yapılacakları yazın.",
+          "Ekipleri ve destek elemanlarını seçin.",
+          "Destek elemanlarına eğitim verin.",
+          "Kaçış yollarını ve toplanma yerini işaretleyin.",
+          "Planı çalışanlara duyurun.",
+          "Planı tatbikatla deneyin."
+        ]
+      },
+      {
+        "baslik": "Ne zaman yenilenir?",
+        "paragraflar": [
+          "Acil durum planı tehlike sınıfına göre yenilenir. Çok tehlikeli işyerlerinde en geç iki yılda bir yenilenir. Tehlikeli işyerlerinde en geç dört yılda bir yenilenir. Az tehlikeli işyerlerinde en geç altı yılda bir yenilenir.",
+          "İşyerinde acil durumları etkileyen bir değişiklik olursa süre beklenmez. Plan tamamen ya da kısmen yenilenir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kaç destek elemanı gerekir?",
+        "c": "Sayı tehlike sınıfına ve çalışan sayısına göre değişir. Yönetmelik 2021'de değişti. Güncel sayıyı iş güvenliği uzmanınızla birlikte yönetmelikten kontrol edin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 11. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Çalışma ve Sosyal Güvenlik Bakanlığı acil durum planı hazırlama rehberi",
+        "url": "https://www.csgb.gov.tr/Media/vnfptwuo/acil-durum-plani-hazirlama-rehberi_mdb.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "yangin-tatbikati-ne-zaman-yapilir",
+    "baslik": "Yangın tatbikatı ne zaman ve nasıl yapılır?",
+    "ozet": "İşyerinde en geç yılda bir kez tatbikat yapılır. Bu yazı tatbikatın amacını, adımlarını ve kaydını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "yangın tatbikatı",
+      "acil durum",
+      "tahliye"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Tatbikat neden yapılır?",
+        "paragraflar": [
+          "Tatbikat, acil durum planının bir denemesidir. Çalışanlar gerçek bir olayda ne yapacağını önceden öğrenir. Planın eksikleri de tatbikatta ortaya çıkar.",
+          "İşyerlerinde Acil Durumlar Hakkında Yönetmeliğe göre tatbikat en geç yılda bir yapılır. Maden işyerleri kendi yönetmeliğine uyar."
+        ]
+      },
+      {
+        "baslik": "Tatbikat adımları",
+        "sirali": true,
+        "maddeler": [
+          "Tatbikatın senaryosunu belirleyin. Örneğin depoda yangın çıktığını varsayın.",
+          "Tarih ve saati yöneticilerle planlayın.",
+          "Ekiplerin görevlerini hatırlatın.",
+          "Alarmı çalıştırın ve tahliyeyi başlatın.",
+          "Toplanma yerinde sayım yapın.",
+          "Tahliye süresini ölçün.",
+          "Tatbikattan sonra eksikleri konuşun."
+        ]
+      },
+      {
+        "baslik": "Kayıt tutun",
+        "maddeler": [
+          "Tatbikatın tarihi ve senaryosu",
+          "Katılan çalışanların listesi",
+          "Tahliye süresi",
+          "Görülen eksikler",
+          "Eksikleri gidermek için alınan kararlar"
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "paragraflar": [
+          "Bazı işyerleri tatbikatı yalnız kâğıt üzerinde yapar. Bu yanlıştır. Tatbikat gerçekten uygulanmalıdır.",
+          "Bazı işyerleri ise görülen eksikleri düzeltmez. Tatbikattan sonra eksikleri giderin. Gerekirse acil durum planını güncelleyin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Tatbikatı itfaiye ile birlikte yapmak zorunlu mu?",
+        "c": "Zorunlu değildir. Ama yerel itfaiyeden destek isteyebilirsiniz. Bu destek tatbikatı daha gerçekçi yapar."
+      },
+      {
+        "s": "Vardiyalı işyerinde tatbikat nasıl yapılır?",
+        "c": "Her vardiyanın tatbikatı öğrenmesi gerekir. Uzmanınızla birlikte vardiyalara göre plan yapın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 11. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Çalışma ve Sosyal Güvenlik Bakanlığı acil durum planı hazırlama rehberi",
+        "url": "https://www.csgb.gov.tr/Media/vnfptwuo/acil-durum-plani-hazirlama-rehberi_mdb.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "kisisel-koruyucu-donanim-kurallari",
+    "baslik": "Kişisel koruyucu donanımı kim verir, nasıl kullanılır?",
+    "ozet": "Baret, eldiven ve gözlük gibi donanımları işveren ücretsiz verir. Bu yazı KKD seçimini, eğitimini ve bakımını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "kişisel koruyucu donanım",
+      "kkd",
+      "iş güvenliği"
+    ],
+    "bolumler": [
+      {
+        "baslik": "KKD nedir?",
+        "paragraflar": [
+          "KKD, kişisel koruyucu donanım demektir. Çalışanı tehlikeye karşı koruyan araçtır. Baret, eldiven, gözlük, kulaklık ve iş ayakkabısı birer KKD'dir.",
+          "KKD son çaredir. Önce tehlike kaynağında önlem alınır. Örneğin gürültülü makine yalıtılır. Bu yeterli olmazsa KKD kullanılır."
+        ]
+      },
+      {
+        "baslik": "İşverenin görevleri",
+        "maddeler": [
+          "KKD'yi çalışana ücretsiz verin.",
+          "İşe ve riske uygun KKD seçin.",
+          "KKD'nin çalışana tam uyduğundan emin olun.",
+          "CE işareti ve Türkçe kullanım kılavuzu olan ürün alın.",
+          "KKD'yi hangi riske karşı kullanacağını çalışana anlatın.",
+          "Kullanım için uygulamalı eğitim verin.",
+          "Bakım, onarım ve kontrolleri yaptırın.",
+          "KKD'yi kolay ulaşılan yerde ve yeterli sayıda tutun."
+        ]
+      },
+      {
+        "baslik": "Teslim adımları",
+        "sirali": true,
+        "maddeler": [
+          "Risk değerlendirmesine göre gereken KKD'yi belirleyin.",
+          "KKD'yi çalışana teslim edin.",
+          "Teslimi imzalı bir tutanakla kayda geçirin.",
+          "Kullanım eğitimini verin.",
+          "Yıpranan KKD'yi yenisiyle değiştirin."
+        ]
+      },
+      {
+        "baslik": "Ortak kullanım",
+        "paragraflar": [
+          "KKD normalde kişiye özeldir. Bazen bir donanımı birkaç kişi kullanmak zorunda kalır. Bu durumda hijyen için her önlemi alın."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "KKD bedelini çalışanın ücretinden kesebilir miyim?",
+        "c": "Hayır. Yönetmelik KKD'nin işveren tarafından ücretsiz verilmesini ister."
+      },
+      {
+        "s": "Çalışan KKD kullanmazsa ne yapmalıyım?",
+        "c": "Önce nedenini öğrenin. Donanım rahatsız ediyorsa uygun olanı verin. Kullanım kuralını yazılı olarak hatırlatın. Israr ederse iş güvenliği uzmanınızla birlikte önlem alın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Kişisel Koruyucu Donanımların İşyerlerinde Kullanılması Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.18540.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "ise-giris-muayenesi",
+    "baslik": "İşe giriş muayenesi kimler için zorunludur?",
+    "ozet": "Çalışanın işe uygun olup olmadığını sağlık muayenesi gösterir. Bu yazı işe giriş ve periyodik muayeneyi anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "işe giriş muayenesi",
+      "sağlık raporu",
+      "sağlık gözetimi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Sağlık gözetimi nedir?",
+        "paragraflar": [
+          "Sağlık gözetimi, çalışanın sağlığının işe göre takip edilmesidir. 6331 sayılı Kanun 15. madde bunu işverene yükler.",
+          "Muayenenin maliyetini işveren öder. Bu maliyet çalışana yansıtılamaz."
+        ]
+      },
+      {
+        "baslik": "Muayene ne zaman yapılır?",
+        "maddeler": [
+          "Çalışan işe girerken",
+          "Çalışanın işi değişirken",
+          "Çalışan iş kazası ya da hastalık sonrası işe dönerken isterse",
+          "İşin süresince, Bakanlığın belirlediği düzenli aralıklarla"
+        ]
+      },
+      {
+        "baslik": "Rapor olmadan işe başlatılamayanlar",
+        "paragraflar": [
+          "Tehlikeli ve çok tehlikeli işlerde çalışacak kişi rapor olmadan işe başlatılamaz. Rapor, kişinin işe uygun olduğunu göstermelidir.",
+          "Rapor işyeri hekiminden alınır. 50'den az çalışanı olan az tehlikeli işyerlerinde başka seçenek de vardır. Rapor aile hekiminden ya da kamu sağlık kuruluşundan da alınabilir."
+        ]
+      },
+      {
+        "baslik": "Adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Adayın yapacağı işi ve risklerini hekime bildirin.",
+          "Hekim gerekli tetkikleri belirlesin.",
+          "Muayeneyi işe başlamadan önce yaptırın.",
+          "Raporu çalışanın kişisel sağlık dosyasında saklayın.",
+          "Periyodik muayene tarihini takvime yazın."
+        ]
+      },
+      {
+        "baslik": "Gizlilik",
+        "paragraflar": [
+          "Sağlık bilgileri gizlidir. Kanun, çalışanın özel hayatının ve itibarının korunmasını ister. Bu bilgilere yalnız yetkili kişiler ulaşsın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 15. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.16924.pdf"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Muayene ücretini çalışandan alabilir miyim?",
+        "c": "Hayır. Kanun, sağlık gözetiminin maliyetinin çalışana yansıtılamayacağını söyler."
+      },
+      {
+        "s": "Rapor kaç yıl saklanır?",
+        "c": "Kişisel sağlık dosyası, çalışanın işten ayrılışından sonra en az 15 yıl saklanır."
+      }
+    ]
+  },
+  {
+    "slug": "is-kazasi-olunca-ilk-24-saat",
+    "baslik": "İş kazası olunca ilk 24 saatte ne yapmalısınız?",
+    "ozet": "İş kazasında ilk saatler önemlidir. Bu yazı yaralıya yardımdan kolluk ve SGK bildirimine kadar yapılacakları sırayla anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "iş kazası",
+      "iş kazası bildirimi",
+      "sgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İlk dakikalar",
+        "sirali": true,
+        "maddeler": [
+          "Yaralıya ilk yardım yapın.",
+          "Gerekirse 112'yi arayın.",
+          "Tehlikeyi durdurun. Örneğin makineyi kapatın.",
+          "Diğer çalışanları tehlikeli alandan uzaklaştırın.",
+          "Kaza yerini olduğu gibi koruyun."
+        ]
+      },
+      {
+        "baslik": "İlk 24 saat",
+        "sirali": true,
+        "maddeler": [
+          "Kazayı derhal o yerin kolluk kuvvetlerine bildirin.",
+          "İş güvenliği uzmanına ve işyeri hekimine haber verin.",
+          "Kaza yerinin fotoğraflarını çekin.",
+          "Tanıkların adlarını ve anlattıklarını yazın.",
+          "Kazanın nasıl olduğunu kısa bir tutanakla kaydedin.",
+          "Yaralının ailesini bilgilendirin."
+        ]
+      },
+      {
+        "baslik": "SGK bildirimi",
+        "paragraflar": [
+          "İş kazasını kazadan sonraki üç iş günü içinde SGK'ya bildirin. Bu süre 5510 sayılı Kanun 13. madde ve 6331 sayılı Kanun 14. maddede yazılıdır.",
+          "Kaza işverenin kontrolü dışındaki bir yerde olabilir. Bu durumda süre, kazayı öğrendiğiniz tarihten başlar.",
+          "Bildirim geç yapılırsa idari para cezası uygulanabilir."
+        ]
+      },
+      {
+        "baslik": "Sonraki günler",
+        "maddeler": [
+          "Kazanın nedenlerini inceleyin.",
+          "Risk değerlendirmesini gözden geçirin.",
+          "Benzer kazayı önleyecek önlemleri alın.",
+          "Çalışan işe dönmeden önce ona ek eğitim verin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Hafif bir kaza da bildirilir mi?",
+        "c": "İş kazası tanımına giren her olay bildirilir. Emin değilseniz iş güvenliği uzmanınıza danışın."
+      },
+      {
+        "s": "Üç iş günü hangi günden başlar?",
+        "c": "Kanun, kazadan sonraki üç iş günü der. Hangi günlerin sayıldığından emin değilseniz bildirimi beklemeden yapın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 13. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ramak-kala-kaydi",
+    "baslik": "Ramak kala olay nedir, neden kayda geçirilmeli?",
+    "ozet": "Kimse yaralanmadan atlatılan olaylar büyük kazaların habercisidir. Bu yazı ramak kala olayı ve kaydını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "ramak kala",
+      "iş kazası",
+      "olay kaydı"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Ramak kala ne demek?",
+        "paragraflar": [
+          "Ramak kala, kıl payı atlatılan olaydır. Kimse yaralanmaz. Ama olay zarar verebilecek nitelikte olur.",
+          "Örneğin raftan bir kutu düşer. Altında o an kimse yoktur. Bu bir ramak kala olaydır.",
+          "6331 sayılı Kanun 14. madde bu olayları da kapsar. İşveren bu olayları inceler ve rapor düzenler."
+        ]
+      },
+      {
+        "baslik": "Neden önemli?",
+        "maddeler": [
+          "Ramak kala olaylar, ileride olabilecek kazayı gösterir.",
+          "Kaza olmadan önlem alma fırsatı verir.",
+          "Risk değerlendirmesini güncel tutar.",
+          "Çalışanların güvenlik bilincini artırır."
+        ]
+      },
+      {
+        "baslik": "Kayıt adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanlara ramak kala olayları bildirmelerini söyleyin.",
+          "Basit bir bildirim formu hazırlayın.",
+          "Olayın yerini, zamanını ve nasıl olduğunu yazın.",
+          "İş güvenliği uzmanıyla olayın nedenini inceleyin.",
+          "Önlem alın ve sorumlu kişiyi belirleyin.",
+          "Önlemin uygulandığını kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Bildirim kültürü",
+        "paragraflar": [
+          "Çalışanlar ceza alacağından korkarsa olayı bildirmez. Bu yüzden bildirimi cezalandırmayın. Bildiren çalışana teşekkür edin. Sonuçları çalışanlarla paylaşın."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ramak kala olayı SGK'ya bildirilir mi?",
+        "c": "Kimse yaralanmadıysa olay iş kazası sayılmaz. SGK bildirimi iş kazası içindir. Yine de olayı işyerinde kayda geçirin."
+      },
+      {
+        "s": "Ramak kala formunu kim doldurur?",
+        "c": "Olayı gören her çalışan doldurabilir. Form kısa ve kolay olsun. İnceleme işini uzman ve işveren yapar."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Çalışma ve Sosyal Güvenlik Bakanlığı risk değerlendirmesi sunumu",
+        "url": "https://www.csgb.gov.tr/Media/liyknpbm/ri-sk-deg-erlendi-rmesi.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "meslek-hastaligi-bildirimi",
+    "baslik": "Meslek hastalığı nedir, nasıl bildirilir?",
+    "ozet": "İşin kendisinden kaynaklanan hastalığa meslek hastalığı denir. Bu yazı tanımı ve işverenin bildirim süresini anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "meslek hastalığı",
+      "sgk bildirimi",
+      "sağlık gözetimi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Meslek hastalığı ne demek?",
+        "paragraflar": [
+          "Meslek hastalığı, çalışanın yaptığı işten dolayı ortaya çıkan hastalıktır. Hastalık, işin tekrarlanan bir etkisinden olabilir. İşin yürütülme koşullarından da olabilir.",
+          "Örneğin uzun süre gürültüde çalışan kişinin işitme kaybı meslek hastalığı olabilir. Kesin kararı yetkili sağlık kurulu verir."
+        ]
+      },
+      {
+        "baslik": "Kim tanı koyar?",
+        "paragraflar": [
+          "İşyeri hekimi meslek hastalığından şüphelenebilir. Bu durumda çalışanı SGK'nın yetkilendirdiği sağlık kuruluşuna sevk eder. Tanıyı bu kuruluş koyar."
+        ]
+      },
+      {
+        "baslik": "İşverenin bildirimi",
+        "paragraflar": [
+          "Sağlık kuruluşu ya da işyeri hekimi size meslek hastalığını bildirebilir. Bu durumda öğrendiğiniz tarihten itibaren üç iş günü içinde SGK'ya bildirin. Bu süre 6331 sayılı Kanun 14. maddede yazılıdır."
+        ]
+      },
+      {
+        "baslik": "Adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Bildirimin geldiği tarihi kayda geçirin.",
+          "SGK'ya üç iş günü içinde bildirimde bulunun.",
+          "Hastalığın nedenini iş güvenliği uzmanıyla inceleyin.",
+          "Risk değerlendirmesini güncelleyin.",
+          "Diğer çalışanlar için önlem alın.",
+          "Çalışan işe dönmeden önce ona ek eğitim verin."
+        ]
+      },
+      {
+        "baslik": "Kayıtları saklayın",
+        "paragraflar": [
+          "İşveren bütün iş kazası ve meslek hastalığı kayıtlarını tutar. Çalışanın kişisel sağlık dosyası işten ayrılıştan sonra en az 15 yıl saklanır."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.16924.pdf"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan işten ayrıldıktan sonra hastalık çıkarsa ne olur?",
+        "c": "Bazı meslek hastalıkları geç ortaya çıkar. Bu yüzden sağlık kayıtlarını uzun süre saklayın. Karmaşık durumda bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "isg-kurulu-ne-zaman-kurulur",
+    "baslik": "İSG kurulu hangi işyerlerinde kurulur?",
+    "ozet": "50 ve daha fazla çalışanı olan işyerlerinde İSG kurulu zorunludur. Bu yazı kurulun kimlerden oluştuğunu ve ne yaptığını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "isg kurulu",
+      "6331 sayılı kanun",
+      "50 çalışan"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Hangi işyerleri kurul kurar?",
+        "paragraflar": [
+          "6331 sayılı Kanun 22. madde kurul şartını belirler. İki şart birlikte aranır.",
+          "Birinci şart, işyerinde 50 ya da daha fazla çalışan olmasıdır. İkinci şart, altı aydan uzun süren sürekli işlerin yapılmasıdır."
+        ]
+      },
+      {
+        "baslik": "Kurulda kimler olur?",
+        "maddeler": [
+          "İşveren ya da işveren vekili",
+          "İş güvenliği uzmanı",
+          "İşyeri hekimi",
+          "İnsan kaynakları, personel ya da idari işlerden sorumlu kişi",
+          "Varsa sivil savunma uzmanı",
+          "Varsa formen, ustabaşı ya da usta",
+          "Çalışan temsilcisi"
+        ]
+      },
+      {
+        "baslik": "Kurul ne yapar?",
+        "maddeler": [
+          "İSG iç yönergesini hazırlar.",
+          "İSG eğitim planını değerlendirir.",
+          "Risk değerlendirmesi sonuçlarını izler.",
+          "İş kazası ve ramak kala olayları inceler.",
+          "İşverene önlem önerir."
+        ]
+      },
+      {
+        "baslik": "Kurulu kurma adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışan sayınızın 50'yi geçtiğini kontrol edin.",
+          "Kurul üyelerini belirleyin.",
+          "Üyeleri yazılı olarak görevlendirin.",
+          "İlk toplantının tarihini belirleyin.",
+          "Toplantı kararlarını tutanağa yazın ve saklayın."
+        ]
+      },
+      {
+        "baslik": "Kararlar",
+        "paragraflar": [
+          "İşveren, mevzuata uygun kurul kararlarını uygular. Toplantı sıklığı tehlike sınıfına göre değişir. Bu sıklığı İSG Kurulları Hakkında Yönetmelikten kontrol edin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Alt işverenle çalışıyorsam ne olur?",
+        "c": "Asıl işveren ve alt işveren ayrı kurullar kurabilir. Bu durumda iş birliğini asıl işveren sağlar."
+      },
+      {
+        "s": "Çalışan sayım 50'nin altına düşerse kurul kapanır mı?",
+        "c": "Kurul şartı 50 ve daha fazla çalışan içindir. Sayı düşerse durumu iş güvenliği uzmanınızla değerlendirin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 22. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "calisan-temsilcisi-kac-kisi-secilir",
+    "baslik": "Çalışan temsilcisi nedir, kaç kişi seçilir?",
+    "ozet": "İki ve daha fazla çalışanı olan işyerlerinde çalışan temsilcisi görevlendirilir. Bu yazı sayıyı, seçimi ve görevi anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "çalışan temsilcisi",
+      "6331 sayılı kanun",
+      "iş güvenliği"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Çalışan temsilcisi kimdir?",
+        "paragraflar": [
+          "Çalışan temsilcisi, İSG konularında çalışanları temsil eden kişidir. Çalışanların sorunlarını işverene iletir. Önlem alınmasını ister.",
+          "6331 sayılı Kanun 20. madde temsilcinin sayısını ve görevini belirler."
+        ]
+      },
+      {
+        "baslik": "Kaç temsilci seçilir?",
+        "maddeler": [
+          "2 ile 50 arasında çalışan varsa bir temsilci",
+          "51 ile 100 arasında çalışan varsa iki temsilci",
+          "101 ile 500 arasında çalışan varsa üç temsilci",
+          "501 ile 1000 arasında çalışan varsa dört temsilci",
+          "1001 ile 2000 arasında çalışan varsa beş temsilci",
+          "2001 ve daha fazla çalışan varsa altı temsilci"
+        ]
+      },
+      {
+        "baslik": "Temsilci nasıl belirlenir?",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanlara seçim yapılacağını duyurun.",
+          "Çalışanlar arasında seçim yapın.",
+          "Seçim yapılamazsa temsilciyi atayın.",
+          "Birden fazla temsilci varsa aralarından baş temsilciyi seçtirin.",
+          "Temsilcinin özel eğitim almasını sağlayın."
+        ]
+      },
+      {
+        "baslik": "Dengeli dağılım",
+        "paragraflar": [
+          "Temsilcileri işyerinin farklı bölümlerine göre dengeli dağıtın. Örneğin üretim ve ofis bölümlerinden ayrı temsilci seçilebilir."
+        ]
+      },
+      {
+        "baslik": "Temsilcinin hakları",
+        "paragraflar": [
+          "Temsilci, tehlike kaynağının yok edilmesini isteyebilir. Riskin azaltılması için öneri sunabilir. Temsilcinin bu görevi yüzünden hakları kısıtlanamaz."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 20. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Tek çalışanı olan işyerinde temsilci seçilir mi?",
+        "c": "Kanundaki sayılar iki çalışandan başlar. Tek çalışanlı işyeri için bu sayılar yazılmamıştır."
+      }
+    ]
+  },
+  {
+    "slug": "ofiste-isg",
+    "baslik": "Ofiste iş sağlığı ve güvenliği için neler yapmalısınız?",
+    "ozet": "Ofisler az tehlikeli olsa da İSG kuralları geçerlidir. Bu yazı ofis için pratik bir kontrol listesi verir.",
+    "kitle": [
+      "isveren",
+      "girisimci",
+      "ik"
+    ],
+    "etiketler": [
+      "ofiste isg",
+      "ergonomi",
+      "az tehlikeli"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Ofis de bir işyeridir",
+        "paragraflar": [
+          "Ofiste ağır makine yoktur. Ama riskler yine vardır. Kayma, düşme, elektrik ve yangın bunlara örnektir.",
+          "Uzun süre ekran başında çalışmak da risktir. Yanlış oturuş bel ve boyun ağrısı yapabilir. Bu yüzden ofislerde de 6331 sayılı Kanun uygulanır."
+        ]
+      },
+      {
+        "baslik": "Temel yükümlülükler",
+        "maddeler": [
+          "Risk değerlendirmesi yapın.",
+          "Acil durum planı hazırlayın.",
+          "Çalışanlara İSG eğitimi verin.",
+          "İşe giriş muayenesi yaptırın.",
+          "Uzman ve hekim hizmeti alın ya da şartlar uygunsa kendiniz yürütün."
+        ]
+      },
+      {
+        "baslik": "Ofis kontrol listesi",
+        "maddeler": [
+          "Kablolar yürüme yolunda olmasın.",
+          "Prizler aşırı yüklenmesin.",
+          "Yangın söndürücüler görünür yerde ve dolu olsun.",
+          "Kaçış yolları açık ve işaretli olsun.",
+          "Ekran göz hizasında ya da biraz altında olsun.",
+          "Sandalye ayarlanabilir ve bel destekli olsun.",
+          "Ortam yeterince aydınlık olsun.",
+          "İlk yardım dolabı dolu olsun."
+        ]
+      },
+      {
+        "baslik": "Ekran başında çalışma",
+        "paragraflar": [
+          "Uzun ekran çalışmasında kısa molalar verin. Çalışanlara oturuş ve göz sağlığı konusunda bilgi verin. İşyeri hekimi bu konuda yol gösterebilir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Üç kişilik ofiste de risk değerlendirmesi gerekir mi?",
+        "c": "Evet. Risk değerlendirmesi çalışan sayısından bağımsız olarak her işveren için zorunludur."
+      },
+      {
+        "s": "Ofiste ilk yardımcı gerekir mi?",
+        "c": "Evet. Her işyerinde ilk yardım için önlem alınır. Gereken ilk yardımcı sayısını uzmanınızla belirleyin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Çalışma ve Sosyal Güvenlik Bakanlığı risk değerlendirmesi sunumu",
+        "url": "https://www.csgb.gov.tr/Media/liyknpbm/ri-sk-deg-erlendi-rmesi.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "uzaktan-calismada-isg",
+    "baslik": "Uzaktan çalışan için İSG yükümlülükleriniz nelerdir?",
+    "ozet": "Çalışan evden çalışsa da işverenin İSG görevleri sürer. Bu yazı uzaktan çalışmada bilgilendirme, eğitim ve ekipman konularını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "uzaktan çalışma",
+      "evden çalışma",
+      "iş güvenliği"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Uzaktan çalışma nedir?",
+        "paragraflar": [
+          "Uzaktan çalışmada çalışan işini işyeri dışında yapar. Bu yer çoğu zaman evidir. İş, teknoloji araçlarıyla yürür.",
+          "Uzaktan çalışmayı 4857 sayılı İş Kanunu 14. madde ve Uzaktan Çalışma Yönetmeliği düzenler. Uzaktan çalışma yazılı sözleşmeyle kurulur."
+        ]
+      },
+      {
+        "baslik": "İşverenin İSG görevleri",
+        "maddeler": [
+          "Çalışanı işin niteliğine göre İSG önlemleri hakkında bilgilendirin.",
+          "Gerekli İSG eğitimini verin.",
+          "Sağlık gözetimini sağlayın.",
+          "Verdiğiniz ekipman için güvenlik önlemlerini alın."
+        ]
+      },
+      {
+        "baslik": "Ev ortamı için öneriler",
+        "maddeler": [
+          "Çalışma masası ve sandalye uygun yükseklikte olsun.",
+          "Ekran göz hizasında olsun.",
+          "Ortam yeterince aydınlık olsun.",
+          "Kablolar düşmeye neden olmasın.",
+          "Çalışan düzenli mola versin."
+        ]
+      },
+      {
+        "baslik": "Uygulama adımları",
+        "sirali": true,
+        "maddeler": [
+          "Uzaktan çalışma sözleşmesini yazılı yapın.",
+          "Ev ortamı için kısa bir bilgilendirme hazırlayın.",
+          "Çalışana İSG eğitimini verin.",
+          "Ekipmanı teslim ederken tutanak düzenleyin.",
+          "Çalışanın sorun bildirebileceği bir kanal açın."
+        ]
+      },
+      {
+        "baslik": "İş kazası",
+        "paragraflar": [
+          "Uzaktan çalışırken de iş kazası olabilir. Kaza işle ilgiliyse bildirimi normal sürede yapın. Karmaşık durumda bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışanın evini denetleyebilir miyim?",
+        "c": "Ev, çalışanın özel alanıdır. Denetim gerekiyorsa önce çalışanla yazılı olarak anlaşın. Karmaşık durumda bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "isg-katip-nedir",
+    "baslik": "İSG-KATİP nedir, işveren ne için kullanır?",
+    "ozet": "İSG-KATİP, İSG hizmet sözleşmelerinin kayıt sistemidir. Bu yazı sistemin ne işe yaradığını ve işverenin adımlarını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "isg-katip",
+      "iş güvenliği uzmanı",
+      "osgb"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İSG-KATİP nedir?",
+        "paragraflar": [
+          "İSG-KATİP, Çalışma ve Sosyal Güvenlik Bakanlığının çevrim içi sistemidir. İSG hizmetlerinin kaydı bu sistemde tutulur.",
+          "Uzman, hekim ve OSGB görevlendirmeleri bu sistemden yapılır. Sözleşmeler de bu sistemde onaylanır."
+        ]
+      },
+      {
+        "baslik": "İşveren sistemde ne yapar?",
+        "maddeler": [
+          "İşyerinin bilgilerini ve tehlike sınıfını görür.",
+          "Uzman ve hekim görevlendirmesini onaylar.",
+          "OSGB ile yapılan sözleşmeyi onaylar.",
+          "Hizmeti kendisi üstlenirse taahhütnameyi onaylar.",
+          "Görevlendirmeleri ve süreleri takip eder."
+        ]
+      },
+      {
+        "baslik": "Adım adım kullanım",
+        "sirali": true,
+        "maddeler": [
+          "Sisteme e-Devlet ile giriş yapın.",
+          "İşyerinizin bilgilerini kontrol edin.",
+          "Gelen görevlendirme ya da sözleşme talebini açın.",
+          "Bilgiler doğruysa talebi onaylayın.",
+          "Sözleşme süresi bitmeden yenilemeyi planlayın."
+        ]
+      },
+      {
+        "baslik": "Süreye dikkat",
+        "paragraflar": [
+          "Bazı onaylar kısa sürede yapılmalıdır. Örneğin hizmeti kendiniz üstlenirseniz taahhütnameyi en geç beş gün içinde onaylarsınız. Onayı geciktirmeyin.",
+          "Sözleşme onaylanmazsa görevlendirme geçerli olmaz. Bu durumda işyeriniz hizmetsiz görünebilir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Mali müşavir İSG-KATİP işlemini yapabilir mi?",
+        "c": "Sisteme işveren ya da yetkilendirdiği kişi girer. Yetkilendirme kurallarını sistemden kontrol edin."
+      },
+      {
+        "s": "İSG-KATİP'e girmek için ayrı şifre gerekir mi?",
+        "c": "Sisteme e-Devlet ile girilir. Ayrıca bir şifre almanız gerekmez."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İSG-KATİP",
+        "url": "https://isgkatip.csgb.gov.tr/"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.16924.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "osgb-ile-calismak",
+    "baslik": "OSGB ile çalışırken nelere dikkat etmelisiniz?",
+    "ozet": "OSGB, işyerlerine uzman ve hekim hizmeti veren kuruluştur. Bu yazı OSGB seçimini, sözleşmeyi ve takibi anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "osgb",
+      "iş güvenliği uzmanı",
+      "işyeri hekimi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "OSGB nedir?",
+        "paragraflar": [
+          "OSGB, ortak sağlık ve güvenlik birimi demektir. Kendi uzmanı ve hekimi olmayan işyerlerine hizmet verir.",
+          "OSGB'de tam süreli çalışan en az bir işyeri hekimi bulunur. En az bir iş güvenliği uzmanı ve bir diğer sağlık personeli de bulunur. OSGB'yi Bakanlık yetkilendirir."
+        ]
+      },
+      {
+        "baslik": "OSGB seçerken",
+        "maddeler": [
+          "OSGB'nin yetki belgesini kontrol edin.",
+          "Uzmanın belge sınıfının tehlike sınıfınıza uyduğunu kontrol edin.",
+          "Aylık hizmet süresini sorun.",
+          "Ziyaret sıklığını yazılı olarak belirleyin.",
+          "Referans işyerlerini sorun."
+        ]
+      },
+      {
+        "baslik": "Sözleşme adımları",
+        "sirali": true,
+        "maddeler": [
+          "OSGB ile yazılı sözleşme yapın.",
+          "Sözleşmeyi İSG-KATİP üzerinden onaylayın.",
+          "Görevlendirilen uzman ve hekimin adını öğrenin.",
+          "Onaylı defteri işyerinde hazır tutun.",
+          "Ziyaretleri ve önerileri takip edin."
+        ]
+      },
+      {
+        "baslik": "Sorumluluk kimde?",
+        "paragraflar": [
+          "OSGB ile çalışmak sorumluluğunuzu bitirmez. İSG yükümlülüğü yine işverendedir. OSGB'nin yazılı önerilerini uygulamak sizin görevinizdir.",
+          "OSGB'ye gerekli bilgileri verin. Uzmanın ve hekimin işyerine rahatça girmesini sağlayın."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "OSGB'yi değiştirebilir miyim?",
+        "c": "Evet. Yeni OSGB ile sözleşme yapın ve İSG-KATİP üzerinden onaylayın. Hizmette boşluk kalmamasına dikkat edin."
+      },
+      {
+        "s": "OSGB uzmanı ayda kaç saat gelir?",
+        "c": "Süre, çalışan sayınıza ve tehlike sınıfınıza göre yönetmelikte belirlenir. Sözleşmede bu süreyi açıkça yazın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 6. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.16924.pdf"
+      },
+      {
+        "ad": "İSG-KATİP",
+        "url": "https://isgkatip.csgb.gov.tr/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1650 @@
+[
+  {
+    "slug": "sahis-sirketi",
+    "terim": "Şahıs şirketi (şahıs işletmesi)",
+    "kisa": "Şahıs şirketi, tek bir kişinin kendi adına kurduğu ticari işletmedir. Günlük dilde şahıs şirketi denir. Ayrı bir tüzel kişiliği yoktur.",
+    "bolumler": [
+      {
+        "baslik": "Şahıs şirketi nedir?",
+        "paragraflar": [
+          "Şahıs şirketini bir gerçek kişi kurar. Gerçek kişi, kimlik numarası olan insan demektir.",
+          "İşletme ile sahibi hukuken aynı kişidir. Bu yüzden işletmenin borcundan sahibi bütün malvarlığıyla sorumludur.",
+          "Sahibi, işletmenin kazancı için gelir vergisi öder. Vergi kaydında kişinin kimlik numarası kullanılır."
+        ]
+      },
+      {
+        "baslik": "Kurarken bilmeniz gerekenler",
+        "paragraflar": [
+          "Türk Ticaret Kanunu 40. maddeye göre tacir, işletmeyi açtığı günden itibaren 15 gün içinde ticaret siciline tescil ettirir.",
+          "Bazı küçük esnaf ticaret sicili yerine esnaf ve sanatkâr siciline kaydolur. Hangi sicile kaydolacağınızı odanıza ya da mali müşavirinize sorun.",
+          "Şahıs şirketi kurmak genellikle limited şirketten daha kolaydır. Sorumluluk ise daha geniştir. Durumunuz karmaşıksa bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "İlk çalışanı alırsanız",
+        "paragraflar": [
+          "Şahıs şirketi de işveren olabilir. İlk çalışanı almadan önce SGK işyeri tescilini yaptırın.",
+          "Çalışanın işe giriş bildirgesini işe başlamadan önce SGK'ya verin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "limited-sirket",
+      "ticaret-sicili",
+      "gelir-vergisi",
+      "isletme-defteri"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "limited-sirket",
+    "terim": "Limited şirket",
+    "kisa": "Limited şirket, bir ya da daha çok kişinin belirli bir sermayeyle kurduğu şirkettir. Ortak sayısı elliyi aşamaz.",
+    "bolumler": [
+      {
+        "baslik": "Limited şirket nedir?",
+        "paragraflar": [
+          "Türk Ticaret Kanunu 573. maddeye göre limited şirketi gerçek ya da tüzel kişiler kurabilir. Tüzel kişi, şirket gibi hukuken kişi sayılan yapıdır.",
+          "Ortaklar şirket borçlarından kural olarak sorumlu değildir. Her ortak, taahhüt ettiği sermaye payını öder.",
+          "Kanunun 574. maddesine göre ortak sayısı elliyi aşamaz. Tek ortaklı limited şirket de kurulabilir."
+        ]
+      },
+      {
+        "baslik": "Kuruluş ve yönetim",
+        "paragraflar": [
+          "Şirket sözleşmesi yazılı yapılır. Kurucular sözleşmeyi ticaret sicili müdürlüğündeki yetkili personelin önünde imzalar.",
+          "Şirketi müdür ya da müdürler yönetir. En az bir ortağın yönetim ve temsil yetkisi olmalıdır.",
+          "Limited şirket kurumlar vergisi öder ve bilanço esasına göre defter tutar.",
+          "Vergi ve SGK borçlarında ortakların ve müdürlerin sorumluluğu ayrıca düzenlenir. Durumunuz karmaşıksa bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Limited şirket kimler için uygundur?",
+        "paragraflar": [
+          "Küçük ve orta ölçekli işletmeler limited şirketi sık seçer.",
+          "Ortak sayısı azsa ve sorumluluğu sınırlamak istiyorsanız limited şirket uygun olabilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "anonim-sirket",
+      "esas-sozlesme",
+      "mudur",
+      "sermaye",
+      "kurumlar-vergisi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5520 sayılı Kurumlar Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "anonim-sirket",
+    "terim": "Anonim şirket",
+    "kisa": "Anonim şirket, sermayesi paylara bölünmüş şirkettir. Şirket borçlarından yalnız kendi malvarlığıyla sorumludur.",
+    "bolumler": [
+      {
+        "baslik": "Anonim şirket nedir?",
+        "paragraflar": [
+          "Türk Ticaret Kanunu 329. maddeye göre anonim şirketin sermayesi belirlidir ve paylara bölünür.",
+          "Pay sahipleri yalnız taahhüt ettikleri sermaye payıyla sorumludur. Pay sahibi, şirketin hissesine sahip kişidir.",
+          "Kanunun 338. maddesine göre anonim şirket bir ya da daha fazla kurucuyla kurulabilir."
+        ]
+      },
+      {
+        "baslik": "Yönetim ve vergi",
+        "paragraflar": [
+          "Anonim şirketi yönetim kurulu yönetir. Pay sahipleri genel kurulda karar alır.",
+          "Anonim şirket kurumlar vergisi öder. Bilanço esasına göre defter tutar.",
+          "Anonim şirket büyük yatırımlar ve çok ortaklı yapılar için sık seçilir. Payların devri limited şirkete göre daha kolaydır.",
+          "Hangi şirket türünün size uygun olduğunu bir mali müşavirle konuşun."
+        ]
+      },
+      {
+        "baslik": "Anonim şirkette pay devri",
+        "paragraflar": [
+          "Pay devri, ortaklığın başka birine geçmesidir. Anonim şirkette pay devri genellikle daha az işlemle yapılır.",
+          "Yatırımcı almayı düşünüyorsanız bu fark önemlidir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "limited-sirket",
+      "esas-sozlesme",
+      "sermaye",
+      "ortak",
+      "kurumlar-vergisi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5520 sayılı Kurumlar Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "kollektif-sirket",
+    "terim": "Kollektif şirket",
+    "kisa": "Kollektif şirket, gerçek kişilerin bir ticaret unvanı altında kurduğu şirkettir. Ortakların hiçbirinin sorumluluğu sınırlı değildir.",
+    "bolumler": [
+      {
+        "baslik": "Kollektif şirket nedir?",
+        "paragraflar": [
+          "Türk Ticaret Kanunu 211. maddeye göre kollektif şirketi yalnız gerçek kişiler kurabilir.",
+          "Ortakların şirket alacaklılarına karşı sorumluluğu sınırsızdır. Yani ortak, şirket borcu için kendi malvarlığıyla da sorumlu olabilir.",
+          "Şirket sözleşmesi yazılı yapılır. Sözleşme ticaret siciline tescil edilir."
+        ]
+      },
+      {
+        "baslik": "Günümüzde kullanımı",
+        "paragraflar": [
+          "Kollektif şirket bugün az kullanılan bir türdür. Girişimciler çoğu zaman limited şirketi seçer.",
+          "Kollektif şirket ortakları gelir vergisi mükellefi olur. Şirket bilanço esasına göre defter tutar.",
+          "Ortaklardan birinin ayrılması ya da ölümü şirketi etkileyebilir. Sözleşmeyi hazırlamadan önce bir avukata ya da mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "İki kardeş birlikte bir atölye işletiyor olsun. Kollektif şirket kurarlarsa ikisi de şirket borcundan sınırsız sorumlu olur.",
+          "Bu yüzden sorumluluğu sınırlamak isteyenler başka türü seçer."
+        ]
+      }
+    ],
+    "ilgili": [
+      "komandit-sirket",
+      "limited-sirket",
+      "ortak",
+      "ticaret-sicili"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "komandit-sirket",
+    "terim": "Komandit şirket",
+    "kisa": "Komandit şirkette bazı ortakların sorumluluğu sınırsızdır. Diğer ortakların sorumluluğu koydukları sermayeyle sınırlıdır.",
+    "bolumler": [
+      {
+        "baslik": "Komandit şirket nedir?",
+        "paragraflar": [
+          "Türk Ticaret Kanunu 304. maddesi komandit şirketi tanımlar. Bu şirkette iki tür ortak vardır.",
+          "Sorumluluğu sınırsız ortağa komandite ortak denir. Sorumluluğu sınırlı ortağa komanditer ortak denir.",
+          "Komandite ortak şirket borcu için kendi malvarlığıyla da sorumlu olabilir. Komanditer ortak yalnız koyduğu sermaye kadar sorumludur."
+        ]
+      },
+      {
+        "baslik": "Ne zaman tercih edilir?",
+        "paragraflar": [
+          "Komandit şirket bugün az kullanılır. Biri işi yönetirken diğeri yalnız sermaye koyarsa bu tür düşünülebilir.",
+          "Sermayesi paylara bölünmüş komandit şirket de vardır. Bu tür anonim şirkete benzer kurallara bağlıdır.",
+          "Şirket türünü seçmeden önce sorumluluk farkını iyi anlayın. Durumunuz karmaşıksa bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Ayşe işi yönetiyor ve sınırsız sorumlu olmayı kabul ediyor olsun. Mehmet yalnız sermaye koyuyor olsun.",
+          "Bu durumda Ayşe komandite, Mehmet komanditer ortak olur."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kollektif-sirket",
+      "anonim-sirket",
+      "ortak",
+      "sermaye"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "kooperatif",
+    "terim": "Kooperatif",
+    "kisa": "Kooperatif, ortaklarının ortak ekonomik ihtiyacını karşılamak için kurulan ortaklıktır. En az 7 ortakla kurulur.",
+    "bolumler": [
+      {
+        "baslik": "Kooperatif nedir?",
+        "paragraflar": [
+          "1163 sayılı Kooperatifler Kanunu 1. madde kooperatifi tanımlar. Kooperatifin ortak sayısı ve sermayesi değişebilir.",
+          "Amaç, ortakların meslek ya da geçim ihtiyacını dayanışmayla karşılamaktır. Örneğin konut kooperatifi ortaklarına konut yapar.",
+          "Kanunun 2. maddesine göre kooperatif en az 7 ortakla kurulur."
+        ]
+      },
+      {
+        "baslik": "Kuruluş ve vergi",
+        "paragraflar": [
+          "Ortaklar anasözleşmeyi ticaret sicili müdürlüğündeki yetkili personelin önünde imzalar.",
+          "Kooperatifler kurumlar vergisi kanununun kapsamındadır. Bazı kooperatifler belirli şartlarla vergiden muaf olabilir.",
+          "Muafiyet şartları ayrıntılıdır. Kooperatifinizin durumu için bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Kooperatif türlerine örnekler",
+        "maddeler": [
+          "Konut yapı kooperatifi. Ortaklarına konut yapar.",
+          "Tarımsal kalkınma kooperatifi. Üreticilerin ürününü birlikte işler ya da satar.",
+          "Tüketim kooperatifi. Ortaklarına uygun fiyatla mal sağlar."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ortak",
+      "esas-sozlesme",
+      "kurumlar-vergisi",
+      "ticaret-sicili"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "1163 sayılı Kooperatifler Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1163&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5520 sayılı Kurumlar Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "adi-ortaklik",
+    "terim": "Adi ortaklık",
+    "kisa": "Adi ortaklık, iki ya da daha fazla kişinin emeğini ve malını ortak bir amaç için birleştirdiği sözleşmedir. Tüzel kişiliği yoktur.",
+    "bolumler": [
+      {
+        "baslik": "Adi ortaklık nedir?",
+        "paragraflar": [
+          "6098 sayılı Türk Borçlar Kanunu 620. madde adi ortaklığı tanımlar.",
+          "Bir ortaklık, kanunda düzenlenen şirket türlerinden birine uymuyorsa adi ortaklık sayılır.",
+          "Adi ortaklığın tüzel kişiliği yoktur. Ortaklar ortaklık adına yapılan işlerden kural olarak birlikte sorumludur."
+        ]
+      },
+      {
+        "baslik": "Pratikte nasıl kullanılır?",
+        "paragraflar": [
+          "Örneğin iki kişi birlikte bir dükkân açarsa adi ortaklık kurabilir. Ortaklar sözleşmeyle kâr ve zarar payını belirler.",
+          "Adi ortaklıkta her ortak sermaye ya da emek koyar. Sözleşmeyi yazılı yapmak anlaşmazlıkları azaltır.",
+          "Vergi kaydının nasıl açılacağı ve kimin mükellef olacağı ayrıca belirlenir. Bu konuda bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Adi ortaklıkta çalışan çalıştırmak",
+        "paragraflar": [
+          "Adi ortaklık çalışan çalıştırırsa işveren yükümlülükleri doğar.",
+          "SGK işyeri tescili ve işe giriş bildirimi gibi işler için önceden bilgi alın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ortak",
+      "kollektif-sirket",
+      "sahis-sirketi",
+      "mukellefiyet"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6098 sayılı Türk Borçlar Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ticaret-sicili",
+    "terim": "Ticaret sicili",
+    "kisa": "Ticaret sicili, tacirlerin ve şirketlerin resmî kayıtlarının tutulduğu sistemdir. Kayıtları ticaret sicili müdürlükleri tutar.",
+    "bolumler": [
+      {
+        "baslik": "Ticaret sicili nedir?",
+        "paragraflar": [
+          "Türk Ticaret Kanunu 24. maddeye göre ticaret sicili müdürlükleri ticaret ve sanayi odalarında kurulur.",
+          "Sicilde şirketin unvanı, adresi, sermayesi, yetkilileri ve ortakları gibi bilgiler yer alır.",
+          "Kanunun 35. maddesine göre herkes sicildeki kayıtları inceleyebilir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman tescil gerekir?",
+        "paragraflar": [
+          "Kanunun 40. maddesine göre tacir, işletmeyi açtığı günden itibaren 15 gün içinde tescil ve ilan ettirir.",
+          "Şirket kurulurken, adres değişince ya da yetkili değişince sicile başvuru yapılır.",
+          "Tescil edilen bilgiler Türkiye Ticaret Sicili Gazetesi'nde ilan edilir. Başvurular genellikle MERSİS üzerinden başlar."
+        ]
+      },
+      {
+        "baslik": "Sicil kaydı neden önemlidir?",
+        "paragraflar": [
+          "Sicil kaydı, şirketin varlığını ve yetkililerini herkese gösterir.",
+          "Tescil yapılmazsa şirket adına yapılan işler sorun çıkarabilir. Değişiklikleri zamanında bildirin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "mersis",
+      "ticaret-sicili-gazetesi",
+      "oda-kaydi",
+      "sube"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Ticaret Bakanlığı MERSİS",
+        "url": "https://mersis.ticaret.gov.tr/"
+      }
+    ]
+  },
+  {
+    "slug": "mersis",
+    "terim": "MERSİS (Merkezi Sicil Kayıt Sistemi)",
+    "kisa": "MERSİS, Ticaret Bakanlığının şirket kuruluş ve değişiklik başvurularını aldığı elektronik sistemdir. Her şirkete bir MERSİS numarası verilir.",
+    "bolumler": [
+      {
+        "baslik": "MERSİS nedir?",
+        "paragraflar": [
+          "MERSİS, Merkezi Sicil Kayıt Sistemi demektir. Sistemi Ticaret Bakanlığı işletir.",
+          "Şirket kuruluşu, unvan değişikliği ve adres değişikliği gibi başvurular bu sistemde hazırlanır.",
+          "Sistem her şirkete bir MERSİS numarası verir. Bu numara şirketi tek başına tanımlar."
+        ]
+      },
+      {
+        "baslik": "Kuruluşta MERSİS adımları",
+        "sirali": true,
+        "paragraflar": [
+          "Kurucu ya da mali müşavir sisteme girer ve kuruluş başvurusunu hazırlar.",
+          "Şirket sözleşmesi sistemde oluşturulur.",
+          "Kurucular randevu alır ve sicil müdürlüğünde imza atar.",
+          "Sicil müdürlüğü başvuruyu inceler ve tescili yapar."
+        ]
+      },
+      {
+        "baslik": "MERSİS numarası nerede kullanılır?",
+        "paragraflar": [
+          "MERSİS numarası fatura, sipariş formu ve internet sitesi gibi belgelerde yer alabilir.",
+          "Bu numarayla şirketin sicil bilgileri daha kolay bulunur. Numaranızı mali müşavirinizden ya da sistemden öğrenebilirsiniz."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ticaret-sicili",
+      "esas-sozlesme",
+      "ticaret-sicili-gazetesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Ticaret Bakanlığı MERSİS",
+        "url": "https://mersis.ticaret.gov.tr/"
+      },
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ticaret-sicili-gazetesi",
+    "terim": "Türkiye Ticaret Sicili Gazetesi",
+    "kisa": "Türkiye Ticaret Sicili Gazetesi, ticaret siciline tescil edilen bilgilerin ilan edildiği resmî gazetedir.",
+    "bolumler": [
+      {
+        "baslik": "Gazete ne işe yarar?",
+        "paragraflar": [
+          "Şirket kurulunca, sermaye değişince ya da yetkili değişince bu bilgiler gazetede ilan edilir.",
+          "İlan, üçüncü kişilerin şirket bilgilerini öğrenmesini sağlar. Üçüncü kişi, şirketle iş yapan başka kişi demektir.",
+          "Türk Ticaret Kanunu 37. maddeye göre üçüncü kişilerin ilan edilen bilgiye güveni korunur."
+        ]
+      },
+      {
+        "baslik": "Gazeteyi ne zaman kullanırsınız?",
+        "paragraflar": [
+          "Bankalar ve kamu kurumları bazen şirket kuruluş ilanını ister.",
+          "Bir şirketle sözleşme yapmadan önce yetkili kişiyi gazete ilanından kontrol edebilirsiniz.",
+          "Gazete ilanları elektronik ortamda da aranabilir. Güncel bilgi için ticaret sicili müdürlüğüne de başvurabilirsiniz."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Bir tedarikçiyle büyük bir sözleşme yapacağınızı düşünün. Sözleşmeyi imzalayan kişinin yetkili olup olmadığını gazete ilanından kontrol edebilirsiniz.",
+          "Böylece yetkisiz imza riskini azaltırsınız."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ticaret-sicili",
+      "mersis",
+      "imza-sirkuleri"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "esas-sozlesme",
+    "terim": "Esas sözleşme (şirket sözleşmesi)",
+    "kisa": "Esas sözleşme, şirketin temel kurallarını yazan kuruluş belgesidir. Limited şirkette buna şirket sözleşmesi denir.",
+    "bolumler": [
+      {
+        "baslik": "Esas sözleşmede neler yazar?",
+        "maddeler": [
+          "Şirketin unvanı, yani resmî adı.",
+          "Şirketin merkez adresi.",
+          "Şirketin faaliyet konusu.",
+          "Sermaye tutarı ve ortakların payları.",
+          "Şirketi kimin yöneteceği ve temsil edeceği."
+        ]
+      },
+      {
+        "baslik": "Nasıl hazırlanır ve imzalanır?",
+        "paragraflar": [
+          "Sözleşme genellikle MERSİS üzerinden hazırlanır.",
+          "Türk Ticaret Kanunu 575. maddeye göre limited şirket sözleşmesi yazılı yapılır. Kurucular sözleşmeyi sicil müdürlüğündeki yetkili personelin önünde imzalar.",
+          "Sözleşmeyi sonradan değiştirmek için ortakların kararı ve yeni tescil gerekir. Faaliyet konusunu geniş ama açık yazmak ileride işinizi kolaylaştırır."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Faaliyet konusunu çok dar yazmak. Yeni bir işe başlarken sözleşmeyi değiştirmek gerekebilir.",
+          "Yönetim ve temsil yetkisini belirsiz bırakmak.",
+          "Sermaye ödeme zamanını açık yazmamak."
+        ]
+      }
+    ],
+    "ilgili": [
+      "limited-sirket",
+      "anonim-sirket",
+      "mersis",
+      "sermaye"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "imza-sirkuleri",
+    "terim": "İmza sirküleri ve imza beyannamesi",
+    "kisa": "İmza sirküleri, şirket adına imza atmaya yetkili kişinin imza örneğini gösteren belgedir. Bankalar ve kurumlar bu belgeyi sık ister.",
+    "bolumler": [
+      {
+        "baslik": "İki belge arasındaki fark",
+        "paragraflar": [
+          "İmza beyannamesi, yetkilinin imzasını ticaret sicili müdürlüğüne bildirdiği belgedir.",
+          "İmza sirküleri genellikle noterden alınan belgedir. Belgede yetkilinin imzası ve yetkisinin sınırı yazar.",
+          "Türk Ticaret Kanunu 40. maddeye göre yetkililerin imzaları sicil dosyasına kaydedilir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman gerekir?",
+        "paragraflar": [
+          "Banka hesabı açarken, ihaleye girerken ve resmî başvurularda bu belge istenir.",
+          "Şirket müdürü ya da yetkilisi değişirse yeni imza belgesi hazırlanır.",
+          "Belgedeki yetki sınırını dikkatle okuyun. Örneğin yetki tek başına mı yoksa birlikte mi kullanılıyor, belgede yazar."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Şirketinizde iki müdür olsun. Sirkülerde birlikte imza yetkisi yazıyorsa tek müdürün imzası yetmez.",
+          "Banka bu durumda iki müdürün de imzasını ister."
+        ]
+      }
+    ],
+    "ilgili": [
+      "mudur",
+      "ticaret-sicili",
+      "ticaret-sicili-gazetesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "vergi-levhasi",
+    "terim": "Vergi levhası",
+    "kisa": "Vergi levhası, işletmenin vergi mükellefi olduğunu ve beyan ettiği kazancı gösteren belgedir. Gelir İdaresinin internet sisteminden alınır.",
+    "bolumler": [
+      {
+        "baslik": "Vergi levhası nedir?",
+        "paragraflar": [
+          "Vergi levhasında işletmenin adı, vergi kimlik numarası ve vergi dairesi yazar.",
+          "Levhada önceki yıllarda beyan edilen kazanç bilgisi de yer alır.",
+          "Levhayı Gelir İdaresinin internet vergi dairesinden alabilirsiniz. Mali müşaviriniz de sizin için alabilir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Kamu ihalelerinde, banka işlemlerinde ve bayilik başvurularında vergi levhası istenebilir.",
+          "Yeni kurulan işletme ilk beyandan önce de mükellefiyet bilgisini gösteren levha alabilir.",
+          "Levhanın güncel olduğundan emin olun. Her yıl beyanname döneminden sonra yeni levha oluşur."
+        ]
+      },
+      {
+        "baslik": "Vergi levhasını nereye koyarsınız?",
+        "paragraflar": [
+          "Vergi levhasını işyerinizde saklayabilirsiniz. Dijital ortamda da gösterebilirsiniz.",
+          "Levhayı isteyen kuruma internetten aldığınız güncel çıktıyı verin.",
+          "Levha bilgilerinde hata görürseniz vergi dairenize başvurun."
+        ]
+      }
+    ],
+    "ilgili": [
+      "vergi-kimlik-numarasi",
+      "mukellefiyet",
+      "gelir-vergisi",
+      "kurumlar-vergisi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "vergi-kimlik-numarasi",
+    "terim": "Vergi kimlik numarası (VKN)",
+    "kisa": "Vergi kimlik numarası, vergi idaresinin mükellefi tanımak için kullandığı numaradır. Şirketlere 10 haneli bir numara verilir.",
+    "bolumler": [
+      {
+        "baslik": "Kimin hangi numarası olur?",
+        "paragraflar": [
+          "Şirketler ve diğer tüzel kişiler 10 haneli vergi kimlik numarası alır.",
+          "Türk vatandaşı gerçek kişilerde vergi işlemlerinde T.C. kimlik numarası kullanılır.",
+          "Şahıs şirketi sahibi de vergi işlerinde genellikle kimlik numarasını kullanır."
+        ]
+      },
+      {
+        "baslik": "Numarayı nerede kullanırsınız?",
+        "paragraflar": [
+          "Fatura keserken karşı tarafın vergi kimlik numarası ya da kimlik numarası yazılır.",
+          "Banka hesabı açarken ve resmî başvurularda numara istenir.",
+          "Numarayı vergi levhasında ve Gelir İdaresinin sorgulama ekranında görebilirsiniz. Yanlış numarayla kesilen fatura sorun çıkarır, bu yüzden numarayı dikkatle yazın."
+        ]
+      },
+      {
+        "baslik": "Numarayı nasıl öğrenirsiniz?",
+        "paragraflar": [
+          "Şirketin vergi kimlik numarası kuruluştan sonra belirlenir.",
+          "Numarayı Gelir İdaresinin internet sitesinden sorgulayabilirsiniz. Mali müşaviriniz de size bildirebilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "vergi-levhasi",
+      "mukellefiyet",
+      "e-fatura"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "kep-adresi",
+    "terim": "KEP adresi (kayıtlı elektronik posta)",
+    "kisa": "KEP, gönderildiği ve alındığı hukuken ispat edilebilen e-posta türüdür. Resmî bildirimlerde kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "KEP nedir?",
+        "paragraflar": [
+          "KEP, kayıtlı elektronik posta demektir. Normal e-postadan farkı, gönderim ve teslimin kayıt altına alınmasıdır.",
+          "KEP adresini yetkili hizmet sağlayıcılardan alırsınız. PTT bu sağlayıcılardan biridir.",
+          "KEP iletisi mahkemede delil olarak kullanılabilir."
+        ]
+      },
+      {
+        "baslik": "Şirketler KEP'i nerede kullanır?",
+        "paragraflar": [
+          "Türk Ticaret Kanunu 18. maddeye göre tacirler arasındaki bazı ihtarlar KEP ile yapılabilir.",
+          "Örneğin karşı tarafı temerrüde düşürme ya da sözleşmeyi feshetme ihtarı KEP ile gönderilebilir. Temerrüt, borcun zamanında ödenmemesi demektir.",
+          "Bu ihtarlar noter, taahhütlü mektup ya da telgrafla da yapılabilir. KEP genellikle daha hızlı ve ucuzdur."
+        ]
+      },
+      {
+        "baslik": "KEP adresini kim kullanır?",
+        "paragraflar": [
+          "Şirketler, avukatlar ve kamu kurumları KEP'i sık kullanır.",
+          "KEP kutunuzu düzenli kontrol edin. Önemli bir ihtar bu kutuya gelebilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "e-tebligat",
+      "ticaret-sicili"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "e-tebligat",
+    "terim": "e-Tebligat (elektronik tebligat)",
+    "kisa": "e-Tebligat, vergi idaresinin resmî yazıları elektronik ortamda gönderdiği sistemdir. Şirketler bu sistemi kullanmak zorundadır.",
+    "bolumler": [
+      {
+        "baslik": "e-Tebligat nedir?",
+        "paragraflar": [
+          "Tebligat, resmî bir yazının kişiye usulüne göre ulaştırılmasıdır.",
+          "Vergi Usul Kanunu 107/A. maddeye göre bazı mükellefler elektronik tebligat sistemini kullanmak zorundadır.",
+          "Bu madde 24 Haziran 2026 tarihli 7587 sayılı Kanunla değişti."
+        ]
+      },
+      {
+        "baslik": "Kimler kullanmak zorunda?",
+        "maddeler": [
+          "Kurumlar vergisi mükellefleri.",
+          "Ticari, zirai ya da mesleki kazancı nedeniyle gerçek usulde gelir vergisi ödeyenler.",
+          "Kollektif şirketler ve adi komandit şirketler.",
+          "Kanunda sayılan bazı araçların ilk sahibi olanlar."
+        ]
+      },
+      {
+        "baslik": "Dikkat etmeniz gerekenler",
+        "paragraflar": [
+          "Elektronik yazı, sistemde belirli bir süre sonra tebliğ edilmiş sayılır. Bu yüzden kutunuzu düzenli kontrol edin.",
+          "Zorunlu olmayanlar isterlerse sisteme dahil olabilir."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Vergi dairesi şirketinize bir yazı gönderiyor olsun. Yazı e-Tebligat kutunuza düşer.",
+          "Siz kutuyu açmasanız da yazı belirli bir süre sonra size ulaşmış sayılır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kep-adresi",
+      "mukellefiyet",
+      "kurumlar-vergisi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "e-fatura",
+    "terim": "e-Fatura",
+    "kisa": "e-Fatura, iki kayıtlı kullanıcı arasında elektronik ortamda düzenlenen ve iletilen faturadır. Kâğıt faturayla aynı hukuki değeri taşır.",
+    "bolumler": [
+      {
+        "baslik": "e-Fatura nedir?",
+        "paragraflar": [
+          "e-Fatura sistemini Gelir İdaresi Başkanlığı kurdu. Dayanağı Vergi Usul Kanunu mükerrer 242. maddedir.",
+          "Fatura yalnız sisteme kayıtlı iki kullanıcı arasında e-Fatura olarak gönderilir.",
+          "Alıcı sisteme kayıtlı değilse fatura genellikle e-Arşiv faturası olarak düzenlenir."
+        ]
+      },
+      {
+        "baslik": "Kimler kullanır?",
+        "paragraflar": [
+          "Bazı mükellefler zorunlu olarak e-Fatura kullanır. Zorunluluk satış tutarına ve sektöre göre değişir.",
+          "Bu sınırlar zaman zaman değişir. Güncel şartları Gelir İdaresinin e-Belge sayfasından öğrenin.",
+          "Zorunlu olmayan mükellefler isterlerse sisteme geçebilir. Sisteme geçiş için mali müşavirinize danışın."
+        ]
+      },
+      {
+        "baslik": "e-Fatura ile kâğıt fatura arasındaki fark",
+        "paragraflar": [
+          "Kâğıt fatura elden ya da postayla gönderilir. e-Fatura sistem üzerinden anında iletilir.",
+          "e-Fatura kaybolmaz ve elektronik ortamda saklanır. Bu da arşiv işini kolaylaştırır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "e-arsiv-fatura",
+      "e-defter",
+      "vergi-kimlik-numarasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      },
+      {
+        "ad": "Gelir İdaresi e-Belge portalı",
+        "url": "https://ebelge.gib.gov.tr/"
+      }
+    ]
+  },
+  {
+    "slug": "e-arsiv-fatura",
+    "terim": "e-Arşiv fatura",
+    "kisa": "e-Arşiv fatura, e-Fatura sistemine kayıtlı olmayan alıcıya elektronik ortamda düzenlenen faturadır. Alıcıya e-posta ya da kâğıt olarak iletilebilir.",
+    "bolumler": [
+      {
+        "baslik": "e-Arşiv fatura nedir?",
+        "paragraflar": [
+          "e-Fatura yalnız iki kayıtlı kullanıcı arasında kullanılır. Alıcı kayıtlı değilse e-Arşiv fatura düzenlenir.",
+          "Örneğin son tüketiciye yapılan satışlarda e-Arşiv fatura sık kullanılır.",
+          "Fatura bilgileri Gelir İdaresine elektronik ortamda bildirilir."
+        ]
+      },
+      {
+        "baslik": "Kimler kullanır?",
+        "paragraflar": [
+          "Bazı mükellefler e-Arşiv faturayı zorunlu olarak kullanır. Zorunluluk sınırları zaman zaman değişir.",
+          "Güncel şartları Gelir İdaresinin e-Belge sayfasından öğrenin.",
+          "e-Arşiv faturayı özel entegratör ya da Gelir İdaresinin portalı üzerinden düzenleyebilirsiniz. Entegratör, bu hizmeti veren yetkili şirkettir."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Bir internet mağazası ürününü bir kişiye satıyor olsun. Alıcı e-Fatura kullanıcısı olmadığı için mağaza e-Arşiv fatura keser.",
+          "Fatura alıcıya e-posta ile gönderilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "e-fatura",
+      "e-defter",
+      "mukellefiyet"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      },
+      {
+        "ad": "Gelir İdaresi e-Belge portalı",
+        "url": "https://ebelge.gib.gov.tr/"
+      }
+    ]
+  },
+  {
+    "slug": "e-defter",
+    "terim": "e-Defter",
+    "kisa": "e-Defter, yasal defterlerin elektronik ortamda tutulması ve saklanmasıdır. Yevmiye defteri ve defteri kebir elektronik tutulabilir.",
+    "bolumler": [
+      {
+        "baslik": "e-Defter nedir?",
+        "paragraflar": [
+          "e-Defter, kâğıt defterin yerine geçen elektronik kayıttır.",
+          "Türk Ticaret Kanunu 64. madde ve Vergi Usul Kanunu defterlerin elektronik tutulmasına izin verir.",
+          "e-Defter kullananlar defterlerini Gelir İdaresinin sistemine belirli dönemlerde yükler."
+        ]
+      },
+      {
+        "baslik": "Kimler kullanır?",
+        "paragraflar": [
+          "e-Fatura kullanmak zorunda olan mükellefler genellikle e-Defter de tutar.",
+          "Zorunluluk şartları zaman zaman değişir. Güncel şartları Gelir İdaresinin e-Defter sayfasından öğrenin.",
+          "e-Defter kullanınca kâğıt defter onayına gerek kalmaz. Yükleme süresini kaçırmamak için mali müşavirinizle takvim yapın."
+        ]
+      },
+      {
+        "baslik": "e-Defterin faydaları",
+        "maddeler": [
+          "Kâğıt defter basma ve saklama işi azalır.",
+          "Kayıtlar elektronik ortamda güvenle saklanır.",
+          "Defterler vergi incelemesinde daha hızlı sunulur."
+        ]
+      }
+    ],
+    "ilgili": [
+      "yevmiye-defteri",
+      "defteri-kebir",
+      "e-fatura",
+      "bilanco-esasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      },
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Gelir İdaresi e-Defter portalı",
+        "url": "https://edefter.gib.gov.tr/"
+      }
+    ]
+  },
+  {
+    "slug": "yevmiye-defteri",
+    "terim": "Yevmiye defteri",
+    "kisa": "Yevmiye defteri, işletmenin bütün işlemlerinin tarih sırasıyla yazıldığı defterdir. Bilanço esasında tutulan temel defterlerden biridir.",
+    "bolumler": [
+      {
+        "baslik": "Yevmiye defteri nedir?",
+        "paragraflar": [
+          "Yevmiye, günlük demektir. Vergi Usul Kanunu 183. madde bu defteri tanımlar.",
+          "İşlemler tarih sırasıyla ve madde madde yazılır. Her kayıt bir yevmiye maddesi olur.",
+          "Örneğin mal alışı, satış ve maaş ödemesi bu deftere yazılır."
+        ]
+      },
+      {
+        "baslik": "Kimler tutar?",
+        "paragraflar": [
+          "Vergi Usul Kanunu 182. maddeye göre bilanço esasında yevmiye defteri, defteri kebir ve envanter defteri tutulur.",
+          "Limited ve anonim şirketler bilanço esasına göre defter tutar.",
+          "Defter kâğıt ya da elektronik ortamda tutulabilir. Kâğıt defterin açılış onayı gerekir. Onay zamanını mali müşavirinize sorun."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Şirketiniz 1 Aralık 2026 günü bir müşteriye mal satmış olsun.",
+          "Bu satış, tarihiyle birlikte yevmiye defterine bir madde olarak yazılır. Sonra aynı kayıt defteri kebirde ilgili hesaplara aktarılır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "defteri-kebir",
+      "envanter-defteri",
+      "bilanco-esasi",
+      "e-defter"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      },
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "defteri-kebir",
+    "terim": "Defteri kebir (büyük defter)",
+    "kisa": "Defteri kebir, yevmiye defterindeki kayıtların hesaplara göre dağıtıldığı defterdir. Büyük defter de denir.",
+    "bolumler": [
+      {
+        "baslik": "Defteri kebir nedir?",
+        "paragraflar": [
+          "Vergi Usul Kanunu 184. madde defteri kebiri tanımlar.",
+          "Yevmiye defteri işlemleri tarih sırasıyla gösterir. Defteri kebir aynı işlemleri hesaplara göre gruplar.",
+          "Örneğin bütün kasa hareketleri kasa hesabında toplanır."
+        ]
+      },
+      {
+        "baslik": "Neden önemlidir?",
+        "paragraflar": [
+          "Defteri kebir sayesinde her hesabın bakiyesi görülür. Bakiye, hesabın kalan tutarıdır.",
+          "Bilanço ve gelir tablosu bu hesaplardan hazırlanır.",
+          "Defteri kebir bilanço esasında tutulması zorunlu defterlerdendir. Defter kâğıt ya da elektronik ortamda tutulabilir. Kayıtların yevmiye defteriyle uyumlu olması gerekir."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Ay içinde kasadan beş ödeme yapılmış olsun. Yevmiye defterinde bu ödemeler tarih sırasıyla ayrı ayrı yazılır.",
+          "Defteri kebirde ise beş ödeme kasa hesabında toplanır. Böylece kasada ne kadar para kaldığı görülür."
+        ]
+      }
+    ],
+    "ilgili": [
+      "yevmiye-defteri",
+      "envanter-defteri",
+      "bilanco-esasi",
+      "e-defter"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "envanter-defteri",
+    "terim": "Envanter defteri",
+    "kisa": "Envanter defteri, işletmenin mallarını, alacaklarını ve borçlarını gösteren defterdir. İşe başlarken ve her hesap dönemi sonunda yazılır.",
+    "bolumler": [
+      {
+        "baslik": "Envanter defteri nedir?",
+        "paragraflar": [
+          "Envanter, işletmenin sahip olduğu her şeyin ve borçlarının sayılıp listelenmesidir.",
+          "Vergi Usul Kanunu 185. maddeye göre envanter işe başlama tarihinde ve her hesap döneminin sonunda çıkarılır.",
+          "Bu deftere bilanço da yazılır."
+        ]
+      },
+      {
+        "baslik": "Kimler tutar?",
+        "paragraflar": [
+          "Bilanço esasına göre defter tutan işletmeler envanter defteri tutar.",
+          "Vergi Usul Kanunu 182. madde bu defteri bilanço esasındaki defterler arasında sayar.",
+          "Dönem sonunda stokları saymak bu iş için önemlidir. Sayım sonuçlarını mali müşavirinizle paylaşın."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Bir market yıl sonunda raflardaki ürünleri sayıyor olsun.",
+          "Sayılan ürünler, kasadaki para, alacaklar ve borçlar envanter defterine yazılır. Bu bilgilerden bilanço hazırlanır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "yevmiye-defteri",
+      "defteri-kebir",
+      "bilanco-esasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "isletme-defteri",
+    "terim": "İşletme hesabı defteri",
+    "kisa": "İşletme hesabı defteri, küçük işletmelerin gelir ve giderlerini yazdığı defterdir. İkinci sınıf tüccarlar bu defteri tutar.",
+    "bolumler": [
+      {
+        "baslik": "İşletme defteri nedir?",
+        "paragraflar": [
+          "Vergi Usul Kanunu 176. maddeye göre tüccarlar defter tutma açısından iki sınıfa ayrılır.",
+          "İkinci sınıf tüccarlar işletme hesabı esasına göre defter tutar.",
+          "Kanunun 194. maddesine göre defterin sol tarafı gider, sağ tarafı hasılat kısmıdır. Hasılat, satıştan elde edilen gelirdir."
+        ]
+      },
+      {
+        "baslik": "Kimler tutabilir?",
+        "paragraflar": [
+          "Belirli alış, satış ya da hasılat sınırının altındaki işletmeler ikinci sınıf olabilir.",
+          "Bu sınırlar her yıl güncellenir. Güncel sınırı Gelir İdaresinden ya da mali müşavirinizden öğrenin.",
+          "Limited ve anonim şirketler işletme defteri tutamaz. Her türlü ticaret şirketi bilanço esasına göre defter tutar."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Küçük bir kırtasiye işleten kişi alış ve satışlarını işletme defterine yazar.",
+          "Yıl sonunda gelirden gider çıkarılır. Kalan tutar, kazanç olarak gelir vergisi beyannamesine yazılır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "bilanco-esasi",
+      "sahis-sirketi",
+      "gelir-vergisi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "bilanco-esasi",
+    "terim": "Bilanço esası",
+    "kisa": "Bilanço esası, birinci sınıf tüccarların kullandığı defter tutma yöntemidir. Bu yöntemde yevmiye defteri, defteri kebir ve envanter defteri tutulur.",
+    "bolumler": [
+      {
+        "baslik": "Bilanço esası nedir?",
+        "paragraflar": [
+          "Vergi Usul Kanunu 176. maddeye göre birinci sınıf tüccarlar bilanço esasına göre defter tutar.",
+          "Bilanço, işletmenin varlıklarını ve borçlarını belirli bir günde gösteren tablodur.",
+          "Bu yöntem işletme defterine göre daha ayrıntılıdır."
+        ]
+      },
+      {
+        "baslik": "Kimler bilanço esasına göre defter tutar?",
+        "paragraflar": [
+          "Sınır tutarları her yıl güncellenir. Güncel tutarı mali müşavirinizden öğrenin."
+        ],
+        "maddeler": [
+          "Her türlü ticaret şirketi. Örneğin limited ve anonim şirketler.",
+          "Alış, satış ya da hasılatı kanundaki sınırı aşan işletmeler.",
+          "Kurumlar vergisine tabi diğer tüzel kişiler."
+        ]
+      },
+      {
+        "baslik": "İşletme esasından farkı",
+        "paragraflar": [
+          "İşletme esasında yalnız gelir ve gider izlenir.",
+          "Bilanço esasında ise varlıklar, borçlar ve özkaynak da izlenir. Bu yüzden şirketin mali durumu daha ayrıntılı görülür.",
+          "Bilanço esasında defter tutmak daha fazla emek ister."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isletme-defteri",
+      "yevmiye-defteri",
+      "defteri-kebir",
+      "envanter-defteri"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "kdv",
+    "terim": "KDV (katma değer vergisi)",
+    "kisa": "KDV, mal ve hizmet satışlarından alınan bir tüketim vergisidir. Satıcı vergiyi alıcıdan tahsil eder ve vergi dairesine öder.",
+    "bolumler": [
+      {
+        "baslik": "KDV nedir?",
+        "paragraflar": [
+          "3065 sayılı Katma Değer Vergisi Kanunu 1. maddeye göre ticari faaliyet kapsamındaki teslim ve hizmetler KDV'ye tabidir.",
+          "Mal ve hizmet ithalatı da KDV'ye tabidir.",
+          "Satıcı, faturada KDV'yi ayrıca gösterir."
+        ]
+      },
+      {
+        "baslik": "KDV nasıl işler?",
+        "paragraflar": [
+          "Satıcı satışta KDV tahsil eder. Buna hesaplanan KDV denir.",
+          "Satıcı alışlarında da KDV öder. Buna indirilecek KDV denir.",
+          "Aradaki fark KDV beyannamesiyle beyan edilir ve ödenir.",
+          "KDV oranları ve beyan süreleri değişebilir. Güncel bilgiyi Gelir İdaresinden ya da mali müşavirinizden öğrenin."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Bir mobilyacı ahşap alırken KDV ödemiş olsun. Mobilyayı satarken de müşteriden KDV almış olsun.",
+          "Mobilyacı, aldığı KDV'den ödediği KDV'yi düşer. Kalan farkı vergi dairesine öder."
+        ]
+      }
+    ],
+    "ilgili": [
+      "stopaj-tevkifat",
+      "e-fatura",
+      "mukellefiyet"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "3065 sayılı Katma Değer Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3065&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "stopaj-tevkifat",
+    "terim": "Stopaj (tevkifat)",
+    "kisa": "Stopaj, ödeme yapan kişinin vergiyi ödemeden keserek vergi dairesine yatırmasıdır. Tevkifat da aynı anlama gelir.",
+    "bolumler": [
+      {
+        "baslik": "Stopaj nedir?",
+        "paragraflar": [
+          "Gelir Vergisi Kanunu 94. madde stopaj yapmak zorunda olanları sayar.",
+          "Örneğin şirketler, ticaret şirketleri ve gerçek usulde vergi ödeyen tacirler bu listededir.",
+          "Bu kişiler bazı ödemelerden vergiyi keser. Kesilen vergiyi muhtasar beyannameyle bildirir."
+        ]
+      },
+      {
+        "baslik": "Hangi ödemelerde stopaj yapılır?",
+        "paragraflar": [
+          "Stopaj oranları değişebilir. Güncel oranı mali müşavirinizden öğrenin."
+        ],
+        "maddeler": [
+          "Çalışanlara ödenen ücretler.",
+          "Serbest meslek ödemeleri. Örneğin avukata ya da mali müşavire yapılan ödeme.",
+          "Kira ödemeleri. Örneğin bir kişiden kiralanan iş yerinin kirası."
+        ]
+      },
+      {
+        "baslik": "KDV tevkifatı",
+        "paragraflar": [
+          "KDV'de de tevkifat vardır. Bu durumda alıcı KDV'nin bir kısmını satıcıya ödemez ve vergi dairesine kendisi öder."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Şirketiniz bir kişiden dükkân kiralamış olsun. Kirayı öderken vergiyi kesersiniz.",
+          "Kalan tutarı ev sahibine ödersiniz. Kestiğiniz vergiyi muhtasar beyannameyle bildirir ve vergi dairesine yatırırsınız."
+        ]
+      }
+    ],
+    "ilgili": [
+      "muhtasar-beyanname",
+      "gelir-vergisi",
+      "kdv"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      },
+      {
+        "ad": "3065 sayılı Katma Değer Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3065&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "muhtasar-beyanname",
+    "terim": "Muhtasar beyanname",
+    "kisa": "Muhtasar beyanname, işverenin çalışanlardan ve diğer ödemelerden kestiği vergileri bildirdiği beyannamedir.",
+    "bolumler": [
+      {
+        "baslik": "Muhtasar beyanname nedir?",
+        "paragraflar": [
+          "Muhtasar, kısa ya da özet demektir.",
+          "Gelir Vergisi Kanunu 98. maddeye göre stopaj yapmak zorunda olanlar kestikleri vergileri vergi dairesine bildirir.",
+          "Örneğin işveren, çalışanın ücretinden kestiği gelir vergisini bu beyannameyle bildirir."
+        ]
+      },
+      {
+        "baslik": "Muhtasar ve prim hizmet beyannamesi",
+        "paragraflar": [
+          "Bugün muhtasar beyanname SGK prim bildirimiyle birlikte verilir. Buna muhtasar ve prim hizmet beyannamesi denir.",
+          "Bu beyanname hem Gelir İdaresine hem SGK'ya bilgi verir.",
+          "Beyanname aylık verilir. Verme ve ödeme günü değişebilir. Güncel takvimi Gelir İdaresinden ya da mali müşavirinizden öğrenin.",
+          "Beyannameyi geç verirseniz ceza doğabilir."
+        ]
+      },
+      {
+        "baslik": "İşveren için önemi",
+        "paragraflar": [
+          "Çalışanın SGK günleri ve kazancı bu beyannameyle bildirilir.",
+          "Bilgiler doğru verilmezse çalışanın sigorta kaydı eksik kalır. Bu yüzden bordro bilgilerini dikkatle kontrol edin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "stopaj-tevkifat",
+      "gelir-vergisi",
+      "mukellefiyet"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "gecici-vergi",
+    "terim": "Geçici vergi",
+    "kisa": "Geçici vergi, yıllık vergiye mahsup edilmek üzere yıl içinde üçer aylık dönemler için ödenen vergidir.",
+    "bolumler": [
+      {
+        "baslik": "Geçici vergi nedir?",
+        "paragraflar": [
+          "Gelir Vergisi Kanunu mükerrer 120. madde geçici vergiyi düzenler.",
+          "Ticari kazanç sahipleri ve serbest meslek erbabı üçer aylık kazançları üzerinden geçici vergi öder.",
+          "Kurumlar vergisi mükellefleri de geçici vergi öder."
+        ]
+      },
+      {
+        "baslik": "Mahsup ne demek?",
+        "paragraflar": [
+          "Mahsup, ödenen tutarın sonraki borçtan düşülmesi demektir.",
+          "Yıl içinde ödenen geçici vergi, yıllık gelir ya da kurumlar vergisinden düşülür.",
+          "Böylece vergi yükü yıl sonunda tek seferde gelmez.",
+          "Geçici vergi beyan dönemleri ve süreleri değişebilir. Güncel takvimi Gelir İdaresinden öğrenin. Durumunuz karmaşıksa bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Şirketiniz yılın ilk üç ayında kazanç elde etmiş olsun. Bu kazanç için geçici vergi ödersiniz.",
+          "Yıl sonunda yıllık kurumlar vergisi hesaplanır. Ödediğiniz geçici vergi bu tutardan düşülür."
+        ]
+      }
+    ],
+    "ilgili": [
+      "gelir-vergisi",
+      "kurumlar-vergisi",
+      "mukellefiyet"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      },
+      {
+        "ad": "5520 sayılı Kurumlar Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "kurumlar-vergisi",
+    "terim": "Kurumlar vergisi",
+    "kisa": "Kurumlar vergisi, şirketlerin ve diğer kurumların kazançlarından alınan vergidir. Limited ve anonim şirketler bu vergiyi öder.",
+    "bolumler": [
+      {
+        "baslik": "Kimler kurumlar vergisi öder?",
+        "paragraflar": [
+          "Bu liste 5520 sayılı Kurumlar Vergisi Kanunu 1. maddededir."
+        ],
+        "maddeler": [
+          "Sermaye şirketleri. Örneğin limited ve anonim şirketler.",
+          "Kooperatifler.",
+          "İktisadi kamu kuruluşları.",
+          "Dernek ve vakıflara ait iktisadi işletmeler.",
+          "İş ortaklıkları."
+        ]
+      },
+      {
+        "baslik": "Nasıl işler?",
+        "paragraflar": [
+          "Şirket yıllık kazancını kurumlar vergisi beyannamesiyle bildirir.",
+          "Yıl içinde ödenen geçici vergi bu vergiden düşülür.",
+          "Kurumlar vergisi oranı değişebilir. Güncel oranı Gelir İdaresinden ya da mali müşavirinizden öğrenin.",
+          "Şahıs şirketi kurumlar vergisi ödemez. Şahıs şirketinin sahibi gelir vergisi öder."
+        ]
+      },
+      {
+        "baslik": "Şahıs şirketinden farkı",
+        "paragraflar": [
+          "Şahıs şirketinde vergi kişinin kazancı üzerinden hesaplanır.",
+          "Limited ya da anonim şirkette ise vergi şirketin kazancı üzerinden hesaplanır. Ortaklara kâr dağıtılırsa ayrıca vergi doğabilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "gelir-vergisi",
+      "gecici-vergi",
+      "limited-sirket",
+      "anonim-sirket"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5520 sayılı Kurumlar Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "gelir-vergisi",
+    "terim": "Gelir vergisi",
+    "kisa": "Gelir vergisi, gerçek kişilerin bir yıl içinde elde ettiği kazançlardan alınan vergidir. Şahıs şirketi sahibi ve çalışanlar bu vergiyi öder.",
+    "bolumler": [
+      {
+        "baslik": "Gelir vergisi nedir?",
+        "paragraflar": [
+          "Gelir vergisi 193 sayılı Gelir Vergisi Kanunu ile düzenlenir.",
+          "Gerçek kişi, kimlik numarası olan insan demektir. Şirketler gelir vergisi değil kurumlar vergisi öder.",
+          "Ticari kazanç, ücret, kira ve serbest meslek kazancı gelir unsurlarındandır."
+        ]
+      },
+      {
+        "baslik": "İşveren açısından gelir vergisi",
+        "paragraflar": [
+          "İşveren, çalışanın ücretinden gelir vergisini keser. Bu kesintiye stopaj denir.",
+          "Kesilen vergi muhtasar ve prim hizmet beyannamesiyle bildirilir.",
+          "Şahıs şirketi sahibi kendi ticari kazancı için yıllık gelir vergisi beyannamesi verir.",
+          "Gelir vergisi dilimleri her yıl değişir. Güncel tarifeyi Gelir İdaresinden öğrenin."
+        ]
+      },
+      {
+        "baslik": "Gelir unsurlarına örnekler",
+        "maddeler": [
+          "Ticari kazanç. Örneğin bir bakkalın kazancı.",
+          "Ücret. Örneğin çalışanın maaşı.",
+          "Serbest meslek kazancı. Örneğin bir doktorun muayenehane kazancı.",
+          "Gayrimenkul sermaye iradı. Örneğin kira geliri."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kurumlar-vergisi",
+      "stopaj-tevkifat",
+      "muhtasar-beyanname",
+      "sahis-sirketi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "193 sayılı Gelir Vergisi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "mukellefiyet",
+    "terim": "Mükellefiyet (vergi mükellefi olmak)",
+    "kisa": "Mükellef, vergi kanunlarına göre vergi borcu doğan kişi ya da kurumdur. Mükellefiyet, bu vergi kaydının açılmasıdır.",
+    "bolumler": [
+      {
+        "baslik": "Mükellef ve vergi sorumlusu",
+        "paragraflar": [
+          "Vergi Usul Kanunu 8. madde mükellefi tanımlar. Mükellef gerçek ya da tüzel kişi olabilir.",
+          "Vergi sorumlusu, vergiyi ödemekle yükümlü olan kişidir. Örneğin işveren, çalışanın vergisini keserek öder.",
+          "Kanuna göre mükellefiyeti özel sözleşmeyle başkasına devretmek geçersizdir."
+        ]
+      },
+      {
+        "baslik": "Mükellefiyet nasıl başlar?",
+        "paragraflar": [
+          "Şirket kurulunca vergi kaydı açılır. Şirketler için sicil kaydı sırasında vergi dairesine de bilgi gider.",
+          "Şahıs şirketi sahibi işe başlarken vergi dairesine işe başlama bildirimi yapar.",
+          "Mükellefiyet açılınca beyanname verme ve defter tutma yükümlülükleri başlar.",
+          "İşe başlama ve kapanış işlemleri için bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Mükellefiyetin bitmesi",
+        "paragraflar": [
+          "İşinizi kapatırsanız vergi dairesine işi bırakma bildirimi verin.",
+          "Bildirim yapılmazsa beyanname verme yükümlülüğü sürebilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "vergi-kimlik-numarasi",
+      "vergi-levhasi",
+      "gelir-vergisi",
+      "kurumlar-vergisi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "ortak",
+    "terim": "Ortak (şirket ortağı)",
+    "kisa": "Ortak, bir şirkete sermaye ya da emek koyan ve şirketin kârından pay alan kişidir. Ortak gerçek ya da tüzel kişi olabilir.",
+    "bolumler": [
+      {
+        "baslik": "Ortağın hakları ve borçları",
+        "paragraflar": [
+          "Ortak, şirketin kârından payı oranında pay alır.",
+          "Ortak, şirketin genel kurulunda oy kullanır.",
+          "Ortak, taahhüt ettiği sermaye payını ödemekle yükümlüdür."
+        ]
+      },
+      {
+        "baslik": "Şirket türüne göre sorumluluk",
+        "paragraflar": [
+          "Vergi ve SGK borçlarında ortakların sorumluluğu ayrıca düzenlenir. Durumunuz karmaşıksa bir mali müşavire danışın."
+        ],
+        "maddeler": [
+          "Limited şirkette ortak, kural olarak yalnız taahhüt ettiği sermaye payından sorumludur.",
+          "Anonim şirkette pay sahibi yalnız taahhüt ettiği payla sorumludur.",
+          "Kollektif şirkette ortakların sorumluluğu sınırsızdır.",
+          "Komandit şirkette bir kısım ortağın sorumluluğu sınırsızdır."
+        ]
+      },
+      {
+        "baslik": "Ortaklar arası sözleşme",
+        "paragraflar": [
+          "Ortaklar kendi aralarında ek bir sözleşme yapabilir. Örneğin ortaklıktan çıkış kurallarını yazabilirler.",
+          "Bu sözleşme anlaşmazlıkları azaltır. Sözleşmeyi bir avukatla hazırlayın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "sermaye",
+      "limited-sirket",
+      "anonim-sirket",
+      "mudur"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "mudur",
+    "terim": "Müdür (limited şirket müdürü)",
+    "kisa": "Müdür, limited şirketi yöneten ve temsil eden kişidir. Müdür ortaklardan biri ya da dışarıdan biri olabilir.",
+    "bolumler": [
+      {
+        "baslik": "Müdür kimdir?",
+        "paragraflar": [
+          "Türk Ticaret Kanunu 623. maddeye göre limited şirketin yönetimi şirket sözleşmesiyle düzenlenir.",
+          "Yönetim bir ya da birden fazla ortağa, bütün ortaklara ya da üçüncü kişilere verilebilir.",
+          "En az bir ortağın şirketi yönetme ve temsil etme yetkisi olmalıdır."
+        ]
+      },
+      {
+        "baslik": "Müdürün görevleri",
+        "paragraflar": [
+          "Müdür şirket adına sözleşme imzalar ve günlük işleri yürütür.",
+          "Müdürün imzası imza beyannamesiyle sicile bildirilir.",
+          "Müdür değişince değişiklik ticaret siciline tescil ettirilir.",
+          "Müdürlerin vergi ve SGK borçlarında sorumluluğu doğabilir. Durumunuz karmaşıksa bir mali müşavire danışın."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Üç ortaklı bir limited şirkette ortaklardan biri müdür seçilmiş olsun.",
+          "Bu ortak şirket adına sözleşme imzalar. Diğer ortaklar sözleşmede yetki verilmediyse şirketi temsil edemez."
+        ]
+      }
+    ],
+    "ilgili": [
+      "limited-sirket",
+      "imza-sirkuleri",
+      "ortak",
+      "ticaret-sicili"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "sermaye",
+    "terim": "Sermaye (esas sermaye)",
+    "kisa": "Sermaye, ortakların şirkete koymayı taahhüt ettiği para ya da mal varlığıdır. Esas sözleşmede yazılır.",
+    "bolumler": [
+      {
+        "baslik": "Sermaye nedir?",
+        "paragraflar": [
+          "Limited şirkette sermayeye esas sermaye denir. Esas sermaye, ortakların paylarının toplamıdır.",
+          "Anonim şirkette sermaye paylara bölünür.",
+          "Sermaye nakit ya da ayni olabilir. Ayni sermaye, para dışında konan maldır. Örneğin bir makine."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "paragraflar": [
+          "Kanun, şirket türüne göre en az sermaye tutarı belirler. Bu tutar zaman zaman değişir.",
+          "Güncel en az sermaye tutarını Ticaret Bakanlığından ya da mali müşavirinizden öğrenin.",
+          "Sermayenin ödenme zamanı da kanunda düzenlenir.",
+          "Sermaye artırımı ya da azaltımı için ortakların kararı ve tescil gerekir."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Ali ve Zeynep bir limited şirket kuruyor olsun. Sermayenin yarısını Ali, yarısını Zeynep taahhüt etsin.",
+          "Bu durumda ikisinin de esas sermaye payı yüzde elli olur. Kâr payı da genellikle bu orana göre dağıtılır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ortak",
+      "esas-sozlesme",
+      "limited-sirket",
+      "anonim-sirket"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "sube",
+    "terim": "Şube",
+    "kisa": "Şube, bir şirketin merkezinden ayrı bir yerde açtığı ve kendi başına iş yapabilen birimidir. Şube ticaret siciline tescil edilir.",
+    "bolumler": [
+      {
+        "baslik": "Şube nedir?",
+        "paragraflar": [
+          "Şube, merkeze bağlıdır ama ayrı bir adreste iş yapar. Örneğin İstanbul merkezli bir şirketin Ankara mağazası şube olabilir.",
+          "Şube, şirketin unvanını kullanır. Unvanın sonuna şube olduğu belirtilir.",
+          "Şube kendi bulunduğu yerdeki ticaret siciline tescil edilir."
+        ]
+      },
+      {
+        "baslik": "Şube açarken dikkat edilecekler",
+        "paragraflar": [
+          "5174 sayılı Kanun 9. maddeye göre şubeler de bulundukları yerdeki odaya kaydolur.",
+          "Şubede çalışan varsa SGK işyeri tescili ayrıca gerekebilir.",
+          "Şube vergi açısından da bildirilir.",
+          "Şube ile depo ya da irtibat bürosu farklıdır. Hangisinin size uygun olduğunu bir mali müşavire sorun."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "İzmir'de kurulu bir şirket Bursa'da ikinci bir mağaza açıyor olsun.",
+          "Mağaza şube olarak Bursa'daki ticaret siciline tescil edilir. Mağaza Bursa'daki odaya da kaydolur."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ticaret-sicili",
+      "oda-kaydi",
+      "faaliyet-belgesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5174 sayılı Türkiye Odalar ve Borsalar Birliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5174&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "faaliyet-belgesi",
+    "terim": "Faaliyet belgesi",
+    "kisa": "Faaliyet belgesi, işletmenin odaya kayıtlı olduğunu ve faaliyetini sürdürdüğünü gösteren belgedir. Belgeyi kayıtlı olduğunuz oda verir.",
+    "bolumler": [
+      {
+        "baslik": "Faaliyet belgesi nedir?",
+        "paragraflar": [
+          "Faaliyet belgesini ticaret odası, sanayi odası ya da ticaret ve sanayi odası verir.",
+          "Belgede işletmenin unvanı, adresi ve faaliyet konusu yazar.",
+          "Belge, işletmenin hâlâ çalıştığını gösterir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman istenir?",
+        "paragraflar": [
+          "Kamu ihalelerinde faaliyet belgesi sık istenir.",
+          "Bankalar ve bazı kurumlar da güncel faaliyet belgesi isteyebilir.",
+          "Belgeyi odanızdan ya da odanın elektronik hizmetlerinden alabilirsiniz.",
+          "Belgenin geçerlilik süresini isteyen kuruma sorun. Bazı kurumlar yakın tarihli belge ister."
+        ]
+      },
+      {
+        "baslik": "Faaliyet belgesini almak",
+        "paragraflar": [
+          "Başvuru için genellikle işletmenin sicil bilgileri yeterlidir.",
+          "İhale tarihi yaklaşıyorsa belge başvurusunu son güne bırakmayın. Belgeyi birkaç gün önceden alın.",
+          "Belgeyi almadan önce odanızın istediği belgeleri sorun."
+        ]
+      }
+    ],
+    "ilgili": [
+      "oda-kaydi",
+      "ticaret-sicili",
+      "vergi-levhasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5174 sayılı Türkiye Odalar ve Borsalar Birliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5174&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "oda-kaydi",
+    "terim": "Oda kaydı",
+    "kisa": "Oda kaydı, tacirin ve şirketin bulunduğu yerdeki ticaret ya da sanayi odasına üye olmasıdır. Ticaret siciline kayıtlı tacirler için zorunludur.",
+    "bolumler": [
+      {
+        "baslik": "Oda kaydı nedir?",
+        "paragraflar": [
+          "5174 sayılı Türkiye Odalar ve Borsalar Birliği Kanunu 9. madde oda kaydını düzenler.",
+          "Ticaret siciline kayıtlı tacirler bulundukları yerdeki odaya kaydolmak zorundadır.",
+          "Şubeler ve fabrikalar da bulundukları yerdeki odaya kaydolur."
+        ]
+      },
+      {
+        "baslik": "Oda kaydı ne sağlar?",
+        "paragraflar": [
+          "Odaya kayıtlı işletme faaliyet belgesi ve kapasite raporu gibi belgeler alabilir.",
+          "Oda, üyelerine eğitim ve danışmanlık hizmetleri de sunar.",
+          "Oda üyeleri yıllık aidat öder. Güncel aidat tutarını odanızdan öğrenin.",
+          "Ticaret sicili müdürlükleri odaların içinde çalışır. Bu yüzden tescil ve oda kaydı çoğu zaman aynı yerde yapılır."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Ankara'da kurulan bir limited şirket Ankara Ticaret Odasına kaydolur.",
+          "Şirket kuruluş başvurusu bu odanın içindeki ticaret sicili müdürlüğüne yapılır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "faaliyet-belgesi",
+      "ticaret-sicili",
+      "sube"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5174 sayılı Türkiye Odalar ve Borsalar Birliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5174&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  }
+]

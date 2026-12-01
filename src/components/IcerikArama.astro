@@ -1,0 +1,24 @@
+---
+// Blog ve wiki ana sayfasındaki arama kutusu. Listeleme sayfasına "q" ile gider.
+import Ikon from './Ikon.astro';
+import { y } from '../lib/yol';
+interface Props { hedef: string; etiket: string; ornek: string }
+const { hedef, etiket, ornek } = Astro.props;
+const kimlik = `ara-${hedef.replace(/\W+/g, '-')}`;
+---
+<form class="ia" role="search" action={y(hedef)} method="get">
+  <label class="ia__etiket" for={kimlik}>{etiket}</label>
+  <div class="ia__satir">
+    <input class="ia__alan" id={kimlik} type="search" name="q" placeholder={ornek} autocomplete="off" />
+    <button class="dugme dugme--ana" type="submit"><Ikon ad="ok" /><span>Arayın</span></button>
+  </div>
+</form>
+<style>
+  .ia { display: grid; gap: var(--b-2); max-width: 40rem; margin-top: var(--b-5); }
+  .ia__etiket { font-weight: 600; }
+  .ia__satir { display: flex; gap: var(--b-2); }
+  .ia__alan { flex: 1; min-width: 0; min-height: 3.25rem; padding: var(--b-3) var(--b-4); border: 1px solid var(--renk-cizgi); border-radius: var(--r-control); background: var(--renk-yuzey); color: var(--renk-murekkep); font: inherit; font-size: var(--boy-govde); }
+  .ia__alan:hover { border-color: var(--renk-turkuaz); }
+  .ia .dugme { flex: none; }
+  @media (max-width: 26rem) { .ia .dugme span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+</style>

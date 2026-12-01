@@ -1,0 +1,972 @@
+[
+  {
+    "slug": "ozluk-dosyasinda-hangi-belgeler-olur",
+    "baslik": "Özlük dosyasında hangi belgeler bulunur?",
+    "ozet": "İşveren her çalışan için bir özlük dosyası tutar. Bu yazı dosyada sık bulunan belgeleri ve dikkat edilecek noktaları anlatır.",
+    "kitle": ["isveren", "ik"],
+    "etiketler": ["özlük dosyası", "4857 sayılı iş kanunu", "personel dosyası"],
+    "bolumler": [
+      {
+        "baslik": "Özlük dosyası nedir?",
+        "paragraflar": [
+          "Özlük dosyası, bir çalışana ait belgelerin toplandığı dosyadır. 4857 sayılı İş Kanunu 75. madde bu dosyayı zorunlu tutar.",
+          "Kanuna göre dosyada çalışanın kimlik bilgileri olur. Kanunlar gereği düzenlenen her belge de dosyada saklanır. Yetkili memur isterse dosyayı gösterirsiniz."
+        ]
+      },
+      {
+        "baslik": "Dosyada sık bulunan belgeler",
+        "maddeler": [
+          "Kimlik bilgileri",
+          "İş sözleşmesi",
+          "SGK işe giriş bildirgesi",
+          "İşe giriş sağlık raporu",
+          "İSG eğitim belgeleri ve işe başlama eğitimi tutanağı",
+          "KKD teslim tutanakları",
+          "Diploma ya da mesleki belge",
+          "Yıllık izin kayıtları",
+          "Çalışanın imzaladığı aydınlatma metni",
+          "İşten ayrılışta çıkış belgeleri"
+        ]
+      },
+      {
+        "baslik": "Gereksiz belge toplamayın",
+        "paragraflar": [
+          "KVKK, verinin amaçla sınırlı olmasını ister. Yani işin gerektirmediği belgeyi istemeyin. Örneğin her çalışandan adli sicil kaydı istemek doğru olmayabilir.",
+          "Bir belgeyi istemeden önce şunu sorun: Bu belgeyi neden istiyorum? Cevap yoksa belgeyi istemeyin."
+        ]
+      },
+      {
+        "baslik": "Dosyayı düzenli tutma adımları",
+        "sirali": true,
+        "maddeler": [
+          "Her çalışan için ayrı dosya açın.",
+          "Belgeleri tarih sırasına koyun.",
+          "Sağlık belgelerini ayrı ve kilitli bölümde saklayın.",
+          "Dosyaya yalnız yetkili kişilerin ulaşmasını sağlayın.",
+          "Eksik belgeleri düzenli kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Gizlilik",
+        "paragraflar": [
+          "Kanun işverene bir görev daha verir. İşveren, çalışan hakkındaki bilgiyi dürüstlük kurallarına ve hukuka uygun kullanır. Çalışanın gizli kalmasında haklı çıkarı olan bilgiyi açıklamaz."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Özlük dosyası dijital tutulabilir mi?", "c": "Dijital tutabilirsiniz. Ama güvenlik önlemlerini almanız gerekir. Örneğin erişim yetkisi verin ve yedek alın." }
+    ],
+    "kaynaklar": [
+      { "ad": "4857 sayılı İş Kanunu, 75. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" }
+    ]
+  },
+  {
+    "slug": "ozluk-dosyasi-ne-kadar-saklanir",
+    "baslik": "Özlük dosyası ne kadar süre saklanır?",
+    "ozet": "Özlük dosyasının tek bir saklama süresi yoktur. Bu yazı farklı kanunlardaki süreleri ve saklama planı yapmayı anlatır.",
+    "kitle": ["isveren", "ik", "mali-musavir"],
+    "etiketler": ["özlük dosyası", "saklama süresi", "kvkk"],
+    "bolumler": [
+      {
+        "baslik": "Tek bir süre yok",
+        "paragraflar": [
+          "Özlük dosyasındaki belgeler farklı kanunlara bağlıdır. Her kanun kendi saklama süresini belirler. Bu yüzden belge türüne göre süre değişir.",
+          "KVKK da bir kural koyar. Veri, gerekli olan süre kadar saklanır. Süre bitince veri silinir, yok edilir ya da anonim hale getirilir."
+        ]
+      },
+      {
+        "baslik": "Bilinen bazı süreler",
+        "maddeler": [
+          "SGK ile ilgili defter, kayıt ve belgeler: ilgili yılı takip eden yıl başından itibaren 10 yıl",
+          "Çalışanın kişisel sağlık dosyası: işten ayrılıştan sonra en az 15 yıl",
+          "Vergi ve muhasebe belgeleri: kendi mevzuatındaki süre"
+        ]
+      },
+      {
+        "baslik": "Zamanaşımı da önemli",
+        "paragraflar": [
+          "Çalışan işten ayrıldıktan sonra dava açabilir. Bu durumda belgeler sizin kanıtınızdır. Bu yüzden zamanaşımı sürelerini de dikkate alın.",
+          "Hangi belgenin ne kadar saklanacağı karmaşık olabilir. Bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Saklama planı yapın",
+        "sirali": true,
+        "maddeler": [
+          "Özlük dosyasındaki belge türlerini listeleyin.",
+          "Her belgenin hangi kanuna bağlı olduğunu yazın.",
+          "Her belge için saklama süresini belirleyin.",
+          "Süreyi kişisel veri saklama ve imha politikanıza yazın.",
+          "Süresi dolan belgeleri düzenli olarak imha edin.",
+          "İmha işlemini kayıt altına alın."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Belgeyi süresiz saklasam olmaz mı?", "c": "KVKK gereğinden uzun saklamaya izin vermez. Amaç bitince veriyi silmeniz gerekir. Bu yüzden her belgeye bir süre koyun." }
+    ],
+    "kaynaklar": [
+      { "ad": "5510 sayılı Kanun, 86. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 7. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği", "url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.16924.pdf" }
+    ]
+  },
+  {
+    "slug": "calisan-aydinlatma-metni",
+    "baslik": "Çalışan aydınlatma metni nasıl hazırlanır?",
+    "ozet": "Çalışanın verisini işlerken onu bilgilendirmeniz gerekir. Bu yazı aydınlatma metninin içeriğini ve verilme adımlarını anlatır.",
+    "kitle": ["isveren", "ik"],
+    "etiketler": ["aydınlatma metni", "kvkk", "çalışan verisi"],
+    "bolumler": [
+      {
+        "baslik": "Aydınlatma yükümlülüğü nedir?",
+        "paragraflar": [
+          "6698 sayılı Kanun 10. madde bir yükümlülük getirir. Veri sorumlusu, veriyi alırken kişiyi bilgilendirir. Buna aydınlatma yükümlülüğü denir.",
+          "İşveren çalışanın verisini işler. Bu yüzden çalışanı bilgilendirmelidir. Bilgilendirme açık rızadan ayrı bir iştir."
+        ]
+      },
+      {
+        "baslik": "Metinde neler olur?",
+        "maddeler": [
+          "Veri sorumlusunun kimliği, yani şirketin adı",
+          "Verilerin hangi amaçla işlendiği",
+          "Verilerin kimlere ve hangi amaçla aktarılabileceği",
+          "Verilerin hangi yöntemle toplandığı",
+          "Verinin hangi hukuki sebeple işlendiği",
+          "Çalışanın 11. maddedeki hakları"
+        ]
+      },
+      {
+        "baslik": "Hazırlama adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanlardan hangi verileri topladığınızı listeleyin.",
+          "Her verinin amacını ve hukuki sebebini yazın.",
+          "Veriyi kimlerle paylaştığınızı yazın. Örneğin SGK ve mali müşavir.",
+          "Metni yalın ve anlaşılır bir dille yazın.",
+          "Metni işe girişte çalışana verin.",
+          "Verildiğini kanıtlayacak bir kayıt tutun."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Aydınlatma metnini açık rıza metniyle birleştirmek",
+          "Her işyeri için aynı hazır metni kullanmak",
+          "Metni değişikliklerde güncellememek"
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Çalışan aydınlatma metnini imzalamak zorunda mı?", "c": "Kanun imza şartı koymaz. Ama bilgilendirdiğinizi kanıtlamanız gerekir. Bu yüzden imza ya da başka bir kayıt alın." },
+      { "s": "Metin ne zaman verilir?", "c": "Veri alınırken verilir. Çalışan için en uygun zaman işe giriş anıdır." }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 10. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "KVKK hak ve yükümlülükler sayfası", "url": "https://www.kvkk.gov.tr/Icerik/4192/Kanun-Kapsamindaki-Hak-ve-Yukumlulukler" }
+    ]
+  },
+  {
+    "slug": "acik-riza-ne-zaman-gerekir",
+    "baslik": "Çalışandan açık rıza ne zaman alınmalıdır?",
+    "ozet": "Çalışan verilerinin çoğu açık rıza olmadan işlenebilir. Bu yazı açık rızanın ne zaman gerektiğini ve ne zaman gereksiz olduğunu anlatır.",
+    "kitle": ["isveren", "ik"],
+    "etiketler": ["açık rıza", "kvkk", "hukuki sebep"],
+    "bolumler": [
+      {
+        "baslik": "Açık rıza nedir?",
+        "paragraflar": [
+          "Açık rıza, kişinin bilerek ve özgür iradesiyle verdiği onaydır. Onay belli bir konuya ilişkin olur.",
+          "6698 sayılı Kanun 5. madde önce açık rızayı sayar. Ama aynı madde başka şartlar da sayar. Bu şartlardan biri varsa açık rıza gerekmez."
+        ]
+      },
+      {
+        "baslik": "Açık rıza gerekmeyen durumlar",
+        "maddeler": [
+          "Kanunda açıkça öngörülmesi. Örneğin SGK bildirimi.",
+          "Sözleşmenin kurulması ya da yerine getirilmesi. Örneğin ücret ödemesi.",
+          "İşverenin hukuki yükümlülüğü. Örneğin özlük dosyası tutmak.",
+          "Bir hakkın kurulması, kullanılması ya da korunması.",
+          "Çalışanın haklarına zarar vermeden işverenin meşru menfaati."
+        ]
+      },
+      {
+        "baslik": "Açık rıza gerekebilecek durumlar",
+        "maddeler": [
+          "Çalışanın fotoğrafını tanıtım için kullanmak",
+          "Yasal zorunluluk dışında biyometrik veri işlemek",
+          "Çalışan verisini kanunun izin vermediği bir amaçla kullanmak"
+        ]
+      },
+      {
+        "baslik": "Doğru yaklaşım",
+        "sirali": true,
+        "maddeler": [
+          "Her veri işleme için önce başka bir hukuki sebep arayın.",
+          "Başka sebep yoksa açık rıza isteyin.",
+          "Rızayı belli bir konu için isteyin.",
+          "Çalışana reddetme hakkı tanıyın.",
+          "Rızayı kayıt altına alın."
+        ]
+      },
+      {
+        "baslik": "Dikkat edin",
+        "paragraflar": [
+          "Başka bir sebep varken açık rıza istemek yanıltıcı olabilir. Çalışan rızasını geri alınca işlemi durdurmanız gerekir. Karmaşık durumda bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "İş sözleşmesine açık rıza maddesi koyabilir miyim?", "c": "Açık rıza özgür iradeyle verilmelidir. Sözleşmenin şartı yapılan rıza özgür sayılmayabilir. Rızayı ayrı bir belgeyle isteyin." }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 5. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "KVKK hak ve yükümlülükler sayfası", "url": "https://www.kvkk.gov.tr/Icerik/4192/Kanun-Kapsamindaki-Hak-ve-Yukumlulukler" }
+    ]
+  },
+  {
+    "slug": "saglik-verisi-ozel-nitelikli-veridir",
+    "baslik": "Çalışanın sağlık verisini nasıl işlemelisiniz?",
+    "ozet": "Sağlık verisi özel nitelikli kişisel veridir. Bu yazı sağlık raporlarını ve sağlık bilgilerini hangi kurallarla işleyeceğinizi anlatır.",
+    "kitle": ["isveren", "ik"],
+    "etiketler": ["sağlık verisi", "özel nitelikli veri", "kvkk"],
+    "bolumler": [
+      {
+        "baslik": "Özel nitelikli veri nedir?",
+        "paragraflar": [
+          "Bazı veriler kişiye ciddi zarar verebilir. Kanun bu verilere özel nitelikli kişisel veri der. Sağlık verisi bunlardan biridir.",
+          "6698 sayılı Kanun 6. madde bu verilerin işlenmesini yasaklar. Ama aynı madde bazı istisnalar sayar."
+        ]
+      },
+      {
+        "baslik": "İşveren hangi durumda işleyebilir?",
+        "paragraflar": [
+          "2024 yılında kanun değişti. Artık şu durumda açık rıza gerekmez: İstihdam, iş sağlığı ve güvenliği ya da sosyal güvenlik alanında hukuki bir yükümlülük olması.",
+          "Örneğin işe giriş sağlık raporu bir İSG yükümlülüğüdür. Rapor almak için açık rıza gerekmez. İstirahat raporunu işlemek de sosyal güvenlik yükümlülüğüdür."
+        ]
+      },
+      {
+        "baslik": "Ek önlemler",
+        "maddeler": [
+          "Sağlık verisini ayrı bir dosyada saklayın.",
+          "Dosyaya yalnız gerekli kişiler ulaşsın.",
+          "Dijital kayıtları şifreleyin.",
+          "Sağlık verisine kimin eriştiğini kayıt altına alın.",
+          "Sağlık verisini e-posta ile açık olarak göndermeyin."
+        ]
+      },
+      {
+        "baslik": "Kurulun yeterli önlemleri",
+        "paragraflar": [
+          "Kanun, özel nitelikli veri için Kurulun belirlediği yeterli önlemleri ister. Bu önlemleri KVKK sitesinden okuyun. İş güvenliği uzmanınız ve işyeri hekiminizle birlikte uygulayın."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Yöneticiye çalışanın hastalığını söyleyebilir miyim?", "c": "Yalnız iş için gereken bilgiyi verin. Örneğin çalışanın raporlu olduğunu söyleyebilirsiniz. Hastalığın türünü söylemeyin." },
+      { "s": "Sağlık raporunun bir kopyasını tüm İK ekibi görebilir mi?", "c": "Hayır. Yalnız bu işle görevli kişiler görmelidir. Erişimi kişi bazında sınırlayın." }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 6. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 15. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5" }
+    ]
+  },
+  {
+    "slug": "aday-cvleri-ne-yapilmali",
+    "baslik": "İş başvurusunda gelen CV'leri ne yapmalısınız?",
+    "ozet": "Aday CV'leri kişisel veri içerir. Bu yazı CV'leri nasıl alacağınızı, saklayacağınızı ve sileceğinizi anlatır.",
+    "kitle": ["isveren", "ik"],
+    "etiketler": ["aday cv", "işe alım", "kvkk"],
+    "bolumler": [
+      {
+        "baslik": "CV neden önemli?",
+        "paragraflar": [
+          "CV'de adayın adı, telefonu ve adresi olur. Eğitim ve iş geçmişi de olur. Bunların hepsi kişisel veridir.",
+          "Adayı işe almasanız bile bu verilerin sorumlusu sizsiniz. Bu yüzden CV'leri dikkatle yönetin."
+        ]
+      },
+      {
+        "baslik": "CV alırken",
+        "sirali": true,
+        "maddeler": [
+          "İlanda yalnız gereken bilgileri isteyin.",
+          "Adaya aydınlatma metni sunun. Örneğin başvuru sayfasına ekleyin.",
+          "Fotoğraf, din ya da sağlık bilgisi istemeyin.",
+          "CV'leri tek bir güvenli yerde toplayın.",
+          "CV'lere yalnız işe alım ekibi ulaşsın."
+        ]
+      },
+      {
+        "baslik": "Ne kadar saklanır?",
+        "paragraflar": [
+          "Kanun CV için kesin bir süre yazmaz. Veriyi amaç için gereken süre kadar saklarsınız. İşe alım bitince amaç çoğu zaman sona erer.",
+          "Adayı ileride başka bir iş için düşünebilirsiniz. Bu durumda adaya bunu söyleyin. Saklama süresini politikanıza yazın."
+        ]
+      },
+      {
+        "baslik": "Silme adımları",
+        "sirali": true,
+        "maddeler": [
+          "Saklama süresi dolan CV'leri belirleyin.",
+          "E-posta kutusundaki ekleri de silin.",
+          "Kâğıt CV'leri imha edin.",
+          "İmha işlemini kayda geçirin."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Aday CV'sinin silinmesini isterse ne yapmalıyım?", "c": "Talebi en geç otuz gün içinde sonuçlandırın. Saklamanız için bir sebep yoksa CV'yi silin ve adaya bildirin." },
+      { "s": "Kendiliğinden gelen CV'leri ne yapmalıyım?", "c": "Açık pozisyonunuz yoksa saklamanız için sebep olmayabilir. Bu CV'leri de politikanıza göre silin." }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "KVKK hak ve yükümlülükler sayfası", "url": "https://www.kvkk.gov.tr/Icerik/4192/Kanun-Kapsamindaki-Hak-ve-Yukumlulukler" }
+    ]
+  },
+  {
+    "slug": "kamera-ile-izleme-ve-kvkk",
+    "baslik": "İşyerinde kamera ile izleme yaparken nelere dikkat etmelisiniz?",
+    "ozet": "Kamera görüntüsü kişisel veridir. Bu yazı işyerinde kamera kullanırken aydınlatma, yer seçimi ve saklama kurallarını anlatır.",
+    "kitle": ["isveren", "ik"],
+    "etiketler": ["kamera", "güvenlik kamerası", "kvkk"],
+    "bolumler": [
+      {
+        "baslik": "Kamera görüntüsü kişisel veridir",
+        "paragraflar": [
+          "Kamera, kişinin görüntüsünü kaydeder. Görüntüden kişi tanınabilir. Bu yüzden kamera kaydı kişisel veridir.",
+          "Kamerayı genellikle güvenlik için kullanırsınız. Bu amaç meşru olabilir. Ama ölçülü olmanız gerekir."
+        ]
+      },
+      {
+        "baslik": "Kamera koyarken",
+        "sirali": true,
+        "maddeler": [
+          "Kameranın amacını yazılı olarak belirleyin.",
+          "Kamerayı yalnız amaca uygun yerlere koyun.",
+          "Kamera alanlarına bilgilendirme yazısı asın.",
+          "Çalışanları ve ziyaretçileri aydınlatma metniyle bilgilendirin.",
+          "Kayıtlara erişecek kişileri belirleyin.",
+          "Kayıtların saklama süresini belirleyin."
+        ]
+      },
+      {
+        "baslik": "Kamera koymamanız gereken yerler",
+        "maddeler": [
+          "Tuvaletler",
+          "Soyunma odaları",
+          "Dinlenme ve namaz alanları gibi özel alanlar",
+          "Çalışanın kişisel ekranını yakından gösteren açılar"
+        ]
+      },
+      {
+        "baslik": "Ses kaydı",
+        "paragraflar": [
+          "Ses kaydı, görüntüye göre daha çok bilgi verir. Bu yüzden ses kaydı ayrı bir risk taşır. Ses kaydı yapmadan önce bir iş hukuku avukatına danışın."
+        ]
+      },
+      {
+        "baslik": "Kayıtların güvenliği",
+        "paragraflar": [
+          "Kayıt cihazını kilitli bir yerde tutun. Kayıtlara şifreyle erişilsin. Süresi dolan kayıtları silin."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Çalışan kamera kaydının bir kopyasını isteyebilir mi?", "c": "Çalışan kendi verisi hakkında bilgi isteyebilir. Talebi otuz gün içinde sonuçlandırın. Başka kişilerin görüntüsünü korumak için dikkatli olun." }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "KVKK hak ve yükümlülükler sayfası", "url": "https://www.kvkk.gov.tr/Icerik/4192/Kanun-Kapsamindaki-Hak-ve-Yukumlulukler" }
+    ]
+  },
+  {
+    "slug": "calisan-e-postasi-ve-kvkk",
+    "baslik": "Çalışanın kurumsal e-postasını inceleyebilir misiniz?",
+    "ozet": "Kurumsal e-posta işverenin aracıdır ama içinde kişisel veri olabilir. Bu yazı e-posta denetiminde dikkat edilecek kuralları anlatır.",
+    "kitle": ["isveren", "ik"],
+    "etiketler": ["kurumsal e-posta", "çalışan denetimi", "kvkk"],
+    "bolumler": [
+      {
+        "baslik": "Sorun nerede?",
+        "paragraflar": [
+          "Kurumsal e-posta iş için verilir. İşveren bu hesabı kontrol etmek isteyebilir. Ama e-postada kişisel bilgiler de bulunabilir.",
+          "Bu konu hem KVKK'yı hem de özel hayatın gizliliğini ilgilendirir. Bu yüzden önceden açık bir kural koymanız gerekir."
+        ]
+      },
+      {
+        "baslik": "Önceden yapmanız gerekenler",
+        "sirali": true,
+        "maddeler": [
+          "Yazılı bir e-posta ve bilgi sistemleri politikası hazırlayın.",
+          "Kurumsal e-postanın yalnız iş için kullanılacağını yazın.",
+          "Hangi durumlarda inceleme yapılabileceğini yazın.",
+          "Politikayı çalışanlara duyurun ve imza alın.",
+          "Aydınlatma metnine bu işlemi ekleyin."
+        ]
+      },
+      {
+        "baslik": "İnceleme yaparken",
+        "maddeler": [
+          "İncelemeyi yalnız belirli bir amaç için yapın.",
+          "İncelemeyi amaçla sınırlı tutun.",
+          "Özel olduğu açık iletileri açmayın.",
+          "İncelemeyi yetkili ve az sayıda kişi yapsın.",
+          "Yapılan incelemeyi kayıt altına alın."
+        ]
+      },
+      {
+        "baslik": "Kişisel e-posta hesapları",
+        "paragraflar": [
+          "Çalışanın kişisel e-posta hesabı ona aittir. Bu hesaba girmeyin. Şirket bilgisayarında açık kalmış olsa da girmeyin."
+        ]
+      },
+      {
+        "baslik": "Dikkat edin",
+        "paragraflar": [
+          "Bu konu mahkeme kararlarıyla şekillenir. Her olayın koşulları farklıdır. İnceleme yapmadan önce bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 4. ve 5. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "4857 sayılı İş Kanunu, 75. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5" }
+    ]
+  },
+  {
+    "slug": "verbis-kaydi-kimler-icin-zorunlu",
+    "baslik": "VERBİS kaydı kimler için zorunludur?",
+    "ozet": "VERBİS, veri sorumlularının kayıt olduğu sistemdir. Bu yazı kayıt zorunluluğunun mantığını ve istisnaları anlatır.",
+    "kitle": ["isveren", "girisimci", "mali-musavir"],
+    "etiketler": ["verbis", "veri sorumluları sicili", "kvkk"],
+    "bolumler": [
+      {
+        "baslik": "VERBİS nedir?",
+        "paragraflar": [
+          "VERBİS, Veri Sorumluları Sicil Bilgi Sistemidir. 6698 sayılı Kanun 16. madde bu sicili düzenler.",
+          "Kanuna göre veri işleyen kişiler veri işlemeye başlamadan önce sicile kaydolur. Ama Kurul bu kurala istisna getirebilir."
+        ]
+      },
+      {
+        "baslik": "İstisnanın mantığı",
+        "paragraflar": [
+          "Kurul, küçük işletmeleri kayıttan muaf tutar. Bunun için yıllık çalışan sayısına ve yıllık mali bilanço toplamına bakar. Ana işi özel nitelikli veri işlemek olanlar için ayrı kurallar vardır.",
+          "Kurul bu sınırları birkaç kez değiştirdi. Bu yüzden eski bilgilere güvenmeyin. Güncel sınırı KVKK sitesinden kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Kontrol adımları",
+        "sirali": true,
+        "maddeler": [
+          "Yıllık çalışan sayınızı hesaplayın.",
+          "Yıllık mali bilanço toplamınızı mali müşavirinizden öğrenin.",
+          "Ana işinizin özel nitelikli veri işlemek olup olmadığını belirleyin.",
+          "Kurulun güncel kararlarını KVKK sitesinde okuyun.",
+          "Zorunluysa VERBİS'e kaydolun."
+        ]
+      },
+      {
+        "baslik": "Muaf olsanız da",
+        "maddeler": [
+          "Aydınlatma yükümlülüğünüz sürer.",
+          "Veri güvenliği önlemlerini almanız gerekir.",
+          "Kişilerin başvurularını cevaplamanız gerekir.",
+          "Veri ihlalini bildirmeniz gerekir."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Kayıt olunca ne bildirilir?", "c": "Kanun bazı bilgileri sayar. Örneğin verinin işleme amacı, veri grupları ve aktarılan alıcılar bildirilir." }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 16. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "VERBİS", "url": "https://verbis.kvkk.gov.tr/" }
+    ]
+  },
+  {
+    "slug": "veri-sorumlusu-kimdir",
+    "baslik": "Veri sorumlusu kimdir, veri işleyenden farkı nedir?",
+    "ozet": "KVKK'da her işin bir sorumlusu vardır. Bu yazı veri sorumlusunu, veri işleyeni ve işverenin rolünü örneklerle anlatır.",
+    "kitle": ["isveren", "ik", "girisimci"],
+    "etiketler": ["veri sorumlusu", "veri işleyen", "kvkk"],
+    "bolumler": [
+      {
+        "baslik": "Veri sorumlusu",
+        "paragraflar": [
+          "Veri sorumlusu, verinin neden ve nasıl işleneceğine karar veren kişidir. Kişi bir şirket de olabilir. Verinin tutulduğu sistemi kurmak ve yönetmek de ona aittir.",
+          "Çalışan verileri için veri sorumlusu çoğu zaman işveren şirkettir. İK müdürü şirket adına çalışır. Veri sorumlusu kişi olarak İK müdürü değildir."
+        ]
+      },
+      {
+        "baslik": "Veri işleyen",
+        "paragraflar": [
+          "Veri işleyen, veriyi veri sorumlusu adına işleyen kişidir. Kendi amacı için işlemez. Veri sorumlusunun talimatına uyar.",
+          "Örneğin bordro yazılımı firması ya da bulut sağlayıcısı veri işleyen olabilir. Rolü sözleşme ve gerçek iş birlikte belirler."
+        ]
+      },
+      {
+        "baslik": "Neden önemli?",
+        "maddeler": [
+          "Aydınlatma yükümlülüğü veri sorumlusundadır.",
+          "VERBİS kaydı veri sorumlusunun işidir.",
+          "Başvuruları veri sorumlusu cevaplar.",
+          "Veri ihlalini veri sorumlusu bildirir.",
+          "Veri işleyenin hatasından veri sorumlusu da birlikte sorumludur."
+        ]
+      },
+      {
+        "baslik": "Yapmanız gerekenler",
+        "sirali": true,
+        "maddeler": [
+          "Verilerinizi işleyen dış firmaları listeleyin.",
+          "Her firmanın rolünü belirleyin.",
+          "Veri işleyenlerle yazılı sözleşme yapın.",
+          "Sözleşmeye güvenlik önlemlerini yazın.",
+          "Firmaları zaman zaman denetleyin."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Mali müşavir veri işleyen mi?", "c": "Bu konu tartışmalıdır. Mali müşavirin kendi yasal yükümlülükleri vardır. Rolü sözleşmeye ve işin niteliğine göre değerlendirin." }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 3. ve 12. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "KVKK hak ve yükümlülükler sayfası", "url": "https://www.kvkk.gov.tr/Icerik/4192/Kanun-Kapsamindaki-Hak-ve-Yukumlulukler" }
+    ]
+  },
+  {
+    "slug": "veri-ihlali-olunca-ne-yapilir",
+    "baslik": "Çalışan verileri sızarsa ne yapmalısınız?",
+    "ozet": "Veri ihlalini öğrenince 72 saat içinde Kurula bildirmeniz gerekir. Bu yazı ihlal anında yapılacakları sırayla anlatır.",
+    "kitle": ["isveren", "ik"],
+    "etiketler": ["veri ihlali", "72 saat", "kvkk"],
+    "bolumler": [
+      {
+        "baslik": "Veri ihlali nedir?",
+        "paragraflar": [
+          "Veri ihlali, kişisel verinin kanuni olmayan yollarla başkalarının eline geçmesidir. Örneğin bordro dosyası yanlış kişiye e-postayla gidebilir. Şirket bilgisayarı çalınabilir.",
+          "6698 sayılı Kanun 12. madde bu durumu düzenler. Veri sorumlusu ihlali en kısa sürede ilgili kişiye ve Kurula bildirir."
+        ]
+      },
+      {
+        "baslik": "72 saat kuralı",
+        "paragraflar": [
+          "Kurul, en kısa süreyi 72 saat olarak yorumlar. Süre, ihlali öğrendiğiniz andan başlar. İhlalin olduğu andan başlamaz.",
+          "72 saat içinde bildiremezseniz yine bildirin. Bu durumda gecikmenin nedenini de açıklayın."
+        ]
+      },
+      {
+        "baslik": "Adım adım yapılacaklar",
+        "sirali": true,
+        "maddeler": [
+          "İhlali durdurun. Örneğin hesabın şifresini değiştirin.",
+          "İhlali öğrendiğiniz saati kayda geçirin.",
+          "Hangi verilerin ve kimlerin etkilendiğini belirleyin.",
+          "KVKK sitesindeki veri ihlali bildirim formunu doldurun.",
+          "Kurula 72 saat içinde bildirim yapın.",
+          "Etkilenen çalışanları da bilgilendirin.",
+          "İhlalin nedenini inceleyin ve önlem alın."
+        ]
+      },
+      {
+        "baslik": "Hazırlıklı olun",
+        "maddeler": [
+          "Bir veri ihlali müdahale planı hazırlayın.",
+          "İhlali kimin yöneteceğini önceden belirleyin.",
+          "Çalışanlara şüpheli durumu hemen bildirmelerini söyleyin."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Küçük bir hata da bildirilir mi?", "c": "Kişisel veri yetkisiz birinin eline geçtiyse bu bir ihlal olabilir. Emin değilseniz bir iş hukuku avukatına ya da KVKK uzmanına danışın." }
+    ],
+    "kaynaklar": [
+      { "ad": "KVKK veri ihlali bildirimi", "url": "https://www.kvkk.gov.tr/Icerik/5362/Veri-Ihlali-Bildirimi" },
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 12. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" }
+    ]
+  },
+  {
+    "slug": "eski-calisan-verilerini-silmek",
+    "baslik": "Eski çalışanların verilerini ne zaman silmelisiniz?",
+    "ozet": "Çalışan ayrılınca bazı veriler saklanır, bazıları silinir. Bu yazı silme, yok etme ve anonim hale getirme işini anlatır.",
+    "kitle": ["isveren", "ik", "mali-musavir"],
+    "etiketler": ["veri silme", "eski çalışan", "kvkk"],
+    "bolumler": [
+      {
+        "baslik": "Kanun ne der?",
+        "paragraflar": [
+          "6698 sayılı Kanun 7. madde bir kural koyar. Veriyi işleme sebebi ortadan kalkarsa veri silinir, yok edilir ya da anonim hale getirilir.",
+          "Veri sorumlusu bu işi kendiliğinden yapar. Çalışan isterse de yapar."
+        ]
+      },
+      {
+        "baslik": "Üç yöntem",
+        "maddeler": [
+          "Silme: Veriye ilgili kişilerin artık ulaşamaması",
+          "Yok etme: Verinin hiç kimse tarafından geri getirilememesi",
+          "Anonim hale getirme: Verinin artık bir kişiyle eşleştirilememesi"
+        ]
+      },
+      {
+        "baslik": "Çalışan ayrılınca",
+        "paragraflar": [
+          "Bazı belgeleri kanun gereği saklarsınız. Örneğin SGK belgeleri ilgili yılı takip eden yıl başından itibaren 10 yıl saklanır. Kişisel sağlık dosyası en az 15 yıl saklanır.",
+          "Bazı verilerin ise artık bir amacı kalmaz. Örneğin çalışanın acil durumda aranacak yakınının telefonu böyledir. Bu verileri silin."
+        ]
+      },
+      {
+        "baslik": "Adım adım silme",
+        "sirali": true,
+        "maddeler": [
+          "Ayrılan çalışanın verilerini listeleyin.",
+          "Her veri için saklama süresini belirleyin.",
+          "Amacı kalmayan verileri silin.",
+          "Yazılım hesaplarını ve erişimleri kapatın.",
+          "Süresi dolan belgeleri periyodik imhaya alın.",
+          "Silme işlemini kayıt altına alın."
+        ]
+      },
+      {
+        "baslik": "Kayıt tutun",
+        "paragraflar": [
+          "Silme işlemini kanıtlamanız gerekebilir. Bu yüzden ne zaman, neyi ve nasıl sildiğinizi yazın. Kayıtları kişisel veri saklama ve imha politikanıza uygun tutun."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Eski çalışan verisinin silinmesini isterse ne yapmalıyım?", "c": "Talebi otuz gün içinde sonuçlandırın. Kanun gereği saklamanız gereken veriyi silmeyin. Bunu çalışana gerekçesiyle bildirin." }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 7. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "5510 sayılı Kanun, 86. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5" }
+    ]
+  },
+  {
+    "slug": "bordro-verisini-mali-musavirle-paylasmak",
+    "baslik": "Bordro verisini mali müşavirle paylaşırken nelere dikkat etmelisiniz?",
+    "ozet": "Bordro için çalışan verisini mali müşavire vermeniz gerekir. Bu yazı paylaşımı güvenli ve KVKK'ya uygun yapmayı anlatır.",
+    "kitle": ["isveren", "ik", "mali-musavir"],
+    "etiketler": ["bordro", "mali müşavir", "veri aktarımı"],
+    "bolumler": [
+      {
+        "baslik": "Paylaşım neden gerekli?",
+        "paragraflar": [
+          "Mali müşavir bordroyu hazırlar. SGK ve vergi bildirimlerini yapar. Bu iş için çalışanın kimlik, ücret ve gün bilgisine ihtiyaç duyar.",
+          "Bu paylaşım bir veri aktarımıdır. Aktarım, kanunun saydığı bir hukuki sebebe dayanmalıdır. Örneğin hukuki yükümlülük ya da sözleşmenin yerine getirilmesi."
+        ]
+      },
+      {
+        "baslik": "Aydınlatma metnine yazın",
+        "paragraflar": [
+          "Çalışanın verisini mali müşavirle paylaştığınızı aydınlatma metnine yazın. Çalışan verisinin kime gittiğini bilmelidir."
+        ]
+      },
+      {
+        "baslik": "Güvenli paylaşım",
+        "maddeler": [
+          "Yalnız bordro için gereken veriyi gönderin.",
+          "Dosyaları şifreli gönderin.",
+          "Şifreyi dosyayla aynı e-postada göndermeyin.",
+          "Mümkünse güvenli bir paylaşım sistemi kullanın.",
+          "Sağlık raporunun yalnız gereken bilgisini paylaşın."
+        ]
+      },
+      {
+        "baslik": "Sözleşme yapın",
+        "sirali": true,
+        "maddeler": [
+          "Mali müşavirle yazılı bir hizmet sözleşmesi yapın.",
+          "Sözleşmeye gizlilik ve veri güvenliği maddesi ekleyin.",
+          "Hizmet bitince verilerin ne olacağını yazın.",
+          "Bir ihlal olursa hemen haber verilmesini isteyin."
+        ]
+      },
+      {
+        "baslik": "Ortak sorumluluk",
+        "paragraflar": [
+          "Kanuna göre veri başkası tarafından işlenirse güvenlik önlemlerinden birlikte sorumlu olursunuz. Bu yüzden mali müşavirinizin önlemlerini sorun."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Mali müşavir için çalışandan açık rıza almalı mıyım?", "c": "Bordro ve SGK bildirimi kanuni yükümlülüktür. Bu yüzden çoğu durumda açık rıza gerekmez. Aydınlatma yine de gereklidir." }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 5., 8. ve 12. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "KVKK hak ve yükümlülükler sayfası", "url": "https://www.kvkk.gov.tr/Icerik/4192/Kanun-Kapsamindaki-Hak-ve-Yukumlulukler" }
+    ]
+  },
+  {
+    "slug": "referans-sorgulama-ve-kvkk",
+    "baslik": "Aday için referans sorgulaması nasıl yapılır?",
+    "ozet": "Adayın eski işvereninden bilgi almak kişisel veri işlemektir. Bu yazı referans sorgulamasını KVKK'ya uygun yapmayı anlatır.",
+    "kitle": ["isveren", "ik"],
+    "etiketler": ["referans sorgulama", "işe alım", "kvkk"],
+    "bolumler": [
+      {
+        "baslik": "Referans sorgulaması nedir?",
+        "paragraflar": [
+          "Referans sorgulamasında aday hakkında başkasından bilgi alırsınız. Bu kişi genellikle adayın eski yöneticisidir.",
+          "Aldığınız bilgi adayın kişisel verisidir. Bilgiyi veren eski işveren de veri paylaşmış olur. Bu yüzden iki taraf da dikkatli olmalıdır."
+        ]
+      },
+      {
+        "baslik": "Doğru yöntem",
+        "sirali": true,
+        "maddeler": [
+          "Adaydan referans kişilerin adını isteyin.",
+          "Adaya referans sorgulaması yapacağınızı söyleyin.",
+          "Yalnız adayın verdiği kişileri arayın.",
+          "Yalnız işle ilgili sorular sorun.",
+          "Aldığınız bilgiyi yazılı ve kısa not edin.",
+          "İşe alım bitince notları saklama politikanıza göre silin."
+        ]
+      },
+      {
+        "baslik": "Sormamanız gerekenler",
+        "maddeler": [
+          "Adayın sağlık durumu",
+          "Adayın dini, siyasi görüşü ya da sendika üyeliği",
+          "Adayın ailesi ve özel hayatı",
+          "İşle ilgisi olmayan kişisel konular"
+        ]
+      },
+      {
+        "baslik": "Eski işveren olarak bilgi verirken",
+        "paragraflar": [
+          "Biri sizden eski çalışanınız hakkında bilgi isteyebilir. Bilgi vermeden önce eski çalışanın bundan haberi olduğundan emin olun. Yalnız işle ilgili ve doğru bilgi verin."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Adayın haberi olmadan sorgulama yapabilir miyim?", "c": "Bu yöntem KVKK açısından risklidir. Adayı önceden bilgilendirin. Karmaşık durumda bir iş hukuku avukatına danışın." }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 4. ve 10. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "4857 sayılı İş Kanunu, 75. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5" }
+    ]
+  },
+  {
+    "slug": "parmak-izi-ile-giris-cikis",
+    "baslik": "Parmak izi ile giriş çıkış sistemi KVKK'ya uygun mu?",
+    "ozet": "Parmak izi biyometrik veridir ve özel nitelikli sayılır. Bu yazı parmak izi sistemi kurmadan önce düşünmeniz gerekenleri anlatır.",
+    "kitle": ["isveren", "ik"],
+    "etiketler": ["parmak izi", "biyometrik veri", "pdks"],
+    "bolumler": [
+      {
+        "baslik": "Parmak izi neden özel?",
+        "paragraflar": [
+          "Parmak izi kişiyi kesin olarak tanır. Değiştirilemez. Sızarsa zararı kalıcı olabilir.",
+          "6698 sayılı Kanun 6. madde biyometrik veriyi özel nitelikli sayar. Bu verilerin işlenmesi kural olarak yasaktır. Kanun yalnız sayılan istisnalarda izin verir."
+        ]
+      },
+      {
+        "baslik": "Hangi istisna uyar?",
+        "paragraflar": [
+          "Giriş çıkış takibi için parmak izi kullanmak çoğu zaman yasal bir zorunluluk değildir. Bu yüzden hukuki yükümlülük istisnası genellikle uymaz.",
+          "Bu durumda çoğu zaman açık rıza gerekir. Açık rıza özgür olmalıdır. Çalışan reddederse ona başka bir yöntem sunun. Örneğin kartlı geçiş."
+        ]
+      },
+      {
+        "baslik": "Kurmadan önce sorun",
+        "maddeler": [
+          "Aynı amaca kartla ya da şifreyle ulaşabilir miyim?",
+          "Parmak izi gerçekten gerekli mi?",
+          "Çalışan reddederse ne sunacağım?",
+          "Veri nerede ve nasıl saklanacak?"
+        ]
+      },
+      {
+        "baslik": "Kurarsanız yapılacaklar",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanlara aydınlatma metni verin.",
+          "Ayrı bir belgeyle açık rıza isteyin.",
+          "Rıza vermeyenlere başka bir yöntem sunun.",
+          "Kurulun yeterli önlemlerini uygulayın.",
+          "Çalışan ayrılınca verisini silin."
+        ]
+      },
+      {
+        "baslik": "Dikkat edin",
+        "paragraflar": [
+          "Kurul bu konuda kararlar verdi. Kararları KVKK sitesinden okuyun. Sistemi kurmadan önce bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 6. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "KVKK hak ve yükümlülükler sayfası", "url": "https://www.kvkk.gov.tr/Icerik/4192/Kanun-Kapsamindaki-Hak-ve-Yukumlulukler" }
+    ]
+  },
+  {
+    "slug": "calisan-kvkk-basvurusu-30-gun",
+    "baslik": "Çalışan verileri hakkında bilgi isterse ne yapmalısınız?",
+    "ozet": "Çalışan kendi verisi hakkında size başvurabilir. Bu yazı çalışanın haklarını ve 30 günlük cevap süresini anlatır.",
+    "kitle": ["isveren", "ik"],
+    "etiketler": ["ilgili kişi başvurusu", "30 gün", "kvkk"],
+    "bolumler": [
+      {
+        "baslik": "Çalışanın hakları",
+        "paragraflar": [
+          "6698 sayılı Kanun 11. madde kişiye bazı haklar verir. Bu kişiye ilgili kişi denir. Çalışan da bir ilgili kişidir."
+        ],
+        "maddeler": [
+          "Verisinin işlenip işlenmediğini öğrenmek",
+          "İşlenmişse bilgi istemek",
+          "İşleme amacını öğrenmek",
+          "Verinin kimlere aktarıldığını öğrenmek",
+          "Yanlış verinin düzeltilmesini istemek",
+          "Şartlar varsa verinin silinmesini istemek",
+          "Zarar görürse giderilmesini istemek"
+        ]
+      },
+      {
+        "baslik": "Cevap süresi",
+        "paragraflar": [
+          "Kanun 13. maddeye göre başvuruyu en geç otuz gün içinde sonuçlandırırsınız. Cevap kural olarak ücretsizdir."
+        ]
+      },
+      {
+        "baslik": "Başvuruyu cevaplama adımları",
+        "sirali": true,
+        "maddeler": [
+          "Başvurunun geldiği tarihi kayda geçirin.",
+          "Başvuranın kimliğini doğrulayın.",
+          "İstenen bilgiyi ilgili birimlerden toplayın.",
+          "Talebi kabul ya da gerekçeli olarak ret edin.",
+          "Cevabı yazılı olarak otuz gün içinde verin.",
+          "Başvuruyu ve cevabı saklayın."
+        ]
+      },
+      {
+        "baslik": "Cevap vermezseniz",
+        "paragraflar": [
+          "Çalışan cevaptan memnun kalmazsa Kurula şikâyette bulunabilir. Süre içinde cevap vermezseniz de şikâyet edebilir. Bu yüzden başvuruları takip edin."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Başvuru sözlü yapılabilir mi?", "c": "Kanun yazılı başvuruyu ya da Kurulun belirlediği yöntemleri sayar. Başvuru yöntemlerini aydınlatma metninizde açıkça yazın." }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 11. ve 13. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "KVKK hak ve yükümlülükler sayfası", "url": "https://www.kvkk.gov.tr/Icerik/4192/Kanun-Kapsamindaki-Hak-ve-Yukumlulukler" }
+    ]
+  },
+  {
+    "slug": "ozluk-dosyasini-guvenli-saklamak",
+    "baslik": "Özlük dosyasını nasıl güvenli saklarsınız?",
+    "ozet": "KVKK, verileri korumak için teknik ve idari önlem ister. Bu yazı kâğıt ve dijital özlük dosyaları için pratik önlemleri anlatır.",
+    "kitle": ["isveren", "ik"],
+    "etiketler": ["veri güvenliği", "özlük dosyası", "kvkk"],
+    "bolumler": [
+      {
+        "baslik": "Kanunun istediği",
+        "paragraflar": [
+          "6698 sayılı Kanun 12. madde veri sorumlusuna görev verir. Veri sorumlusu verinin hukuka aykırı işlenmesini önler. Verinin yetkisiz kişilerce görülmesini de önler.",
+          "Bunun için teknik ve idari önlem alırsınız. Teknik önlem araçla ilgilidir. İdari önlem kural ve süreçle ilgilidir."
+        ]
+      },
+      {
+        "baslik": "Kâğıt dosyalar için",
+        "maddeler": [
+          "Dosyaları kilitli dolapta saklayın.",
+          "Anahtarı yalnız yetkili kişide tutun.",
+          "Sağlık belgelerini ayrı bölümde saklayın.",
+          "Dosyaları masada açık bırakmayın.",
+          "İmha edilecek belgeleri kâğıt imha makinesinden geçirin."
+        ]
+      },
+      {
+        "baslik": "Dijital dosyalar için",
+        "maddeler": [
+          "Her kullanıcıya yalnız gereken yetkiyi verin.",
+          "Güçlü şifre ve iki adımlı doğrulama kullanın.",
+          "Düzenli yedek alın.",
+          "Erişim kayıtlarını tutun.",
+          "Ayrılan çalışanın erişimini hemen kapatın."
+        ]
+      },
+      {
+        "baslik": "İdari önlemler",
+        "sirali": true,
+        "maddeler": [
+          "Kişisel veri politikası yazın.",
+          "İK çalışanlarıyla gizlilik taahhüdü imzalayın.",
+          "Çalışanlara KVKK eğitimi verin.",
+          "Önlemleri yılda en az bir kez gözden geçirin."
+        ]
+      },
+      {
+        "baslik": "Gizlilik görevi devam eder",
+        "paragraflar": [
+          "Verilere erişen kişiler bu bilgileri başkasına açıklayamaz. Bu görev işten ayrıldıktan sonra da sürer."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu, 12. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "4857 sayılı İş Kanunu, 75. madde", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5" }
+    ]
+  },
+  {
+    "slug": "ik-icin-kvkk-kontrol-listesi",
+    "baslik": "İK birimi için KVKK kontrol listesi",
+    "ozet": "İK, şirketteki en çok kişisel veriyi işleyen birimdir. Bu yazı İK'nın düzenli kontrol etmesi gereken KVKK maddelerini listeler.",
+    "kitle": ["ik", "isveren", "mali-musavir"],
+    "etiketler": ["kvkk uyumu", "insan kaynakları", "kontrol listesi"],
+    "bolumler": [
+      {
+        "baslik": "Neden kontrol listesi?",
+        "paragraflar": [
+          "İK, adaydan emekliye kadar birçok veri işler. Kimlik, ücret, sağlık ve aile bilgisi bunlardan bazılarıdır.",
+          "Bu kadar çok veride bir adımı unutmak kolaydır. Kontrol listesi unutmayı önler."
+        ]
+      },
+      {
+        "baslik": "İşe alım",
+        "maddeler": [
+          "Başvuru formunda yalnız gereken bilgi isteniyor mu?",
+          "Adaylara aydınlatma metni sunuluyor mu?",
+          "CV'lerin saklama süresi belirli mi?"
+        ]
+      },
+      {
+        "baslik": "Çalışma süresince",
+        "maddeler": [
+          "Her çalışana aydınlatma metni verildi mi?",
+          "Açık rıza yalnız gerekli yerde mi isteniyor?",
+          "Sağlık verileri ayrı ve güvenli mi saklanıyor?",
+          "Dış firmalarla veri sözleşmesi var mı?",
+          "Kamera ve e-posta için yazılı politika var mı?"
+        ]
+      },
+      {
+        "baslik": "İşten ayrılış",
+        "maddeler": [
+          "Ayrılan çalışanın erişimleri kapatıldı mı?",
+          "Amacı kalmayan veriler silindi mi?",
+          "Saklanan veriler için süre belirlendi mi?"
+        ]
+      },
+      {
+        "baslik": "Genel",
+        "sirali": true,
+        "maddeler": [
+          "VERBİS kaydı gerekip gerekmediğini kontrol edin.",
+          "Veri ihlali müdahale planını hazır tutun.",
+          "Başvuruların otuz gün içinde cevaplandığını kontrol edin.",
+          "Listeyi yılda en az bir kez gözden geçirin."
+        ]
+      }
+    ],
+    "sss": [
+      { "s": "Bu liste hukuki uyum için yeterli mi?", "c": "Liste bir başlangıçtır. Her şirketin durumu farklıdır. Ayrıntılı uyum için bir iş hukuku avukatına danışın." }
+    ],
+    "kaynaklar": [
+      { "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu", "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" },
+      { "ad": "KVKK hak ve yükümlülükler sayfası", "url": "https://www.kvkk.gov.tr/Icerik/4192/Kanun-Kapsamindaki-Hak-ve-Yukumlulukler" }
+    ]
+  }
+]

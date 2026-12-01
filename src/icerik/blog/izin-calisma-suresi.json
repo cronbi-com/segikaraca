@@ -1,0 +1,1413 @@
+[
+  {
+    "slug": "yillik-izin-suresi-kac-gun",
+    "baslik": "Yıllık izin süresi kaç gün?",
+    "ozet": "Yıllık izin süresi çalışanın kıdemine ve yaşına göre değişir. Bu yazı 14, 20 ve 26 günlük süreleri ve özel durumları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "yıllık izin",
+      "izin süresi",
+      "iş kanunu"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Yıllık izne kim hak kazanır?",
+        "paragraflar": [
+          "Yıllık izin, çalışanın her yıl ücret kesilmeden dinlendiği izindir. Çalışan bu hakkı işe başladıktan bir yıl sonra kazanır.",
+          "Deneme süresi de bu bir yıla dahildir. Çalışan bu hakkından vazgeçemez. İşveren de izni para ödeyerek kaldıramaz.",
+          "Bir yıldan kısa süren mevsimlik ve kampanya işlerinde bu kural uygulanmaz."
+        ]
+      },
+      {
+        "baslik": "Kıdeme göre en az izin süreleri",
+        "maddeler": [
+          "Kıdemi 1 yıldan 5 yıla kadar olan çalışan en az 14 gün izin alır. 5 yıl da bu gruba girer.",
+          "Kıdemi 5 yıldan fazla, 15 yıldan az olan çalışan en az 20 gün izin alır.",
+          "Kıdemi 15 yıl ve daha fazla olan çalışan en az 26 gün izin alır.",
+          "Yer altı işlerinde çalışanların izni bu sürelere 4 gün eklenerek uygulanır."
+        ]
+      },
+      {
+        "baslik": "Yaşa göre özel kural",
+        "paragraflar": [
+          "Çalışan 18 yaşında ya da daha küçükse izni 20 günden az olamaz. Çalışan 50 yaşında ya da daha büyükse de izni 20 günden az olamaz.",
+          "Bu süreler en az sürelerdir. İş sözleşmesi ya da toplu iş sözleşmesi daha uzun izin verebilir."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Çalışanın işe giriş tarihini kontrol ettiniz.",
+          "Kıdeme göre izin gününü hesapladınız.",
+          "Çalışanın yaşını kontrol ettiniz.",
+          "Sözleşmedeki ek izin günlerini eklediniz.",
+          "İzni izin kayıt belgesine yazdınız."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Hafta tatili ve bayram günleri izinden düşülür mü?",
+        "c": "Hayır. İzne denk gelen hafta tatili, ulusal bayram ve genel tatil günleri izin süresinden sayılmaz."
+      },
+      {
+        "s": "Çalışan aynı işverenin başka işyerinde çalıştıysa ne olur?",
+        "c": "Aynı işverenin işyerlerinde geçen süreler birleştirilir. İzin hakkı bu toplam süreye göre hesaplanır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 53. ve 56. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "yillik-izin-bolunebilir-mi",
+    "baslik": "Yıllık izin bölünebilir mi?",
+    "ozet": "Yıllık izni işveren tek başına bölemez. Taraflar anlaşırsa izin parçalara ayrılabilir. Bir parça en az 10 gün olmalıdır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "yıllık izin",
+      "izin bölme",
+      "iş kanunu"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Temel kural",
+        "paragraflar": [
+          "4857 sayılı İş Kanunu yıllık iznin bir bütün olarak kullanılmasını ister. İşveren izni kendi isteğiyle bölemez.",
+          "Çalışan ve işveren anlaşırsa izin bölümler hâlinde kullanılabilir. Bu durumda bölümlerden biri en az 10 gün olmalıdır.",
+          "Örneğin 14 günlük izin 10 gün ve 4 gün olarak kullanılabilir. 7 gün ve 7 gün olarak bölünemez."
+        ]
+      },
+      {
+        "baslik": "İzni bölerken izlenecek adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanın kaç gün izin hakkı olduğunu hesaplayın.",
+          "Çalışanla izin tarihlerini konuşun.",
+          "En az bir parçanın 10 gün olduğunu kontrol edin.",
+          "Anlaşmayı yazılı alın ve çalışana imzalatın.",
+          "Kullanılan günleri izin kayıt belgesine yazın."
+        ]
+      },
+      {
+        "baslik": "Yol izni",
+        "paragraflar": [
+          "Çalışan iznini işyerinin bulunduğu yerden başka bir yerde geçirebilir. Bunu ister ve belgelerse işveren yol için ek izin verir.",
+          "Bu yol izni toplam 4 güne kadardır. Yol izni ücretsizdir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "İşveren izni çalışana sormadan böler.",
+          "İzin 10 günden kısa parçalara ayrılır.",
+          "Bölme anlaşması yazılı alınmaz.",
+          "Yol izni talebi kayda geçirilmez."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Rapor ya da ücretsiz izin günleri yıllık izinden düşülür mü?",
+        "c": "Hayır. Yıl içinde verilen diğer izinler ve hastalık izinleri yıllık izne sayılamaz."
+      },
+      {
+        "s": "Bölme anlaşması sözlü olabilir mi?",
+        "c": "Kanun anlaşma ister. Anlaşmazlıkta kanıt olması için yazılı ve imzalı belge kullanın."
+      },
+      {
+        "s": "İzin hakkı bir sonraki yıla devredilebilir mi?",
+        "c": "Çalışan iznini, hak kazandığı yılı izleyen hizmet yılı içinde kullanır. İznin zamanında kullandırılmasını takip edin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 56. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "yillik-izin-ucreti-ne-zaman-odenir",
+    "baslik": "Yıllık izin ücreti ne zaman ve nasıl ödenir?",
+    "ozet": "İşveren yıllık izin ücretini izin başlamadan önce öder. Bu yazı ödeme zamanını ve hesapta dikkat edilecek noktaları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "yıllık izin",
+      "izin ücreti",
+      "bordro"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Ödeme zamanı",
+        "paragraflar": [
+          "İşveren izin dönemine ait ücreti çalışan izne çıkmadan önce öder. Bu ödeme peşin ya da avans olarak yapılabilir.",
+          "İzne denk gelen hafta tatili, ulusal bayram ve genel tatil ücretleri ayrıca ödenir."
+        ]
+      },
+      {
+        "baslik": "Ücret sabit değilse",
+        "paragraflar": [
+          "Bazı çalışanlar komisyon ya da parça başı ücret alır. Bu çalışanların izin ücreti son bir yılın ortalamasıyla hesaplanır.",
+          "Ortalama, son bir yılda kazanılan ücretin çalışılan günlere bölünmesiyle bulunur. Son bir yılda zam yapıldıysa hesap zam tarihinden başlar."
+        ]
+      },
+      {
+        "baslik": "İzinde başka işte çalışma",
+        "paragraflar": [
+          "Çalışan izindeyken ücret karşılığı başka bir işte çalışabilir. İşveren bunu öğrenirse izin ücretini geri alabilir.",
+          "İş sözleşmesi biterse kullanılmayan izin günlerinin ücreti son ücret üzerinden ödenir. Bu alacakta zamanaşımı 5 yıldır."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "İzin başlamadan ödeme yaptınız.",
+          "İzne denk gelen tatil günlerini ayrıca ödediniz.",
+          "Ücret sabit değilse son bir yılın ortalamasını aldınız.",
+          "Son bir yıldaki zam tarihini kontrol ettiniz.",
+          "Ödemeyi bordroda yıllık izin ücreti olarak gösterdiniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "İzin ücretini maaşla birlikte ay sonunda ödeyebilir miyim?",
+        "c": "Kanun ödemenin izin başlamadan önce yapılmasını ister. Çalışan isterse ödemeyi izinden önce yapın."
+      },
+      {
+        "s": "Hesaplama karışıksa ne yapmalıyım?",
+        "c": "Bir mali müşavire danışın. Ücret türü ve zam tarihleri hesabı değiştirir."
+      },
+      {
+        "s": "İzin ücreti için ayrı bir belge gerekir mi?",
+        "c": "Ödemeyi bordroda ve banka kaydında açıkça gösterin. Bu kayıtlar anlaşmazlıkta kanıt olur."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 57., 58. ve 59. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "dogum-izni-kac-hafta",
+    "baslik": "Doğum izni kaç hafta? Güncel süreler",
+    "ozet": "Kadın çalışanın doğum izni doğumdan önce 8, doğumdan sonra 16 hafta olmak üzere toplam 24 haftadır. Bu yazı ayrıntıları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "doğum izni",
+      "analık izni",
+      "kadın çalışan"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Güncel süreler",
+        "paragraflar": [
+          "Kanunda doğum iznine analık hâli izni denir. Kadın çalışan doğumdan önce 8 hafta ve doğumdan sonra 16 hafta çalıştırılmaz.",
+          "Toplam süre 24 haftadır. Bu süre 1 Mayıs 2026 Cuma günü yürürlüğe giren değişiklikle uzadı. Önceki toplam süre 16 haftaydı.",
+          "Çoğul gebelikte doğumdan önceki 8 haftaya 2 hafta eklenir."
+        ]
+      },
+      {
+        "baslik": "Özel durumlar",
+        "maddeler": [
+          "Sağlığı uygunsa ve doktor onaylarsa çalışan doğumdan önceki 2 haftaya kadar çalışabilir. Çalıştığı süre doğumdan sonraki izne eklenir.",
+          "Erken doğumda doğumdan önce kullanılamayan süre doğumdan sonraki izne eklenir.",
+          "Anne doğumda ya da sonrasında ölürse kalan süreyi baba kullanır.",
+          "3 yaşını doldurmamış çocuğu evlat edinen çalışana 8 hafta izin verilir.",
+          "Doktor raporu gerekli görürse süreler artırılabilir."
+        ]
+      },
+      {
+        "baslik": "İzin bitince",
+        "paragraflar": [
+          "Çalışan isterse 24 haftadan sonra 6 aya kadar ücretsiz izin alabilir. Bu ücretsiz izin yıllık izin hesabına katılmaz.",
+          "Doğum izni günleri yıllık izin hakkı hesabında çalışılmış sayılır."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Doğum izninde maaşı kim öder?",
+        "c": "Şartları sağlayan çalışana SGK geçici iş göremezlik ödeneği öder. Bunun için doğumdan önceki bir yılda en az 90 gün kısa vadeli sigorta primi bildirilmiş olmalıdır."
+      },
+      {
+        "s": "Hamile çalışan kontrole giderse izin sayılır mı?",
+        "c": "Hamilelik süresince düzenli kontroller için ücretli izin verilir."
+      },
+      {
+        "s": "Doğum izni sırasında sözleşme bitirilebilir mi?",
+        "c": "Hamilelik ve doğum geçerli fesih nedeni değildir. Bu dönemde fesih düşünüyorsanız önce bir iş hukuku avukatına danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 74. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu, 18. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "babalik-izni-kac-gun",
+    "baslik": "Babalık izni kaç gün?",
+    "ozet": "Eşi doğum yapan çalışana 10 gün ücretli izin verilir. Bu süre 1 Mayıs 2026 tarihinde 5 günden 10 güne çıktı.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "babalık izni",
+      "ücretli izin",
+      "iş kanunu"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Babalık izni süresi",
+        "paragraflar": [
+          "Eşi doğum yapan çalışana 10 gün ücretli izin verilir. Bu izin İş Kanununun Ek 2. maddesinde yazılıdır.",
+          "Süre önceden 5 gündü. 1 Mayıs 2026 Cuma günü yürürlüğe giren değişiklikle 10 gün oldu.",
+          "Bu izin yıllık izinden ayrıdır. İşveren bu günleri yıllık izinden düşemez."
+        ]
+      },
+      {
+        "baslik": "İzni verirken izlenecek adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Çalışandan doğumu gösteren bir belge isteyin.",
+          "İzin tarihlerini çalışanla birlikte yazın.",
+          "İzni izin kayıtlarına babalık izni olarak işleyin.",
+          "Bu günler için ücreti tam ödeyin."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gereken diğer noktalar",
+        "maddeler": [
+          "Babalık izni günleri hafta tatili hakkı hesabında çalışılmış sayılır.",
+          "Bu günler yıllık izin hakkı hesabında da çalışılmış sayılır.",
+          "Anne doğumda ya da sonrasında ölürse doğum izninin kalanını baba kullanır."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "İzni 10 gün olarak hesapladınız.",
+          "Doğum belgesini aldınız.",
+          "Ücreti tam ödediniz.",
+          "İzni yıllık izinden düşmediniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Babalık izni doğum günü başlamak zorunda mı?",
+        "c": "Kanun başlangıç gününü ayrıca yazmaz. Tarihi çalışanla anlaşarak belirleyin. Tereddüt varsa bir iş hukuku avukatına danışın."
+      },
+      {
+        "s": "Toplu iş sözleşmesi daha uzun izin verebilir mi?",
+        "c": "Evet. Sözleşmeler kanundaki süreden daha uzun izin verebilir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, Ek 2. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "evlilik-izni-kac-gun",
+    "baslik": "Evlilik izni kaç gün ve nasıl verilir?",
+    "ozet": "Evlenen çalışana 3 gün ücretli izin verilir. Evlat edinen çalışan da aynı izni alır. Bu yazı izni nasıl vereceğinizi anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "evlilik izni",
+      "mazeret izni",
+      "ücretli izin"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Evlilik izni süresi",
+        "paragraflar": [
+          "Evlenen çalışana 3 gün ücretli izin verilir. Çocuk evlat edinen çalışan da 3 gün ücretli izin alır.",
+          "Bu izin yıllık izinden ayrıdır. İşveren bu günleri yıllık izinden düşemez.",
+          "Bu günler yıllık izin ve hafta tatili hesabında çalışılmış sayılır."
+        ]
+      },
+      {
+        "baslik": "İzni verirken izlenecek adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Çalışandan evlilik tarihini öğrenin.",
+          "Gerekirse evlilik cüzdanının bir örneğini isteyin.",
+          "İzin günlerini çalışanla birlikte belirleyin.",
+          "İzni kayıtlara evlilik izni olarak yazın.",
+          "Bu günler için ücreti tam ödeyin."
+        ]
+      },
+      {
+        "baslik": "Kadın çalışan evlenince ayrılırsa",
+        "paragraflar": [
+          "Kadın çalışan evlendiği tarihten sonraki bir yıl içinde kendi isteğiyle işten ayrılabilir. Bu durumda en az bir yıl kıdemi varsa kıdem tazminatı alır.",
+          "Bu konu evlilik izninden ayrı bir haktır."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "İzni 3 gün olarak verdiniz.",
+          "Evlilik tarihini kaydettiniz.",
+          "Ücreti tam ödediniz.",
+          "Bu günleri yıllık izinden düşmediniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Evlilik izni 3 günden uzun olabilir mi?",
+        "c": "Evet. İş sözleşmesi ya da toplu iş sözleşmesi daha uzun izin verebilir."
+      },
+      {
+        "s": "Evlilik izni hafta sonuna denk gelirse ne olur?",
+        "c": "Kanun bu durumu ayrıca düzenlemez. Uygulamada tereddüt varsa bir iş hukuku avukatına danışın."
+      },
+      {
+        "s": "Evlat edinen çalışana da evlilik izni kadar izin verilir mi?",
+        "c": "Evet. Evlat edinen çalışan da 3 gün ücretli izin alır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, Ek 2. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "olum-izni-kac-gun",
+    "baslik": "Ölüm izni kaç gün? Hangi yakınlar için verilir?",
+    "ozet": "Çalışanın anne, baba, eş, kardeş ya da çocuğu ölürse 3 gün ücretli izin verilir. Bu yazı kapsamı ve uygulamayı anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "ölüm izni",
+      "mazeret izni",
+      "ücretli izin"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Ölüm izni süresi",
+        "paragraflar": [
+          "Çalışanın yakını ölürse çalışana 3 gün ücretli izin verilir. Bu izin İş Kanununun Ek 2. maddesinde yazılıdır.",
+          "Bu izin yıllık izinden ayrıdır. İşveren bu günleri yıllık izinden düşemez."
+        ]
+      },
+      {
+        "baslik": "Hangi yakınlar için verilir?",
+        "maddeler": [
+          "Annenin ölümü",
+          "Babanın ölümü",
+          "Eşin ölümü",
+          "Kardeşin ölümü",
+          "Çocuğun ölümü"
+        ]
+      },
+      {
+        "baslik": "İzni verirken izlenecek adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanın durumunu öğrenince izni hemen başlatın.",
+          "İzin günlerini kayıtlara ölüm izni olarak yazın.",
+          "Belgeyi çalışan döndükten sonra isteyin.",
+          "Bu günler için ücreti tam ödeyin."
+        ]
+      },
+      {
+        "baslik": "Listede olmayan yakınlar",
+        "paragraflar": [
+          "Kanun dede, nine ya da kayınvalide için izin yazmaz. İşveren bu durumlarda kendi kararıyla izin verebilir.",
+          "İşverenin verdiği bu izinler yıllık izin hesabında çalışılmış sayılır."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Ölen kişinin kanundaki yakınlardan biri olduğunu kontrol ettiniz.",
+          "İzni 3 gün olarak verdiniz.",
+          "Ücreti tam ödediniz.",
+          "Bu günleri yıllık izinden düşmediniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ölüm izni için belge istemek zorunlu mu?",
+        "c": "Kanun belge şartı yazmaz. Kayıt tutmak için ölüm belgesinin bir örneğini isteyebilirsiniz."
+      },
+      {
+        "s": "Sözleşme daha uzun ölüm izni verebilir mi?",
+        "c": "Evet. İş sözleşmesi ya da toplu iş sözleşmesi daha uzun izin verebilir."
+      },
+      {
+        "s": "Ölüm izni günleri hafta tatili hakkını etkiler mi?",
+        "c": "Hayır. Bu izin günleri hafta tatili hesabında çalışılmış sayılır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, Ek 2. ve 55. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "sut-izni-nedir-nasil-kullanilir",
+    "baslik": "Süt izni nedir, nasıl kullanılır?",
+    "ozet": "Bir yaşından küçük çocuğu olan kadın çalışana günde toplam bir buçuk saat süt izni verilir. Saatleri çalışan kendisi seçer.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "süt izni",
+      "kadın çalışan",
+      "doğum sonrası"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Süt izni nedir?",
+        "paragraflar": [
+          "Süt izni, kadın çalışanın bebeğini emzirmesi için verilen izindir. Çocuk bir yaşından küçükse çalışan bu izni alır.",
+          "İzin günde toplam bir buçuk saattir. Bu süre günlük çalışma süresinden sayılır. Bu yüzden ücretten kesinti yapılmaz."
+        ]
+      },
+      {
+        "baslik": "Saatleri kim belirler?",
+        "paragraflar": [
+          "İznin hangi saatlerde kullanılacağını çalışan kendisi belirler. İzni kaç parçaya böleceğine de çalışan karar verir.",
+          "Örneğin çalışan sabah 45 dakika geç gelebilir. Akşam da 45 dakika erken çıkabilir."
+        ]
+      },
+      {
+        "baslik": "İşverenin yapacakları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışandan çocuğun doğum tarihini gösteren belgeyi alın.",
+          "Çalışanın seçtiği saatleri yazılı olarak kaydedin.",
+          "Çocuk bir yaşını doldurunca izni sona erdirin."
+        ]
+      },
+      {
+        "baslik": "Yarım çalışma ile ilişkisi",
+        "paragraflar": [
+          "Çalışan doğum izninden sonra yarım çalışma isteyebilir. Yarım çalışma süresince süt izni uygulanmaz."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Çocuğun bir yaşından küçük olduğunu kontrol ettiniz.",
+          "Günlük izni bir buçuk saat olarak verdiniz.",
+          "Saatleri çalışanın seçmesine izin verdiniz.",
+          "Ücretten kesinti yapmadınız."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Süt izni toplu olarak kullanılabilir mi?",
+        "c": "Kanun izni günlük olarak düzenler. Saatleri ve bölümleri çalışan seçer. Farklı bir düzen için bir iş hukuku avukatına danışın."
+      },
+      {
+        "s": "Süt izni sırasında iş kazası olursa ne olur?",
+        "c": "Emziren kadın sigortalının süt izni sırasında uğradığı kaza iş kazası sayılır."
+      },
+      {
+        "s": "Süt izni erkek çalışana verilir mi?",
+        "c": "Kanun süt iznini kadın çalışan için düzenler."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 74. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun, 13. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "dogum-sonrasi-yarim-calisma-izni",
+    "baslik": "Doğumdan sonra yarım çalışma izni nasıl verilir?",
+    "ozet": "Doğum izni bitince çalışan haftalık sürenin yarısı kadar ücretsiz izin isteyebilir. Süre doğum sırasına göre 60, 120 ya da 180 gündür.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "yarım çalışma",
+      "doğum sonrası",
+      "ücretsiz izin"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Yarım çalışma nedir?",
+        "paragraflar": [
+          "Doğum izni biten kadın çalışan çocuğuna bakmak için yarım çalışmak isteyebilir. Bu durumda haftalık çalışma süresinin yarısı kadar ücretsiz izin verilir.",
+          "3 yaşını doldurmamış çocuğu evlat edinen kadın ya da erkek çalışan da bu hakkı kullanır. Çocuğun hayatta olması gerekir."
+        ]
+      },
+      {
+        "baslik": "Süreler",
+        "maddeler": [
+          "İlk doğumda 60 gün",
+          "İkinci doğumda 120 gün",
+          "Sonraki doğumlarda 180 gün",
+          "Çoğul doğumda bu sürelere 30 gün eklenir.",
+          "Çocuk engelli doğarsa süre 360 gündür."
+        ]
+      },
+      {
+        "baslik": "İzni verirken izlenecek adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Çalışandan yazılı talep alın.",
+          "Doğum sırasını gösteren belgeyi isteyin.",
+          "Başlangıç ve bitiş tarihini yazın.",
+          "Yeni çalışma saatlerini çalışanla belirleyin.",
+          "Eksik çalışılan süreyi bordroda doğru gösterin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Doğum sırası yanlış hesaplanır.",
+          "Çoğul doğumda eklenen 30 gün unutulur.",
+          "Yarım çalışma sırasında süt izni de verilir.",
+          "Talep yazılı alınmaz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Yarım çalışma sırasında süt izni de verilir mi?",
+        "c": "Hayır. Yarım çalışma süresince süt izni hükümleri uygulanmaz."
+      },
+      {
+        "s": "Ücretsiz kısım için başka destek var mı?",
+        "c": "Bu konuda başka mevzuat da vardır. Güncel uygulamayı SGK ve İŞKUR duyurularından öğrenin."
+      },
+      {
+        "s": "Yarım çalışma isteğini işveren reddedebilir mi?",
+        "c": "Kanun bu izni çalışanın isteğine bağlar. Şartlar sağlanıyorsa izin verilir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 74. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ucretsiz-izin-hangi-durumlarda-verilir",
+    "baslik": "Ücretsiz izin hangi durumlarda verilir?",
+    "ozet": "Kanun bazı durumlarda ücretsiz izni zorunlu tutar. Diğer durumlarda ücretsiz izin anlaşmayla verilir. Bu yazı farkı anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "ücretsiz izin",
+      "izinler",
+      "iş kanunu"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kanunun zorunlu tuttuğu ücretsiz izinler",
+        "maddeler": [
+          "Doğum izninden sonra kadın çalışan isterse 6 aya kadar ücretsiz izin verilir.",
+          "Doğum izninden sonra yarım çalışma için ücretsiz izin verilir.",
+          "Yıllık iznini başka yerde geçiren çalışana toplam 4 güne kadar ücretsiz yol izni verilir.",
+          "Koruyucu aile olan çalışana çocuk teslim edilince isterse 10 gün ücretsiz izin verilir."
+        ]
+      },
+      {
+        "baslik": "Anlaşmayla verilen ücretsiz izin",
+        "paragraflar": [
+          "Çalışan özel bir neden için ücretsiz izin isteyebilir. İşveren bu isteği kabul edebilir.",
+          "İşveren çalışanı tek başına ücretsiz izne çıkaramaz. Bu, çalışma koşullarında esaslı bir değişikliktir.",
+          "Esaslı değişiklik için işveren çalışana yazılı bildirim yapar. Çalışan 6 iş günü içinde yazılı kabul etmezse değişiklik çalışanı bağlamaz."
+        ]
+      },
+      {
+        "baslik": "Ücretsiz izinde yapılacaklar",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanın yazılı talebini ya da onayını alın.",
+          "Başlangıç ve bitiş tarihlerini yazın.",
+          "Eksik günleri aylık bildirimde doğru nedenle gösterin.",
+          "Belgeleri özlük dosyasında saklayın."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ücretsiz izin yıllık izinden düşülür mü?",
+        "c": "Hayır. İşverenin verdiği diğer ücretli ve ücretsiz izinler yıllık izne sayılamaz."
+      },
+      {
+        "s": "Uzun ücretsiz izinde sigorta ne olur?",
+        "c": "Bu durum genel sağlık sigortasını etkileyebilir. Ayrıntı için bir mali müşavire danışın."
+      },
+      {
+        "s": "Çalışan ücretsiz izin isterse işveren kabul etmek zorunda mı?",
+        "c": "Kanunun zorunlu tuttuğu durumlar dışında işveren karar verir. Kararı yazılı olarak çalışana bildirin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 22., 56. ve 74. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "hastalik-izni-ve-rapor-isveren-ne-yapmali",
+    "baslik": "Çalışan rapor alırsa işveren ne yapmalı?",
+    "ozet": "Çalışan hastalık raporu alırsa ödeneği şartlarla SGK öder. İşveren çalışmadığını SGK'ya bildirir. Bu yazı adımları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "hastalık izni",
+      "rapor",
+      "geçici iş göremezlik"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Raporlu günlerde ücret",
+        "paragraflar": [
+          "Raporlu çalışana SGK geçici iş göremezlik ödeneği öder. Bu ödenek, çalışılamayan günler için verilen paradır.",
+          "Hastalıkta ödenek raporun üçüncü gününden başlar. Çalışanın son bir yılda en az 90 gün kısa vadeli sigorta primi olmalıdır.",
+          "İş kazası ve meslek hastalığında ödenek her gün için verilir."
+        ]
+      },
+      {
+        "baslik": "İşverenin adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanın rapor tarihlerini öğrenin.",
+          "SGK'nın vizite uygulamasında raporu görün.",
+          "Çalışan raporlu günlerde çalışmadıysa çalışmadığına dair bildirimi yapın.",
+          "Raporlu günleri aylık bildirimde eksik gün olarak gösterin.",
+          "Rapor örneğini özlük dosyasında saklayın."
+        ]
+      },
+      {
+        "baslik": "Rapor ve yıllık izin",
+        "paragraflar": [
+          "Raporlu günler yıllık izinden düşülemez. Hastalık günleri yıllık izin hesabında çalışılmış sayılır.",
+          "Bu kuralın bir sınırı vardır. Uzun hastalıkta belli bir süreden fazlası çalışılmış sayılmaz."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Raporun başlangıç ve bitiş tarihini kaydettiniz.",
+          "Raporu vizite uygulamasında gördünüz.",
+          "Çalışmadığına dair bildirimi yaptınız.",
+          "Eksik günleri aylık bildirimde gösterdiniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Uzun süren raporda işveren sözleşmeyi bitirebilir mi?",
+        "c": "Kanunda bir süre sınırı vardır. Bu sınır ihbar süresine 6 hafta eklenerek bulunur. Karar vermeden önce bir iş hukuku avukatına danışın."
+      },
+      {
+        "s": "Çalışmadığına dair bildirimi ne zaman yapmalıyım?",
+        "c": "Bildirimi rapor bitince gecikmeden yapın. Güncel süreyi SGK duyurularından öğrenin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 18. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK vizite uygulaması",
+        "url": "https://uyg.sgk.gov.tr/vizite/welcome.do"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu, 25., 55. ve 56. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "haftalik-45-saat-kurali",
+    "baslik": "Haftalık 45 saat kuralı nasıl uygulanır?",
+    "ozet": "Haftalık çalışma süresi en çok 45 saattir. Bu süre günlere farklı dağıtılabilir. Bu yazı denkleştirme kuralını da anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "çalışma süresi",
+      "45 saat",
+      "denkleştirme"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Temel kural",
+        "paragraflar": [
+          "Genel kurala göre çalışma süresi haftada en çok 45 saattir. Başka bir anlaşma yoksa bu süre çalışılan günlere eşit bölünür.",
+          "Örneğin 6 gün çalışılan işyerinde günlük süre 7,5 saattir. 5 gün çalışılan işyerinde günlük süre 9 saattir."
+        ]
+      },
+      {
+        "baslik": "Denkleştirme nedir?",
+        "paragraflar": [
+          "Denkleştirme, haftalık sürenin günlere farklı dağıtılmasıdır. Taraflar anlaşırsa bazı günler daha uzun çalışılabilir.",
+          "Günlük süre 11 saati aşamaz. İki aylık süre içinde haftalık ortalama 45 saati geçemez.",
+          "Toplu iş sözleşmesi bu süreyi 4 aya kadar uzatabilir. Turizmde süre 4 aydır ve toplu sözleşmeyle 6 aya çıkabilir."
+        ]
+      },
+      {
+        "baslik": "Uygulama adımları",
+        "sirali": true,
+        "maddeler": [
+          "Haftalık çalışma düzeninizi yazılı hâle getirin.",
+          "Denkleştirme uygulayacaksanız çalışanla yazılı anlaşın.",
+          "Günlük çalışma saatlerini kaydedin.",
+          "Dönem sonunda ortalamayı kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Denkleştirme anlaşması yazılı alınmaz.",
+          "Günlük 11 saat sınırı aşılır.",
+          "Çalışma saatleri kayda geçirilmez.",
+          "Mola süreleri çalışma süresine eklenir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "45 saati aşan çalışma ne sayılır?",
+        "c": "Denkleştirme yoksa haftalık 45 saati aşan çalışma fazla çalışmadır."
+      },
+      {
+        "s": "Yer altı maden işlerinde süre farklı mı?",
+        "c": "Evet. Bu işlerde süre günde en çok 7,5 saat, haftada en çok 37,5 saattir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 41. ve 63. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "fazla-calisma-siniri-ve-onayi",
+    "baslik": "Fazla çalışma sınırı nedir, onay nasıl alınır?",
+    "ozet": "Fazla çalışma yılda en çok 270 saattir. Fazla çalışma için çalışanın onayı gerekir. Bu yazı sınırları ve onayı anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "fazla çalışma",
+      "fazla mesai",
+      "çalışan onayı"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Fazla çalışma nedir?",
+        "paragraflar": [
+          "Fazla çalışma, haftalık 45 saati aşan çalışmadır. Denkleştirme uygulanıyorsa ortalama aşılmadıkça fazla çalışma sayılmaz.",
+          "Sözleşmede haftalık süre 45 saatten azsa farklı bir kural vardır. Sözleşme süresini aşan ve 45 saate kadar olan çalışma fazla sürelerle çalışmadır."
+        ]
+      },
+      {
+        "baslik": "Sınırlar",
+        "maddeler": [
+          "Fazla çalışmanın toplamı yılda 270 saati geçemez.",
+          "Gece çalışmasında fazla çalışma yapılamaz.",
+          "Sağlık nedeniyle kısa süreli çalışılan işlerde fazla çalışma yapılamaz.",
+          "Fazla çalışma için çalışanın onayı gerekir."
+        ]
+      },
+      {
+        "baslik": "Ücret ya da serbest zaman",
+        "paragraflar": [
+          "Fazla çalışma zamlı ücretle ödenir. Zam oranı kanunda yazılıdır.",
+          "Çalışan isterse ücret yerine serbest zaman kullanabilir. Fazla çalıştığı her saat için 1 saat 30 dakika serbest zaman alır.",
+          "Çalışan serbest zamanı 6 ay içinde, çalışma saatlerinde ve ücreti kesilmeden kullanır."
+        ]
+      },
+      {
+        "baslik": "Onay için adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Çalışandan fazla çalışma onayını yazılı alın.",
+          "Onayı özlük dosyasında saklayın.",
+          "Fazla çalışma saatlerini her gün kaydedin.",
+          "Yıllık toplamın 270 saati geçmediğini kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 41. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan onayını geri alabilir mi?",
+        "c": "Bu konu yönetmelikte düzenlenir. Güncel kuralı Çalışma ve Sosyal Güvenlik Bakanlığı mevzuatından kontrol edin."
+      },
+      {
+        "s": "Fazla çalışma hesabı karışıksa ne yapmalıyım?",
+        "c": "Bir mali müşavire danışın. Denkleştirme ve sözleşme süresi hesabı değiştirir."
+      }
+    ]
+  },
+  {
+    "slug": "gece-calismasi-kurallari",
+    "baslik": "Gece çalışmasında hangi kurallar geçerli?",
+    "ozet": "Gece çalışması 7,5 saati geçemez. Bu yazı gecenin tanımını, istisnaları ve vardiya değişimindeki dinlenme kuralını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "gece çalışması",
+      "vardiya",
+      "çalışma süresi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Gece ne demek?",
+        "paragraflar": [
+          "Çalışma hayatında gece, en geç saat 20.00'de başlar. Gece en erken saat 06.00'ya kadar sürer.",
+          "Gece dönemi her durumda en çok 11 saattir."
+        ]
+      },
+      {
+        "baslik": "Gece çalışma süresi",
+        "paragraflar": [
+          "Çalışanların gece çalışması 7,5 saati geçemez. Gece çalışmasında fazla çalışma da yapılamaz.",
+          "Bazı işlerde çalışanın yazılı onayıyla 7,5 saatten fazla çalışılabilir. Bu işler turizm, özel güvenlik ve sağlık hizmetidir.",
+          "Petrol arama ve sondaj işleri de bu istisnaya girer."
+        ]
+      },
+      {
+        "baslik": "Vardiya düzeni",
+        "sirali": true,
+        "maddeler": [
+          "Bir hafta gece çalışan çalışanı sonraki hafta gündüz çalıştırın.",
+          "İsterseniz iki haftalık nöbetleşme düzeni kurun.",
+          "Vardiya değişiminde çalışanı en az 11 saat kesintisiz dinlendirin.",
+          "Vardiya çizelgesini yazılı tutun."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Gece vardiyası 7,5 saati geçmiyor.",
+          "İstisna işlerde çalışanın yazılı onayını aldınız.",
+          "Gece vardiyasında fazla çalışma yaptırmıyorsunuz.",
+          "Vardiya değişiminde 11 saat dinlenme veriyorsunuz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Gece çalışana ek ücret ödemek zorunlu mu?",
+        "c": "İş Kanunu bunu genel kural olarak yazmaz. Yönetmelik ya da sözleşme ek ücret öngörebilir. Sözleşmenizi kontrol edin."
+      },
+      {
+        "s": "Gece çalışması için sağlık kontrolü gerekir mi?",
+        "c": "Bu konu iş sağlığı ve güvenliği mevzuatında düzenlenir. İş güvenliği uzmanınıza ya da işyeri hekiminize danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 69. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ara-dinlenmesi-ne-kadar",
+    "baslik": "Ara dinlenmesi ne kadar olmalı?",
+    "ozet": "Ara dinlenmesi günlük çalışma süresine göre 15 dakika, yarım saat ya da 1 saattir. Bu süre çalışma süresinden sayılmaz.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "ara dinlenmesi",
+      "mola",
+      "çalışma süresi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Süreler",
+        "maddeler": [
+          "Günlük çalışma 4 saat ya da daha kısaysa ara dinlenmesi 15 dakikadır.",
+          "Günlük çalışma 4 saatten fazla, 7,5 saate kadarsa ara dinlenmesi yarım saattir. 7,5 saat bu gruba dahildir.",
+          "Günlük çalışma 7,5 saatten fazlaysa ara dinlenmesi 1 saattir."
+        ]
+      },
+      {
+        "baslik": "Nasıl verilir?",
+        "paragraflar": [
+          "Ara dinlenmesi günlük çalışmanın ortalarında verilir. Saat, yerin geleneğine ve işin gereğine göre ayarlanır.",
+          "Bu süreler en az sürelerdir ve aralıksız verilir. Sözleşme ile parçalara bölünebilir.",
+          "Ara dinlenmesi çalışma süresinden sayılmaz. Örneğin 9 saat işyerinde kalan çalışan 1 saat mola verirse 8 saat çalışmış olur."
+        ]
+      },
+      {
+        "baslik": "İşverenin yapacakları",
+        "sirali": true,
+        "maddeler": [
+          "Günlük çalışma süresine göre mola süresini belirleyin.",
+          "Mola saatlerini yazılı olarak duyurun.",
+          "Molayı bölecekseniz bunu sözleşmeye yazın.",
+          "Mola saatlerinin uygulandığını kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Mola süresi çalışma süresine eklenir.",
+          "Uzun vardiyada yalnız yarım saat mola verilir.",
+          "Mola saatleri çalışanlara duyurulmaz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Herkes aynı saatte mola vermek zorunda mı?",
+        "c": "Hayır. Molalar çalışanlara aynı ya da farklı saatlerde verilebilir."
+      },
+      {
+        "s": "Çalışan molada işyerinde kalırsa mola çalışma sayılır mı?",
+        "c": "Kural olarak mola çalışma süresinden sayılmaz. Çalışan molada iş yapıyorsa durum değişebilir. Bir iş hukuku avukatına danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 68. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "telafi-calismasi-nedir",
+    "baslik": "Telafi çalışması nedir, nasıl yapılır?",
+    "ozet": "İş durduğunda ya da çalışana izin verildiğinde çalışılmayan süre sonra telafi edilebilir. Telafi günde en çok 3 saattir.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "telafi çalışması",
+      "çalışma süresi",
+      "izin"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Telafi çalışması nedir?",
+        "paragraflar": [
+          "Telafi çalışması, çalışılmayan saatlerin sonradan çalışılmasıdır. Bu çalışma fazla çalışma sayılmaz.",
+          "İşveren telafiyi 4 ay içinde yaptırabilir. Cumhurbaşkanı bu süreyi iki katına kadar uzatabilir."
+        ]
+      },
+      {
+        "baslik": "Hangi durumlarda yapılır?",
+        "maddeler": [
+          "Zorunlu nedenlerle iş durduğunda",
+          "Bayram ve genel tatilden önce ya da sonra işyeri tatil edildiğinde",
+          "İşyerinde normal sürenin çok altında çalışıldığında",
+          "Çalışanın isteğiyle ona izin verildiğinde"
+        ]
+      },
+      {
+        "baslik": "Sınırlar",
+        "maddeler": [
+          "Telafi çalışması günde 3 saatten fazla olamaz.",
+          "Telafi ile birlikte günlük en çok çalışma süresi aşılamaz.",
+          "Tatil günlerinde telafi çalışması yaptırılamaz."
+        ]
+      },
+      {
+        "baslik": "Uygulama adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışılmayan saatleri tarihleriyle kaydedin.",
+          "Telafi planını 4 aylık süre içinde hazırlayın.",
+          "Planı çalışanlara yazılı duyurun.",
+          "Telafi saatlerini günlük olarak kaydedin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Telafi pazar günü ya da bayramda yaptırılır.",
+          "Günde 3 saatten fazla telafi yaptırılır.",
+          "Telafi 4 aylık süre geçtikten sonra yaptırılır.",
+          "Çalışılmayan saatler kayda geçirilmez."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Telafi çalışmasına ek ücret ödenir mi?",
+        "c": "Hayır. Kanun telafi çalışmasını fazla çalışma saymaz. Bu yüzden zamlı ücret doğmaz."
+      },
+      {
+        "s": "Çalışan izin istediği için telafi yaptırılabilir mi?",
+        "c": "Evet. Çalışanın isteğiyle verilen izin, telafi çalışması yaptırılabilecek durumlardan biridir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 64. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "resmi-tatilde-calisma-ucreti",
+    "baslik": "Resmî tatilde çalışan işçiye ne ödenir?",
+    "ozet": "Resmî tatilde çalışılıp çalışılmayacağı sözleşmeyle belirlenir. Sözleşmede hüküm yoksa çalışanın onayı gerekir.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "resmî tatil",
+      "genel tatil",
+      "bayram çalışması"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Çalışma kararı",
+        "paragraflar": [
+          "Kanunda resmî tatile ulusal bayram ve genel tatil denir. Bu günlerde çalışılıp çalışılmayacağı sözleşmeyle belirlenir.",
+          "Sözleşmede hüküm yoksa çalışmak için çalışanın onayı gerekir."
+        ]
+      },
+      {
+        "baslik": "Ücret kuralı",
+        "maddeler": [
+          "Çalışan bu günde çalışmazsa o günün ücretini tam alır.",
+          "Çalışan bu günde çalışırsa ayrıca her gün için bir günlük ücret daha alır.",
+          "Yüzde usulü uygulanan işyerlerinde bu ücretleri işveren öder."
+        ]
+      },
+      {
+        "baslik": "İşverenin adımları",
+        "sirali": true,
+        "maddeler": [
+          "Sözleşmenizde tatil çalışması hükmü olup olmadığını kontrol edin.",
+          "Hüküm yoksa çalışandan yazılı onay alın.",
+          "Tatilde çalışan kişilerin listesini tutun.",
+          "Ek günlük ücreti bordroya ekleyin."
+        ]
+      },
+      {
+        "baslik": "Yıllık izinle ilişkisi",
+        "paragraflar": [
+          "Yıllık izne denk gelen resmî tatiller izinden sayılmaz. Bu günlerin ücreti ayrıca ödenir."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Tatil çalışması için sözleşme hükmünü ya da onayı kontrol ettiniz.",
+          "Çalışmayan çalışana o günün ücretini ödediniz.",
+          "Çalışan çalışana ek günlük ücret ödediniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Resmî tatil günleri hangileri?",
+        "c": "Bu günler ayrı bir kanunla belirlenir. Güncel listeyi resmî kaynaklardan kontrol edin."
+      },
+      {
+        "s": "Tatil çalışması fazla çalışma sayılır mı?",
+        "c": "Bu durum haftalık süreye göre değişebilir. Hesap için bir mali müşavire danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 44. ve 47. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "hafta-tatili-hakki",
+    "baslik": "Hafta tatili hakkı nasıl kazanılır?",
+    "ozet": "Çalışana 7 günlük dönem içinde en az 24 saat kesintisiz dinlenme verilir. Bu yazı hafta tatili hakkının şartlarını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "hafta tatili",
+      "dinlenme",
+      "çalışma süresi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Temel kural",
+        "paragraflar": [
+          "Çalışana 7 günlük dönem içinde en az 24 saat kesintisiz dinlenme verilir. Buna hafta tatili denir.",
+          "Çalışan bu hakkı, tatilden önceki iş günlerinde çalışmışsa kazanır.",
+          "Çalışılmayan hafta tatili günü için ücret tam ödenir."
+        ]
+      },
+      {
+        "baslik": "Çalışılmış sayılan günler",
+        "maddeler": [
+          "Kanuna göre çalışma süresinden sayılan zamanlar",
+          "Evlilik, ölüm ve babalık izni gibi Ek 2. maddedeki izinler",
+          "İşverenin bir hafta içinde verdiği diğer izinler",
+          "Doktor raporuyla verilen hastalık ve dinlenme izinleri"
+        ]
+      },
+      {
+        "baslik": "İşverenin adımları",
+        "sirali": true,
+        "maddeler": [
+          "Haftalık tatil gününü çizelgeye yazın.",
+          "Her çalışana 24 saat kesintisiz dinlenme verdiğinizi kontrol edin.",
+          "İzinli günleri çalışılmış gün olarak hesaba katın.",
+          "Hafta tatili ücretini bordroda gösterin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Raporlu günler çalışılmamış sayılır.",
+          "Hafta tatili 24 saatten kısa verilir.",
+          "Hafta tatili ücreti bordroda gösterilmez."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Hafta tatili pazar günü olmak zorunda mı?",
+        "c": "Kanun 7 günlük dönemi esas alır. Belli bir gün yazmaz."
+      },
+      {
+        "s": "Turizmde farklı bir kural var mı?",
+        "c": "Evet. Turizm işletmesi belgeli konaklama tesislerinde, çalışanın yazılı onayıyla tatil 4 gün içinde kullandırılabilir."
+      },
+      {
+        "s": "İşveren işyerini bir gün kapatırsa ne olur?",
+        "c": "Zorlayıcı ya da ekonomik bir neden yoksa kapalı gün çalışılmış sayılır. Çalışan hafta tatili hakkını kaybetmez."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 46. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "izin-defteri-nasil-tutulur",
+    "baslik": "İzin defteri nasıl tutulur?",
+    "ozet": "İşveren her çalışanın yıllık iznini gösteren izin kayıt belgesi tutmak zorundadır. Bu yazı kayıtta neler olması gerektiğini anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "izin defteri",
+      "izin kayıt belgesi",
+      "özlük dosyası"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden zorunlu?",
+        "paragraflar": [
+          "İş Kanunu işverene izin kayıt belgesi tutma yükümlülüğü verir. Bu belge çalışanların yıllık izinlerini gösterir.",
+          "Kayıt, anlaşmazlıkta işverenin en önemli kanıtıdır. Çalışan iznini kullandığını belgeyle gösterebilirsiniz."
+        ]
+      },
+      {
+        "baslik": "Kayıtta neler olmalı?",
+        "maddeler": [
+          "Çalışanın adı ve işe giriş tarihi",
+          "İzne hak kazandığı tarih",
+          "Hak ettiği izin günü sayısı",
+          "İznin başladığı ve bittiği tarih",
+          "Kullanılan ve kalan gün sayısı",
+          "Çalışanın imzası"
+        ]
+      },
+      {
+        "baslik": "Kayıt tutma adımları",
+        "sirali": true,
+        "maddeler": [
+          "Her çalışan için ayrı bir izin sayfası açın.",
+          "İzin hakkını her yıl yeniden hesaplayın.",
+          "Her izin için çalışandan imzalı izin formu alın.",
+          "Formu ve kaydı özlük dosyasında saklayın."
+        ]
+      },
+      {
+        "baslik": "Alt işveren çalışanları",
+        "paragraflar": [
+          "Alt işveren, izin kayıt belgesinin bir örneğini asıl işverene verir. Asıl işveren de iznin kullanılıp kullanılmadığını kontrol eder."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "İzin kaydı dijital olabilir mi?",
+        "c": "Kanun belgenin biçimini ayrıca yazmaz. İmzalı belgeyi saklamak anlaşmazlıkta işinizi kolaylaştırır."
+      },
+      {
+        "s": "Kayıtları ne kadar saklamalıyım?",
+        "c": "SGK işyeri kayıtlarının 10 yıl saklanmasını ister. İzin kayıtlarını da en az bu süre saklayın."
+      },
+      {
+        "s": "Müfettiş izin kaydını isterse ne yapmalıyım?",
+        "c": "İşveren özlük dosyasındaki belgeleri yetkili kişilere göstermek zorundadır. Kayıtları düzenli ve erişilebilir tutun."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 56. ve 75. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun, 86. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "engelli-cocuk-icin-ucretli-izin",
+    "baslik": "Engelli ya da süreğen hasta çocuğu olan çalışana kaç gün izin verilir?",
+    "ozet": "Çocuğu en az yüzde yetmiş engelli ya da süreğen hasta olan çalışana yılda 10 güne kadar ücretli izin verilir.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "ücretli izin",
+      "engelli çocuk",
+      "mazeret izni"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İzin hakkı",
+        "paragraflar": [
+          "Çalışanın çocuğu en az yüzde yetmiş engelli olabilir. Ya da çocuk süreğen, yani uzun süren bir hastalığa sahip olabilir.",
+          "Bu çalışana çocuğun tedavisi için yılda 10 güne kadar ücretli izin verilir. İzin hastalık raporuna dayanır.",
+          "İzni çalışan anne ya da babadan yalnız biri kullanır."
+        ]
+      },
+      {
+        "baslik": "Nasıl kullanılır?",
+        "paragraflar": [
+          "İzin bir yıl içinde toplu olarak kullanılabilir. Bölümler hâlinde de kullanılabilir.",
+          "Bu izin yıllık izinden ayrıdır. Yıllık izin hesabında çalışılmış sayılır."
+        ]
+      },
+      {
+        "baslik": "İşverenin adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışandan çocuğun hastalık raporunu isteyin.",
+          "Diğer ebeveynin bu izni kullanmadığını gösteren yazılı beyan alın.",
+          "Kullanılan günleri yıl bazında kaydedin.",
+          "Bu günler için ücreti tam ödeyin."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Hastalık raporunu aldınız.",
+          "Diğer ebeveynin beyanını aldınız.",
+          "Yıllık 10 gün sınırını takip ettiniz.",
+          "Ücreti tam ödediniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "İki ebeveyn aynı işyerinde çalışıyorsa ne olur?",
+        "c": "İzni yalnız biri kullanabilir. Kimin kullanacağını yazılı olarak belirleyin."
+      },
+      {
+        "s": "Engel oranını kim belirler?",
+        "c": "Oran sağlık raporunda yazar. Raporu yetkili sağlık kuruluşu verir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, Ek 2. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  }
+]

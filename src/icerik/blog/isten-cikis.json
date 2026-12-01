@@ -1,0 +1,1360 @@
+[
+  {
+    "slug": "istifa-sureci-nasil-isler",
+    "baslik": "Çalışan istifa ederse işveren ne yapmalı?",
+    "ozet": "Çalışan istifa ederse ihbar süresi, son ödemeler ve SGK bildirimi gündeme gelir. Bu yazı işverenin adımlarını sırayla anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "istifa",
+      "işten çıkış",
+      "ihbar süresi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İstifa nedir?",
+        "paragraflar": [
+          "İstifa, çalışanın iş sözleşmesini kendi isteğiyle bitirmesidir. Belirsiz süreli sözleşmede çalışan da ihbar süresine uyar.",
+          "İhbar süresi, sözleşmenin bitişinden önce karşı tarafa tanınan süredir. Süre çalışanın kıdemine göre 2 ile 8 hafta arasındadır.",
+          "Çalışan bu süreye uymazsa süreye ait ücret kadar tazminat öder."
+        ]
+      },
+      {
+        "baslik": "İşverenin adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışandan tarihli ve imzalı istifa dilekçesi alın.",
+          "Kıdeme göre ihbar süresini hesaplayın.",
+          "Son çalışma gününü çalışanla yazılı olarak belirleyin.",
+          "Kullanılmayan yıllık izin günlerini hesaplayın.",
+          "Ücret ve izin ücretini son gün ödeyin.",
+          "İşten ayrılış bildirgesini 10 gün içinde SGK'ya verin.",
+          "Çalışana çalışma belgesi verin."
+        ]
+      },
+      {
+        "baslik": "Kıdem tazminatı",
+        "paragraflar": [
+          "Kural olarak istifa eden çalışan kıdem tazminatı alamaz. Bazı istisnalar vardır.",
+          "Örneğin askerlik, emeklilik ya da kadın çalışanın evlilik nedeniyle ayrılması bu istisnalardandır.",
+          "Çalışan haklı bir nedenle derhal fesih yaparsa da kıdem tazminatı alabilir."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "İstifa dilekçesini aldınız.",
+          "İhbar süresini hesapladınız.",
+          "Son ödemeleri bankayla yaptınız.",
+          "Ayrılış bildirgesini 10 gün içinde verdiniz.",
+          "Çalışma belgesini teslim ettiniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Sözlü istifa geçerli mi?",
+        "c": "Anlaşmazlıkta kanıt gerekir. Her zaman yazılı ve imzalı dilekçe alın."
+      },
+      {
+        "s": "Çalışan ihbar süresinde iş arama izni alır mı?",
+        "c": "Kanun, bildirim süresinde iş arama izni verilmesini ister. İstifada nasıl uygulanacağı tartışmalı olabilir. Bir iş hukuku avukatına danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 17. ve 28. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun, 9. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-cikarma-adimlari",
+    "baslik": "İşten çıkarma adım adım nasıl yapılır?",
+    "ozet": "İşten çıkarma hatalı yapılırsa işe iade ve tazminat davası açılabilir. Bu yazı işverenin izlemesi gereken adımları sıralar.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "işten çıkarma",
+      "fesih",
+      "iş güvencesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Önce durumu belirleyin",
+        "paragraflar": [
+          "İşten çıkarmaya kanunda fesih denir. Fesih, iş sözleşmesini tek taraflı bitirmektir.",
+          "İşyerinde 30 ya da daha fazla çalışan olabilir. Çalışanın da en az 6 aylık kıdemi olabilir. Bu durumda çalışan iş güvencesi kapsamındadır.",
+          "İş güvencesi kapsamındaki çalışanı çıkarmak için geçerli bir neden gerekir."
+        ]
+      },
+      {
+        "baslik": "İşverenin adımları",
+        "sirali": true,
+        "maddeler": [
+          "Fesih nedenini açıkça belirleyin.",
+          "Neden çalışanın davranışı ya da verimiyle ilgiliyse önce savunmasını alın.",
+          "Fesih bildirimini yazılı hazırlayın.",
+          "Bildirime fesih nedenini açık ve kesin olarak yazın.",
+          "İhbar süresini verin ya da bu sürenin ücretini peşin ödeyin.",
+          "Kıdem tazminatı ve izin ücreti gibi hakları hesaplayın.",
+          "Bütün ödemeleri banka aracılığıyla yapın.",
+          "İşten ayrılış bildirgesini 10 gün içinde SGK'ya verin."
+        ]
+      },
+      {
+        "baslik": "Ağır ihlal varsa",
+        "paragraflar": [
+          "Kanun bazı ağır durumlarda bildirimsiz feshe izin verir. Örneğin hırsızlık ya da izinsiz devamsızlık bu durumlardandır.",
+          "İşveren bu hakkı, durumu öğrendiği günden başlayarak 6 iş günü içinde kullanır. Olayın üzerinden bir yıl geçtiyse bu hak kullanılamaz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan fesih bildirimini imzalamazsa ne olur?",
+        "c": "Bildirimi tanık önünde tutanakla verin ya da noter aracılığıyla gönderin."
+      },
+      {
+        "s": "Fesih öncesi kime danışmalıyım?",
+        "c": "Fesih ciddi sonuçlar doğurur. Bir iş hukuku avukatına danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 17., 18., 19. ve 25. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "kidem-tazminati-sartlari",
+    "baslik": "Kıdem tazminatı hangi durumlarda ödenir?",
+    "ozet": "Kıdem tazminatı için en az bir yıl çalışma ve kanunda sayılan bir ayrılış nedeni gerekir. Bu yazı bu şartları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "kıdem tazminatı",
+      "işten çıkış",
+      "tazminat"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Temel şartlar",
+        "paragraflar": [
+          "Kıdem tazminatı, uzun süre çalışan kişiye işten ayrılırken ödenen paradır. Kural 1475 sayılı eski İş Kanununun 14. maddesindedir.",
+          "Çalışanın aynı işverende en az bir yıl çalışmış olması gerekir. Ayrılış nedeninin de kanunda sayılan nedenlerden biri olması gerekir."
+        ]
+      },
+      {
+        "baslik": "Kıdem tazminatı doğuran durumlar",
+        "maddeler": [
+          "İşveren sözleşmeyi ahlak ve iyi niyete aykırı davranış dışındaki bir nedenle feshederse",
+          "Çalışan haklı bir nedenle sözleşmeyi derhal feshederse",
+          "Çalışan zorunlu askerlik için ayrılırsa",
+          "Çalışan emeklilik ya da malullük aylığı almak için ayrılırsa",
+          "Çalışan yaş dışındaki emeklilik şartlarını tamamlayıp ayrılırsa",
+          "Kadın çalışan evlendikten sonraki bir yıl içinde kendi isteğiyle ayrılırsa",
+          "Çalışan ölürse"
+        ]
+      },
+      {
+        "baslik": "Hesapta dikkat edilecekler",
+        "paragraflar": [
+          "Her tam çalışma yılı için 30 günlük ücret ödenir. Bir yıldan artan süre için de aynı ölçüyle ödeme yapılır.",
+          "Kıdem tazminatının bir tavanı vardır. Tavan her dönem değişir. Güncel tavanı resmî duyurulardan öğrenin.",
+          "Aynı işverenin farklı işyerlerinde geçen süreler birleştirilir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kıdem tazminatında zamanaşımı ne kadar?",
+        "c": "Kıdem tazminatında zamanaşımı 5 yıldır."
+      },
+      {
+        "s": "Hesabı kim yapmalı?",
+        "c": "Hesaba giren ücret kalemleri tartışma yaratabilir. Bir mali müşavire danışın."
+      },
+      {
+        "s": "İstifa eden çalışan kıdem tazminatı alır mı?",
+        "c": "Kural olarak alamaz. Askerlik, emeklilik ve evlilik gibi kanundaki istisnalar dışında kıdem tazminatı doğmaz."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "1475 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu, Ek 3. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ihbar-suresi-kac-hafta",
+    "baslik": "İhbar süresi kaç hafta?",
+    "ozet": "İhbar süresi çalışanın kıdemine göre 2, 4, 6 ya da 8 haftadır. Bu yazı süreleri ve süreye uyulmazsa ne olacağını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "ihbar süresi",
+      "bildirim süresi",
+      "fesih"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İhbar süresi nedir?",
+        "paragraflar": [
+          "Belirsiz süreli sözleşmeyi bitiren taraf bunu önceden bildirir. Bildirimden sözleşmenin bitişine kadar geçen süreye ihbar süresi denir.",
+          "Kanunda bu süreye bildirim süresi denir. Kural hem işveren hem çalışan için geçerlidir."
+        ]
+      },
+      {
+        "baslik": "Kıdeme göre süreler",
+        "maddeler": [
+          "Kıdemi 6 aydan az olan çalışan için 2 hafta",
+          "Kıdemi 6 aydan 1,5 yıla kadar olan çalışan için 4 hafta",
+          "Kıdemi 1,5 yıldan 3 yıla kadar olan çalışan için 6 hafta",
+          "Kıdemi 3 yıldan fazla olan çalışan için 8 hafta"
+        ]
+      },
+      {
+        "baslik": "Süreye uyulmazsa",
+        "paragraflar": [
+          "Bu süreler en az sürelerdir. Sözleşme daha uzun süre koyabilir.",
+          "Süreye uymayan taraf, süreye ait ücret kadar ihbar tazminatı öder.",
+          "İşveren süreyi beklemeden sözleşmeyi bitirebilir. Bunun için süreye ait ücreti peşin öder."
+        ]
+      },
+      {
+        "baslik": "İş arama izni",
+        "paragraflar": [
+          "İhbar süresinde işveren çalışana iş arama izni verir. Bu izin günde en az 2 saattir ve ücretlidir.",
+          "Çalışan isterse bu saatleri birleştirip toplu kullanabilir. Bunu ayrılmadan önceki günlere koyar ve işverene bildirir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "İhbar süresi yıllık izinle birleşebilir mi?",
+        "c": "Hayır. İşveren fesih yaptığında ihbar süresi ve iş arama izni yıllık izinle iç içe giremez."
+      },
+      {
+        "s": "İhbar tazminatında zamanaşımı ne kadar?",
+        "c": "Bu tazminatta zamanaşımı 5 yıldır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 17., 27. ve 59. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "is-guvencesi-kimleri-kapsar",
+    "baslik": "İş güvencesi kimleri kapsar?",
+    "ozet": "İş güvencesi, 30 ve daha fazla çalışanı olan işyerinde en az 6 ay kıdemi olan çalışanı korur. Bu yazı şartları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "iş güvencesi",
+      "işe iade",
+      "geçerli neden"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İş güvencesi nedir?",
+        "paragraflar": [
+          "İş güvencesi, çalışanın geçerli bir neden olmadan işten çıkarılmamasıdır. Kapsamdaki çalışan haksız çıkarılırsa işe iade davası açabilir."
+        ]
+      },
+      {
+        "baslik": "Şartlar",
+        "maddeler": [
+          "İşyerinde 30 ya da daha fazla çalışan olmalı.",
+          "Çalışanın en az 6 aylık kıdemi olmalı.",
+          "Sözleşme belirsiz süreli olmalı.",
+          "Yer altı işlerinde kıdem şartı aranmaz."
+        ]
+      },
+      {
+        "baslik": "Çalışan sayısı nasıl bulunur?",
+        "paragraflar": [
+          "İşverenin aynı iş kolunda birden fazla işyeri olabilir. Bu durumda bütün işyerlerindeki çalışanlar toplanır.",
+          "6 aylık kıdem hesabında aynı işverenin farklı işyerlerinde geçen süreler birleştirilir."
+        ]
+      },
+      {
+        "baslik": "Kimler kapsam dışında?",
+        "paragraflar": [
+          "İşletmenin bütününü yöneten işveren vekili kapsam dışındadır. Yardımcıları da kapsam dışındadır.",
+          "İşyerinin bütününü yöneten ve işe alma yetkisi olan işveren vekili de kapsam dışındadır."
+        ]
+      },
+      {
+        "baslik": "Geçerli neden olmayan durumlar",
+        "maddeler": [
+          "Sendika üyeliği ya da sendika temsilciliği",
+          "Hakkını aramak için resmî makamlara başvurmak",
+          "Irk, cinsiyet, medeni hâl, hamilelik, din ve siyasi görüş",
+          "Kanunda belirtilen sürede hastalık nedeniyle işe gelememek"
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "İşyerindeki toplam çalışan sayısını saydınız.",
+          "Çalışanın kıdemini hesapladınız.",
+          "Sözleşmenin türünü kontrol ettiniz.",
+          "Fesih için geçerli bir neden belirlediniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kapsam dışındaki çalışanı istediğim gibi çıkarabilir miyim?",
+        "c": "Hayır. Fesih hakkı kötüye kullanılırsa ihbar süresinin üç katı kadar tazminat ödenir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 17. ve 18. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "savunma-alma-nasil-yapilir",
+    "baslik": "Çalışandan savunma nasıl alınır?",
+    "ozet": "Davranış ya da verim nedeniyle işten çıkarmadan önce çalışanın savunması alınır. Bu yazı savunma almanın adımlarını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "savunma",
+      "fesih",
+      "disiplin"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Savunma neden gerekli?",
+        "paragraflar": [
+          "Belirsiz süreli sözleşme, çalışanın davranışı ya da verimi nedeniyle bitirilebilir. Bunun için önce çalışanın savunması alınır.",
+          "Savunma alınmadan yapılan fesih, işe iade davasında işvereni zor durumda bırakır.",
+          "Ağır ihlal nedeniyle bildirimsiz fesihte kanun savunmayı ayrıca zorunlu tutmaz. Yine de savunma almak kanıt sağlar."
+        ]
+      },
+      {
+        "baslik": "Savunma alma adımları",
+        "sirali": true,
+        "maddeler": [
+          "Olayı tarih, saat ve tanıklarla birlikte yazın.",
+          "Çalışana yazılı savunma isteme yazısı verin.",
+          "Yazıda iddiayı açık ve somut olarak anlatın.",
+          "Çalışana savunma için makul bir süre tanıyın.",
+          "Yazıyı teslim ettiğinizi imzayla belgeleyin.",
+          "Gelen savunmayı tarihiyle özlük dosyasına koyun.",
+          "Savunmayı değerlendirdikten sonra kararınızı verin."
+        ]
+      },
+      {
+        "baslik": "Çalışan savunma vermezse",
+        "paragraflar": [
+          "Çalışan süre içinde savunma vermeyebilir. Bu durumu tarihli bir tutanakla kaydedin.",
+          "Tutanağı iki tanığa imzalatın. Tutanak savunma hakkının tanındığını gösterir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Savunma süresi kanunda kaç gün?",
+        "c": "4857 sayılı Kanun belirli bir gün sayısı yazmaz. Sözleşmenizde ya da yönetmeliğinizde süre varsa ona uyun."
+      },
+      {
+        "s": "Savunma sözlü alınabilir mi?",
+        "c": "Kanıt için yazılı alın. Sözlü savunmayı tutanağa geçirip imzalatın."
+      },
+      {
+        "s": "Savunmadan sonra hemen fesih yapmalı mıyım?",
+        "c": "Savunmayı dikkatle okuyun. Kararı gecikmeden verin. Ağır ihlallerde 6 iş günlük süreyi kaçırmayın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 19. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "fesih-bildirimi-nasil-yazilir",
+    "baslik": "Fesih bildirimi nasıl yazılır?",
+    "ozet": "Fesih bildirimi yazılı olmalı ve nedeni açık ve kesin anlatmalıdır. Bu yazı bildirimde bulunması gereken bilgileri sıralar.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "fesih bildirimi",
+      "işten çıkarma",
+      "iş güvencesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kanunun istediği",
+        "paragraflar": [
+          "İşveren fesih bildirimini yazılı yapar. Fesih nedenini de açık ve kesin olarak yazar.",
+          "Genel ifadeler yeterli değildir. Örneğin yalnız \"performans düşüklüğü\" yazmak zayıf kalır. Hangi işte, hangi tarihte ne olduğunu yazın."
+        ]
+      },
+      {
+        "baslik": "Bildirimde bulunması gerekenler",
+        "maddeler": [
+          "Çalışanın adı, soyadı ve görevi",
+          "Bildirimin tarihi",
+          "Sözleşmenin biteceği tarih",
+          "Fesih nedeni ve dayandığı olaylar",
+          "İhbar süresinin verildiği ya da ücretinin peşin ödendiği bilgisi",
+          "Kıdem tazminatı ve izin ücreti gibi ödemelerin bilgisi",
+          "İşveren ya da yetkilinin imzası"
+        ]
+      },
+      {
+        "baslik": "Teslim etme adımları",
+        "sirali": true,
+        "maddeler": [
+          "Bildirimi iki nüsha hazırlayın.",
+          "Bir nüshayı çalışana verin.",
+          "Diğer nüshaya teslim alındığını gösteren imza alın.",
+          "Çalışan imzalamazsa tanıklı tutanak düzenleyin.",
+          "Gerekirse bildirimi noter aracılığıyla gönderin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Fesih nedeni genel ifadelerle yazılır.",
+          "Bildirim sözlü yapılır.",
+          "Teslim tarihi belgelenmez.",
+          "Savunma alınmadan davranış nedeniyle fesih yapılır."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bildirimde yazmadığım bir nedeni sonra ileri sürebilir miyim?",
+        "c": "Bu durum davada sorun yaratabilir. Bütün nedenleri baştan yazın ve bir iş hukuku avukatına danışın."
+      },
+      {
+        "s": "İşe iade süresi ne zaman başlar?",
+        "c": "Çalışan, bildirimin tebliğinden başlayarak bir ay içinde arabulucuya başvurur."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 19. ve 20. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isten-ayrilis-bildirgesi-kac-gunde-verilir",
+    "baslik": "İşten ayrılış bildirgesi kaç günde verilir?",
+    "ozet": "Çalışanın sözleşmesi bitince işveren işten ayrılış bildirgesini en geç 10 gün içinde SGK'ya verir. Bu yazı adımları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "işten ayrılış bildirgesi",
+      "sgk",
+      "işten çıkış"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Süre",
+        "paragraflar": [
+          "Çalışanın sigortalılığı sözleşmenin bittiği tarihte sona erer. İşveren bu durumu en geç 10 gün içinde SGK'ya bildirir.",
+          "Bildirim, sigortalı işten ayrılış bildirgesi ile yapılır. Bildirge e-Bildirge sistemi üzerinden verilir."
+        ]
+      },
+      {
+        "baslik": "Bildirge verme adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanın son çalışma gününü belirleyin.",
+          "Ayrılış nedenine uygun işten çıkış kodunu seçin.",
+          "Son ayın prime esas kazancını ve gün sayısını hazırlayın.",
+          "e-Bildirge sistemine girin.",
+          "İşten ayrılış bildirgesini doldurup gönderin.",
+          "Gönderim belgesini yazdırıp özlük dosyasında saklayın."
+        ]
+      },
+      {
+        "baslik": "Geç verirseniz",
+        "paragraflar": [
+          "Bildirgeyi süresinde vermezseniz idari para cezası uygulanabilir. Ceza tutarı her yıl değişir. Güncel tutarı SGK duyurularından öğrenin.",
+          "Yanlış çıkış kodu da sonradan düzeltme gerektirir. Kodu seçmeden önce ayrılış nedenini netleştirin."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Son çalışma gününü doğru yazdınız.",
+          "Çıkış kodunu ayrılış nedenine göre seçtiniz.",
+          "Bildirgeyi 10 gün içinde verdiniz.",
+          "Gönderim belgesini sakladınız."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "10 gün iş günü mü, takvim günü mü?",
+        "c": "Kanun \"on gün içinde\" der. Güvenli olmak için takvim günü olarak hesaplayın."
+      },
+      {
+        "s": "Çalışan ölürse bildirimi kim yapar?",
+        "c": "Sözleşme ölümle sona erer. Bildirimi işveren aynı süre içinde yapar."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 9. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK e-Bildirge sistemi",
+        "url": "https://ebildirge.sgk.gov.tr/EBildirgeV2"
+      }
+    ]
+  },
+  {
+    "slug": "dogru-cikis-kodu-nasil-secilir",
+    "baslik": "Doğru işten çıkış kodu nasıl seçilir?",
+    "ozet": "İşten çıkış kodu, ayrılış nedenini SGK'ya bildirir. Yanlış kod çalışanın haklarını etkileyebilir. Bu yazı doğru seçimi anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "işten çıkış kodu",
+      "sgk",
+      "işten ayrılış bildirgesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Çıkış kodu nedir?",
+        "paragraflar": [
+          "İşten çıkış kodu, işten ayrılış bildirgesinde ayrılış nedenini gösteren numaradır. Örneğin istifa için 03 kodu kullanılır.",
+          "Kod, istifa, işveren feshi, emeklilik ya da askerlik gibi nedenleri birbirinden ayırır.",
+          "Kurumlar bu kodu çalışanın haklarını değerlendirirken görebilir. Bu yüzden kodun gerçeği yansıtması önemlidir."
+        ]
+      },
+      {
+        "baslik": "Kod seçme adımları",
+        "sirali": true,
+        "maddeler": [
+          "Sözleşmeyi hangi tarafın bitirdiğini belirleyin.",
+          "Fesih nedenini belgelerle netleştirin.",
+          "Nedeni yazılı fesih bildirimiyle karşılaştırın.",
+          "SGK'nın güncel kod listesinden uygun kodu seçin.",
+          "Kodu ve nedeni özlük dosyasına not edin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Fesih bildirimindeki neden ile kod birbirini tutmaz.",
+          "Çalışanın isteğiyle gerçeğe aykırı kod seçilir.",
+          "Eski ya da kaldırılmış bir kod kullanılır.",
+          "Emeklilik ya da askerlik nedeni istifa kodu ile bildirilir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Yanlış kod seçtim, ne yapmalıyım?",
+        "c": "Bağlı olduğunuz SGK merkezine başvurup düzeltme yolunu öğrenin. Mali müşavirinizle birlikte hareket edin."
+      },
+      {
+        "s": "Kodun hukuki sonucu var mı?",
+        "c": "Kod, fesih nedenini değiştirmez. Nedeni belirleyen gerçek durumdur. Tereddüt varsa bir iş hukuku avukatına danışın."
+      },
+      {
+        "s": "Çalışan farklı bir kod isterse ne yapmalıyım?",
+        "c": "Kodu gerçek ayrılış nedenine göre seçin. Gerçeğe aykırı bildirim işvereni sorumlu tutabilir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun, 9. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK e-Bildirge sistemi",
+        "url": "https://ebildirge.sgk.gov.tr/EBildirgeV2"
+      }
+    ]
+  },
+  {
+    "slug": "ibraname-gecerli-olmasi-icin-sartlar",
+    "baslik": "İbraname geçerli olması için hangi şartları taşımalı?",
+    "ozet": "İbraname, çalışanın alacağını aldığını gösteren belgedir. Geçerli olması için Borçlar Kanununun 420. maddesindeki şartlar gerekir.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "ibraname",
+      "işten çıkış",
+      "çalışan alacakları"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İbraname nedir?",
+        "paragraflar": [
+          "İbraname, çalışanın işverenden alacağı kalmadığını beyan ettiği belgedir. İbra, alacaktan vazgeçmek ya da alacağın ödendiğini kabul etmek demektir.",
+          "Kanun çalışanı korumak için ibranameye sıkı şartlar koyar."
+        ]
+      },
+      {
+        "baslik": "Geçerlilik şartları",
+        "maddeler": [
+          "İbraname yazılı olmalıdır.",
+          "Sözleşmenin bitişinden sonra en az bir ay geçmiş olmalıdır.",
+          "Alacağın türü ve miktarı açıkça yazılmalıdır.",
+          "Ödeme hak edilen tutarın tamamı olmalıdır.",
+          "Ödeme banka aracılığıyla yapılmalıdır."
+        ]
+      },
+      {
+        "baslik": "Şartlar eksikse",
+        "paragraflar": [
+          "Bu şartları taşımayan ibraname kesin olarak hükümsüzdür. Yani belge hiç yokmuş gibi sayılır.",
+          "Gerçek tutar ödenmediyse belge yalnız yazdığı miktar kadar makbuz yerine geçer. Bu durumda da ödeme bankayla yapılmalıdır."
+        ]
+      },
+      {
+        "baslik": "İşverenin adımları",
+        "sirali": true,
+        "maddeler": [
+          "Bütün alacakları kalem kalem hesaplayın.",
+          "Ödemeyi bankayla yapın.",
+          "Sözleşmenin bitişinden bir ay geçmesini bekleyin.",
+          "Kalemleri ve tutarları yazan ibranameyi imzalatın."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "İbraname çıkış günü imzalatılır.",
+          "Ödeme elden yapılır.",
+          "Alacak kalemleri ve tutarları yazılmaz.",
+          "Eksik ödeme tam ödeme gibi gösterilir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çıkış günü imzalatılan ibraname geçerli mi?",
+        "c": "Hayır. Sözleşmenin bitişinden bir ay geçmeden yapılan ibraname hükümsüzdür."
+      },
+      {
+        "s": "İbraname yerine ne kullanabilirim?",
+        "c": "Ödemeleri bankayla yapın ve bordroları imzalatın. Bu kayıtlar ödemeyi gösterir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6098 sayılı Türk Borçlar Kanunu, 420. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "is-uyusmazliginda-arabuluculuk-zorunlulugu",
+    "baslik": "İş davalarında arabulucuya gitmek zorunlu mu?",
+    "ozet": "Çalışan ya da işveren alacak, tazminat veya işe iade davası açmadan önce arabulucuya başvurmak zorundadır. Bu yazı süreci anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "arabuluculuk",
+      "işe iade",
+      "iş davası"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Zorunlu arabuluculuk nedir?",
+        "paragraflar": [
+          "Arabulucu, tarafların anlaşmasına yardım eden tarafsız kişidir. Bazı iş davalarında önce arabulucuya gitmek dava şartıdır.",
+          "Dava şartı, davanın görülebilmesi için önceden yerine getirilmesi gereken koşuldur."
+        ]
+      },
+      {
+        "baslik": "Hangi davalarda zorunlu?",
+        "maddeler": [
+          "Kanuna ya da sözleşmeye dayanan işçi alacakları",
+          "Kanuna ya da sözleşmeye dayanan işveren alacakları",
+          "Kıdem ve ihbar tazminatı gibi tazminatlar",
+          "İşe iade talepleri",
+          "Bu alacaklarla ilgili itirazın iptali, menfi tespit ve istirdat davaları"
+        ]
+      },
+      {
+        "baslik": "Hangi davalarda zorunlu değil?",
+        "paragraflar": [
+          "İş kazası ya da meslek hastalığından doğan maddi ve manevi tazminat davalarında zorunlu değildir.",
+          "Bu konularla ilgili tespit, itiraz ve rücu davalarında da zorunlu değildir."
+        ]
+      },
+      {
+        "baslik": "Süreç nasıl işler?",
+        "sirali": true,
+        "maddeler": [
+          "Başvuran taraf arabuluculuk bürosuna başvurur.",
+          "Büro bir arabulucu görevlendirir.",
+          "Arabulucu tarafları toplantıya çağırır.",
+          "Taraflar anlaşırsa anlaşma tutanağı imzalanır.",
+          "Anlaşma olmazsa son tutanak düzenlenir ve dava yolu açılır."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Arabulucuya gitmeden dava açılırsa ne olur?",
+        "c": "Dava, dava şartı olmadığı için usulden reddedilir."
+      },
+      {
+        "s": "Toplantıya hazırlık için ne yapmalıyım?",
+        "c": "Bordro, puantaj ve fesih belgelerini hazırlayın. Bir iş hukuku avukatına danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "7036 sayılı İş Mahkemeleri Kanunu, 3. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7036&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ise-iade-davasi-surecleri",
+    "baslik": "İşe iade davası nasıl işler, süreler nedir?",
+    "ozet": "İşten çıkarılan çalışan bir ay içinde arabulucuya başvurur. Anlaşma olmazsa iki hafta içinde dava açar. Bu yazı süreci anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "işe iade",
+      "iş güvencesi",
+      "arabuluculuk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kim açabilir?",
+        "paragraflar": [
+          "İş güvencesi kapsamındaki çalışan işe iade isteyebilir. Çalışan, nedenin gösterilmediğini ya da geçerli olmadığını ileri sürer.",
+          "Feshin geçerli bir nedene dayandığını işveren ispat eder."
+        ]
+      },
+      {
+        "baslik": "Süreler sırasıyla",
+        "sirali": true,
+        "maddeler": [
+          "Çalışan, fesih bildiriminin tebliğinden başlayarak bir ay içinde arabulucuya başvurur.",
+          "Anlaşma olmazsa son tutanaktan başlayarak iki hafta içinde iş mahkemesinde dava açar.",
+          "Taraflar anlaşırsa uyuşmazlık aynı sürede özel hakeme götürülebilir.",
+          "Mahkeme feshi geçersiz bulursa karar kesinleşir.",
+          "Çalışan, kesin kararın tebliğinden başlayarak 10 iş günü içinde işverene başvurur.",
+          "İşveren çalışanı bir ay içinde işe başlatır."
+        ]
+      },
+      {
+        "baslik": "İşveren işe başlatmazsa",
+        "paragraflar": [
+          "İşveren çalışana en az 4, en çok 8 aylık ücreti kadar tazminat öder. Miktarı mahkeme ya da özel hakem belirler.",
+          "Ayrıca çalışılmayan süre için en çok 4 aya kadar ücret ve diğer haklar ödenir.",
+          "Çalışan 10 iş günü içinde başvurmazsa fesih geçerli sayılır."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Arabulucuda işe başlatma konusunda anlaşılırsa ne yazılmalı?",
+        "c": "İşe başlama tarihi, ödenecek ücret ve işe başlatmama tazminatı yazılmalıdır. Aksi hâlde anlaşma sağlanmamış sayılır."
+      },
+      {
+        "s": "Davada işveren ne hazırlamalı?",
+        "c": "Fesih nedenini gösteren bütün belgeleri hazırlayın. Bir iş hukuku avukatına danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 20. ve 21. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "emeklilik-nedeniyle-isten-ayrilis",
+    "baslik": "Emeklilik nedeniyle ayrılan çalışana kıdem tazminatı ödenir mi?",
+    "ozet": "Emekli aylığı almak için ya da yaş dışındaki şartları tamamlayıp ayrılan çalışan kıdem tazminatı alabilir. Bu yazı adımları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "emeklilik",
+      "kıdem tazminatı",
+      "işten çıkış"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İki farklı durum",
+        "paragraflar": [
+          "Birinci durumda çalışan emeklilik ya da malullük aylığı almak için ayrılır. Toptan ödeme almak için ayrılması da bu durumdur.",
+          "İkinci durumda çalışan emeklilik yaşını henüz doldurmamıştır. Ancak sigortalılık süresini ve prim gün sayısını tamamlamıştır.",
+          "İki durumda da çalışan kendi isteğiyle ayrılsa bile kıdem tazminatı alabilir. En az bir yıl kıdem şartı burada da geçerlidir."
+        ]
+      },
+      {
+        "baslik": "İşverenin adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışandan ayrılma nedenini yazan dilekçe alın.",
+          "Çalışandan şartları sağladığını gösteren SGK yazısını isteyin.",
+          "Kıdem süresini ve tazminatı hesaplayın.",
+          "Kullanılmayan izin ücretini hesaplayın.",
+          "Ödemeleri bankayla yapın.",
+          "İşten ayrılış bildirgesini 10 gün içinde verin."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "paragraflar": [
+          "Çıkış kodunu emeklilik nedenine uygun seçin. İstifa kodu kullanmayın.",
+          "Çalışan emekli olduktan sonra yeniden çalışmak isteyebilir. Bu durum yeni bir sözleşme ve yeni bir işe giriş bildirgesi gerektirir."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Ayrılış dilekçesini aldınız.",
+          "SGK yazısını dosyaya koydunuz.",
+          "En az bir yıl kıdemi kontrol ettiniz.",
+          "Çıkış kodunu emekliliğe göre seçtiniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan ihbar süresine uymalı mı?",
+        "c": "Bu konuda farklı görüşler olabilir. Bir iş hukuku avukatına danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "1475 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun, 9. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "askerlik-nedeniyle-isten-ayrilis",
+    "baslik": "Askere giden çalışanın hakları nelerdir?",
+    "ozet": "Zorunlu askerlik nedeniyle ayrılan çalışan, en az bir yıl kıdemi varsa kıdem tazminatı alır. Bu yazı işverenin adımlarını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "askerlik",
+      "kıdem tazminatı",
+      "işten çıkış"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kıdem tazminatı",
+        "paragraflar": [
+          "Çalışan zorunlu askerlik hizmeti için işten ayrılabilir. Kanunda buna muvazzaf askerlik denir.",
+          "Bu durumda çalışanın en az bir yıl kıdemi varsa kıdem tazminatı ödenir.",
+          "Kural 1475 sayılı İş Kanununun hâlâ yürürlükte olan 14. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "İşverenin adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışandan askerlik nedeniyle ayrıldığını yazan dilekçe alın.",
+          "Askerlik şubesinden alınan sevk belgesini isteyin.",
+          "Kıdem tazminatını ve izin ücretini hesaplayın.",
+          "Ödemeleri bankayla yapın.",
+          "İşten ayrılış bildirgesini uygun kodla 10 gün içinde verin.",
+          "Belgeleri özlük dosyasında saklayın."
+        ]
+      },
+      {
+        "baslik": "Kısa süreli askerî görevler",
+        "paragraflar": [
+          "Zorunlu askerlik dışındaki manevra gibi görevler farklıdır. Bu günler yıllık izin hesabında çalışılmış sayılabilir.",
+          "Bu süre için yılda en çok 90 gün çalışılmış sayılır."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Ayrılış dilekçesini aldınız.",
+          "Sevk belgesini dosyaya koydunuz.",
+          "En az bir yıl kıdemi kontrol ettiniz.",
+          "Ödemeleri bankayla yaptınız."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan askerlikten dönünce işe alınmalı mı?",
+        "c": "Bu konu özel kurallara bağlıdır. Durumunuz için bir iş hukuku avukatına danışın."
+      },
+      {
+        "s": "Askerlik nedeniyle ayrılırken ihbar süresi gerekir mi?",
+        "c": "Uygulama duruma göre değişebilir. Ayrılış tarihini sevk tarihine göre çalışanla yazılı belirleyin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "1475 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu, 55. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "evlilik-nedeniyle-ayrilan-kadin-calisan",
+    "baslik": "Evlenen kadın çalışan ayrılırsa kıdem tazminatı alır mı?",
+    "ozet": "Kadın çalışan evlendikten sonraki bir yıl içinde kendi isteğiyle ayrılırsa kıdem tazminatı alır. Bu yazı şartları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "evlilik",
+      "kıdem tazminatı",
+      "kadın çalışan"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "Kadın çalışan evlendiği tarihten başlayarak bir yıl içinde işten ayrılabilir. Bu ayrılış kendi isteğiyle olur.",
+          "Bu durumda çalışanın en az bir yıl kıdemi varsa kıdem tazminatı ödenir.",
+          "Kural 1475 sayılı İş Kanununun 14. maddesindedir. Kanun bu hakkı yalnız kadın çalışana tanır."
+        ]
+      },
+      {
+        "baslik": "İşverenin adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışandan evlilik nedeniyle ayrıldığını yazan dilekçe alın.",
+          "Evlilik tarihini gösteren belgeyi isteyin.",
+          "Evlilikten bu yana bir yıl geçmediğini kontrol edin.",
+          "Kıdem tazminatını ve kullanılmayan izin ücretini hesaplayın.",
+          "Ödemeleri bankayla yapın.",
+          "İşten ayrılış bildirgesini uygun kodla 10 gün içinde verin."
+        ]
+      },
+      {
+        "baslik": "Sık sorulan durumlar",
+        "maddeler": [
+          "İhbar süresi konusunda tereddüt varsa bir iş hukuku avukatına danışın.",
+          "Çalışan ayrıldıktan sonra başka bir işte çalışabilir. Kanun bunu ayrıca yasaklamaz.",
+          "Bir yıllık süre evlilik tarihinden başlar."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Evlilik tarihini kontrol ettiniz.",
+          "Bir yıllık sürenin dolmadığını gördünüz.",
+          "En az bir yıl kıdemi kontrol ettiniz.",
+          "Ödemeleri bankayla yaptınız."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Evlilik izni ile bu hak aynı şey mi?",
+        "c": "Hayır. Evlilik izni 3 günlük ücretli izindir. Bu hak ise kıdem tazminatıyla ayrılma hakkıdır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "1475 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "cikista-yillik-izin-ucreti",
+    "baslik": "İşten çıkışta kullanılmayan yıllık izin ücreti ödenir mi?",
+    "ozet": "Sözleşme hangi nedenle biterse bitsin, kullanılmayan yıllık izin günlerinin ücreti ödenir. Bu yazı hesabı ve süreleri anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "yıllık izin ücreti",
+      "işten çıkış",
+      "son ödemeler"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "İş sözleşmesi herhangi bir nedenle bitebilir. Çalışanın hak edip kullanmadığı izin günlerinin ücreti her durumda ödenir.",
+          "Ücret, sözleşmenin bittiği tarihteki ücret üzerinden hesaplanır. Çalışan öldüyse ücret hak sahiplerine ödenir.",
+          "Bu alacakta zamanaşımı 5 yıldır. Süre sözleşmenin bittiği tarihte başlar."
+        ]
+      },
+      {
+        "baslik": "Hesaplama adımları",
+        "sirali": true,
+        "maddeler": [
+          "İzin kayıt belgesinden hak edilen bütün izin günlerini toplayın.",
+          "Kullanılan günleri bu toplamdan çıkarın.",
+          "Son ücret üzerinden günlük ücreti bulun.",
+          "Kalan gün sayısını günlük ücretle çarpın.",
+          "Tutarı son bordroda ayrı bir kalem olarak gösterin."
+        ]
+      },
+      {
+        "baslik": "İhbar süresi ve izin",
+        "paragraflar": [
+          "İşveren fesih yaptığında ihbar süresi yıllık izinle iç içe giremez. Yani çalışanı ihbar süresinde izne çıkarmak süreyi kısaltmaz.",
+          "İzin kaydı tutulmadıysa izinlerin kullanıldığını ispat etmek zorlaşır."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Bütün izin yıllarını hesaba kattınız.",
+          "Son ücreti esas aldınız.",
+          "Tutarı bordroda ayrı gösterdiniz.",
+          "Ödemeyi bankayla yaptınız."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan istifa ettiyse de izin ücreti ödenir mi?",
+        "c": "Evet. Kural, sözleşme hangi nedenle biterse bitsin geçerlidir."
+      },
+      {
+        "s": "İzin ücreti ibranameyle kapatılabilir mi?",
+        "c": "İbraname sıkı şartlara bağlıdır. Ödemeyi bankayla yapın ve bir mali müşavire danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 59. madde ve Ek 3. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "toplu-isten-cikarma-kurallari",
+    "baslik": "Toplu işten çıkarma nasıl yapılır?",
+    "ozet": "Toplu işten çıkarmada işveren en az 30 gün önceden yazılı bildirim yapar. Bu yazı kimin bildirileceğini ve adımları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "toplu işten çıkarma",
+      "fesih",
+      "işkur"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Toplu işten çıkarma nedir?",
+        "paragraflar": [
+          "İşveren ekonomik, teknolojik ya da yapısal nedenlerle çok sayıda çalışanı çıkarmak isteyebilir. Bir ay içinde belli sayıda çalışanı çıkarmak toplu işten çıkarma sayılır.",
+          "Örneğin 20 ile 100 çalışanı olan işyerinde en az 10 kişinin çıkarılması toplu çıkarmadır.",
+          "301 ve daha fazla çalışanı olan işyerinde eşik en az 30 kişidir. Aradaki işyerleri için kanunda ayrı bir ölçü vardır."
+        ]
+      },
+      {
+        "baslik": "Adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Çıkarma nedenlerini ve etkilenecek çalışan sayısını belirleyin.",
+          "En az 30 gün önceden yazılı bildirim hazırlayın.",
+          "Bildirimi işyeri sendika temsilcilerine verin.",
+          "Bildirimi ilgili bölge müdürlüğüne ve İŞKUR'a verin.",
+          "Sendika temsilcileriyle görüşme yapın.",
+          "Görüşmenin yapıldığını gösteren belge düzenleyin.",
+          "Fesih bildirimlerini bölge müdürlüğüne bildirimden 30 gün sonra yürürlüğe sokun."
+        ]
+      },
+      {
+        "baslik": "Bildirimde bulunması gerekenler",
+        "maddeler": [
+          "Çıkarmanın nedenleri",
+          "Etkilenecek çalışan sayısı ve grupları",
+          "İşe son vermenin hangi zaman diliminde olacağı"
+        ]
+      },
+      {
+        "baslik": "İşyeri tamamen kapanırsa",
+        "paragraflar": [
+          "İşveren durumu en az 30 gün önceden bölge müdürlüğüne ve İŞKUR'a bildirir. Durumu işyerinde de ilan eder.",
+          "İşveren 6 ay içinde aynı iş için yeniden çalışan alırsa uygun olanları öncelikle çağırır."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Toplu çıkarma iş güvencesini ortadan kaldırır mı?",
+        "c": "Hayır. İşveren bu kuralları iş güvencesini aşmak için kullanamaz. Bir iş hukuku avukatına danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 29. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "devamsizlik-nedeniyle-fesih",
+    "baslik": "Devamsızlık yapan çalışanın sözleşmesi feshedilebilir mi?",
+    "ozet": "İzinsiz ve haklı nedeni olmadan belli sayıda gün işe gelmeyen çalışanın sözleşmesi bildirimsiz feshedilebilir. Bu yazı şartları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "devamsızlık",
+      "haklı fesih",
+      "işten çıkarma"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kanundaki devamsızlık halleri",
+        "paragraflar": [
+          "Çalışan izin almadan ya da haklı bir neden olmadan işe gelmeyebilir. Aşağıdaki durumlarda işveren sözleşmeyi bildirimsiz feshedebilir."
+        ],
+        "maddeler": [
+          "Çalışan ardı ardına 2 iş günü işe gelmezse",
+          "Çalışan bir ay içinde 2 kez tatilden sonraki iş günü işe gelmezse",
+          "Çalışan bir ayda toplam 3 iş günü işe gelmezse"
+        ]
+      },
+      {
+        "baslik": "İşverenin adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışanın gelmediği her gün için tanıklı tutanak düzenleyin.",
+          "Çalışana ulaşmaya çalışın ve bunu kaydedin.",
+          "Çalışandan yazılı açıklama isteyin.",
+          "Haklı bir nedeni olup olmadığını değerlendirin.",
+          "Fesih kararını 6 iş günü içinde verin.",
+          "Fesih bildirimini yazılı yapın ve nedeni açıkça yazın."
+        ]
+      },
+      {
+        "baslik": "Sonuçları",
+        "paragraflar": [
+          "Bu nedenle yapılan fesihte ihbar süresi verilmez. Kıdem tazminatı da ödenmez.",
+          "Kullanılmayan yıllık izin ücreti ise yine ödenir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan rapor getirirse ne olur?",
+        "c": "Rapor haklı bir neden olabilir. Raporu inceleyin ve kararı ona göre verin."
+      },
+      {
+        "s": "6 iş günü ne zaman başlar?",
+        "c": "Süre, işverenin durumu öğrendiği günden başlar. Olayın üzerinden bir yıl geçtiyse bu hak kullanılamaz."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 25. ve 26. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "calisanin-hakli-nedenle-derhal-feshi",
+    "baslik": "Çalışan hangi durumlarda sözleşmeyi hemen bitirebilir?",
+    "ozet": "Kanun, çalışana bazı durumlarda sözleşmeyi bildirim süresi beklemeden bitirme hakkı verir. Bu yazı bu durumları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "haklı fesih",
+      "çalışan hakları",
+      "kıdem tazminatı"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Haklı nedenle derhal fesih nedir?",
+        "paragraflar": [
+          "Çalışan bazı ağır durumlarda sözleşmeyi hemen bitirebilir. Bunun için ihbar süresini beklemez.",
+          "En az bir yıl kıdemi olan çalışan bu durumda kıdem tazminatı da alır."
+        ]
+      },
+      {
+        "baslik": "Kanundaki başlıca nedenler",
+        "maddeler": [
+          "İş, çalışanın sağlığı için tehlikeli hâle gelirse",
+          "İşveren sözleşme yapılırken çalışanı önemli bir konuda yanıltırsa",
+          "İşveren çalışanın onuruna dokunan söz ya da davranışta bulunursa",
+          "Çalışan işyerinde cinsel tacize uğrar ve işveren önlem almazsa",
+          "Ücret kanuna ya da sözleşmeye uygun hesaplanmaz ya da ödenmezse",
+          "İşyerinde iş bir haftadan fazla duracak zorlayıcı bir durum çıkarsa"
+        ]
+      },
+      {
+        "baslik": "İşveren olarak riskleri azaltın",
+        "sirali": true,
+        "maddeler": [
+          "Ücreti zamanında ve doğru ödeyin.",
+          "Ödemeyi bankayla yapın ve bordroyu imzalatın.",
+          "Taciz şikâyetlerini hemen inceleyin ve önlem alın.",
+          "İş sağlığı ve güvenliği önlemlerini kayıt altına alın."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Fazla çalışma ücretinin ödenmemesi haklı neden olur mu?",
+        "c": "Ücretin kanuna uygun ödenmemesi haklı neden sayılabilir. Durumunuz için bir iş hukuku avukatına danışın."
+      },
+      {
+        "s": "Çalışan bu hakkı ne zaman kullanmalı?",
+        "c": "Ahlak ve iyi niyete aykırı hallerde süre 6 iş günüdür. Süre, durumun öğrenildiği günden başlar."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 24. ve 26. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "1475 sayılı İş Kanunu, 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "calisma-belgesi-nedir",
+    "baslik": "Çalışma belgesi nedir, nasıl verilir?",
+    "ozet": "İşveren işten ayrılan çalışana, yaptığı işi ve çalışma süresini gösteren bir belge verir. Bu yazı belgenin içeriğini anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "çalışma belgesi",
+      "işten çıkış",
+      "özlük dosyası"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Çalışma belgesi nedir?",
+        "paragraflar": [
+          "Çalışma belgesi, çalışanın işyerinde ne iş yaptığını ve ne kadar çalıştığını gösteren yazıdır.",
+          "İş Kanunu işverenin bu belgeyi işten ayrılan çalışana vermesini ister. Belge, çalışanın yeni iş aramasına yardım eder."
+        ]
+      },
+      {
+        "baslik": "Belgede neler olmalı?",
+        "maddeler": [
+          "Çalışanın adı ve soyadı",
+          "İşe giriş ve işten çıkış tarihleri",
+          "Yaptığı işin türü",
+          "İşyerinin adı ve adresi",
+          "Yetkilinin imzası ve tarih"
+        ]
+      },
+      {
+        "baslik": "Belge verme adımları",
+        "sirali": true,
+        "maddeler": [
+          "Özlük dosyasından giriş ve çıkış tarihlerini kontrol edin.",
+          "Çalışanın görevini doğru ve tarafsız yazın.",
+          "Belgeyi imzalayın ve tarih atın.",
+          "Bir örneğini özlük dosyasında saklayın.",
+          "Belgeyi çalışana teslim edip teslim imzası alın."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "paragraflar": [
+          "Belge zamanında verilmezse zarar gören çalışan tazminat isteyebilir. Belgede yanlış bilgi varsa da aynı sonuç doğabilir.",
+          "Çalışanı işe alan yeni işveren de zarar görürse tazminat isteyebilir. Belgeyi son gün hazır edin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışma belgesine performans yorumu yazmalı mıyım?",
+        "c": "Kanun yalnız işin türünü ve süresini ister. Yorum eklemek gerekmez."
+      },
+      {
+        "s": "SGK hizmet dökümü bu belgenin yerine geçer mi?",
+        "c": "Hayır. Hizmet dökümü SGK kaydıdır. Çalışma belgesini işveren ayrıca verir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu, 28. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  }
+]

@@ -1,0 +1,150 @@
+---
+import Taban from '../../layouts/Taban.astro';
+import Ikon from '../../components/Ikon.astro';
+import IcerikArama from '../../components/IcerikArama.astro';
+import { wikiMaddeleri, blogYazilari, stokGorsel } from '../../lib/icerik';
+import { wikiKategoriListesi, blogKategoriListesi, harfListesi } from '../../lib/kartlar';
+import { y } from '../../lib/yol';
+
+const kategoriler = wikiKategoriListesi();
+const kodlu = (kat: string) => wikiMaddeleri.filter((w) => w.kategori === kat && w.kod);
+const kodTablolari = [
+  { kat: 'isten-cikis-kodlari', baslik: 'İşten çıkış kodları' },
+  { kat: 'eksik-gun-kodlari', baslik: 'Eksik gün nedeni kodları' },
+].filter((t) => kodlu(t.kat).length);
+const terimler = wikiMaddeleri.filter((w) => !w.kod);
+const harfler = harfListesi(terimler);
+const kisaAd = (terim: string) => terim.replace(/^[^:]*:\s*/, '');
+---
+<Taban baslik="Wiki: SGK, bordro ve iş hukuku sözlüğü" aciklama={`SGK işten çıkış kodları, eksik gün kodları, belge türleri ve İK terimleri. ${wikiMaddeleri.length} madde, sade tanımlar.`}>
+  <section class="wh">
+    <div class="kap">
+      <nav class="wh__yol" aria-label="Sayfa yolu"><ol><li><a href={y('/')}>Ana sayfa</a></li><li aria-current="page">Wiki</li></ol></nav>
+      <p class="ust-etiket">Segika wiki</p>
+      <h1>SGK ve İK <span class="gecis-yazi">sözlüğü</span>.</h1>
+      <p class="wh__giris">Kodları ve terimleri kısa tanımlarla anlatıyoruz. Her maddede resmî kaynak bağlantısı vardır.</p>
+      <IcerikArama hedef="/wiki/tum-maddeler/" etiket="Bir terim ya da kod arayın" ornek="Örnek: 03 ya da ihbar süresi" />
+      <p class="wh__sayi">{wikiMaddeleri.length} madde, {kategoriler.length} kategori. <a href={y('/wiki/tum-maddeler/')}>Bütün maddeleri görün</a>.</p>
+    </div>
+  </section>
+
+  <section class="bolum bolum--beyaz" aria-labelledby="wk-baslik">
+    <div class="kap">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">Kategoriler</p>
+        <h2 id="wk-baslik">Neye bakıyorsunuz?</h2>
+      </div>
+      <ul class="wh__kategoriler">
+        {kategoriler.map((k) => (
+          <li>
+            <img src={stokGorsel(k.kod, true)} alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <div>
+              <h3><a href={y(k.yol)}>{k.ad}</a></h3>
+              <p>{k.aciklama}</p>
+              <p class="wh__adet">{k.sayi} madde</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  {kodTablolari.map((t) => (
+    <section class="bolum" aria-labelledby={`tablo-${t.kat}`}>
+      <div class="kap">
+        <div class="bolum-baslik">
+          <p class="ust-etiket">Hızlı bakış</p>
+          <h2 id={`tablo-${t.kat}`}>{t.baslik}</h2>
+          <p>Koda dokunun. Kodun anlamı ve sonuçları açılır.</p>
+        </div>
+        <ul class="wh__kodlar">
+          {kodlu(t.kat).map((w) => <li><a href={y(w.yol)}><span class="wh__kod">{w.kod}</span><span>{kisaAd(w.terim)}</span></a></li>)}
+        </ul>
+      </div>
+    </section>
+  ))}
+
+  {terimler.length > 0 && (
+    <section class="bolum bolum--beyaz" aria-labelledby="az-baslik">
+      <div class="kap">
+        <div class="bolum-baslik">
+          <p class="ust-etiket">A’dan Z’ye</p>
+          <h2 id="az-baslik">Bütün terimler.</h2>
+        </div>
+        <nav class="wh__harfler" aria-label="Baş harfe git">
+          {harfler.map((h) => <a href={`#harf-${encodeURIComponent(h)}`}>{h}</a>)}
+        </nav>
+        <div class="wh__az">
+          {harfler.map((h) => (
+            <section class="wh__harf" id={`harf-${encodeURIComponent(h)}`} aria-labelledby={`h-${encodeURIComponent(h)}`}>
+              <h3 id={`h-${encodeURIComponent(h)}`}>{h}</h3>
+              <ul>{terimler.filter((w) => w.harf === h).sort((a, b) => a.terim.localeCompare(b.terim, 'tr')).map((w) => <li><a href={y(w.yol)}>{w.terim}</a></li>)}</ul>
+            </section>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="bolum bolum--gece" aria-labelledby="blog-baslik">
+    <div class="kap wh__blog">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">Blog</p>
+        <h2 id="blog-baslik">Adım adım <span class="gecis-yazi">rehber</span> mi lazım?</h2>
+        <p>Blogda {blogYazilari.length} yazı var. Şirket kurmaktan işten çıkışa kadar her işi adım adım anlatır.</p>
+        <a class="dugme dugme--gece" href={y('/blog/')}>Bloga gidin<Ikon ad="ok" /></a>
+      </div>
+      <ul class="wh__blog-liste">
+        {blogKategoriListesi().map((k) => <li><a href={y(k.yol)}><span>{k.ad}</span><span>{k.sayi}</span></a></li>)}
+      </ul>
+    </div>
+  </section>
+</Taban>
+
+<style>
+  .wh { padding-block: var(--b-5) var(--b-8); background: radial-gradient(120% 80% at 85% 10%, var(--renk-nane) 0%, transparent 60%), var(--renk-zemin); }
+  .wh__yol ol { list-style: none; margin: 0 0 var(--b-5); padding: 0; display: flex; gap: var(--b-2); font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+  .wh__yol li + li::before { content: '/'; margin-right: var(--b-2); opacity: 0.6; }
+  .wh__yol a { color: inherit; }
+  .wh h1 { font-size: clamp(2.4rem, 1.4rem + 4.6vw, 5rem); line-height: 1; max-width: 48rem; }
+  .wh__giris { font-size: var(--boy-buyuk); color: var(--renk-soluk); max-width: 40rem; }
+  .wh__sayi { margin-top: var(--b-4); color: var(--renk-soluk); }
+
+  .wh__kategoriler { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-4); }
+  @media (min-width: 40rem) { .wh__kategoriler { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 80rem) { .wh__kategoriler { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .wh__kategoriler li { position: relative; overflow: hidden; border-radius: var(--r-panel); background: var(--renk-zemin); box-shadow: var(--golge-1); transition: box-shadow var(--sure-orta) var(--egri); }
+  .wh__kategoriler li:hover { box-shadow: var(--golge-2); }
+  .wh__kategoriler img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+  .wh__kategoriler div { padding: var(--b-4) var(--b-5) var(--b-5); }
+  .wh__kategoriler h3 { margin: 0 0 var(--b-2); font-size: var(--boy-orta); }
+  .wh__kategoriler h3 a { color: var(--renk-murekkep); text-decoration: none; }
+  .wh__kategoriler h3 a::after { content: ''; position: absolute; inset: 0; }
+  .wh__kategoriler p { margin: 0; color: var(--renk-soluk); }
+  .wh__adet { margin-top: var(--b-3) !important; font-size: var(--boy-kucuk); font-weight: 600; }
+
+  .wh__kodlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
+  @media (min-width: 48rem) { .wh__kodlar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 80rem) { .wh__kodlar { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .wh__kodlar a { display: flex; align-items: center; gap: var(--b-3); min-height: 3.5rem; padding: var(--b-2) var(--b-3); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); transition: box-shadow var(--sure-kisa) var(--egri); }
+  .wh__kodlar a:hover { box-shadow: var(--golge-2); }
+  .wh__kod { flex: none; display: inline-grid; place-items: center; min-width: 2.75rem; height: 2.25rem; border-radius: var(--r-control); background: var(--renk-gece); color: var(--renk-gece-yazi); font-family: var(--yazi-es); }
+
+  .wh__harfler { display: flex; flex-wrap: wrap; gap: var(--b-2); margin-bottom: var(--b-6); }
+  .wh__harfler a { display: inline-grid; place-items: center; min-width: var(--dokunma); min-height: var(--dokunma); border-radius: var(--r-control); background: var(--renk-zemin); color: var(--renk-murekkep); text-decoration: none; font-weight: 600; transition: background-color var(--sure-kisa) var(--egri), color var(--sure-kisa) var(--egri); }
+  .wh__harfler a:hover { background: var(--renk-gece); color: var(--renk-gece-yazi); }
+  .wh__az { display: grid; gap: var(--b-5); }
+  @media (min-width: 48rem) { .wh__az { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 80rem) { .wh__az { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .wh__harf { scroll-margin-top: 6rem; }
+  .wh__harf h3 { margin: 0 0 var(--b-2); font-size: var(--boy-buyuk); color: var(--renk-yesil-koyu); }
+  .wh__harf ul { margin: 0; padding-left: 1.25rem; display: grid; gap: var(--b-2); }
+  .wh__harf a { color: var(--renk-murekkep); }
+
+  .wh__blog { display: grid; gap: var(--b-6); }
+  @media (min-width: 64rem) { .wh__blog { grid-template-columns: 1fr 1.2fr; align-items: start; } }
+  .wh__blog-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
+  @media (min-width: 40rem) { .wh__blog-liste { grid-template-columns: 1fr 1fr; } }
+  .wh__blog-liste a { display: flex; justify-content: space-between; gap: var(--b-3); min-height: 3.5rem; align-items: center; padding: var(--b-3) var(--b-4); border-radius: var(--r-surface-lg); background: var(--renk-gece-2); color: var(--renk-gece-yazi); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
+  .wh__blog-liste a:hover { background: var(--renk-turkuaz-koyu); }
+</style>

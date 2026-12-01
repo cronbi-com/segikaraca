@@ -1,0 +1,1350 @@
+[
+  {
+    "slug": "6331-sayili-is-sagligi-ve-guvenligi-kanunu",
+    "terim": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+    "kisa": "6331 sayılı Kanun, işyerlerinde sağlık ve güvenlik için işverenin ve çalışanın görevlerini belirleyen temel kanundur. Kanun 20 Haziran 2012 tarihlidir.",
+    "bolumler": [
+      {
+        "baslik": "Kanun neyi düzenler?",
+        "paragraflar": [
+          "Kanun, işyerinde kaza ve meslek hastalığını önlemek için kurallar koyar.",
+          "Kanun kamu ve özel sektördeki bütün işlere ve işyerlerine uygulanır. Bazı istisnalar kanunda sayılır.",
+          "Kanuna dayanan birçok yönetmelik vardır. Örneğin risk değerlendirmesi ve acil durum yönetmelikleri."
+        ]
+      },
+      {
+        "baslik": "İşverenin başlıca görevleri",
+        "maddeler": [
+          "İş güvenliği uzmanı ve işyeri hekimi görevlendirmek.",
+          "Risk değerlendirmesi yapmak ya da yaptırmak.",
+          "Çalışanlara İSG eğitimi vermek.",
+          "Çalışanların sağlık muayenelerini yaptırmak.",
+          "İş kazalarını kayda almak ve SGK'ya bildirmek."
+        ]
+      },
+      {
+        "baslik": "Çalışanın görevleri",
+        "paragraflar": [
+          "Çalışan, aldığı eğitime ve işverenin talimatlarına uyar.",
+          "Çalışan, kendisine verilen kişisel koruyucu donanımı doğru kullanır.",
+          "Çalışan, ciddi bir tehlike görürse işverene ya da çalışan temsilcisine hemen haber verir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "risk-degerlendirmesi",
+      "tehlike-sinifi",
+      "is-guvenligi-uzmani",
+      "isyeri-hekimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "risk-degerlendirmesi",
+    "terim": "Risk değerlendirmesi",
+    "kisa": "Risk değerlendirmesi, işyerindeki tehlikeleri bulmak ve bu tehlikelere karşı önlem belirlemek için yapılan çalışmadır. Her işveren yaptırmak zorundadır.",
+    "bolumler": [
+      {
+        "baslik": "Risk değerlendirmesi nedir?",
+        "paragraflar": [
+          "6331 sayılı Kanun 10. madde işverene risk değerlendirmesi yapma ya da yaptırma görevi verir.",
+          "Tehlike, zarar verebilecek durumdur. Örneğin ıslak zemin bir tehlikedir.",
+          "Risk, bu tehlikenin zarara yol açma ihtimalidir. Değerlendirme, her risk için alınacak önlemi belirler."
+        ]
+      },
+      {
+        "baslik": "Ne zaman yenilenir?",
+        "paragraflar": [
+          "Risk Değerlendirmesi Yönetmeliği 12. maddeye göre değerlendirme belirli aralıklarla yenilenir.",
+          "Çok tehlikeli işyerlerinde en geç iki yılda bir yenilenir.",
+          "Tehlikeli işyerlerinde en geç dört yılda bir yenilenir.",
+          "Az tehlikeli işyerlerinde en geç altı yılda bir yenilenir."
+        ]
+      },
+      {
+        "baslik": "Erken yenileme gereken durumlar",
+        "maddeler": [
+          "İşyeri taşınırsa ya da binada değişiklik yapılırsa.",
+          "Yeni makine, madde ya da teknoloji kullanılmaya başlanırsa.",
+          "Üretim yöntemi değişirse.",
+          "İş kazası, meslek hastalığı ya da ramak kala olay olursa."
+        ]
+      }
+    ],
+    "ilgili": [
+      "tehlike-sinifi",
+      "ramak-kala-olay",
+      "acil-durum-plani",
+      "is-guvenligi-uzmani"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16925&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "tehlike-sinifi",
+    "terim": "Tehlike sınıfı",
+    "kisa": "Tehlike sınıfı, işyerinin yaptığı işe göre ne kadar tehlikeli sayıldığını gösterir. Üç sınıf vardır: az tehlikeli, tehlikeli ve çok tehlikeli.",
+    "bolumler": [
+      {
+        "baslik": "Tehlike sınıfı nasıl belirlenir?",
+        "paragraflar": [
+          "6331 sayılı Kanun 9. madde tehlike sınıfının belirlenmesini düzenler.",
+          "Sınıf, işyerinin SGK tescilindeki ana faaliyet konusuna göre belirlenir.",
+          "Faaliyet konularının hangi sınıfa girdiğini Bakanlığın yayımladığı bir tebliğ gösterir."
+        ]
+      },
+      {
+        "baslik": "Sınıf neleri etkiler?",
+        "maddeler": [
+          "Risk değerlendirmesinin ve acil durum planının yenilenme sıklığını.",
+          "İSG eğitiminin süresini ve tekrar sıklığını.",
+          "Periyodik sağlık muayenesinin sıklığını.",
+          "Hangi sınıf iş güvenliği uzmanının görev yapabileceğini."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "paragraflar": [
+          "Ana faaliyet konunuz değişirse tehlike sınıfınız da değişebilir.",
+          "Tehlike sınıfınızı iş güvenliği uzmanınızdan ya da İSG-KATİP'ten öğrenin."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Bir muhasebe bürosu genellikle az tehlikeli sınıftadır.",
+          "Bir bina inşaatı genellikle çok tehlikeli sınıftadır. Bu iki işyerinin eğitim ve muayene yükümlülükleri farklıdır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "az-tehlikeli-isyeri",
+      "tehlikeli-isyeri",
+      "cok-tehlikeli-isyeri",
+      "risk-degerlendirmesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16925&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "az-tehlikeli-isyeri",
+    "terim": "Az tehlikeli işyeri",
+    "kisa": "Az tehlikeli işyeri, üç tehlike sınıfının en düşüğünde yer alan işyeridir. Örneğin birçok büro ve mağaza bu sınıftadır.",
+    "bolumler": [
+      {
+        "baslik": "Bu sınıftaki işyerinin yükümlülükleri",
+        "maddeler": [
+          "Risk değerlendirmesi en geç altı yılda bir yenilenir.",
+          "Acil durum planı en geç altı yılda bir yenilenir.",
+          "Temel İSG eğitimi en az sekiz ders saatidir ve üç yılda en az bir kez tekrarlanır.",
+          "Periyodik sağlık muayenesi en geç beş yılda bir yapılır."
+        ]
+      },
+      {
+        "baslik": "Küçük işyerleri için kolaylık",
+        "paragraflar": [
+          "6331 sayılı Kanun 6. maddeye göre bazı işverenler İSG hizmetini kendisi yürütebilir.",
+          "Bunun için işyeri az tehlikeli olmalı ve 50'den az çalışanı olmalıdır.",
+          "İşveren, Bakanlığın ilan ettiği eğitimi tamamlamalıdır. İşe giriş ve periyodik muayeneler bu kolaylığın dışındadır."
+        ]
+      },
+      {
+        "baslik": "Eğitim yöntemi",
+        "paragraflar": [
+          "2026 eğitim yönetmeliğine göre az tehlikeli işyerlerinde temel eğitim uzaktan da verilebilir.",
+          "Tehlike sınıfınızı iş güvenliği uzmanınızdan ya da İSG-KATİP'ten öğrenin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "tehlike-sinifi",
+      "tehlikeli-isyeri",
+      "cok-tehlikeli-isyeri",
+      "isg-egitimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16925&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18493&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "Çalışanların İSG Eğitimleri Yönetmeliği (Resmî Gazete, 2 Nisan 2026)",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260402-2.htm"
+      },
+      {
+        "ad": "İşyeri Hekimi ve Diğer Sağlık Personeli Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18615&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "tehlikeli-isyeri",
+    "terim": "Tehlikeli işyeri",
+    "kisa": "Tehlikeli işyeri, üç tehlike sınıfının ortasında yer alan işyeridir. Örneğin birçok üretim atölyesi bu sınıftadır.",
+    "bolumler": [
+      {
+        "baslik": "Bu sınıftaki işyerinin yükümlülükleri",
+        "maddeler": [
+          "Risk değerlendirmesi en geç dört yılda bir yenilenir.",
+          "Acil durum planı en geç dört yılda bir yenilenir.",
+          "Temel İSG eğitimi en az on iki ders saatidir ve iki yılda en az bir kez tekrarlanır.",
+          "Periyodik sağlık muayenesi en geç üç yılda bir yapılır."
+        ]
+      },
+      {
+        "baslik": "Ek kurallar",
+        "paragraflar": [
+          "6331 sayılı Kanun 15. maddeye göre bu işlerde çalışacak kişi sağlık raporu olmadan işe başlatılamaz.",
+          "Rapor, kişinin yapacağı işe uygun olduğunu göstermelidir.",
+          "Mesleki eğitim zorunlu olan işlerde çalışan, eğitim aldığını belgelemelidir."
+        ]
+      },
+      {
+        "baslik": "Eğitim ve uzman",
+        "paragraflar": [
+          "Bu sınıfta temel eğitim yüz yüze verilir.",
+          "Bu sınıfta en az B sınıfı belgesi olan iş güvenliği uzmanı görev yapabilir.",
+          "Tehlike sınıfınızı iş güvenliği uzmanınızdan ya da İSG-KATİP'ten öğrenin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "tehlike-sinifi",
+      "az-tehlikeli-isyeri",
+      "cok-tehlikeli-isyeri",
+      "mesleki-egitim-belgesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16925&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18493&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "Çalışanların İSG Eğitimleri Yönetmeliği (Resmî Gazete, 2 Nisan 2026)",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260402-2.htm"
+      },
+      {
+        "ad": "İşyeri Hekimi ve Diğer Sağlık Personeli Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18615&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Güvenliği Uzmanları Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16923&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "cok-tehlikeli-isyeri",
+    "terim": "Çok tehlikeli işyeri",
+    "kisa": "Çok tehlikeli işyeri, üç tehlike sınıfının en yükseğinde yer alan işyeridir. Örneğin maden ve birçok inşaat işi bu sınıftadır.",
+    "bolumler": [
+      {
+        "baslik": "Bu sınıftaki işyerinin yükümlülükleri",
+        "maddeler": [
+          "Risk değerlendirmesi en geç iki yılda bir yenilenir.",
+          "Acil durum planı en geç iki yılda bir yenilenir.",
+          "Temel İSG eğitimi en az on altı ders saatidir ve yılda en az bir kez tekrarlanır.",
+          "Periyodik sağlık muayenesi en geç yılda bir yapılır."
+        ]
+      },
+      {
+        "baslik": "Ek kurallar",
+        "paragraflar": [
+          "On ve daha fazla çalışanı olan çok tehlikeli işyerlerinde diğer sağlık personeli de görevlendirilir.",
+          "Bu sınıfta yalnız A sınıfı belgesi olan iş güvenliği uzmanı görev yapabilir.",
+          "Bu sınıfta temel eğitim yüz yüze verilir."
+        ]
+      },
+      {
+        "baslik": "İşin durdurulması riski",
+        "paragraflar": [
+          "6331 sayılı Kanun 25. maddeye göre bazı çok tehlikeli işlerde risk değerlendirmesi yoksa iş durdurulur.",
+          "Bu işler maden, metal, yapı ve tehlikeli kimyasal işleridir. Tehlike sınıfınızı iş güvenliği uzmanınızdan ya da İSG-KATİP'ten öğrenin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "tehlike-sinifi",
+      "tehlikeli-isyeri",
+      "diger-saglik-personeli",
+      "is-durdurma"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16925&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18493&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "Çalışanların İSG Eğitimleri Yönetmeliği (Resmî Gazete, 2 Nisan 2026)",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260402-2.htm"
+      },
+      {
+        "ad": "İşyeri Hekimi ve Diğer Sağlık Personeli Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18615&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Güvenliği Uzmanları Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16923&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "is-guvenligi-uzmani",
+    "terim": "İş güvenliği uzmanı",
+    "kisa": "İş güvenliği uzmanı, işyerinde İSG hizmetini yürütmek için Bakanlıktan belge almış kişidir. Uzman işverene rehberlik eder.",
+    "bolumler": [
+      {
+        "baslik": "Uzmanın görevleri",
+        "maddeler": [
+          "Risk değerlendirmesi çalışmalarına katılmak.",
+          "Çalışanlara İSG eğitimi vermek.",
+          "İşyerinde tehlikeleri gözlemek ve işverene önlem önermek.",
+          "İş kazası ve ramak kala olayları incelemek."
+        ]
+      },
+      {
+        "baslik": "Belge sınıfları",
+        "paragraflar": [
+          "İş güvenliği uzmanlığı belgesinin A, B ve C olmak üzere üç sınıfı vardır.",
+          "C sınıfı belgeyle az tehlikeli işyerlerinde çalışılır. B sınıfı belgeyle az tehlikeli ve tehlikeli işyerlerinde çalışılır.",
+          "A sınıfı belgeyle bütün tehlike sınıflarında çalışılır."
+        ]
+      },
+      {
+        "baslik": "Uzman nasıl görevlendirilir?",
+        "paragraflar": [
+          "İşveren uzmanı kendi çalışanları arasından görevlendirebilir. İşveren bu hizmeti bir OSGB'den de alabilir.",
+          "Görevlendirme ve sözleşmeler İSG-KATİP sistemi üzerinden yapılır.",
+          "Uzmanın işyerinde çalışacağı süre çalışan sayısına ve tehlike sınıfına göre belirlenir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isyeri-hekimi",
+      "osgb",
+      "isg-katip",
+      "risk-degerlendirmesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Güvenliği Uzmanları Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16923&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16924&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isyeri-hekimi",
+    "terim": "İşyeri hekimi",
+    "kisa": "İşyeri hekimi, çalışanların sağlığını izlemek için Bakanlıktan belge almış hekimdir. Sağlık muayenelerini ve sağlık gözetimini yürütür.",
+    "bolumler": [
+      {
+        "baslik": "İşyeri hekiminin görevleri",
+        "maddeler": [
+          "İşe giriş ve periyodik sağlık muayenelerini yapmak.",
+          "Çalışanların işe uygun olup olmadığını raporlamak.",
+          "İlk yardım ve acil müdahale işlerini düzenlemek.",
+          "Çalışanlara sağlıkla ilgili eğitim vermek."
+        ]
+      },
+      {
+        "baslik": "Sağlık raporu",
+        "paragraflar": [
+          "6331 sayılı Kanun 15. maddeye göre kanun kapsamındaki sağlık raporları işyeri hekiminden alınır.",
+          "50'den az çalışanı olan az tehlikeli işyerleri raporu aile hekiminden de alabilir.",
+          "Bu işyerleri raporu ÇASMER ya da diğer kamu sağlık kuruluşlarından da alabilir."
+        ]
+      },
+      {
+        "baslik": "Hekim nasıl görevlendirilir?",
+        "paragraflar": [
+          "İşveren hekimi doğrudan görevlendirebilir ya da bir OSGB'den hizmet alabilir.",
+          "Görevlendirme İSG-KATİP sistemi üzerinden kayda geçer.",
+          "Hekimin çalışacağı süre çalışan sayısına ve tehlike sınıfına göre belirlenir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "is-guvenligi-uzmani",
+      "diger-saglik-personeli",
+      "ise-giris-saglik-muayenesi",
+      "periyodik-muayene"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İşyeri Hekimi ve Diğer Sağlık Personeli Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18615&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16924&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "diger-saglik-personeli",
+    "terim": "Diğer sağlık personeli",
+    "kisa": "Diğer sağlık personeli, işyeri hekimine yardım eden ve Bakanlıktan belge almış sağlık çalışanıdır. Örneğin hemşire ya da sağlık teknikeri olabilir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler olabilir?",
+        "paragraflar": [
+          "6331 sayılı Kanun 3. maddeye göre bu kişiler Bakanlıkça yetkilendirilmiş ve belgeli olmalıdır.",
+          "Ebe, hemşire, sağlık memuru ve acil tıp teknikeri bu personel olabilir.",
+          "Acil tıp teknisyeni ve çevre sağlığı teknikeri de bu personel olabilir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman zorunludur?",
+        "paragraflar": [
+          "6331 sayılı Kanun 6. maddeye göre çok tehlikeli sınıftaki bazı işyerlerinde zorunludur.",
+          "Bu işyerlerinin on ya da daha fazla çalışanı olmalıdır.",
+          "Diğer işyerlerinde görevlendirme zorunlu değildir. İşveren isterse görevlendirebilir."
+        ]
+      },
+      {
+        "baslik": "Görevleri",
+        "maddeler": [
+          "İşyeri hekimiyle birlikte çalışmak ve kayıt tutmak.",
+          "Çalışanların sağlık öykülerini muayene formuna yazmak.",
+          "Özel dikkat gereken çalışanları takip etmek.",
+          "İlk yardım işlerinin düzenlenmesine yardım etmek."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isyeri-hekimi",
+      "cok-tehlikeli-isyeri",
+      "saglik-gozetimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İşyeri Hekimi ve Diğer Sağlık Personeli Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18615&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isg-kurulu",
+    "terim": "İSG kurulu (iş sağlığı ve güvenliği kurulu)",
+    "kisa": "İSG kurulu, büyük işyerlerinde sağlık ve güvenlik konularını görüşen ve karar alan kuruldur. 50 ve daha fazla çalışanı olan işyerlerinde kurulur.",
+    "bolumler": [
+      {
+        "baslik": "Hangi işyerlerinde kurulur?",
+        "paragraflar": [
+          "6331 sayılı Kanun 22. madde kurul şartlarını belirler.",
+          "İşyerinde 50 ya da daha fazla çalışan olmalıdır.",
+          "İşyerinde altı aydan fazla süren sürekli işler yapılmalıdır."
+        ]
+      },
+      {
+        "baslik": "Kurul ne sıklıkla toplanır?",
+        "paragraflar": [
+          "Kurullar Yönetmeliği 9. maddeye göre kurul ayda en az bir kez toplanır.",
+          "Kurul, tehlikeli işyerlerinde bu süreyi iki ay olarak belirleyebilir.",
+          "Kurul, az tehlikeli işyerlerinde bu süreyi üç ay olarak belirleyebilir."
+        ]
+      },
+      {
+        "baslik": "Kurulda kimler bulunur?",
+        "paragraflar": [
+          "Kurula işveren ya da işveren vekili başkanlık eder.",
+          "İş güvenliği uzmanı, işyeri hekimi ve çalışan temsilcisi de kurulda yer alır.",
+          "Kurul toplantıları çalışma saatleri içinde yapılır. Toplantı süresi çalışma süresinden sayılır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "calisan-temsilcisi",
+      "is-guvenligi-uzmani",
+      "isyeri-hekimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=17031&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "calisan-temsilcisi",
+    "terim": "Çalışan temsilcisi",
+    "kisa": "Çalışan temsilcisi, İSG konularında çalışanları temsil eden çalışandır. İşveren, temsilciyi seçimle ya da atamayla belirler.",
+    "bolumler": [
+      {
+        "baslik": "Çalışan temsilcisi ne yapar?",
+        "paragraflar": [
+          "Çalışan temsilcisi, İSG çalışmalarına katılır ve bu çalışmaları izler.",
+          "Tehlikeyi azaltmak için işverene öneride bulunur. Gerekli önlemin alınmasını ister.",
+          "6331 sayılı Kanun 17. maddeye göre temsilciler özel olarak eğitilir."
+        ]
+      },
+      {
+        "baslik": "Kaç temsilci gerekir?",
+        "paragraflar": [
+          "Bu sayılar 6331 sayılı Kanun 20. maddededir."
+        ],
+        "maddeler": [
+          "2 ile 50 arasında çalışanı olan işyerinde 1 temsilci.",
+          "51 ile 100 arasında çalışanı olan işyerinde 2 temsilci.",
+          "101 ile 500 arasında çalışanı olan işyerinde 3 temsilci.",
+          "501 ile 1000 arasında çalışanı olan işyerinde 4 temsilci.",
+          "1001 ile 2000 arasında çalışanı olan işyerinde 5 temsilci.",
+          "2001 ve üzeri çalışanı olan işyerinde 6 temsilci."
+        ]
+      },
+      {
+        "baslik": "Temsilcinin hakları",
+        "paragraflar": [
+          "Temsilcinin hakları bu görev nedeniyle kısıtlanamaz.",
+          "İşyerinde yetkili sendika varsa sendika temsilcisi çalışan temsilcisi olarak da görev yapar."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isg-kurulu",
+      "destek-elemani",
+      "isg-egitimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "acil-durum-plani",
+    "terim": "Acil durum planı",
+    "kisa": "Acil durum planı, yangın ya da deprem gibi durumlarda kimin ne yapacağını yazan plandır. Her işyeri bu planı hazırlar.",
+    "bolumler": [
+      {
+        "baslik": "Planda neler yer alır?",
+        "paragraflar": [
+          "Bu liste Acil Durumlar Yönetmeliği 12. maddededir."
+        ],
+        "maddeler": [
+          "İşyerinin adı, adresi ve işverenin adı.",
+          "Belirlenen acil durumlar. Örneğin yangın, patlama ya da sel.",
+          "Alınan önleyici önlemler.",
+          "Müdahale ve tahliye yöntemleri.",
+          "Kaçış yollarını ve toplanma yerlerini gösteren tahliye planı."
+        ]
+      },
+      {
+        "baslik": "Ne zaman yenilenir?",
+        "paragraflar": [
+          "Çok tehlikeli işyerlerinde plan en geç iki yılda bir yenilenir.",
+          "Tehlikeli işyerlerinde en geç dört yılda bir yenilenir. Az tehlikeli işyerlerinde en geç altı yılda bir yenilenir.",
+          "İşyerinde acil durumları etkileyen bir değişiklik olursa plan daha önce yenilenir."
+        ]
+      },
+      {
+        "baslik": "Planı kim hazırlar?",
+        "paragraflar": [
+          "İşveren planı hazırlar ya da hazırlatır. Plan risk değerlendirmesi sonuçlarına dayanır.",
+          "Tüm çalışanlar plan ve destek elemanları hakkında bilgilendirilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "destek-elemani",
+      "tahliye-tatbikati",
+      "risk-degerlendirmesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18493&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "destek-elemani",
+    "terim": "Destek elemanı",
+    "kisa": "Destek elemanı, asıl işinin yanında yangın, ilk yardım ve tahliye gibi konularda görevlendirilen eğitimli çalışandır.",
+    "bolumler": [
+      {
+        "baslik": "Destek elemanı kimdir?",
+        "paragraflar": [
+          "6331 sayılı Kanun 3. madde destek elemanını tanımlar.",
+          "Destek elemanı özel olarak görevlendirilir. Uygun donanıma ve yeterli eğitime sahip olmalıdır.",
+          "Örneğin muhasebeci bir çalışan aynı zamanda yangın söndürme ekibinde olabilir."
+        ]
+      },
+      {
+        "baslik": "Acil durum ekipleri",
+        "paragraflar": [
+          "Acil Durumlar Yönetmeliği 11. maddeye göre işveren dört ekip kurar.",
+          "Söndürme ekibi yangına müdahale eder. Kurtarma ekibi arama ve kurtarma yapar.",
+          "Koruma ekibi panik ve kargaşayı önler. İlk yardım ekibi yaralılara ilk yardım uygular."
+        ]
+      },
+      {
+        "baslik": "Kaç destek elemanı gerekir?",
+        "paragraflar": [
+          "Gerekli sayı tehlike sınıfına ve çalışan sayısına göre değişir.",
+          "İlk yardım ekibindeki sayı ayrıca İlkyardım Yönetmeliğine göre belirlenir.",
+          "Sayıyı iş güvenliği uzmanınızla birlikte hesaplayın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "acil-durum-plani",
+      "tahliye-tatbikati",
+      "calisan-temsilcisi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18493&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "kisisel-koruyucu-donanim",
+    "terim": "Kişisel koruyucu donanım (KKD)",
+    "kisa": "Kişisel koruyucu donanım, çalışanı işteki tehlikelerden korumak için giyilen ya da takılan araçtır. Örneğin baret, eldiven ve gözlük.",
+    "bolumler": [
+      {
+        "baslik": "KKD nedir?",
+        "paragraflar": [
+          "KKD, çalışanın vücudunu doğrudan korur. Kısaca KKD denir.",
+          "Örnekler baret, iş ayakkabısı, koruyucu gözlük, kulaklık, maske ve emniyet kemeridir.",
+          "KKD, toplu korunma önlemleri yetmediğinde kullanılır. Toplu önlem, herkesi koruyan önlemdir. Örneğin makineye koruyucu kapak takmak."
+        ]
+      },
+      {
+        "baslik": "İşverenin ve çalışanın görevleri",
+        "paragraflar": [
+          "İşveren, işe uygun ve standartlara uygun KKD sağlar. KKD üzerinde CE işareti olmalıdır.",
+          "6331 sayılı Kanun 19. maddeye göre çalışan, verilen KKD'yi doğru kullanır ve korur.",
+          "İşveren çalışana KKD'nin nasıl kullanılacağını öğretir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "İşe uygun olmayan KKD vermek. Örneğin kimyasal işinde sıradan eldiven vermek.",
+          "KKD dağıtımını kayda almamak.",
+          "Eskiyen ya da bozulan KKD'yi yenilememek."
+        ]
+      }
+    ],
+    "ilgili": [
+      "risk-degerlendirmesi",
+      "isg-egitimi",
+      "is-guvenligi-uzmani"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isg-egitimi",
+    "terim": "İSG eğitimi (çalışanların temel eğitimi)",
+    "kisa": "İSG eğitimi, çalışanlara işyerindeki tehlikeleri ve korunma yollarını öğreten eğitimdir. Eğitimin süresi ve tekrar sıklığı tehlike sınıfına göre değişir.",
+    "bolumler": [
+      {
+        "baslik": "Yeni yönetmelik",
+        "paragraflar": [
+          "Eğitim kuralları 2 Nisan 2026 tarihli Resmî Gazete'de yayımlanan yeni yönetmelikle değişti.",
+          "Eski yönetmeliğe göre verilmiş eğitimler geçerli sayılır.",
+          "Yönetmeliğe göre temel eğitim, çalışan işe başladıktan sonra en kısa sürede verilir. Bu süre üç ayı geçemez."
+        ]
+      },
+      {
+        "baslik": "Temel eğitim süreleri",
+        "maddeler": [
+          "Az tehlikeli işyerlerinde en az sekiz ders saati.",
+          "Tehlikeli işyerlerinde en az on iki ders saati.",
+          "Çok tehlikeli işyerlerinde en az on altı ders saati."
+        ]
+      },
+      {
+        "baslik": "Eğitim ne sıklıkla tekrarlanır?",
+        "paragraflar": [
+          "Tekrar eğitimi her sınıfta en az sekiz ders saatidir. Eğitim süresi çalışma süresinden sayılır ve maliyeti çalışana yansıtılmaz."
+        ],
+        "maddeler": [
+          "Çok tehlikeli işyerlerinde yılda en az bir kez.",
+          "Tehlikeli işyerlerinde iki yılda en az bir kez.",
+          "Az tehlikeli işyerlerinde üç yılda en az bir kez."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ise-baslama-egitimi",
+      "tehlike-sinifi",
+      "mesleki-egitim-belgesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Çalışanların İSG Eğitimleri Yönetmeliği (Resmî Gazete, 2 Nisan 2026)",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260402-2.htm"
+      },
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ise-baslama-egitimi",
+    "terim": "İşe başlama eğitimi",
+    "kisa": "İşe başlama eğitimi, çalışan işe başlamadan önce verilen uygulamalı ve yüz yüze eğitimdir. Her çalışan için en az iki saattir.",
+    "bolumler": [
+      {
+        "baslik": "Eğitimde neler anlatılır?",
+        "paragraflar": [
+          "Eğitimde çalışanın yapacağı iş anlatılır.",
+          "Çalışanın kullanacağı makine ve araçlar gösterilir.",
+          "Çalışma ortamındaki tehlikeler ve işyerine özel önlemler anlatılır."
+        ]
+      },
+      {
+        "baslik": "Kurallar",
+        "paragraflar": [
+          "Bu eğitim 2 Nisan 2026 tarihli yeni eğitim yönetmeliğiyle düzenlendi.",
+          "Eğitim her çalışan için en az iki saattir. Bu süre temel eğitim süresinden sayılmaz.",
+          "Eğitimi iş güvenliği uzmanı, işyeri hekimi ya da işverenin görevlendirdiği deneyimli bir çalışan verir."
+        ]
+      },
+      {
+        "baslik": "Kayıt",
+        "paragraflar": [
+          "Eğitim bitince bir tutanak hazırlanır.",
+          "Tutanağı eğitimi veren kişi, çalışan ve işveren imzalar.",
+          "Tutanak çalışanın özlük dosyasında saklanır."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Bir depoya yeni bir forklift operatörü alınmış olsun.",
+          "Operatör ilk gün forklifti kullanmadan önce depodaki tehlikeleri ve güvenli çalışma kurallarını uygulamalı olarak öğrenir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isg-egitimi",
+      "ise-giris-saglik-muayenesi",
+      "kisisel-koruyucu-donanim"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Çalışanların İSG Eğitimleri Yönetmeliği (Resmî Gazete, 2 Nisan 2026)",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260402-2.htm"
+      }
+    ]
+  },
+  {
+    "slug": "ise-giris-saglik-muayenesi",
+    "terim": "İşe giriş sağlık muayenesi",
+    "kisa": "İşe giriş sağlık muayenesi, çalışanın yapacağı işe sağlık açısından uygun olup olmadığını gösteren muayenedir. Çalışan işe başlamadan önce yapılır.",
+    "bolumler": [
+      {
+        "baslik": "Muayene ne zaman zorunludur?",
+        "paragraflar": [
+          "6331 sayılı Kanun 15. maddeye göre işveren çalışanın işe girişinde sağlık muayenesini yaptırır.",
+          "Tehlikeli ve çok tehlikeli işlerde çalışacak kişi sağlık raporu olmadan işe başlatılamaz.",
+          "Muayene iş değişikliğinde de yapılır."
+        ]
+      },
+      {
+        "baslik": "Raporu kim verir?",
+        "paragraflar": [
+          "Rapor kural olarak işyeri hekiminden alınır.",
+          "50'den az çalışanı olan az tehlikeli işyerleri raporu aile hekiminden de alabilir.",
+          "Bu işyerleri raporu ÇASMER ya da diğer kamu sağlık kuruluşlarından da alabilir."
+        ]
+      },
+      {
+        "baslik": "Masraf ve gizlilik",
+        "paragraflar": [
+          "Muayenenin masrafını işveren öder. Masraf çalışana yansıtılamaz.",
+          "Muayene sonuçları gizlilik kurallarına uyularak saklanır.",
+          "Muayene sonucuna itiraz edilirse Sağlık Bakanlığının belirlediği hakem hastaneye başvurulur."
+        ]
+      }
+    ],
+    "ilgili": [
+      "periyodik-muayene",
+      "isyeri-hekimi",
+      "saglik-gozetimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İşyeri Hekimi ve Diğer Sağlık Personeli Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18615&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "periyodik-muayene",
+    "terim": "Periyodik sağlık muayenesi",
+    "kisa": "Periyodik muayene, çalışanın sağlığını izlemek için belirli aralıklarla tekrarlanan muayenedir. Sıklık tehlike sınıfına göre değişir.",
+    "bolumler": [
+      {
+        "baslik": "Muayene ne sıklıkla yapılır?",
+        "paragraflar": [
+          "Bu süreler İşyeri Hekimi ve Diğer Sağlık Personeli Yönetmeliğindedir. İşyeri hekimi gerek görürse süreleri kısaltır."
+        ],
+        "maddeler": [
+          "Az tehlikeli işlerde en geç beş yılda bir.",
+          "Tehlikeli işlerde en geç üç yılda bir.",
+          "Çok tehlikeli işlerde en geç yılda bir.",
+          "Çocuk, genç ve gebe çalışanlarda en geç altı ayda bir."
+        ]
+      },
+      {
+        "baslik": "Başka hangi durumda muayene gerekir?",
+        "paragraflar": [
+          "6331 sayılı Kanun 15. madde başka durumları da sayar.",
+          "Çalışan iş kazası ya da hastalık nedeniyle tekrar tekrar işten uzak kalmış olabilir. Çalışan işe dönüşte isterse muayene yapılır."
+        ]
+      },
+      {
+        "baslik": "İşverenin görevi",
+        "paragraflar": [
+          "İşveren muayene zamanlarını takip eder.",
+          "Muayene sonuçları çalışanın kişisel sağlık dosyasında gizli olarak saklanır.",
+          "Muayene masrafını işveren öder."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ise-giris-saglik-muayenesi",
+      "isyeri-hekimi",
+      "saglik-gozetimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İşyeri Hekimi ve Diğer Sağlık Personeli Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18615&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ramak-kala-olay",
+    "terim": "Ramak kala olay",
+    "kisa": "Ramak kala olay, çalışana ya da işyerine zarar verebilecekken zarar vermeden atlatılan olaydır. Bu olaylar kayda alınır ve incelenir.",
+    "bolumler": [
+      {
+        "baslik": "Ramak kala ne demek?",
+        "paragraflar": [
+          "Risk Değerlendirmesi Yönetmeliği 4. madde ramak kala olayı tanımlar.",
+          "Olay zarar verme potansiyeli taşır ama zarar vermez.",
+          "Örneğin raftan bir kutu düşer ama kimseye çarpmaz. Bu bir ramak kala olaydır."
+        ]
+      },
+      {
+        "baslik": "Neden kayda alınır?",
+        "paragraflar": [
+          "Ramak kala olaylar, yaklaşan kazanın işaretidir.",
+          "6331 sayılı Kanun 14. maddeye göre işveren bu tür olayları inceler ve rapor düzenler.",
+          "Ramak kala olay olursa risk değerlendirmesi de gözden geçirilir."
+        ]
+      },
+      {
+        "baslik": "Ne yapmalısınız?",
+        "paragraflar": [
+          "Çalışanları ramak kala olayları bildirmeye teşvik edin.",
+          "Her olayı tarih ve yer bilgisiyle kayda alın.",
+          "Olayın nedenini bulun ve önlem alın. Örneğin düşen kutu için rafa koruyucu takın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "is-kazasi-kaydi",
+      "risk-degerlendirmesi",
+      "is-guvenligi-uzmani"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16925&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "is-kazasi-kaydi",
+    "terim": "İş kazası kaydı ve bildirimi",
+    "kisa": "İşveren bütün iş kazalarını kayda alır ve SGK'ya bildirir. Bildirim kazadan sonraki üç iş günü içinde yapılır.",
+    "bolumler": [
+      {
+        "baslik": "Kayıt ve inceleme",
+        "paragraflar": [
+          "6331 sayılı Kanun 14. maddeye göre işveren bütün iş kazalarının ve meslek hastalıklarının kaydını tutar.",
+          "İşveren kazayı inceler ve rapor düzenler.",
+          "Raporda kazanın nedeni ve alınacak önlemler yer alır."
+        ]
+      },
+      {
+        "baslik": "SGK'ya bildirim süreleri",
+        "maddeler": [
+          "İş kazası olursa kazadan sonraki üç iş günü içinde SGK'ya bildirin.",
+          "Meslek hastalığı size bildirilirse öğrendiğiniz tarihten itibaren üç iş günü içinde SGK'ya bildirin."
+        ]
+      },
+      {
+        "baslik": "Kazadan sonra yapılacaklar",
+        "sirali": true,
+        "paragraflar": [
+          "Yaralıya hemen ilk yardım yapın ve gerekirse 112'yi arayın.",
+          "Kaza yerini değiştirmeden fotoğraflayın ve tanıkları not edin.",
+          "SGK bildirimini süresinde yapın.",
+          "Risk değerlendirmesini gözden geçirin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Bazı işverenler hafif kazaları bildirmez. Hafif kaza da iş kazasıdır ve bildirilmelidir.",
+          "Bildirim yapılmazsa idari para cezası doğabilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ramak-kala-olay",
+      "meslek-hastaligi",
+      "risk-degerlendirmesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isg-katip",
+    "terim": "İSG-KATİP",
+    "kisa": "İSG-KATİP, Çalışma ve Sosyal Güvenlik Bakanlığının İSG hizmetlerini kayda aldığı elektronik sistemdir. Uzman ve hekim görevlendirmeleri bu sistemde yapılır.",
+    "bolumler": [
+      {
+        "baslik": "İSG-KATİP nedir?",
+        "paragraflar": [
+          "İSG-KATİP, İş Sağlığı ve Güvenliği Kayıt, İzleme ve Takip sistemidir.",
+          "Sistemi Bakanlığın İş Sağlığı ve Güvenliği Genel Müdürlüğü işletir.",
+          "İşverenler, OSGB'ler, uzmanlar ve hekimler bu sistemi kullanır."
+        ]
+      },
+      {
+        "baslik": "Sistemde neler yapılır?",
+        "maddeler": [
+          "İş güvenliği uzmanı ve işyeri hekimi görevlendirmesi.",
+          "OSGB ile işveren arasındaki sözleşmenin onaylanması.",
+          "Belgesi olan işverenin hizmeti kendisi üstlenmesi için taahhütname onayı."
+        ]
+      },
+      {
+        "baslik": "Süreler",
+        "paragraflar": [
+          "İSG Hizmetleri Yönetmeliğine göre OSGB ile yapılan sözleşme en geç beş gün içinde sistemde karşılıklı onaylanır.",
+          "Sözleşmenin bir nüshasını işveren, bir nüshasını OSGB saklar."
+        ]
+      },
+      {
+        "baslik": "Sisteme nasıl girilir?",
+        "paragraflar": [
+          "İşverenler sisteme e-Devlet bilgileriyle girer.",
+          "Görevlendirme ve sözleşme bilgilerini düzenli kontrol edin. Uzman ya da hekim değişirse kaydın güncel olduğundan emin olun."
+        ]
+      }
+    ],
+    "ilgili": [
+      "osgb",
+      "is-guvenligi-uzmani",
+      "isyeri-hekimi",
+      "tehlike-sinifi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16924&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "İSG-KATİP sistemi",
+        "url": "https://isgkatip.csgb.gov.tr/"
+      }
+    ]
+  },
+  {
+    "slug": "is-durdurma",
+    "terim": "İşin durdurulması",
+    "kisa": "İşin durdurulması, işyerinde hayati bir tehlike bulunursa işin tamamen ya da kısmen durdurulmasıdır. Tehlike giderilince iş yeniden başlar.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman iş durdurulur?",
+        "paragraflar": [
+          "6331 sayılı Kanun 25. madde işin durdurulmasını düzenler.",
+          "Bina, çalışma yöntemi ya da iş ekipmanında hayati bir tehlike bulunursa iş durdurulur.",
+          "Bazı çok tehlikeli işlerde risk değerlendirmesi yapılmamışsa da iş durdurulur. Bu işler maden, metal ve yapı işleri ile tehlikeli kimyasal işleridir."
+        ]
+      },
+      {
+        "baslik": "Karar nasıl verilir?",
+        "paragraflar": [
+          "Kararı üç iş müfettişinden oluşan bir heyet verir.",
+          "Heyet, tespitten itibaren iki gün içinde karar verebilir.",
+          "Acil durumlarda tespiti yapan müfettiş işi hemen durdurabilir. Karar mülki idare amiri tarafından uygulanır."
+        ]
+      },
+      {
+        "baslik": "İşveren ne yapmalı?",
+        "paragraflar": [
+          "İşveren tehlikeyi giderir ve durumu Bakanlığa yazıyla bildirir. Bakanlık en geç yedi gün içinde inceleme yapar.",
+          "Bu sürede işveren işsiz kalan çalışanın ücretini öder. İşveren ücreti düşürmeden çalışana başka bir iş de verebilir.",
+          "İşveren karar uygulandıktan sonra altı iş günü içinde iş mahkemesine itiraz edebilir. İtiraz kararın uygulanmasını durdurmaz.",
+          "İtiraz için bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "cok-tehlikeli-isyeri",
+      "risk-degerlendirmesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "mesleki-egitim-belgesi",
+    "terim": "Mesleki eğitim belgesi",
+    "kisa": "Mesleki eğitim belgesi, çalışanın yapacağı iş için mesleki eğitim aldığını gösteren belgedir. Bazı tehlikeli işlerde belgesiz çalıştırmak yasaktır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman zorunludur?",
+        "paragraflar": [
+          "6331 sayılı Kanun 17. madde bu kuralı koyar.",
+          "Mesleki eğitimin zorunlu olduğu tehlikeli ve çok tehlikeli işler vardır.",
+          "Bu işlerde mesleki eğitim aldığını belgeleyemeyen kişi çalıştırılamaz."
+        ]
+      },
+      {
+        "baslik": "Hangi belgeler kabul edilir?",
+        "paragraflar": [
+          "Mesleki eğitimin hangi belgelerle kanıtlanacağı ayrı bir yönetmelikte düzenlenir.",
+          "Örneğin ustalık belgesi ya da meslek lisesi diploması kabul edilebilir.",
+          "Hangi işin belge gerektirdiğini iş güvenliği uzmanınıza sorun."
+        ]
+      },
+      {
+        "baslik": "İşveren için öneriler",
+        "paragraflar": [
+          "İşe almadan önce adayın belgesini isteyin.",
+          "Belgenin bir kopyasını özlük dosyasında saklayın.",
+          "Belgesi olmayan bir aday için eğitim seçeneklerini Halk Eğitim Merkezi gibi kurumlara sorun."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Bir inşaat firması kaynakçı alacak olsun. Kaynak işi mesleki eğitim gerektiren işlerden olabilir.",
+          "Firma, adaydan mesleki eğitim belgesini işe başlamadan önce ister."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isg-egitimi",
+      "tehlikeli-isyeri",
+      "cok-tehlikeli-isyeri"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "tahliye-tatbikati",
+    "terim": "Tahliye tatbikatı",
+    "kisa": "Tahliye tatbikatı, acil durum planının işe yarayıp yaramadığını görmek için yapılan uygulamalı denemedir. Çoğu işyerinde en geç yılda bir yapılır.",
+    "bolumler": [
+      {
+        "baslik": "Tatbikat ne zaman yapılır?",
+        "paragraflar": [
+          "Acil Durumlar Yönetmeliği 13. madde tatbikatı düzenler.",
+          "Maden işyerleri dışındaki işyerlerinde tatbikat en geç yılda bir yapılır.",
+          "Maden işyerleri kendi yönetmeliklerindeki kurallara uyar."
+        ]
+      },
+      {
+        "baslik": "Tatbikattan sonra",
+        "paragraflar": [
+          "Tatbikatın tarihi, görülen eksikler ve yapılacak düzeltmeler bir forma yazılır.",
+          "Eksikler varsa acil durum planı gözden geçirilir.",
+          "Örneğin bir kaçış kapısının kilitli olduğu görülürse bu sorun hemen giderilir."
+        ]
+      },
+      {
+        "baslik": "Tatbikat adımları",
+        "sirali": true,
+        "paragraflar": [
+          "Senaryoyu belirleyin. Örneğin depoda yangın çıkması.",
+          "Alarmı verin ve çalışanları toplanma yerine yönlendirin.",
+          "Toplanma yerinde sayım yapın.",
+          "Süreyi ve eksikleri kayda alın."
+        ]
+      },
+      {
+        "baslik": "Neden önemlidir?",
+        "paragraflar": [
+          "Tatbikat, çalışanların acil durumda ne yapacağını önceden öğrenmesini sağlar.",
+          "Gerçek bir yangında panik azalır ve tahliye hızlanır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "acil-durum-plani",
+      "destek-elemani"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18493&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "osgb",
+    "terim": "OSGB (ortak sağlık ve güvenlik birimi)",
+    "kisa": "OSGB, işyerlerine iş güvenliği uzmanı ve işyeri hekimi hizmeti veren, Bakanlıkça yetkilendirilmiş birimdir.",
+    "bolumler": [
+      {
+        "baslik": "OSGB nedir?",
+        "paragraflar": [
+          "6331 sayılı Kanun 3. madde OSGB'yi tanımlar.",
+          "OSGB'yi kamu kurumları, organize sanayi bölgeleri ya da şirketler kurabilir.",
+          "OSGB'nin gerekli donanımı ve personeli olmalıdır. Bakanlık OSGB'yi yetkilendirir."
+        ]
+      },
+      {
+        "baslik": "İşveren OSGB'yi ne zaman kullanır?",
+        "paragraflar": [
+          "İşverenin çalışanları arasında belgeli uzman ya da hekim yoksa hizmeti OSGB'den alabilir.",
+          "İşveren hizmetin tamamını ya da bir kısmını OSGB'den alabilir.",
+          "OSGB'den hizmet alınsa bile işverenin İSG sorumluluğu devam eder."
+        ]
+      },
+      {
+        "baslik": "Sözleşme",
+        "paragraflar": [
+          "OSGB ile işveren arasında İSG-KATİP'teki örneğe uygun sözleşme yapılır.",
+          "Sözleşme en geç beş gün içinde sistemde karşılıklı onaylanır.",
+          "OSGB, aldığı hizmeti başka bir kişiye ya da kuruma devredemez."
+        ]
+      },
+      {
+        "baslik": "OSGB seçerken",
+        "paragraflar": [
+          "OSGB'nin yetki belgesini İSG-KATİP üzerinden kontrol edin.",
+          "Size atanan uzmanın ve hekimin işyerinize ne sıklıkla geleceğini sözleşmeye yazdırın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isg-katip",
+      "is-guvenligi-uzmani",
+      "isyeri-hekimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16924&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "meslek-hastaligi",
+    "terim": "Meslek hastalığı",
+    "kisa": "Meslek hastalığı, çalışanın yaptığı iş nedeniyle yakalandığı hastalıktır. Örneğin gürültülü işte çalışana bağlı işitme kaybı olabilir.",
+    "bolumler": [
+      {
+        "baslik": "Meslek hastalığı nasıl tespit edilir?",
+        "paragraflar": [
+          "İşyeri hekimi ya da bir sağlık kuruluşu hastalıktan şüphelenebilir. Buna ön tanı denir.",
+          "6331 sayılı Kanun 14. maddeye göre ön tanı konan kişi SGK'nın yetkilendirdiği sağlık kuruluşuna gönderilir.",
+          "Tanıyı bu yetkili sağlık kuruluşu koyar."
+        ]
+      },
+      {
+        "baslik": "İşverenin görevleri",
+        "paragraflar": [
+          "İşveren meslek hastalıklarının kaydını tutar.",
+          "Meslek hastalığı işverene bildirilirse işveren öğrendiği tarihten itibaren üç iş günü içinde SGK'ya bildirir.",
+          "Yetkili sağlık kuruluşu da tanı koyduğu vakayı en geç on gün içinde SGK'ya bildirir."
+        ]
+      },
+      {
+        "baslik": "Önleme",
+        "paragraflar": [
+          "Meslek hastalığını önlemenin yolu risk değerlendirmesi ve sağlık gözetimidir.",
+          "Örneğin gürültülü işte kulaklık verilir ve işitme testi düzenli yapılır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "is-kazasi-kaydi",
+      "saglik-gozetimi",
+      "isyeri-hekimi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "saglik-gozetimi",
+    "terim": "Sağlık gözetimi",
+    "kisa": "Sağlık gözetimi, çalışanların sağlığının işteki risklere göre düzenli izlenmesidir. İşveren bu gözetimi sağlamak zorundadır.",
+    "bolumler": [
+      {
+        "baslik": "Sağlık gözetimi nedir?",
+        "paragraflar": [
+          "6331 sayılı Kanun 15. madde sağlık gözetimini düzenler.",
+          "İşveren, çalışanın maruz kaldığı risklere göre sağlık gözetimi yaptırır.",
+          "Gözetim, işe giriş muayenesi ve periyodik muayenelerle yürür."
+        ]
+      },
+      {
+        "baslik": "Hangi durumlarda muayene yapılır?",
+        "maddeler": [
+          "İşe girişte.",
+          "İş değişikliğinde.",
+          "Tekrarlanan işten uzaklaşmalardan sonra işe dönüşte, çalışan isterse.",
+          "İşin devamında, tehlike sınıfına göre düzenli aralıklarla."
+        ]
+      },
+      {
+        "baslik": "Masraf ve gizlilik",
+        "paragraflar": [
+          "Sağlık gözetiminin masrafını işveren karşılar. Masraf çalışana yansıtılamaz.",
+          "Muayene sonuçları çalışanın özel hayatını korumak için gizli tutulur.",
+          "Sonuçlar işyerindeki kişisel sağlık dosyasında saklanır."
+        ]
+      },
+      {
+        "baslik": "Bir örnek",
+        "paragraflar": [
+          "Bir boya atölyesinde çalışanlar kimyasal buhara maruz kalıyor olsun.",
+          "İşyeri hekimi bu çalışanlar için akciğer testi gibi ek tetkikler isteyebilir. Sonuçlar düzenli olarak izlenir ve kayda alınır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "ise-giris-saglik-muayenesi",
+      "periyodik-muayene",
+      "isyeri-hekimi",
+      "meslek-hastaligi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İşyeri Hekimi ve Diğer Sağlık Personeli Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18615&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  }
+]

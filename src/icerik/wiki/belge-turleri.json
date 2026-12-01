@@ -1,0 +1,2757 @@
+[
+  {
+    "slug": "belge-turu-01",
+    "terim": "Belge türü 01: Tüm sigorta kollarına tabi çalışanlar",
+    "kod": "01",
+    "kisa": "Belge türü 01, hizmet akdiyle çalışan ve bütün sigorta kollarına tabi olan çalışanlar için kullanılır. Yabancı uyruklu çalışanlar da bu türe girer.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Hizmet akdi, işçiyle işveren arasındaki iş sözleşmesidir.",
+          "Özel sektörde çalışan işçilerin çoğu bu belge türüyle bildirilir.",
+          "Çalışan emekli değilse ve özel bir durumu yoksa genellikle bu tür seçilir.",
+          "Yabancı uyruklu sigortalılar da bu belge türüyle bildirilebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-02",
+      "belge-turu-13",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-02",
+    "terim": "Belge türü 02: Sosyal güvenlik destek primine tabi çalışanlar",
+    "kod": "02",
+    "kisa": "Belge türü 02, emekli olup yeniden çalışan kişiler için kullanılır. Bu kişiler sosyal güvenlik destek primine tabidir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Yaşlılık aylığı alan kişi yeniden hizmet akdiyle çalışabilir.",
+          "Bu kişi için tüm sigorta kolları yerine sosyal güvenlik destek primi ödenir.",
+          "Bu prime kısaca SGDP denir. Kural 5510 sayılı Kanunun 30. maddesindedir.",
+          "Emekli çalışan, aylığının kesilmesini isterse tüm sigorta kollarına tabi olabilir. Bu durumda başka belge türü seçilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Sosyal güvenlik destek primi.",
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-01",
+      "belge-turu-48",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-04",
+    "terim": "Belge türü 04: Yer altında sürekli çalışanlar",
+    "kod": "04",
+    "kisa": "Belge türü 04, maden gibi yer altı işlerinde sürekli çalışan sigortalılar için kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, yer altında sürekli çalışan işçiler içindir.",
+          "Yer altı işlerinde çalışanların prim oranı, diğer işlere göre farklıdır.",
+          "Bu yüzden bu çalışanlar ayrı bir belge türüyle bildirilir.",
+          "Çalışan gruplar halinde, sırayla yer altına iniyorsa 05 belge türüne bakın."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-05",
+      "belge-turu-06",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-05",
+    "terim": "Belge türü 05: Yer altında gruplu (münavebeli) çalışanlar",
+    "kod": "05",
+    "kisa": "Belge türü 05, yer altı işlerinde gruplar halinde ve sırayla çalışan sigortalılar için kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Münavebe, çalışanların sırayla ve dönüşümlü çalışmasıdır.",
+          "Bu tür, yer altına gruplar halinde sırayla inen işçiler içindir.",
+          "Yer altında sürekli çalışan işçiler için 04 belge türü kullanılır.",
+          "Yer üstünde gruplu çalışanlar için 06 belge türü kullanılır."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-04",
+      "belge-turu-06",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-06",
+    "terim": "Belge türü 06: Yer üstü gruplu çalışanlar",
+    "kod": "06",
+    "kisa": "Belge türü 06, yer üstünde gruplar halinde ve sırayla çalışan sigortalılar için kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, yer üstünde gruplu ve dönüşümlü çalışan işçiler içindir.",
+          "SGK tablosunda bu tür, yer altı belgelerinin hemen ardından gelir.",
+          "Yer altında çalışanlar için 04 ya da 05 belge türü kullanılır.",
+          "Çalışanın hangi gruba girdiğini işyerinizin kayıtlarına göre belirleyin."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-04",
+      "belge-turu-05",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-07",
+    "terim": "Belge türü 07: Çırak ve mesleki eğitim gören öğrenciler (bakmakla yükümlü olunan)",
+    "kod": "07",
+    "kisa": "Belge türü 07, 3308 sayılı Kanuna göre çırak ya da mesleki eğitim gören öğrenciler içindir. Öğrenci ailesinin sağlık sigortasından yararlanır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, aday çırak, çırak ve işletmede mesleki eğitim gören öğrenciler içindir.",
+          "Bu kişiler 3308 sayılı Mesleki Eğitim Kanununda tanımlanır.",
+          "Bakmakla yükümlü olunan kişi, sigortalı anne ya da babasının genel sağlık sigortasından yararlanan kişidir.",
+          "Öğrenci ailesinin sağlık sigortasından yararlanmıyorsa 42 belge türü kullanılır.",
+          "Bu belge türünü MEB işyeri olarak tanımlanan işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-42",
+      "belge-turu-22",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "3308 sayılı Mesleki Eğitim Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3308&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-12",
+    "terim": "Belge türü 12: Geçici 20. maddeye tabi olanlar",
+    "kod": "12",
+    "kisa": "Belge türü 12, 5510 sayılı Kanunun geçici 20. maddesine tabi sandıklarda çalışanlar için kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, bazı banka, sigorta ve borsa çalışanlarının kurduğu sandıklarla ilgilidir.",
+          "Bu sandıkların durumu 5510 sayılı Kanunun geçici 20. maddesinde düzenlenir.",
+          "Bu belge türünü sandık, oda, borsa ve birlik olarak tanımlanan işyerleri seçebilir.",
+          "Bu belgeyle yalnız işsizlik sigortası primi bildirilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-01",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-13",
+    "terim": "Belge türü 13: İşsizlik sigortası primi kesilmeyen çalışanlar",
+    "kod": "13",
+    "kisa": "Belge türü 13, tüm sigorta kollarına tabi olup işsizlik sigortası primi kesilmeyen çalışanlar için kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bazı çalışanlar işsizlik sigortasından muaftır.",
+          "Bu çalışanlar için işsizlik sigortası primi kesilmez.",
+          "Bu belge türünü işsizlik sigortasından muafiyet kodu olan işyerleri seçebilir.",
+          "Muafiyet yoksa çalışan genellikle 01 belge türüyle bildirilir.",
+          "İşsizlik sigortasının kuralları 4447 sayılı İşsizlik Sigortası Kanunundadır."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-01",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-14",
+    "terim": "Belge türü 14: Libya'da çalışanlar",
+    "kod": "14",
+    "kisa": "Belge türü 14, Libya'da çalıştırılan sigortalılar için kullanılır. Bu türü Libya işyeri olarak tanımlanan işyerleri seçebilir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, Libya'daki işlerde çalıştırılan sigortalılar içindir.",
+          "Bu belge türünü yalnız Libya işyeri olarak tanımlanan işyerleri seçebilir.",
+          "Bu belgede genel sağlık sigortası primi yer almaz.",
+          "Yurt dışında çalışmanın kuralları ülkeye göre değişir. Emin değilseniz SGK'ya danışın."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-20",
+      "belge-turu-21",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-19",
+    "terim": "Belge türü 19: Ceza infaz kurumlarında çalıştırılan hükümlü ve tutuklular",
+    "kod": "19",
+    "kisa": "Belge türü 19, ceza infaz kurumları ve tutukevlerindeki atölyelerde çalıştırılan hükümlü ve tutuklular için kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, cezaevlerindeki tesis, atölye ve benzeri yerlerde çalışanlar içindir.",
+          "Bu kişilerin işvereni, Ceza İnfaz Kurumları ile Tutukevleri İş Yurtları Kurumudur. Bu kural 5510 sayılı Kanunun 12. maddesindedir.",
+          "Bu belge türünü ceza infaz kurumu ve tutukevi olarak tanımlanan işyerleri seçebilir.",
+          "Bu belgeyle yalnız kısa vadeli sigorta kolları primi bildirilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-01",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-20",
+    "terim": "Belge türü 20: İstisna akdiyle Almanya'ya götürülen Türk işçiler",
+    "kod": "20",
+    "kisa": "Belge türü 20, istisna akdine dayanarak Almanya'ya götürülen Türk işçiler için kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "İstisna akdi, bir işin belli bir bedelle yapılması için yapılan sözleşmedir.",
+          "Bu tür, böyle bir sözleşmeyle Almanya'ya götürülen Türk işçiler içindir.",
+          "SGK tablosuna göre bu türü Birleşik Krallık ve İsviçre olarak kodlanan işyerleri seçebilir.",
+          "Yurt dışı çalışmalarında kurallar ülkeye göre değişir. Emin değilseniz SGK'ya danışın."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası alanında yalnız 6486 seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Teşvikin şartlarını uygulamadan önce SGK'dan kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-21",
+      "belge-turu-39",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-21",
+    "terim": "Belge türü 21: Sözleşmesiz ülkelere götürülen Türk işçiler",
+    "kod": "21",
+    "kisa": "Belge türü 21, Türk işverenlerin sosyal güvenlik sözleşmesi olmayan ülkelerde çalıştırdığı Türk işçiler için kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Türkiye bazı ülkelerle sosyal güvenlik sözleşmesi imzalamıştır.",
+          "Bu tür, sözleşme imzalanmamış ülkelere götürülen Türk işçiler içindir.",
+          "Bu belge türünü yurt dışı topluluk işyeri olarak tanımlanan işyerleri seçebilir.",
+          "Bu belgede uzun vadeli sigorta kolları ve işsizlik sigortası yer almaz."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası alanında yalnız 6486 seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Teşvikin şartlarını uygulamadan önce SGK'dan kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-20",
+      "belge-turu-14",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-22",
+    "terim": "Belge türü 22: Stajyer, bursiyer ve kısmi zamanlı öğrenciler (bakmakla yükümlü olunan)",
+    "kod": "22",
+    "kisa": "Belge türü 22, stajyer öğrenciler, bursiyerler ve kısmi zamanlı çalışan üniversite öğrencileri içindir. Öğrenci ailesinin sağlık sigortasından yararlanır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, meslek lisesinde ya da yükseköğrenimde staj yapan öğrenciler içindir.",
+          "Kamu kurumlarının desteklediği projelerde görevli bursiyerler de bu türe girer.",
+          "2547 sayılı Kanuna göre üniversitede kısmi zamanlı çalışan öğrenciler de bu türe girer.",
+          "Bakmakla yükümlü olunan kişi, sigortalı anne ya da babasının genel sağlık sigortasından yararlanan kişidir.",
+          "Öğrenci ailesinin sağlık sigortasından yararlanmıyorsa 43 belge türü kullanılır.",
+          "Bu belge türünü MEB işyeri olarak tanımlanan işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-43",
+      "belge-turu-07",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "2547 sayılı Yükseköğretim Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2547&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-23",
+    "terim": "Belge türü 23: Harp ve vazife malullerinden kısa vadeli kollara tabi olanlar",
+    "kod": "23",
+    "kisa": "Belge türü 23, harp ya da vazife malulü olan çalışanlar içindir. Bu çalışanlar yalnız kısa vadeli sigorta kollarına tabidir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Harp malulü, savaşta ya da savaş benzeri durumda engelli kalan kişidir.",
+          "Vazife malulü, görevi sırasında engelli kalan kişidir. Bu belge 3713 ve 2330 sayılı kanunlara göre aylık alanları kapsar.",
+          "Bu tür, bu kişilerden yalnız kısa vadeli sigorta kollarına tabi olanlar içindir.",
+          "Bu belge türünü harp ya da vazife malulü olarak tanımlanan işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-24",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-24",
+    "terim": "Belge türü 24: Harp ve vazife malullerinden kısa ve uzun vadeli kollara tabi olanlar",
+    "kod": "24",
+    "kisa": "Belge türü 24, harp ya da vazife malulü olan çalışanlar içindir. Bu çalışanlar kısa ve uzun vadeli sigorta kollarına tabidir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Harp malulü, savaşta ya da savaş benzeri durumda engelli kalan kişidir.",
+          "Vazife malulü, görevi sırasında engelli kalan kişidir. Bu belge 3713 ve 2330 sayılı kanunlara göre aylık alanları kapsar.",
+          "Bu tür, bu kişilerden kısa ve uzun vadeli sigorta kollarına tabi olanlar içindir.",
+          "Bu belge türünü harp ya da vazife malulü olarak tanımlanan işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-23",
+      "belge-turu-31",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-28",
+    "terim": "Belge türü 28: 4046 sayılı Kanuna göre iş kaybı tazminatı alanlar",
+    "kod": "28",
+    "kisa": "Belge türü 28, iş kaybı tazminatı alanlar içindir. Bu tazminat özelleştirme nedeniyle işini kaybedenlere 4046 sayılı Kanuna göre ödenir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "4046 sayılı Kanun özelleştirme uygulamalarını düzenler.",
+          "Bu Kanunun 21. maddesi, işini kaybedenlere iş kaybı tazminatı verir.",
+          "Bu belge türünü İŞKUR olarak tanımlanan işyerleri seçebilir.",
+          "İşverenler kendi çalışanları için bu türü kullanmaz."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-46",
+      "belge-turu-47",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4046&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-29",
+    "terim": "Belge türü 29: Tüm sigorta kolları, 60 gün fiili hizmet süresi zammı",
+    "kod": "29",
+    "kisa": "Belge türü 29, tüm sigorta kollarına tabi çalışanlar içindir. Bu çalışanlar 60 gün fiili hizmet süresi zammı alan işlerde çalışır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu işler 5510 sayılı Kanunun 40. maddesindeki tabloda sayılır.",
+          "Bu belge türünde çalışanın her 360 günlük çalışmasına 60 gün eklenir.",
+          "Çalışan işsizlik sigortasına tabi değilse 30 belge türü kullanılır."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-30",
+      "belge-turu-32",
+      "belge-turu-35",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-30",
+    "terim": "Belge türü 30: İşsizlik sigortası hariç, 60 gün fiili hizmet süresi zammı",
+    "kod": "30",
+    "kisa": "Belge türü 30, 60 gün fiili hizmet süresi zammı alan işlerde çalışanlar içindir. Bu çalışanlar işsizlik sigortasına tabi değildir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu işler 5510 sayılı Kanunun 40. maddesindeki tabloda sayılır.",
+          "Bu belge türünde çalışanın her 360 günlük çalışmasına 60 gün eklenir.",
+          "Bu belgede işsizlik sigortası primi yer almaz. Çalışan işsizlik sigortasına tabiyse 29 belge türü kullanılır."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-29",
+      "belge-turu-33",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-31",
+    "terim": "Belge türü 31: Harp ve vazife malulleri, 60 gün fiili hizmet süresi zammı",
+    "kod": "31",
+    "kisa": "Belge türü 31, harp ya da vazife malulü olan çalışanlar içindir. Bu çalışanlar 60 gün fiili hizmet süresi zammı alan işlerde çalışır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Harp malulü, savaşta ya da savaş benzeri durumda engelli kalan kişidir.",
+          "Vazife malulü, görevi sırasında engelli kalan kişidir. Bu belge 3713 ve 2330 sayılı kanunlara göre aylık alanları kapsar.",
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu belge türünü harp ya da vazife malulü olarak tanımlanan işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-24",
+      "belge-turu-34",
+      "belge-turu-37",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-32",
+    "terim": "Belge türü 32: Tüm sigorta kolları, 90 gün fiili hizmet süresi zammı",
+    "kod": "32",
+    "kisa": "Belge türü 32, tüm sigorta kollarına tabi çalışanlar içindir. Bu çalışanlar 90 gün fiili hizmet süresi zammı alan işlerde çalışır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu işler 5510 sayılı Kanunun 40. maddesindeki tabloda sayılır.",
+          "Bu belge türünde çalışanın her 360 günlük çalışmasına 90 gün eklenir.",
+          "Çalışan işsizlik sigortasına tabi değilse 33 belge türü kullanılır."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-33",
+      "belge-turu-29",
+      "belge-turu-35",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-33",
+    "terim": "Belge türü 33: İşsizlik sigortası hariç, 90 gün fiili hizmet süresi zammı",
+    "kod": "33",
+    "kisa": "Belge türü 33, 90 gün fiili hizmet süresi zammı alan işlerde çalışanlar içindir. Bu çalışanlar işsizlik sigortasına tabi değildir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu işler 5510 sayılı Kanunun 40. maddesindeki tabloda sayılır.",
+          "Bu belge türünde çalışanın her 360 günlük çalışmasına 90 gün eklenir.",
+          "Bu belgede işsizlik sigortası primi yer almaz. Çalışan işsizlik sigortasına tabiyse 32 belge türü kullanılır."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-32",
+      "belge-turu-36",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-34",
+    "terim": "Belge türü 34: Harp ve vazife malulleri, 90 gün fiili hizmet süresi zammı",
+    "kod": "34",
+    "kisa": "Belge türü 34, harp ya da vazife malulü olan çalışanlar içindir. Bu çalışanlar 90 gün fiili hizmet süresi zammı alan işlerde çalışır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Harp malulü, savaşta ya da savaş benzeri durumda engelli kalan kişidir.",
+          "Vazife malulü, görevi sırasında engelli kalan kişidir. Bu belge 3713 ve 2330 sayılı kanunlara göre aylık alanları kapsar.",
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu belge türünü harp ya da vazife malulü olarak tanımlanan işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-31",
+      "belge-turu-37",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-35",
+    "terim": "Belge türü 35: Tüm sigorta kolları, 180 gün fiili hizmet süresi zammı",
+    "kod": "35",
+    "kisa": "Belge türü 35, tüm sigorta kollarına tabi çalışanlar içindir. Bu çalışanlar 180 gün fiili hizmet süresi zammı alan işlerde çalışır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu işler 5510 sayılı Kanunun 40. maddesindeki tabloda sayılır.",
+          "Bu belge türünde çalışanın her 360 günlük çalışmasına 180 gün eklenir.",
+          "Çalışan işsizlik sigortasına tabi değilse 36 belge türü kullanılır."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-36",
+      "belge-turu-29",
+      "belge-turu-32",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-36",
+    "terim": "Belge türü 36: İşsizlik sigortası hariç, 180 gün fiili hizmet süresi zammı",
+    "kod": "36",
+    "kisa": "Belge türü 36, 180 gün fiili hizmet süresi zammı alan işlerde çalışanlar içindir. Bu çalışanlar işsizlik sigortasına tabi değildir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu işler 5510 sayılı Kanunun 40. maddesindeki tabloda sayılır.",
+          "Bu belge türünde çalışanın her 360 günlük çalışmasına 180 gün eklenir.",
+          "Bu belgede işsizlik sigortası primi yer almaz. Çalışan işsizlik sigortasına tabiyse 35 belge türü kullanılır."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-35",
+      "belge-turu-30",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-37",
+    "terim": "Belge türü 37: Harp ve vazife malulleri, 180 gün fiili hizmet süresi zammı",
+    "kod": "37",
+    "kisa": "Belge türü 37, harp ya da vazife malulü olan çalışanlar içindir. Bu çalışanlar 180 gün fiili hizmet süresi zammı alan işlerde çalışır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Harp malulü, savaşta ya da savaş benzeri durumda engelli kalan kişidir.",
+          "Vazife malulü, görevi sırasında engelli kalan kişidir. Bu belge 3713 ve 2330 sayılı kanunlara göre aylık alanları kapsar.",
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu belge türünü harp ya da vazife malulü olarak tanımlanan işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-31",
+      "belge-turu-34",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-39",
+    "terim": "Belge türü 39: Birleşik Krallık ve İsviçre kapsamında uzun vadeli kol istemeyenler",
+    "kod": "39",
+    "kisa": "Belge türü 39, Birleşik Krallık'ta oturan ya da İsviçre vatandaşı olan çalışanlar içindir. Bu çalışanlar uzun vadeli sigorta kolunu istememiştir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, Birleşik Krallık'ta ikamet eden çalışanlar içindir.",
+          "İsviçre vatandaşı olan çalışanlar da bu türe girebilir.",
+          "Bu kişiler uzun vadeli sigorta kolunun uygulanmasını istemediyse bu tür seçilir.",
+          "Bu belge türünü Birleşik Krallık ve İsviçre işyeri olarak tanımlanan işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Genel sağlık sigortası.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-20",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-41",
+    "terim": "Belge türü 41: Kamu idarelerinde iş akdi askıda olanlar",
+    "kod": "41",
+    "kisa": "Belge türü 41, kamu idarelerinde iş sözleşmesi askıya alınan çalışanlar için kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "İş sözleşmesinin askıda olması, sözleşmenin bitmeden geçici olarak durması demektir.",
+          "Bu tür, kamu idarelerinde bu durumdaki çalışanlar içindir.",
+          "SGK tablosuna göre bu türü 1 ve 3 mahiyet kodlu işyerleri seçebilir.",
+          "Mahiyet kodu, işyerinin SGK kaydındaki niteliğini gösterir.",
+          "Bu belgeyle yalnız genel sağlık sigortası primi bildirilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-01",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-42",
+    "terim": "Belge türü 42: Çırak ve mesleki eğitim gören öğrenciler (bakmakla yükümlü olunmayan)",
+    "kod": "42",
+    "kisa": "Belge türü 42, 3308 sayılı Kanuna göre çırak ya da mesleki eğitim gören öğrenciler içindir. Öğrenci ailesinin sağlık sigortasından yararlanmaz.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, aday çırak, çırak ve işletmede mesleki eğitim gören öğrenciler içindir.",
+          "Bakmakla yükümlü olunan kişi, sigortalı anne ya da babasının genel sağlık sigortasından yararlanan kişidir.",
+          "Öğrenci bu durumda değilse, yani ailesi üzerinden sağlık hakkı yoksa bu tür seçilir.",
+          "Öğrenci ailesinin sağlık sigortasından yararlanıyorsa 07 belge türü kullanılır.",
+          "Bu belge türünü MEB işyeri olarak tanımlanan işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-07",
+      "belge-turu-43",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "3308 sayılı Mesleki Eğitim Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3308&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-43",
+    "terim": "Belge türü 43: Stajyer, bursiyer ve kısmi zamanlı öğrenciler (bakmakla yükümlü olunmayan)",
+    "kod": "43",
+    "kisa": "Belge türü 43, stajyer öğrenciler, bursiyerler ve kısmi zamanlı çalışan üniversite öğrencileri içindir. Öğrenci ailesinin sağlık sigortasından yararlanmaz.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, meslek lisesinde ya da yükseköğrenimde staj yapan öğrenciler içindir.",
+          "Kamu destekli projelerdeki bursiyerler ve üniversitede kısmi zamanlı çalışan öğrenciler de bu türe girer.",
+          "Bakmakla yükümlü olunan kişi, sigortalı anne ya da babasının genel sağlık sigortasından yararlanan kişidir.",
+          "Öğrenci ailesinin sağlık sigortasından yararlanmıyorsa bu tür seçilir.",
+          "Öğrenci ailesinin sağlık sigortasından yararlanıyorsa 22 belge türü kullanılır.",
+          "Bu belge türünü MEB işyeri olarak tanımlanan işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-22",
+      "belge-turu-42",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "2547 sayılı Yükseköğretim Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2547&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-46",
+    "terim": "Belge türü 46: İŞKUR eğitimlerine katılan kursiyerler",
+    "kod": "46",
+    "kisa": "Belge türü 46, Türkiye İş Kurumunun düzenlediği eğitimlere katılan kursiyerler için kullanılır. Bu türü İŞKUR olarak tanımlanan işyerleri seçebilir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, İŞKUR kurslarına katılan kursiyerler içindir.",
+          "Kursiyerler için kısa vadeli sigorta kolları ve genel sağlık sigortası primi bildirilir. Bu kural 5510 sayılı Kanunun 81. maddesindedir.",
+          "Bu belge türünü İŞKUR olarak tanımlanan işyerleri seçebilir.",
+          "İşverenler kendi çalışanları için bu türü kullanmaz."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-28",
+      "belge-turu-47",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-47",
+    "terim": "Belge türü 47: Doğum ve evlat edinme sonrası yarım çalışma ödeneği",
+    "kod": "47",
+    "kisa": "Belge türü 47, doğum ya da evlat edinme sonrası yarım çalışma ödeneği alanlar içindir. Bu türü İŞKUR işyerleri seçebilir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Yarım çalışma ödeneği, doğum ya da evlat edinme sonrası yarım çalışan kişiye verilen ödenektir.",
+          "Bu ödeneği İŞKUR öder.",
+          "Bu belge türünü İŞKUR olarak tanımlanan işyerleri seçebilir.",
+          "İşverenler kendi çalışanları için bu türü kullanmaz."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-46",
+      "belge-turu-28",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-48",
+    "terim": "Belge türü 48: Yer altında çalışan emekliler",
+    "kod": "48",
+    "kisa": "Belge türü 48, emekli olup yer altı işlerinde çalışan kişiler içindir. Bu kişiler sosyal güvenlik destek primine tabidir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, yaşlılık aylığı alırken yer altında çalışan emekliler içindir.",
+          "Bu kişiler için sosyal güvenlik destek primi ödenir.",
+          "Yer üstünde çalışan emekliler için genellikle 02 belge türü kullanılır.",
+          "Yer altında sürekli çalışan emekli olmayan işçiler için 04 belge türü kullanılır."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Sosyal güvenlik destek primi.",
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-02",
+      "belge-turu-04",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-49",
+    "terim": "Belge türü 49: Mesleki ve teknik ortaöğretimde alan eğitimi (bakmakla yükümlü olunan)",
+    "kod": "49",
+    "kisa": "Belge türü 49, mesleki ve teknik ortaöğretimde alan eğitimi gören öğrenciler içindir. Öğrenci ailesinin sağlık sigortasından yararlanır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, mesleki ve teknik ortaöğretimde tamamlayıcı eğitim ya da alan eğitimi gören öğrenciler içindir.",
+          "Bakmakla yükümlü olunan kişi, sigortalı anne ya da babasının genel sağlık sigortasından yararlanan kişidir.",
+          "Öğrenci ailesinin sağlık sigortasından yararlanmıyorsa 50 belge türü kullanılır.",
+          "Bu belge türünü MEB işyeri olarak tanımlanan işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-50",
+      "belge-turu-07",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-50",
+    "terim": "Belge türü 50: Mesleki ve teknik ortaöğretimde alan eğitimi (bakmakla yükümlü olunmayan)",
+    "kod": "50",
+    "kisa": "Belge türü 50, mesleki ve teknik ortaöğretimde alan eğitimi gören öğrenciler içindir. Öğrenci ailesinin sağlık sigortasından yararlanmaz.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu tür, mesleki ve teknik ortaöğretimde tamamlayıcı eğitim ya da alan eğitimi gören öğrenciler içindir.",
+          "Bakmakla yükümlü olunan kişi, sigortalı anne ya da babasının genel sağlık sigortasından yararlanan kişidir.",
+          "Öğrenci ailesinin sağlık sigortasından yararlanmıyorsa bu tür seçilir.",
+          "Öğrenci ailesinin sağlık sigortasından yararlanıyorsa 49 belge türü kullanılır.",
+          "Bu belge türünü MEB işyeri olarak tanımlanan işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-49",
+      "belge-turu-42",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-51",
+    "terim": "Belge türü 51: Ek 15. madde kapsamındaki güvenlik korucuları",
+    "kod": "51",
+    "kisa": "Belge türü 51, 5510 sayılı Kanunun ek 15. maddesi kapsamındaki güvenlik korucuları için kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "5510 sayılı Kanunun ek 15. maddesi güvenlik korucularının sigortasını düzenler.",
+          "Bu maddeye göre güvenlik korucuları hizmet akdiyle çalışanlar gibi sigortalı sayılır.",
+          "Bu kişilere uzun vadeli sigorta kolları ve genel sağlık sigortası uygulanır.",
+          "Bu belge türünü güvenlik korucusu işyeri olarak tanımlanan kamu işyerleri seçebilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "Genel sağlık sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-01",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-52",
+    "terim": "Belge türü 52: 670 sayılı KHK kapsamında tazminat alanlar",
+    "kod": "52",
+    "kisa": "Belge türü 52, 670 sayılı KHK kapsamında tazminat alan çalışanlar içindir. Bu çalışanlara malullük aylığı bağlanmamıştır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu belge, 670 sayılı Kanun Hükmünde Kararname kapsamında tazminat alan kişiler içindir. Bu kişilere malullük aylığı bağlanmamış olmalıdır.",
+          "Bu belge türünü 670 sayılı KHK kapsamında tazminat alan olarak tanımlanan işyerleri seçebilir.",
+          "Çalışan fiili hizmet süresi zammı alan işteyse 53, 54 ya da 55 belge türüne bakın.",
+          "Bu belgede genel sağlık sigortası primi yer almaz."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Hangi numarayı seçebileceğiniz teşvikin şartlarına bağlıdır.",
+          "Seçilebilecek numaraların tam listesi SGK belge türleri tablosundadır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-53",
+      "belge-turu-54",
+      "belge-turu-55",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-53",
+    "terim": "Belge türü 53: 670 sayılı KHK kapsamında 60 gün fiili hizmet süresi zammına tabi olanlar",
+    "kod": "53",
+    "kisa": "Belge türü 53, 670 sayılı KHK kapsamında tazminat alan çalışanlar içindir. Bu çalışanlar 60 gün fiili hizmet süresi zammı alan işte çalışır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu belge, 670 sayılı Kanun Hükmünde Kararname kapsamında tazminat alan kişiler içindir. Bu kişilere malullük aylığı bağlanmamış olmalıdır.",
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu işler 5510 sayılı Kanunun 40. maddesindeki tabloda sayılır.",
+          "Bu belge türünde çalışanın her 360 günlük çalışmasına 60 gün eklenir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası alanında yalnız 687 ve 1687 seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Teşvikin şartlarını uygulamadan önce SGK'dan kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-52",
+      "belge-turu-54",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-54",
+    "terim": "Belge türü 54: 670 sayılı KHK kapsamında 90 gün fiili hizmet süresi zammına tabi olanlar",
+    "kod": "54",
+    "kisa": "Belge türü 54, 670 sayılı KHK kapsamında tazminat alan çalışanlar içindir. Bu çalışanlar 90 gün fiili hizmet süresi zammı alan işte çalışır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu belge, 670 sayılı Kanun Hükmünde Kararname kapsamında tazminat alan kişiler içindir. Bu kişilere malullük aylığı bağlanmamış olmalıdır.",
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu işler 5510 sayılı Kanunun 40. maddesindeki tabloda sayılır.",
+          "Bu belge türünde çalışanın her 360 günlük çalışmasına 90 gün eklenir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası alanında yalnız 687 ve 1687 seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Teşvikin şartlarını uygulamadan önce SGK'dan kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-52",
+      "belge-turu-55",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-55",
+    "terim": "Belge türü 55: 670 sayılı KHK kapsamında 180 gün fiili hizmet süresi zammına tabi olanlar",
+    "kod": "55",
+    "kisa": "Belge türü 55, 670 sayılı KHK kapsamında tazminat alan çalışanlar içindir. Bu çalışanlar 180 gün fiili hizmet süresi zammı alan işte çalışır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "Bu belge, 670 sayılı Kanun Hükmünde Kararname kapsamında tazminat alan kişiler içindir. Bu kişilere malullük aylığı bağlanmamış olmalıdır.",
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu işler 5510 sayılı Kanunun 40. maddesindeki tabloda sayılır.",
+          "Bu belge türünde çalışanın her 360 günlük çalışmasına 180 gün eklenir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Kısa vadeli sigorta kolları: iş kazası, meslek hastalığı, hastalık ve analık.",
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm.",
+          "İşsizlik sigortası."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası alanında yalnız 687 ve 1687 seçilebilir.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Teşvikin şartlarını uygulamadan önce SGK'dan kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-52",
+      "belge-turu-53",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-90",
+    "terim": "Belge türü 90: İtibari hizmet süresine tabi çalışanlar",
+    "kod": "90",
+    "kisa": "Belge türü 90, itibari hizmet süresine tabi olarak çalışanlar için kullanılır. Bu türü itibari hizmet işyeri olarak tanımlanan kamu işyerleri seçebilir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "İtibari hizmet süresi, bazı kamu görevlerinde çalışanın hizmet süresine eklenen ek süredir.",
+          "Bu tür, kamu işyerlerinde itibari hizmet süresine tabi çalışanlar içindir.",
+          "Bu belge türünü itibari hizmet işyeri olarak tanımlanan kamu işyerleri seçebilir.",
+          "Bu belgeyle yalnız uzun vadeli sigorta kolları primi bildirilir.",
+          "Özel sektör işverenleri bu türü kullanmaz."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-91",
+      "belge-turu-92",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-91",
+    "terim": "Belge türü 91: 60 gün fiili hizmet süresi zammı olanlardan itibari hizmete tabi çalışanlar",
+    "kod": "91",
+    "kisa": "Belge türü 91, itibari hizmet süresine tabi kamu çalışanları içindir. Bu çalışanlar 60 gün fiili hizmet süresi zammına da tabidir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "İtibari hizmet süresi, bazı kamu görevlerinde çalışanın hizmet süresine eklenen ek süredir.",
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu tür, her iki duruma birlikte giren kamu çalışanları içindir.",
+          "Bu belge türünü itibari hizmet işyeri olarak tanımlanan kamu işyerleri seçebilir.",
+          "Bu belgeyle yalnız uzun vadeli sigorta kolları primi bildirilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-90",
+      "belge-turu-92",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu-92",
+    "terim": "Belge türü 92: 90 gün fiili hizmet süresi zammı olanlardan itibari hizmete tabi çalışanlar",
+    "kod": "92",
+    "kisa": "Belge türü 92, itibari hizmet süresine tabi kamu çalışanları içindir. Bu çalışanlar 90 gün fiili hizmet süresi zammına da tabidir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için kullanılır?",
+        "paragraflar": [
+          "İtibari hizmet süresi, bazı kamu görevlerinde çalışanın hizmet süresine eklenen ek süredir.",
+          "Fiili hizmet süresi zammı, bazı ağır ve riskli işlerde çalışana verilen ek prim günüdür.",
+          "Bu tür, her iki duruma birlikte giren kamu çalışanları içindir.",
+          "Bu belge türünü itibari hizmet işyeri olarak tanımlanan kamu işyerleri seçebilir.",
+          "Bu belgeyle yalnız uzun vadeli sigorta kolları primi bildirilir."
+        ]
+      },
+      {
+        "baslik": "Hangi sigorta kolları uygulanır?",
+        "maddeler": [
+          "Uzun vadeli sigorta kolları: malullük, yaşlılık ve ölüm."
+        ],
+        "paragraflar": [
+          "Bu belge türünde şu sigorta kolları için prim bildirilir:"
+        ]
+      },
+      {
+        "baslik": "Teşvik kanun numarası",
+        "paragraflar": [
+          "Bu belge türünde kanun numarası seçilemez.",
+          "Kanun numarası, prim teşvikinin ya da indiriminin dayandığı kanunu gösterir.",
+          "Bu yüzden bu belge türünde teşvik kanunu seçme imkânı yoktur."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Belgeyi, ilgili olduğu ayı izleyen ayın 26'sına kadar verin. Bu süre Sosyal Sigorta İşlemleri Yönetmeliği 102. maddededir.",
+          "Prim oranı her belge türünde farklıdır. Güncel oranları SGK duyurularından öğrenin.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Hangi belge türünü seçeceğinizden emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-90",
+      "belge-turu-91",
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri ve prim oranları tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ]
+  }
+]

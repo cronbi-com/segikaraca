@@ -1,0 +1,1306 @@
+[
+  {
+    "slug": "isyerinde-asilmasi-gereken-belgeler",
+    "baslik": "İşyerinde hangi belgeler asılmalı ya da görünür olmalı?",
+    "ozet": "Çalışma saatleri, tahliye planı ve ticaret unvanı gibi bilgiler çalışanların göreceği yerde olmalı. Bu yazı listeyi ve dayanağını verir.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "işyeri duyuruları",
+      "zorunlu belgeler",
+      "denetim"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden önemli?",
+        "paragraflar": [
+          "Bazı bilgiler yalnız dosyada durmaz. Kanun bu bilgilerin çalışanlara duyurulmasını ister.",
+          "Denetimde müfettiş bu duyurulara bakabilir. Duyuru yoksa işveren yükümlülüğü yerine getirmemiş sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "maddeler": [
+          "Günlük işin başlama ve bitiş saati işyerinde duyurulur. Dinlenme saatleri de duyurulur. Dayanak İş Kanunu 67. maddedir.",
+          "Acil durum tahliye planı giriş ve çıkışlara asılır. Plan kat koridorlarında da görünür yükseklikte olur.",
+          "Tescil edilen ticaret unvanı işletmenin görülebilecek bir yerine okunaklı yazılır. Dayanak Türk Ticaret Kanunu 39. maddedir.",
+          "İşveren izinleri belli dönemlerde verecekse bu dönemi işyerinde ilan eder.",
+          "Vergi levhası işyerinde bulundurulur. Levhanın çıktısı internet vergi dairesinden alınabilir."
+        ]
+      },
+      {
+        "baslik": "Nasıl duyurmalı?",
+        "paragraflar": [
+          "Duyuruyu herkesin geçtiği bir yere asın. Örneğin giriş kapısının yanını seçin.",
+          "Duyuruyu e-posta ile de gönderebilirsiniz. Gönderdiğiniz tarihi kayıt altında tutun.",
+          "Bilgi değişirse duyuruyu aynı gün güncelleyin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Asgari ücret levhası asmak zorunlu mu?",
+        "c": "Bu yazı yalnız resmî kaynakta doğruladığımız belgeleri sayar. Emin değilseniz bir mali müşavire danışın."
+      },
+      {
+        "s": "Çalışma saatlerini yalnız e-postayla duyurmak yeterli mi?",
+        "c": "Kanun duyurunun yolunu tek tek saymaz. Herkesin görebileceği bir yere asmak en güvenli yoldur. E-postayı ek olarak kullanın."
+      },
+      {
+        "s": "Tahliye planı hangi yüksekliğe asılır?",
+        "c": "Yönetmelik planın çalışanların görüş seviyesine uygun yükseklikte asılmasını ister. Plan her katta görünür olmalıdır."
+      },
+      {
+        "s": "Şubelerde de aynı duyurular gerekir mi?",
+        "c": "Evet. Her şubede çalışma saatleri duyurulur ve tahliye planı asılır. Vergi levhasının çıktısı şubede bulundurulabilir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18493&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "vergi-levhasi-isyerinde-bulundurulmali-mi",
+    "baslik": "Vergi levhası işyerinde bulundurulmalı mı?",
+    "ozet": "Vergi levhasını her yıl almanız ve işyerinde bulundurmanız gerekir. Şubeler için çıktı alınabilir. Kural ve gerekçe bu yazıda.",
+    "kitle": [
+      "isveren",
+      "girisimci",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "vergi levhası",
+      "gib",
+      "vergi usul kanunu"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Vergi levhası nedir?",
+        "paragraflar": [
+          "Vergi levhası, işletmenin beyan ettiği kazancı ve ödediği vergiyi gösteren belgedir.",
+          "Vergi Usul Kanunu 5. madde bu levhayı düzenler. Gelir vergisi mükellefleri ve sermaye şirketleri levhayı almak zorundadır.",
+          "Kanuna göre levha her yıl mayıs ayının son gününe kadar alınır."
+        ]
+      },
+      {
+        "baslik": "Levha nerede bulunmalı?",
+        "paragraflar": [
+          "408 sıra no'lu Vergi Usul Kanunu Genel Tebliği levhanın bulundurulacağı yerleri sayar.",
+          "Gelir İdaresi bir özelgede şubeler için bir yol gösterdi. Şube, internet vergi dairesinden alınan çıktıyı bulundurabilir. Çıktının fotokopisi de olur."
+        ]
+      },
+      {
+        "baslik": "Adım adım",
+        "sirali": true,
+        "maddeler": [
+          "Mayıs ayında internet vergi dairesine girin.",
+          "Güncel vergi levhasının çıktısını alın.",
+          "Çıktıyı merkez işyerinde bulundurun.",
+          "Her şube için ayrı bir çıktı ya da fotokopi ayırın.",
+          "Eski yılın levhasını yenisiyle değiştirin."
+        ]
+      },
+      {
+        "baslik": "Gerekçe",
+        "paragraflar": [
+          "Levha, işletmenin vergi kaydının açık olduğunu gösterir. Vergi Usul Kanunu levha bulundurma kuralına uymayana ceza öngörür. Güncel tutarı Gelir İdaresi duyurularından öğrenin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      },
+      {
+        "ad": "GİB özelgesi: Merkez için alınan vergi levhasının şubelerde kullanılması",
+        "url": "https://gib.gov.tr/mevzuat/kanun/434/ozelge/24977"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Vergi levhasını kendim yazdırabilir miyim?",
+        "c": "Evet. Levhayı internet vergi dairesinden çıktı olarak alabilirsiniz."
+      },
+      {
+        "s": "Basit usulde vergilendirilen esnaf da levha alır mı?",
+        "c": "Kanun gelir vergisi mükelleflerini sayar. Kazancı basit usulde belirlenenler de bu kapsamdadır."
+      },
+      {
+        "s": "Levhanın son günü tatile denk gelirse ne olur?",
+        "c": "Süre uzatmalarını Gelir İdaresi duyurur. Güncel bilgiyi Gelir İdaresi sayfasından öğrenin."
+      }
+    ]
+  },
+  {
+    "slug": "calisma-saatleri-ve-ara-dinlenmesi-cizelgesi",
+    "baslik": "Çalışma saatleri ve ara dinlenmesi çizelgesi nasıl hazırlanır?",
+    "ozet": "İşin başlama ve bitiş saatleri ile dinlenme saatleri çalışanlara duyurulur. Ara dinlenmesinin en az süreleri kanunda yazılıdır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "çalışma süresi",
+      "ara dinlenmesi",
+      "iş kanunu"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural nedir?",
+        "paragraflar": [
+          "İş Kanunu 67. maddeye göre günlük işin başlama ve bitiş saatleri duyurulur. Dinlenme saatleri de duyurulur.",
+          "Haftalık çalışma süresi genel olarak en çok 45 saattir. Bu kural 63. maddededir."
+        ]
+      },
+      {
+        "baslik": "Ara dinlenmesi en az ne kadar?",
+        "maddeler": [
+          "Günlük iş 4 saat veya daha kısaysa en az 15 dakika verilir.",
+          "Günlük iş 4 saatten fazla ve 7,5 saate kadarsa en az yarım saat verilir.",
+          "Günlük iş 7,5 saatten fazlaysa en az 1 saat verilir."
+        ]
+      },
+      {
+        "baslik": "Çizelgeyi hazırlama adımları",
+        "sirali": true,
+        "maddeler": [
+          "Her bölümün başlama ve bitiş saatini yazın.",
+          "Her bölümün ara dinlenme saatini yazın.",
+          "Süreleri kanundaki en az sürelerle karşılaştırın.",
+          "Çizelgeyi herkesin göreceği yere asın.",
+          "Saat değişirse çizelgeyi aynı gün yenileyin."
+        ]
+      },
+      {
+        "baslik": "Bilmeniz gerekenler",
+        "paragraflar": [
+          "Ara dinlenmesi çalışma süresinden sayılmaz. Dinlenme aralıksız verilir.",
+          "Sözleşmeyle dinlenme bölünerek de kullandırılabilir. Bu durumda iklim, mevsim ve işin niteliği dikkate alınır."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "İş Kanununa İlişkin Çalışma Süreleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5447&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Günlük çalışma en çok kaç saat olabilir?",
+        "c": "Çalışma Süreleri Yönetmeliğine göre günlük çalışma her durumda 11 saati aşamaz."
+      },
+      {
+        "s": "Herkese aynı saatte mola vermek zorunlu mu?",
+        "c": "Hayır. Kanuna göre dinlenme aynı ya da farklı saatlerde kullandırılabilir."
+      },
+      {
+        "s": "Ara dinlenmesi işyerinde geçirilmek zorunda mı?",
+        "c": "Kanun bu soruya bu maddede cevap vermez. Durumunuz için bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "is-sozlesmesi-yazili-olmak-zorunda-mi",
+    "baslik": "İş sözleşmesi yazılı olmak zorunda mı?",
+    "ozet": "Bir yıl ve daha uzun süreli iş sözleşmesi yazılı yapılır. Yazılı sözleşme yoksa işveren iki ay içinde yazılı belge verir.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "iş sözleşmesi",
+      "yazılı şekil",
+      "işe alım"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kanun ne diyor?",
+        "paragraflar": [
+          "İş Kanunu 8. maddeye göre iş sözleşmesi genel olarak özel bir şekle bağlı değildir.",
+          "Süresi bir yıl veya daha uzun olan sözleşme yazılı yapılır. Bu belgeler damga vergisinden ve harçtan muaftır."
+        ]
+      },
+      {
+        "baslik": "Yazılı sözleşme yoksa ne olur?",
+        "paragraflar": [
+          "Bu durumda işveren işçiye en geç iki ay içinde yazılı bir belge verir.",
+          "Belge, çalışma koşullarını ve ücreti gösterir."
+        ],
+        "maddeler": [
+          "Genel ve özel çalışma koşulları",
+          "Günlük ya da haftalık çalışma süresi",
+          "Temel ücret ve varsa ücret ekleri",
+          "Ücret ödeme dönemi",
+          "Sözleşme belirli süreliyse süresi",
+          "Fesih halinde uyulacak hükümler"
+        ]
+      },
+      {
+        "baslik": "Uygulamada öneri",
+        "paragraflar": [
+          "Her çalışanla işe başlamadan önce yazılı sözleşme imzalayın. Yazılı sözleşme anlaşmazlıkta iki tarafı da korur.",
+          "Uzaktan çalışma ilişkisi her zaman yazılı kurulur. Kısmi süreli ve çağrı üzerine çalışmanın da kendi kuralları vardır.",
+          "İmzalı sözleşmeyi çalışanın özlük dosyasına koyun."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Altı aylık sözleşme sözlü olabilir mi?",
+        "c": "Kanun bir yıldan kısa sözleşmede yazılı şekli zorunlu tutmaz. Yine de işveren iki ay içinde yazılı belge vermelidir."
+      },
+      {
+        "s": "Sözleşmeyi işe başladıktan sonra imzalamak olur mu?",
+        "c": "Bir yıl ve daha uzun sözleşmede yazılı şekil zorunludur. En güvenli yol, çalışan başlamadan önce imzalamaktır."
+      },
+      {
+        "s": "Sözleşmeye damga vergisi ödenir mi?",
+        "c": "Hayır. İş Kanunu 8. maddeye göre bu belgeler damga vergisinden ve harçtan muaftır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ucret-hesap-pusulasi-vermek-zorunlu-mu",
+    "baslik": "Ücret hesap pusulası vermek zorunlu mu?",
+    "ozet": "İşveren her ücret ödemesinde çalışana bir hesap pusulası verir. Pusulada eklemeler ve kesintiler ayrı ayrı yazılır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "ücret pusulası",
+      "bordro",
+      "iş kanunu"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "İş Kanunu 37. maddeye göre işveren ücret hesabını gösteren bir pusula verir.",
+          "Ödeme işyerinde ya da bankadan yapılabilir. Her iki durumda da pusula verilir.",
+          "Pusula imzalı olur ya da işyerinin özel işaretini taşır."
+        ]
+      },
+      {
+        "baslik": "Pusulada neler yazar?",
+        "maddeler": [
+          "Ödemenin günü",
+          "Ödemenin ait olduğu dönem",
+          "Fazla çalışma ücreti",
+          "Hafta tatili, bayram ve genel tatil ücretleri",
+          "Vergi ve sigorta primi kesintisi",
+          "Avans, nafaka ve icra kesintisi"
+        ]
+      },
+      {
+        "baslik": "Gerekçe",
+        "paragraflar": [
+          "Çalışan, ücretinin nasıl hesaplandığını pusuladan görür. Hata varsa erken fark eder.",
+          "Pusula işveren için de bir kanıttır. Ödemenin ayrıntısını belgeler. Bu işlemler damga vergisinden ve harçtan muaftır."
+        ]
+      },
+      {
+        "baslik": "Her ay yapılacaklar",
+        "sirali": true,
+        "maddeler": [
+          "Bordroyu kesinleştirin.",
+          "Her çalışan için pusulayı hazırlayın.",
+          "Pusulayı imzalayın ya da işyeri işaretini koyun.",
+          "Pusulayı ödemeyle birlikte çalışana verin.",
+          "Bir örneğini dosyada saklayın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Pusula elektronik olarak verilebilir mi?",
+        "c": "Kanun pusulanın imzalı ya da işyeri işaretli olmasını ister. Elektronik yöntemde güvenli e-imza kullanmak bu şartı karşılar."
+      },
+      {
+        "s": "Ücret bankaya yatırılırsa yine pusula gerekir mi?",
+        "c": "Evet. Kanun bankaya yapılan ödemelerde de pusula ister."
+      },
+      {
+        "s": "Pusulayı kaç yıl saklamalıyım?",
+        "c": "SGK açısından işyeri kayıt ve belgeleri 10 yıl saklanır. Pusulanın bir örneğini bu sürece saklayın."
+      }
+    ]
+  },
+  {
+    "slug": "ise-giris-bildirgesi-kaydi-nasil-kontrol-edilir",
+    "baslik": "İşe giriş bildirgesi ne zaman verilir, kayıt nasıl kontrol edilir?",
+    "ozet": "İşe giriş bildirgesi çalışan işe başlamadan önce SGK'ya verilir. Çalışan da kaydını e-Devlet'ten görebilir.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "işe giriş bildirgesi",
+      "sgk",
+      "e-devlet"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Bildirge ne zaman verilir?",
+        "paragraflar": [
+          "5510 sayılı Kanun 8. maddeye göre işveren çalışanı işe başlamadan önce bildirir. Bu bildirime işe giriş bildirgesi denir.",
+          "Bazı durumlarda süre farklıdır. Örneğin inşaat, balıkçılık ve tarım işlerinde bildirge en geç işe başlanan gün verilir.",
+          "İlk kez işyeri bildirgesi veren işyerinde de ayrı bir süre vardır. Bu süre bir aydır."
+        ]
+      },
+      {
+        "baslik": "Bildirgenin örneği nerede durmalı?",
+        "paragraflar": [
+          "İş Kanunu 75. maddeye göre işveren her çalışan için bir özlük dosyası tutar. Kanunların istediği belgeler bu dosyada saklanır.",
+          "Bildirgenin bir çıktısını çalışanın özlük dosyasına koyun."
+        ]
+      },
+      {
+        "baslik": "Kaydı kontrol etme adımları",
+        "sirali": true,
+        "maddeler": [
+          "Bildirgeyi verdikten sonra SGK onay belgesini kaydedin.",
+          "Çalışanın adını, kimlik numarasını ve giriş tarihini kontrol edin.",
+          "Çalışana kaydını e-Devlet'ten görebileceğini söyleyin.",
+          "Çalışan “SGK Tescil ve Hizmet Dökümü” hizmetine girer.",
+          "Bir hata varsa düzeltmeyi hemen yapın."
+        ]
+      },
+      {
+        "baslik": "Gerekçe",
+        "paragraflar": [
+          "Geç bildirim idari para cezasına yol açabilir. Güncel tutarı SGK duyurularından öğrenin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "e-Devlet SGK Tescil ve Hizmet Dökümü",
+        "url": "https://www.turkiye.gov.tr/4a-hizmet-dokumu"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Deneme süresinde de bildirge verilir mi?",
+        "c": "Evet. Deneme süresi de çalışmadır. Bildirge işe başlamadan önce verilir."
+      },
+      {
+        "s": "Çalışan kaydını göremezse ne yapmalıyım?",
+        "c": "Önce SGK onay belgesini kontrol edin. Kayıt yoksa bildirimi hemen yapın ve bir mali müşavire danışın."
+      }
+    ]
+  },
+  {
+    "slug": "isyeri-kayit-ve-belgeleri-kac-yil-saklanir",
+    "baslik": "İşyeri kayıt ve belgeleri kaç yıl saklanır?",
+    "ozet": "SGK belgeleri 10 yıl, ticari defterler 10 yıl, vergi defterleri 5 yıl saklanır. Sürelerin başlangıcı da önemlidir.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "belge saklama",
+      "sgk",
+      "ticaret kanunu"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Üç ayrı kanun, üç ayrı süre",
+        "maddeler": [
+          "5510 sayılı Kanun 86. maddeye göre SGK ile ilgili defter, kayıt ve belgeler 10 yıl saklanır.",
+          "Türk Ticaret Kanunu 82. maddeye göre ticari defterler ve dayanak belgeler 10 yıl saklanır.",
+          "Vergi Usul Kanunu 253. maddeye göre vergi defterleri ve belgeleri 5 yıl saklanır."
+        ]
+      },
+      {
+        "baslik": "Süre ne zaman başlar?",
+        "paragraflar": [
+          "SGK süresi, belgenin ilgili olduğu yılı izleyen yılın başında başlar.",
+          "Vergi süresi de ilgili yılı izleyen takvim yılından başlar.",
+          "Ticari süre, kaydın yapıldığı takvim yılının bitişiyle başlar.",
+          "Örneğin 2026 yılına ait bir bordro için SGK süresi 1 Ocak 2027 günü başlar."
+        ]
+      },
+      {
+        "baslik": "Denetimde ne istenir?",
+        "paragraflar": [
+          "SGK denetim memuru isterse belgeleri 15 gün içinde göstermeniz gerekir.",
+          "Belgeleri düzenli ve bulunabilir tutun. Örneğin her yılı ayrı klasöre koyun."
+        ]
+      },
+      {
+        "baslik": "Pratik kural",
+        "paragraflar": [
+          "Bir belge birden çok kanuna giriyorsa en uzun süreyi uygulayın.",
+          "Kişisel veri içeren belgeyi süre bitince silin ya da yok edin. KVKK 7. madde bunu ister.",
+          "Emin olmadığınız belge için bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Belgeleri yalnız elektronik ortamda saklayabilir miyim?",
+        "c": "Ticaret Kanunu bazı belgelerin görüntü ya da veri taşıyıcısında saklanmasına izin verir. Belgeye süre boyunca her an ulaşılabilmelidir."
+      },
+      {
+        "s": "Afette belgeler yok olursa ne yapmalıyım?",
+        "c": "Ticaret Kanunu bu durum için ayrı bir yol öngörür. Hemen bir mali müşavire danışın."
+      }
+    ]
+  },
+  {
+    "slug": "ticari-defter-acilis-ve-kapanis-onayi",
+    "baslik": "Ticari defterlerin açılış ve kapanış onayı ne zaman yapılır?",
+    "ozet": "Kâğıt defterlerin açılış onayı yeni dönemden önceki ayın sonuna kadar yapılır. Yevmiye kapanış onayının da bir son günü vardır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "girisimci"
+    ],
+    "etiketler": [
+      "defter tasdiki",
+      "ticaret kanunu",
+      "noter"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Defter tasdiki nedir?",
+        "paragraflar": [
+          "Defter tasdiki, defterin noterde ya da ticaret sicilinde onaylanmasıdır. Kanun bu işe açılış onayı ve kapanış onayı der.",
+          "Kural Türk Ticaret Kanunu 64. maddededir."
+        ]
+      },
+      {
+        "baslik": "Süreler",
+        "maddeler": [
+          "Kuruluşta açılış onayı defter kullanılmadan önce yapılır.",
+          "Anonim ve limited şirketlerde kuruluştaki onayı ticaret sicili müdürlüğü yapar.",
+          "Sonraki yıllarda açılış onayı, yeni dönemin ilk ayından önceki ayın sonuna kadar yapılır.",
+          "Yevmiye defterinin kapanış onayı, izleyen dönemin altıncı ayının sonuna kadar yapılır.",
+          "Yönetim kurulu karar defterinin kapanış onayı, izleyen dönemin birinci ayının sonuna kadar yapılır."
+        ]
+      },
+      {
+        "baslik": "Örnek",
+        "paragraflar": [
+          "Hesap döneminiz takvim yılıysa 2027 defterlerinin açılış onayı 31 Aralık 2026 gününe kadar yapılır."
+        ]
+      },
+      {
+        "baslik": "Elektronik defter",
+        "paragraflar": [
+          "Defterler elektronik ortamda tutulursa açılış onayı aranmaz. Yevmiye ve karar defterinin kapanış onayı da aranmaz.",
+          "Pay defteri ile genel kurul defteri yaprak varsa sonraki yıllarda da kullanılabilir.",
+          "Vergi Usul Kanununun kendi defter kuralları da vardır. Durumunuz için bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Açılış onayını kim yapar?",
+        "c": "Kâğıt defterlerde onayı noter yapar. Anonim ve limited şirketin kuruluşunda onayı ticaret sicili müdürlüğü yapar."
+      },
+      {
+        "s": "Yevmiye defterinin kapanış onayı ne zaman?",
+        "c": "Takvim yılı dönemde kapanış onayı izleyen yılın haziran ayı sonuna kadar yapılır."
+      }
+    ]
+  },
+  {
+    "slug": "yillik-izin-kayit-belgesi-nasil-tutulur",
+    "baslik": "Yıllık izin kayıt belgesi nasıl tutulur?",
+    "ozet": "İşveren her çalışanın yıllık izin durumunu gösteren bir kayıt tutar. Bu yazı belgede neler olması gerektiğini anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "yıllık izin",
+      "izin kayıt belgesi",
+      "iş kanunu"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "İş Kanunu 56. maddeye göre işveren izin kayıt belgesi tutmak zorundadır.",
+          "Yıllık Ücretli İzin Yönetmeliği 20. madde de bu kuralı tekrar eder. Yönetmeliğin ekinde örnek bir belge vardır.",
+          "İşveren izni bir izin defteri ya da kart sistemiyle de izleyebilir."
+        ]
+      },
+      {
+        "baslik": "Belgede neler olmalı?",
+        "maddeler": [
+          "Çalışanın adı ve soyadı",
+          "İşe giriş tarihi",
+          "İzne hak kazandığı tarih",
+          "İzin süresi ve yol izni günleri",
+          "İznin başlama ve bitiş tarihi"
+        ]
+      },
+      {
+        "baslik": "İzin süreci adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışan izin isteğini yazılı verir.",
+          "Siz isteği iş durumuna göre değerlendirin.",
+          "Onaylanan izni kayıt belgesine yazın.",
+          "İzin bitince dönüş tarihini kaydedin.",
+          "Belgeyi özlük dosyasında saklayın."
+        ]
+      },
+      {
+        "baslik": "Gerekçe",
+        "paragraflar": [
+          "Yıllık izin hakkından vazgeçilemez. Kullanılmayan izin, iş bitince ücret olarak ödenebilir. Kayıt bu hesapta kanıttır.",
+          "Alt işveren, izin kayıt belgesinin bir örneğini asıl işverene verir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Yıllık Ücretli İzin Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5451&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Yıllık izin bölünebilir mi?",
+        "c": "Evet. Taraflar anlaşırsa izin bölünebilir. Bölümlerden biri 10 günden az olamaz."
+      },
+      {
+        "s": "Rapor günleri yıllık izinden düşülür mü?",
+        "c": "Hayır. Kanuna göre hastalık izinleri yıllık izne mahsup edilemez."
+      },
+      {
+        "s": "İzin süresine resmî tatiller dahil mi?",
+        "c": "Hayır. İzne rastlayan ulusal bayram, hafta tatili ve genel tatil günleri izinden sayılmaz."
+      }
+    ]
+  },
+  {
+    "slug": "fazla-calisma-onayi-nasil-alinir",
+    "baslik": "Fazla çalışma onayı nasıl alınır ve nerede saklanır?",
+    "ozet": "Fazla çalışma için çalışanın yazılı onayı gerekir. Onay özlük dosyasında saklanır. Çalışan onayı 30 gün önceden bildirerek geri alabilir.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "fazla çalışma",
+      "yazılı onay",
+      "özlük dosyası"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "İş Kanunu 41. maddeye göre fazla çalışma için işçinin onayı gerekir.",
+          "Fazla çalışma bir yılda toplam 270 saati geçemez.",
+          "Fazla Çalışma Yönetmeliği 9. maddeye göre onay yazılı olur."
+        ]
+      },
+      {
+        "baslik": "Onay ne zaman alınır?",
+        "paragraflar": [
+          "Onay iş sözleşmesi yapılırken alınabilir. İhtiyaç ortaya çıktığında da alınabilir.",
+          "Zorunlu nedenlerde ve olağanüstü durumlarda onay aranmaz."
+        ]
+      },
+      {
+        "baslik": "Adım adım",
+        "sirali": true,
+        "maddeler": [
+          "Onay metnini hazırlayın.",
+          "Çalışana metni okuması için zaman verin.",
+          "Çalışan metni imzalar.",
+          "İmzalı metni özlük dosyasına koyun.",
+          "Çalışan onayı geri alırsa yazılı bildirimini de saklayın."
+        ]
+      },
+      {
+        "baslik": "Kimler fazla çalışma yapamaz?",
+        "maddeler": [
+          "18 yaşını doldurmamış işçiler",
+          "Sağlığının elvermediği hekim raporuyla belgelenen işçiler",
+          "Gebe, yeni doğum yapmış ve emziren işçiler",
+          "Kısmi süreli sözleşmeyle çalışanlar"
+        ],
+        "paragraflar": [
+          "İş Kanunu 41. maddeye göre gece çalışmasında da fazla çalışma yapılamaz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan onayını geri alabilir mi?",
+        "c": "Evet. Çalışan 30 gün önceden işverene yazılı bildirim yapar. Sonra onay geçersiz olur."
+      },
+      {
+        "s": "Onay her yıl yenilenmeli mi?",
+        "c": "Yönetmelik onayın sözleşme yapılırken ya da ihtiyaç doğduğunda alınmasını ister. Yıllık yenileme şartı yönetmelikte yazmaz."
+      },
+      {
+        "s": "Fazla çalışmanın ücreti nasıl hesaplanır?",
+        "c": "Kanuna göre her saat için normal saat ücreti yüzde 50 artırılarak ödenir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İş Kanununa İlişkin Fazla Çalışma ve Fazla Sürelerle Çalışma Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6249&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "puantaj-ve-fazla-calisma-kayitlari",
+    "baslik": "Puantaj kaydı neden tutulur, fazla çalışma nasıl belgelenir?",
+    "ozet": "Fazla çalışma yaptıran işveren bu saatleri gösteren bir belge düzenler. Puantaj kaydı bu belgenin temelidir.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "puantaj",
+      "fazla çalışma",
+      "bordro"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Puantaj nedir?",
+        "paragraflar": [
+          "Puantaj, çalışanın her gün kaç saat çalıştığını gösteren kayıttır. Bordro bu kayda göre hazırlanır.",
+          "Kanunda “puantaj” adında ayrı bir belge geçmez. Ama fazla çalışma saatlerini belgeleme zorunluluğu vardır."
+        ]
+      },
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "Fazla Çalışma Yönetmeliği 10. maddeye göre işveren bir belge düzenler. Belge, fazla çalışma saatlerini gösterir.",
+          "Belgenin imzalı bir örneği işçinin özlük dosyasında saklanır."
+        ]
+      },
+      {
+        "baslik": "İyi bir puantajda neler olur?",
+        "maddeler": [
+          "Günlük giriş ve çıkış saati",
+          "Ara dinlenme süresi",
+          "Hafta tatili ve genel tatil günleri",
+          "İzin ve rapor günleri",
+          "Haftalık 45 saati aşan süre"
+        ]
+      },
+      {
+        "baslik": "Her ay yapılacaklar",
+        "sirali": true,
+        "maddeler": [
+          "Ay sonunda puantajı kapatın.",
+          "Fazla çalışma saatlerini ayrı bir belgeye yazın.",
+          "Belgeyi çalışana imzalatın.",
+          "Belgeyi özlük dosyasına koyun.",
+          "Yıllık toplamın 270 saati geçmediğini kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Denkleştirme notu",
+        "paragraflar": [
+          "Denkleştirme uygulanıyorsa bazı haftalarda 45 saat aşılabilir. Ortalama normal süreyi geçmezse bu fazla çalışma sayılmaz."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İş Kanununa İlişkin Fazla Çalışma ve Fazla Sürelerle Çalışma Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6249&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Puantajı elektronik tutabilir miyim?",
+        "c": "Kanun puantajın biçimini saymaz. Fazla çalışma belgesinin imzalı bir örneği özlük dosyasında saklanır. Elektronik yöntemde güvenli e-imza kullanabilirsiniz."
+      },
+      {
+        "s": "Fazla çalışma yerine izin verilebilir mi?",
+        "c": "Evet. İşçi isterse her saat için bir buçuk saat serbest zaman kullanabilir. Bu süre altı ay içinde kullandırılır."
+      }
+    ]
+  },
+  {
+    "slug": "risk-degerlendirmesi-raporu-ne-zaman-yenilenir",
+    "baslik": "Risk değerlendirmesi raporu ne zaman yenilenir?",
+    "ozet": "Risk değerlendirmesi tehlike sınıfına göre en geç 2, 4 veya 6 yılda bir yenilenir. Bazı olaylardan sonra daha erken yenilenir.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "risk değerlendirmesi",
+      "isg",
+      "tehlike sınıfı"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Risk değerlendirmesi nedir?",
+        "paragraflar": [
+          "Risk değerlendirmesi, işyerindeki tehlikeleri bulma ve önlem belirleme çalışmasıdır.",
+          "6331 sayılı Kanun 10. maddeye göre her işveren bu çalışmayı yapar ya da yaptırır."
+        ]
+      },
+      {
+        "baslik": "Kimler yapar?",
+        "maddeler": [
+          "İşveren ya da işveren vekili",
+          "İş güvenliği uzmanı ve işyeri hekimi",
+          "Çalışan temsilcisi",
+          "Destek elemanları",
+          "Riskleri bilen çalışanlar"
+        ]
+      },
+      {
+        "baslik": "Yenileme süreleri",
+        "maddeler": [
+          "Çok tehlikeli işyerinde en geç 2 yılda bir yenilenir.",
+          "Tehlikeli işyerinde en geç 4 yılda bir yenilenir.",
+          "Az tehlikeli işyerinde en geç 6 yılda bir yenilenir."
+        ]
+      },
+      {
+        "baslik": "Erken yenileme gerektiren olaylar",
+        "maddeler": [
+          "İşyeri taşınır ya da binada değişiklik yapılır.",
+          "Yeni makine, madde ya da teknoloji kullanılır.",
+          "Üretim yöntemi değişir.",
+          "İş kazası, meslek hastalığı ya da ramak kala olay olur."
+        ]
+      },
+      {
+        "baslik": "Rapor nasıl saklanır?",
+        "paragraflar": [
+          "Rapor işyerinde saklanır. Rapor elektronik ortamda da hazırlanıp saklanabilir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16925&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İşyerimin tehlike sınıfını nereden öğrenirim?",
+        "c": "Tehlike sınıfını iş güvenliği uzmanınıza sorun. Uzman sınıfı işyerinin faaliyetine göre belirler."
+      },
+      {
+        "s": "Raporu kim imzalar?",
+        "c": "Yönetmeliğe göre rapor ekipteki kişilerce paraflanır ve imzalanır. Rapor işyerinde saklanır."
+      }
+    ]
+  },
+  {
+    "slug": "acil-durum-plani-ve-tatbikat-zorunlulugu",
+    "baslik": "Acil durum planı nasıl hazırlanır, tatbikat ne sıklıkla yapılır?",
+    "ozet": "Acil durum planı tehlike sınıfına göre 2, 4 veya 6 yılda bir yenilenir. Tatbikat genel olarak en geç yılda bir yapılır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "acil durum planı",
+      "tatbikat",
+      "isg"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Acil durum planı nedir?",
+        "paragraflar": [
+          "Acil durum planı yangın, deprem veya kimyasal sızıntı gibi olaylarda ne yapılacağını yazar.",
+          "6331 sayılı Kanun 11. maddeye göre işveren bu planı hazırlar."
+        ]
+      },
+      {
+        "baslik": "Plan hazırlama adımları",
+        "sirali": true,
+        "maddeler": [
+          "Olası acil durumları belirleyin. Örneğin yangın ve doğal afet.",
+          "Önleyici ve sınırlandırıcı önlemleri yazın.",
+          "Görev alacak kişileri belirleyin.",
+          "Müdahale ve tahliye yöntemini yazın.",
+          "Tahliye planını giriş, çıkış ve kat koridorlarına asın.",
+          "Tatbikat yapın ve sonucu forma yazın."
+        ]
+      },
+      {
+        "baslik": "Süreler",
+        "maddeler": [
+          "Plan çok tehlikeli işyerinde en geç 2 yılda bir yenilenir.",
+          "Plan tehlikeli işyerinde en geç 4 yılda bir yenilenir.",
+          "Plan az tehlikeli işyerinde en geç 6 yılda bir yenilenir.",
+          "Tatbikat maden işyerleri dışında en geç yılda bir yapılır."
+        ]
+      },
+      {
+        "baslik": "Tatbikat formu",
+        "paragraflar": [
+          "Her tatbikattan sonra bir form doldurulur. Formda tarih, eksikler ve yapılacak düzeltmeler yazar.",
+          "İşyerinde veya yakınında önemli bir değişiklik olursa planı süreyi beklemeden yenileyin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18493&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İş hanında tatbikatı kim düzenler?",
+        "c": "Birden çok işyerinin olduğu iş merkezlerinde tatbikat yönetimin koordinasyonuyla yapılır."
+      },
+      {
+        "s": "Yeni çalışana plan anlatılmalı mı?",
+        "c": "Evet. Yönetmeliğe göre bütün çalışanlar acil durum planı hakkında bilgilendirilir."
+      }
+    ]
+  },
+  {
+    "slug": "isg-egitim-belgeleri-nasil-saklanir",
+    "baslik": "İSG eğitim belgeleri nasıl düzenlenir ve saklanır?",
+    "ozet": "2 Nisan 2026 tarihli yeni yönetmelik eğitim sürelerini ve belgeleri düzenler. Belgeler çalışanın özlük dosyasında saklanır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "isg eğitimi",
+      "eğitim belgesi",
+      "özlük dosyası"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Yeni yönetmelik",
+        "paragraflar": [
+          "İSG, iş sağlığı ve güvenliği demektir. Eğitim kuralları yeni bir yönetmelikle düzenlendi.",
+          "Yönetmelik 2 Nisan 2026 günü Resmî Gazete'de yayımlandı."
+        ]
+      },
+      {
+        "baslik": "Eğitim türleri ve süreleri",
+        "maddeler": [
+          "İşe başlama eğitimi her çalışan için en az 2 saattir.",
+          "Temel eğitim az tehlikeli işyerinde en az 8 ders saatidir.",
+          "Temel eğitim tehlikeli işyerinde en az 12 ders saatidir.",
+          "Temel eğitim çok tehlikeli işyerinde en az 16 ders saatidir.",
+          "Temel eğitim işe başlamadan sonra en geç 3 ay içinde verilir."
+        ]
+      },
+      {
+        "baslik": "Tekrar süreleri",
+        "maddeler": [
+          "Çok tehlikeli işyerinde yılda en az bir kez tekrar edilir.",
+          "Tehlikeli işyerinde iki yılda en az bir kez tekrar edilir.",
+          "Az tehlikeli işyerinde üç yılda en az bir kez tekrar edilir.",
+          "Tekrar eğitimi en az 8 ders saatidir."
+        ]
+      },
+      {
+        "baslik": "Belge ve saklama",
+        "paragraflar": [
+          "İşe başlama eğitimi bir tutanakla kayda geçer. Tutanakta eğitimi veren, çalışan ve işveren imzası olur.",
+          "Bütün eğitimler belgelenir ve özlük dosyasında saklanır.",
+          "Bakanlık rehberine göre belgeler elektronik imzayla imzalanabilir. Belgeler elektronik ortamda arşivlenebilir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=45087&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "Çalışma ve Sosyal Güvenlik Bakanlığı İSG eğitimleri uygulama rehberi",
+        "url": "https://www.csgb.gov.tr/Media/5cgjmjgo/%C3%A7al%C4%B1%C5%9Fanlar%C4%B1n-i%C5%9F-sa%C4%9Fl%C4%B1%C4%9F%C4%B1-ve-g%C3%BCvenli%C4%9Fi-e%C4%9Fitimleri-uygulama-rehberi.pdf"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ders saati kaç dakikadır?",
+        "c": "Yönetmelikte ders saati en az 45 dakika ders ve 15 dakika aradan oluşur."
+      },
+      {
+        "s": "Başka işyerinden gelen çalışana eğitim tekrar verilir mi?",
+        "c": "Rehbere göre temel eğitim programının tamamı tekrar edilmez. Yeni işyerine özgü riskler anlatılır. İşe başlama eğitimi ise yeniden verilir."
+      }
+    ]
+  },
+  {
+    "slug": "calisanlara-kvkk-aydinlatma-metni-nasil-verilir",
+    "baslik": "Çalışanlara KVKK aydınlatma metni nasıl verilir?",
+    "ozet": "İşveren çalışanın kişisel verilerini alırken onu bilgilendirir. Metinde beş temel bilgi bulunur. İspat yükü işverendedir.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "kvkk",
+      "aydınlatma metni",
+      "kişisel veri"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Aydınlatma yükümlülüğü nedir?",
+        "paragraflar": [
+          "KVKK, 6698 sayılı Kişisel Verilerin Korunması Kanunu demektir.",
+          "Kanunun 10. maddesine göre veri sorumlusu, veriyi alırken kişiyi bilgilendirir. İşyerinde veri sorumlusu genellikle işverendir."
+        ]
+      },
+      {
+        "baslik": "Metinde neler olmalı?",
+        "maddeler": [
+          "Veri sorumlusunun kimliği",
+          "Verilerin hangi amaçla işleneceği",
+          "Verilerin kimlere ve hangi amaçla aktarılabileceği",
+          "Verinin toplanma yöntemi ve hukuki sebebi",
+          "Çalışanın kanundaki hakları"
+        ]
+      },
+      {
+        "baslik": "Uygulama adımları",
+        "sirali": true,
+        "maddeler": [
+          "Hangi verileri neden aldığınızı listeleyin.",
+          "Metni sade bir dille yazın.",
+          "Metni işe girişte çalışana verin.",
+          "Çalışanın metni aldığını kayıt altına alın.",
+          "Veri işleme amacı değişirse yeni bir bilgilendirme yapın."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Aydınlatma ile açık rıza aynı şey değildir. Tebliğe göre ikisi ayrı ayrı yapılır.",
+          "Bilgilendirme çalışanın istemesine bağlı değildir. Bilgilendirdiğinizi ispat etmek size düşer."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24454&MevzuatTur=9&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Aydınlatma metnini her yıl yeniden vermek gerekir mi?",
+        "c": "Amaç değişmedikçe yeni bir bilgilendirme gerekmez. Veri işleme amacı değişirse işlemden önce yeniden bilgilendirin."
+      },
+      {
+        "s": "Aydınlatma metni sözlü yapılabilir mi?",
+        "c": "Tebliğ sözlü, yazılı ve elektronik yolları sayar. İspat yükü sizde olduğu için yazılı yolu seçin."
+      }
+    ]
+  },
+  {
+    "slug": "isyeri-ic-yonetmeligi-ne-zaman-gerekir",
+    "baslik": "İşyeri iç yönetmeliği ne zaman gerekir?",
+    "ozet": "İç yönetmelik işyerinin kurallarını tek yerde toplar. Sözleşmenin eki sayılırsa değişikliği de kurallara bağlıdır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "girisimci"
+    ],
+    "etiketler": [
+      "iç yönetmelik",
+      "personel yönetmeliği",
+      "çalışma koşulları"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İç yönetmelik nedir?",
+        "paragraflar": [
+          "İç yönetmelik, işyerinin çalışma kurallarını yazan belgedir. Bazı işyerleri buna personel yönetmeliği der.",
+          "İş Kanunu 22. madde personel yönetmeliğini iş sözleşmesinin eki niteliğinde bir kaynak olarak anar."
+        ]
+      },
+      {
+        "baslik": "Ne zaman işe yarar?",
+        "maddeler": [
+          "Çalışan sayısı arttığında kurallar tek tek konuşulamaz.",
+          "Birden çok şubede aynı kuralı uygulamak istersiniz.",
+          "İzin, mesai ve disiplin kurallarını herkese aynı vermek istersiniz.",
+          "Yeni çalışana kuralları hızlı anlatmak istersiniz."
+        ]
+      },
+      {
+        "baslik": "Değişiklik kuralı",
+        "paragraflar": [
+          "Yönetmelik sözleşmenin eki sayılırsa koşulları da belirler. Esaslı bir değişiklik bu yüzden serbest değildir.",
+          "İşveren değişikliği işçiye yazılı bildirir. İşçi 6 iş günü içinde yazılı kabul etmezse değişiklik onu bağlamaz."
+        ]
+      },
+      {
+        "baslik": "Hazırlarken",
+        "sirali": true,
+        "maddeler": [
+          "Var olan uygulamaları yazıya dökün.",
+          "Kuralları kanunla karşılaştırın.",
+          "Metni çalışanlara imza karşılığı verin.",
+          "Değişikliklerde yazılı bildirim yapın."
+        ]
+      },
+      {
+        "baslik": "Not",
+        "paragraflar": [
+          "Sektörünüz için özel bir zorunluluk olabilir. Bunun için bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İç yönetmelik kanuna aykırı kural koyabilir mi?",
+        "c": "Hayır. Yönetmelik kanunun altındadır. Kanuna aykırı bir kural geçerli olmaz."
+      },
+      {
+        "s": "Yönetmeliği çalışana nasıl duyurmalıyım?",
+        "c": "Metni imza karşılığı verin. Değişiklikleri de yazılı bildirin ve imzasını alın."
+      }
+    ]
+  },
+  {
+    "slug": "isten-ayrilan-isciye-calisma-belgesi",
+    "baslik": "İşten ayrılan işçiye çalışma belgesi vermek zorunlu mu?",
+    "ozet": "İşveren işten ayrılan işçiye işin türünü ve süresini gösteren bir belge verir. Belge geç ya da yanlış verilirse tazminat istenebilir.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "çalışma belgesi",
+      "işten çıkış",
+      "iş kanunu"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "İş Kanunu 28. maddeye göre işveren işten ayrılan işçiye bir belge verir. Bu belgeye çalışma belgesi denir.",
+          "Belge işin çeşidini ve süresini gösterir. Belge harçtan muaftır."
+        ]
+      },
+      {
+        "baslik": "Gerekçe",
+        "paragraflar": [
+          "Çalışan yeni işinde deneyimini bu belgeyle gösterir.",
+          "Belge zamanında verilmezse işçi zarar görebilir. Belgede yanlış bilgi varsa da zarar olabilir.",
+          "Bu durumda işçi eski işverenden tazminat isteyebilir. İşçiyi işe alan yeni işveren de isteyebilir."
+        ]
+      },
+      {
+        "baslik": "Belgede neler olmalı?",
+        "maddeler": [
+          "Çalışanın adı ve soyadı",
+          "İşe giriş ve çıkış tarihi",
+          "Yaptığı işin türü",
+          "İşverenin unvanı ve imzası"
+        ]
+      },
+      {
+        "baslik": "Çıkışta yapılacaklar",
+        "sirali": true,
+        "maddeler": [
+          "Çıkış bildirgesini SGK'ya 10 gün içinde verin.",
+          "Çalışma belgesini hazırlayın.",
+          "Belgeyi çalışana son gün verin.",
+          "Teslim aldığına dair imzasını alın.",
+          "Bir örneğini özlük dosyasında saklayın."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Belgeye işten ayrılma nedeni yazılır mı?",
+        "c": "Kanun yalnız işin çeşidini ve süresini sayar. Başka bilgi eklemek istiyorsanız bir iş hukuku avukatına danışın."
+      },
+      {
+        "s": "Çalışma belgesi için harç ödenir mi?",
+        "c": "Hayır. Kanuna göre bu belgeler her türlü resim ve harçtan muaftır."
+      },
+      {
+        "s": "Çalışan belgeyi istemezse yine verilmeli mi?",
+        "c": "Kanun belgenin verilmesini ister. Çalışan teslim almazsa bu durumu tutanakla kaydedin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "sirket-web-sitesinde-bulunmasi-gereken-bilgiler",
+    "baslik": "Şirket web sitesinde hangi bilgiler bulunmalı?",
+    "ozet": "Denetime tabi sermaye şirketleri 3 ay içinde web sitesi açar. Sitede unvan, sicil numarası ve merkez gibi bilgiler yer alır.",
+    "kitle": [
+      "isveren",
+      "girisimci",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "ticaret kanunu",
+      "web sitesi",
+      "şirket bilgileri"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kimler site açmak zorunda?",
+        "paragraflar": [
+          "Türk Ticaret Kanunu 1524. madde bu zorunluluğu düzenler.",
+          "Bağımsız denetime tabi sermaye şirketleri site açar. Süre, ticaret siciline tescilden sonra 3 aydır.",
+          "Denetime tabi olmayan sermaye şirketlerine bu madde uygulanmaz."
+        ]
+      },
+      {
+        "baslik": "Sitede hangi bilgiler olmalı?",
+        "paragraflar": [
+          "Türk Ticaret Kanunu 39. madde bu bilgileri sayar."
+        ],
+        "maddeler": [
+          "Ticaret sicil numarası",
+          "Ticaret unvanı",
+          "İşletmenin merkezi",
+          "Tescil edilen internet sitesinin adresi",
+          "Anonim şirkette yönetim kurulu başkan ve üyelerinin adları",
+          "Limited şirkette müdürlerin adları",
+          "Taahhüt edilen ve ödenen sermaye miktarı"
+        ]
+      },
+      {
+        "baslik": "Kanunen yapılan ilanlar",
+        "paragraflar": [
+          "Sitenin bir bölümü kanunen yapılması gereken ilanlara ayrılır. Bu bölüm herkesin erişimine açıktır.",
+          "İçerik genel olarak en geç 5 gün içinde siteye konur. İçerik en az 6 ay sitede kalır."
+        ]
+      },
+      {
+        "baslik": "Gerekçe",
+        "paragraflar": [
+          "Kurala uyulmazsa ilgili kararlar iptal edilebilir. Kusurlu yöneticiler sorumlu olur.",
+          "Şirketiniz denetime tabi mi bilmiyorsanız bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Denetime tabi olmayan şirketin sitesine bu bilgiler yazılmalı mı?",
+        "c": "Site açma zorunluluğu bu şirketlere uygulanmaz. Siteniz varsa unvan ve sicil bilgilerini yine de yazmanız iyi bir uygulamadır."
+      },
+      {
+        "s": "Sitedeki ilanın başına ne yazılır?",
+        "c": "Kanuna göre ilanın başına tarih ve “yönlendirilmiş mesaj” ibaresi konur."
+      }
+    ]
+  }
+]

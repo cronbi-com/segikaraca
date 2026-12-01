@@ -233,3 +233,20 @@ Siteye şu bilgiler eklendi:
 - Kullanıcı bordro listesinin ve logoların aynen kalmasına karar verdi. ETA listede kalır.
 
 İŞKUR çizelgesi sınırı İŞKUR'un kendi sayfasından doğrulandı: https://www.iskur.gov.tr/isveren/isgucu-cizelgesi/ (1 Aralık 2026 Salı günü okundu). Aynı ilde en az 10 işçi çalıştıran özel sektör işvereni çizelgeyi her ay verir. En az 1 işçi çalıştıran kamu kurumu da verir. Çizelge, takip eden ayın sonuna kadar girilir. Dayanak 4904 sayılı Kanunun 21. maddesidir.
+
+## 17. Blog ve wiki (1 Aralık 2026 Salı)
+
+Blog ve wiki maddelerini yardımcı ajanlar yazdı. Her ajan bilgiyi resmî kaynakla karşılaştırdı. Kaynakların çoğu mevzuat.gov.tr'deki kanun metinleridir. Kod listeleri SGK'nın kendi belgelerinden alındı. Plan `docs/icerik-plani.md` dosyasındadır. Yazım kuralları `docs/icerik-yazim-brifi.md` dosyasındadır.
+
+Ajanların bildirdiği önemli noktalar şunlardır:
+
+1. 7578 sayılı Kanun doğum iznini ve babalık iznini değiştirdi. Değişiklik 1 Mayıs 2026 Cuma günü yürürlüğe girdi. Yazılar yeni süreleri kullanır.
+2. 5510 sayılı Kanundaki prim indirimi bugün 2 puandır. İmalat sektöründe 5 puandır. Ana sayfadaki "5 puanlık prim indirimi" sözü segika.com'dan gelir. Bu söz uzmanla yeniden kontrol edilmelidir.
+3. Yeni İSG eğitim yönetmeliği 2 Nisan 2026 tarihinde yayımlandı. Eğitim süreleri bu yönetmeliğe göre yazıldı.
+4. SGK işten ayrılış formunda ve SGK'nın kod listesinde bazı kodlar farklıdır. Örneğin 29, 36 ve 41 kodları yalnız formda vardır. Kod 29 maddesi bu farkı anlatır.
+5. Resmî kaynakta görülmeyen kodlar yazılmadı. Bunlar işten çıkış kodu 06 ve 07 ile eksik gün kodu 02, 13, 23, 24 ve 25'tir.
+6. Oran ve tutar yazılmadı. Doğrulanamayan süreler de yazılmadı. Okur bu durumlarda resmî kaynağa ya da uzmana yönlendirildi.
+
+Görseller StockSnap kaynağındandır ve lisansları CC0'dır. Kaynak bilgisi `src/data/stok-gorseller.json` dosyasındadır. İlk denemede rawpixel görselleri seçildi. Bu görsellerde filigran vardı. Bu yüzden hepsi kaldırıldı.
+
+İçerik bir iş hukuku uzmanınca okunmadı. Yayından sonra uzman okuması önerilir.

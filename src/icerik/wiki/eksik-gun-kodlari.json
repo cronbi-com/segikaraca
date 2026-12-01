@@ -1,0 +1,1356 @@
+[
+  {
+    "slug": "eksik-gun-kodu-01",
+    "terim": "Eksik gün kodu 01: İstirahat",
+    "kod": "01",
+    "kisa": "Çalışan hastalık ya da kaza yüzünden raporlu olduğu için çalışmadıysa eksik gün nedeni olarak 01 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "İstirahat, hekimin verdiği raporla çalışanın dinlenmesi gereken süredir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan raporlu olduğu günlerde çalışmazsa bu günleri 01 koduyla bildirin.",
+          "Yabancı uyruklu çalışanlar için de bu kod seçilebilir."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için istirahat raporu gerekir. Rapor, yetkili sağlık kuruluşundan ya da işyeri hekiminden alınır.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Rapor olmadan 01 kodu seçilir. Bu yanlıştır. Önce raporun tarihlerini kontrol edin.",
+          "Raporlu günlerde çalışan çalıştırılır. Bu yanlıştır. Raporlu günde çalışma bildirimi ayrıca sorun çıkarabilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-03",
+      "eksik-gun-kodu-12",
+      "eksik-gun-kodu-15"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-03",
+    "terim": "Eksik gün kodu 03: Disiplin cezası",
+    "kod": "03",
+    "kisa": "Çalışan disiplin cezası yüzünden çalışmadığı ve ücret almadığı günler için eksik gün nedeni olarak 03 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Disiplin cezası, işyeri kurallarına uymayan çalışana verilen yaptırımdır."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Ceza yüzünden çalışan bazı günlerde çalıştırılmaz ve ücret almaz. Bu günleri 03 koduyla bildirin."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için disiplin cezasını gösteren yazılı belge gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Yazılı karar olmadan 03 kodu seçilir. Bu yanlıştır. Kararı ve tebliğini saklayın.",
+          "Disiplin cezasının hukuka uygun olması gerekir. Emin değilseniz bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-01",
+      "eksik-gun-kodu-15",
+      "eksik-gun-kodu-14"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-04",
+    "terim": "Eksik gün kodu 04: Gözaltına alınma",
+    "kod": "04",
+    "kisa": "Çalışan gözaltında olduğu için çalışamadığı günler için eksik gün nedeni olarak 04 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Gözaltı, kişinin kısa bir süre resmî makamlarca tutulmasıdır."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan gözaltında olduğu günlerde işe gelemez. Bu günleri 04 koduyla bildirin.",
+          "Yabancı uyruklu çalışanlar için de bu kod seçilebilir."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için gözaltını gösteren resmî belge gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Gözaltı sonrası tutuklama olursa kod değişir. Tutukluluk günleri için 05 kodunu seçin.",
+          "Belge olmadan bildirim yapılır. Bu yanlıştır. Resmî belgeyi dosyada saklayın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-05",
+      "eksik-gun-kodu-15",
+      "eksik-gun-kodu-12"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-05",
+    "terim": "Eksik gün kodu 05: Tutukluluk",
+    "kod": "05",
+    "kisa": "Çalışan tutuklu olduğu için çalışamadığı günler için eksik gün nedeni olarak 05 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Tutukluluk, kişinin mahkeme kararıyla yargılama süresince tutulmasıdır."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan tutuklu olduğu günlerde işe gelemez. Bu günleri 05 koduyla bildirin.",
+          "Yabancı uyruklu çalışanlar için de bu kod seçilebilir."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için tutukluluğu gösteren resmî belge gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Tutukluluk uzarsa işveren sözleşmeyi bitirebilir. Bu durumda çıkış bildirgesi ayrıca verilir. Bir iş hukuku avukatına danışın.",
+          "Gözaltı günleri de 05 koduyla bildirilir. Bu yanlıştır. Gözaltı için 04 kodu vardır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-04",
+      "eksik-gun-kodu-15",
+      "eksik-gun-kodu-12"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-06",
+    "terim": "Eksik gün kodu 06: Kısmi istihdam",
+    "kod": "06",
+    "kisa": "Çalışan kısmi süreli sözleşmeyle ayda 30 günden az çalışıyorsa eksik gün nedeni olarak 06 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Kısmi süreli çalışma, haftalık çalışma süresinin tam süreli işe göre çok daha az olmasıdır. Buna yarım zamanlı çalışma da denir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan kısmi süreli sözleşmeyle çalışır. Ay içinde 30 günden az bildirilir. Bu durumda 06 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için yazılı kısmi süreli iş sözleşmesi gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Kısmi süreli sözleşme olmadan 06 kodu seçilir. Bu yanlıştır. Önce yazılı sözleşmeyi yapın.",
+          "Kısmi süreli çalışma 4857 sayılı İş Kanunu 13. maddededir. Emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-07",
+      "eksik-gun-kodu-26",
+      "eksik-gun-kodu-17"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-07",
+    "terim": "Eksik gün kodu 07: Puantaj kayıtları",
+    "kod": "07",
+    "kisa": "Çalışanın çalışmadığı günler puantaj kayıtlarında görünüyorsa eksik gün nedeni olarak 07 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Puantaj, çalışanın hangi günlerde çalıştığını gösteren kayıttır."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan bazı günlerde çalışmaz ve bu günler puantaja işlenir. Bu durumda 07 kodunu seçebilirsiniz.",
+          "SGK, 20 Kasım 2023 tarihinden beri bu kodu 0 gün ve 0 kazançlı bildirimlerde kabul etmez."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için çalışanın imzaladığı puantaj kayıtları gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Kısmi süreli sözleşme olmadan saatler toplanıp yedi buçuğa bölünür. Bu yanlıştır.",
+          "SGK'nın 2020/20 sayılı Genelgesine göre puantajda imza olan her gün tam gün sayılır. Çalışma bir saat olsa bile durum aynıdır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-06",
+      "eksik-gun-kodu-15",
+      "eksik-gun-kodu-14"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "SGK 07 puantaj kayıtları duyurusu",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/07-Puantaj-Kayitlari-Eksik-Gun-Nedeninin-0-Gun-ve-0-Kazancli-Bildirimler-Icin-Secilememesi-2023-11-20-04-29-06"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-08",
+    "terim": "Eksik gün kodu 08: Grev",
+    "kod": "08",
+    "kisa": "İşyerinde grev olduğu için çalışılmayan günler için eksik gün nedeni olarak 08 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Grev, işçilerin toplu olarak işi bırakmasıdır. Grevin kuralları 6356 sayılı Kanunda yazar."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "İşyerinde grev olur ve çalışanlar bu günlerde çalışmaz. Bu günleri 08 koduyla bildirin.",
+          "Yabancı uyruklu çalışanlar için de bu kod seçilebilir."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için grevi gösteren resmî makam yazısı gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "İşveren kararıyla iş durursa 08 kodu seçilir. Bu yanlıştır. İşverenin işi durdurması lokavttır ve kodu 09'dur.",
+          "Grev kuralları karmaşıktır. Bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-09",
+      "eksik-gun-kodu-10",
+      "eksik-gun-kodu-11"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      },
+      {
+        "ad": "6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6356&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-09",
+    "terim": "Eksik gün kodu 09: Lokavt",
+    "kod": "09",
+    "kisa": "İşyerinde lokavt olduğu için çalışılmayan günler için eksik gün nedeni olarak 09 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Lokavt, işverenin işyerinde işi toplu olarak durdurmasıdır. Lokavtın kuralları 6356 sayılı Kanunda yazar."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "İşyerinde lokavt olur ve çalışanlar bu günlerde çalışmaz. Bu günleri 09 koduyla bildirin.",
+          "Yabancı uyruklu çalışanlar için de bu kod seçilebilir."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için lokavtı gösteren resmî makam yazısı gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "İşçilerin işi bırakmasında 09 kodu seçilir. Bu yanlıştır. İşçilerin işi bırakması grevdir ve kodu 08'dir.",
+          "Lokavt kuralları karmaşıktır. Bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-08",
+      "eksik-gun-kodu-10",
+      "eksik-gun-kodu-11"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      },
+      {
+        "ad": "6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6356&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-10",
+    "terim": "Eksik gün kodu 10: Genel hayatı etkileyen olaylar",
+    "kod": "10",
+    "kisa": "Genel hayatı etkileyen bir olay yüzünden işyerinde iş durursa eksik gün nedeni olarak 10 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Genel hayatı etkileyen olay, bölgedeki herkesin hayatını etkileyen olaydır. SGK formu bu nedeni ayrı bir kod olarak sayar."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Böyle bir olay yüzünden işyerinde faaliyet durur ya da işe ara verilir. Bu günleri 10 koduyla bildirin.",
+          "Yabancı uyruklu çalışanlar için de bu kod seçilebilir."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için işin durduğunu gösteren resmî makam yazısı gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Doğal afet yüzünden iş durursa 10 kodu seçilir. Bu yanlıştır. Doğal afet için 11 kodu vardır.",
+          "Resmî yazı olmadan bildirim yapılır. Bu yanlıştır. Yazıyı ilgili makamdan alın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-11",
+      "eksik-gun-kodu-08",
+      "eksik-gun-kodu-09"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-11",
+    "terim": "Eksik gün kodu 11: Doğal afet",
+    "kod": "11",
+    "kisa": "Doğal afet yüzünden işyerinde iş durursa çalışılmayan günler için eksik gün nedeni olarak 11 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Doğal afet, deprem, sel ya da yangın gibi doğadan kaynaklanan büyük olaydır."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Afet yüzünden işyerinde faaliyet durur ya da işe ara verilir. Bu günleri 11 koduyla bildirin.",
+          "Yabancı uyruklu çalışanlar için de bu kod seçilebilir."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için işin durduğunu gösteren resmî makam yazısı gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Resmî yazı olmadan bildirim yapılır. Bu yanlıştır. Yazıyı ilgili makamdan alın.",
+          "Afet bölgelerinde bazen özel kurallar çıkar. Güncel SGK duyurularını takip edin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-10",
+      "eksik-gun-kodu-08",
+      "eksik-gun-kodu-09"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-12",
+    "terim": "Eksik gün kodu 12: Birden fazla neden",
+    "kod": "12",
+    "kisa": "Çalışanın ay içinde birden fazla nedenle eksik günü varsa eksik gün nedeni olarak 12 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Bu kod, aynı ayda birden çok eksik gün nedeni olduğunu gösterir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Örneğin çalışan ay içinde birkaç gün raporlu olur. Birkaç gün de ücretsiz izin kullanır. Bu durumda 12 kodunu seçin.",
+          "Kısa çalışma ödeneği ve pandemi izni için ayrı birleşik kodlar vardır. Bunlar 27 ve 29 kodlarıdır."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için her nedene ait belge ayrı ayrı gerekir. Örneğin rapor ve izin dilekçesi birlikte saklanır.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Tek nedenli eksik günde 12 kodu seçilir. Bu yanlıştır. Tek neden varsa o nedenin kodunu seçin.",
+          "Belgelerden biri eksik kalır. Her eksik gün için belgeyi dosyada tutun."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-14",
+      "eksik-gun-kodu-27",
+      "eksik-gun-kodu-29"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-14",
+    "terim": "Eksik gün kodu 14: Diğer",
+    "kod": "14",
+    "kisa": "Eksik günün nedeni listedeki kodların hiçbirine uymazsa eksik gün nedeni olarak 14 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Bu kod son seçenektir. Listede uygun bir kod yoksa kullanılır."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Önce listedeki bütün kodları okuyun. Hiçbiri uymuyorsa 14 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için eksik günün nedenini gösteren belge gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Uygun bir kod varken 14 kodu seçilir. Bu yanlıştır. Kod yanlış olursa SGK bildirimi sorgulayabilir.",
+          "Nedenini açıklayamadığınız eksik gün sorun çıkarır. Emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-12",
+      "eksik-gun-kodu-21",
+      "eksik-gun-kodu-22"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-15",
+    "terim": "Eksik gün kodu 15: Devamsızlık",
+    "kod": "15",
+    "kisa": "Çalışan izinsiz olarak işe gelmediği ve ücret almadığı günler için eksik gün nedeni olarak 15 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Devamsızlık, çalışanın izin almadan ve haklı bir nedeni olmadan işe gelmemesidir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan işe gelmez ve bu günler için ücret almaz. Bu günleri 15 koduyla bildirin."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için devamsızlığı gösteren tutanak gerekir. Tutanağı devamsızlık günü tutun ve tanıklara imzalatın.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Tutanak olmadan 15 kodu seçilir. Bu yanlıştır. Her devamsızlık günü için tutanak tutun.",
+          "Devamsızlık uzarsa işveren fesih yapabilir. Bu durumda çıkış kodu ayrıca seçilir. Bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-21",
+      "eksik-gun-kodu-03",
+      "eksik-gun-kodu-07"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-16",
+    "terim": "Eksik gün kodu 16: Fesih tarihinde çalışmamış",
+    "kod": "16",
+    "kisa": "SGK eksik gün nedenleri listesinde 16 kodu \"Fesih tarihinde çalışmamış\" adıyla yer alır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Fesih, iş sözleşmesinin bitirilmesidir. Bu kod fesih tarihinde çalışılmadığını gösterir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Kodun adı \"Fesih tarihinde çalışmamış\" şeklindedir. SGK formu kodu ayrıca açıklamaz.",
+          "Bu kodu kullanmadan önce bir mali müşavire ya da işyerinizin bağlı olduğu SGK müdürlüğüne danışın."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için fesih tarihini ve çalışılmayan günü gösteren belge saklayın. Örneğin fesih bildirimi ve puantaj saklanabilir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Kodun anlamı tahminle doldurulur. Bu yanlıştır. Emin değilseniz SGK'ya sorun.",
+          "Fesih tarihi ile çıkış bildirgesindeki tarih farklı olur. İki tarihi birbirine uygun tutun."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-14",
+      "eksik-gun-kodu-15",
+      "eksik-gun-kodu-12"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-17",
+    "terim": "Eksik gün kodu 17: Ev hizmetlerinde 30 günden az çalışma",
+    "kod": "17",
+    "kisa": "Ev hizmetlerinde çalışan kişi ayda 30 günden az çalışırsa eksik gün nedeni olarak 17 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Ev hizmetleri, evde temizlik, bakım ya da benzeri işlerdir. Bu çalışanların sigortası 5510 sayılı Kanunda ayrıca düzenlenir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Ev hizmetlerinde çalışan kişi ay içinde 30 günden az çalışır. Bu durumda 17 kodunu seçin."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için çalışılan günleri gösteren kayıt gerekir. Örneğin günlük çalışma çizelgesi saklanabilir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Ev hizmeti dışındaki işyerinde 17 kodu seçilir. Bu yanlıştır. Kısmi süreli çalışma için 06 kodu vardır.",
+          "Ev hizmetlerinin bildirim kuralları değişebilir. Güncel SGK duyurularını takip edin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-06",
+      "eksik-gun-kodu-07",
+      "eksik-gun-kodu-14"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-18",
+    "terim": "Eksik gün kodu 18: Kısa çalışma ödeneği",
+    "kod": "18",
+    "kisa": "Çalışan kısa çalışma ödeneği aldığı için ay içinde eksik çalışırsa eksik gün nedeni olarak 18 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Kısa çalışma, işyerinde çalışma süresinin geçici olarak azaltılmasıdır. Bu dönemde çalışmayan süre için İŞKUR ödenek verir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan ay içinde yalnız kısa çalışma yüzünden eksik çalışır. Bu durumda 18 kodunu seçin.",
+          "Kısa çalışma ile birlikte başka bir neden de varsa 27 kodunu seçin. Yabancı uyruklu çalışanlar için de bu kod seçilebilir."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için kısa çalışmanın onaylandığını gösteren belge gerekir. Kısa çalışma 4447 sayılı Kanunda düzenlenir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Kısa çalışmanın yanında rapor da varken 18 kodu seçilir. Bu yanlıştır. Bu durumda 27 kodunu seçin.",
+          "Onay olmadan kısa çalışma bildirimi yapılır. Bu yanlıştır. Önce İŞKUR onayını bekleyin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-27",
+      "eksik-gun-kodu-06",
+      "eksik-gun-kodu-12"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-19",
+    "terim": "Eksik gün kodu 19: Ücretsiz doğum izni",
+    "kod": "19",
+    "kisa": "Çalışan doğumdan sonra ücretsiz izin kullandığı günler için eksik gün nedeni olarak 19 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Kadın çalışan, doğum izninden sonra isterse ücretsiz izin kullanabilir. Bu hak 4857 sayılı İş Kanunu 74. maddededir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan bu ücretsiz izni kullanır ve bu günlerde ücret almaz. Bu günleri 19 koduyla bildirin."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için çalışanın yazılı izin isteği gerekir. İzin başlangıç ve bitiş tarihlerini yazın.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Doğum izni bitmeden 19 kodu seçilir. Bu yanlıştır. Önce doğum izninin bittiğini kontrol edin.",
+          "Ücretsiz izinde çalışan için çıkış bildirgesi verilir. Bu yanlıştır. Sözleşme devam eder."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-20",
+      "eksik-gun-kodu-21",
+      "eksik-gun-kodu-01"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-20",
+    "terim": "Eksik gün kodu 20: Ücretsiz yol izni",
+    "kod": "20",
+    "kisa": "Çalışan yıllık iznine ek olarak ücretsiz yol izni kullandığı günler için eksik gün nedeni olarak 20 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Çalışan yıllık iznini başka bir yerde geçirebilir. İsterse yol için 4 güne kadar ücretsiz izin alabilir. Bu hak 4857 sayılı İş Kanunu 56. maddededir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan ücretsiz yol izni kullanır ve bu günlerde ücret almaz. Bu günleri 20 koduyla bildirin."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için çalışanın yazılı izin isteği gerekir. İsteğin yanında yıllık izin belgesini de saklayın.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Yol izni 4 günü aşar. Bu yanlıştır. Aşan günler için başka bir izin türü gerekir.",
+          "Ücretli yıllık izin günleri de 20 koduyla bildirilir. Bu yanlıştır. Ücretli yıllık izin eksik gün değildir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-19",
+      "eksik-gun-kodu-21"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-21",
+    "terim": "Eksik gün kodu 21: Diğer ücretsiz izin",
+    "kod": "21",
+    "kisa": "Çalışan doğum ve yol izni dışında ücretsiz izin kullandığı günler için eksik gün nedeni olarak 21 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Çalışan kişisel bir nedenle ücretsiz izin isteyebilir. İşveren bu isteği kabul edebilir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Çalışan doğum ve yol izni dışında ücretsiz izin kullanır. Bu günleri 21 koduyla bildirin."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için çalışanın yazılı ve imzalı izin isteği gerekir. İzin tarihlerini açık yazın.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Çalışanın isteği olmadan ücretsiz izin yazılır. Bu yanlıştır. İzin, çalışanın isteğiyle olmalıdır.",
+          "Doğum sonrası ücretsiz izin 21 koduyla bildirilir. Bu yanlıştır. Bu izin için 19 kodu vardır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-19",
+      "eksik-gun-kodu-20",
+      "eksik-gun-kodu-15"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-22",
+    "terim": "Eksik gün kodu 22: 5434 sayılı Kanun ek 76 ve geçici 192. madde",
+    "kod": "22",
+    "kisa": "SGK eksik gün nedenleri listesinde 22 kodu \"5434 SK ek 76, GM 192\" adıyla yer alır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "5434 sayılı Kanun, Emekli Sandığı Kanunudur. GM, geçici madde demektir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Bu kod 5434 sayılı Kanunun ek 76. ve geçici 192. maddelerine bağlıdır. SGK formu kodu ayrıca açıklamaz.",
+          "Bu kod özel bir kapsam içindir. Kullanmadan önce işyerinizin bağlı olduğu SGK müdürlüğüne danışın."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için kanun kapsamını gösteren belge gerekir. Hangi belgenin gerektiğini SGK'ya sorun.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Kapsam dışındaki çalışan için 22 kodu seçilir. Bu yanlıştır. Önce kapsamı doğrulayın.",
+          "Kodun anlamı tahminle doldurulur. Bu yanlıştır. Emin değilseniz bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-14",
+      "eksik-gun-kodu-21"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK sigortalı işten ayrılış bildirgesi ve eksik gün nedenleri",
+        "url": "https://www.sgk.gov.tr/Download/DownloadFile?f=2ca93db9-afd2-479c-a450-64b40bc405e5.pdf&d=bf4d0eca-fbdd-428e-bb2f-448fa58eb4ff"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-26",
+    "terim": "Eksik gün kodu 26: Kısmi istihdama izin verilen yabancı uyruklu sigortalı",
+    "kod": "26",
+    "kisa": "Kendi ülkesinin mevzuatı kısmi çalışmaya izin veren yabancı çalışan için eksik gün nedeni olarak 26 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Bu kod yabancı uyruklu çalışanlar içindir. Kısmi çalışma, tam süreli işe göre daha az saat çalışmaktır."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Yabancı çalışanın kısmi süreli çalışmasına kendi mevzuatı izin verir. Bu durumda 26 kodunu seçin.",
+          "SGK bu kodu yabancı uyruklu çalışanlar için seçilebilir yaptı."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için kısmi süreli iş sözleşmesi ve çalışmaya izin veren belge gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Türk vatandaşı çalışan için 26 kodu seçilir. Bu yanlıştır. Bu durumda 06 kodunu seçin.",
+          "Yabancı çalışanlar için bazı eksik gün kodları kapalıdır. Seçilebilen kodları e-Bildirge ekranında kontrol edin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-06",
+      "eksik-gun-kodu-27",
+      "eksik-gun-kodu-18"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-27",
+    "terim": "Eksik gün kodu 27: Kısa çalışma ödeneği ve diğer nedenler",
+    "kod": "27",
+    "kisa": "Çalışan aynı ayda hem kısa çalışma ödeneği alır hem başka nedenle eksik çalışırsa 27 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Kısa çalışma, işyerinde çalışma süresinin geçici olarak azaltılmasıdır. Bu kod kısa çalışma ile başka bir nedeni birlikte gösterir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Örneğin çalışan kısa çalışma ödeneği alır. Aynı ay birkaç gün de raporlu olur. Bu durumda 27 kodunu seçin.",
+          "Yabancı uyruklu çalışanlar için de bu kod seçilebilir."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için kısa çalışma onayı ve diğer nedenin belgesi birlikte gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Kısa çalışma ile başka neden varken 12 kodu seçilir. Bu yanlıştır. Kısa çalışma varsa 27 kodunu seçin.",
+          "Yalnız kısa çalışma varsa 27 kodu seçilir. Bu yanlıştır. Bu durumda 18 kodunu seçin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-18",
+      "eksik-gun-kodu-12",
+      "eksik-gun-kodu-29"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-28",
+    "terim": "Eksik gün kodu 28: Pandemi ücretsiz izin",
+    "kod": "28",
+    "kisa": "Çalışan 4857 sayılı İş Kanunu geçici 10. maddeye göre ücretsiz izne ayrıldıysa eksik gün nedeni olarak 28 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Bu kod salgın döneminde oluşturuldu. 4857 sayılı İş Kanunu geçici 10. madde bu dönemde ücretsiz izne izin verdi."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "SGK bu kodu 2020 Nisan ayı belgelerinden başlayarak açtı. Kod, 17 Nisan 2020 tarihinden geçerlidir.",
+          "Ay içinde yalnız bu neden varsa 28 kodunu seçin. Kod, 4447 sayılı Kanun geçici 24. maddedeki nakdi ücret desteğine esas olur."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için ücretsiz iznin geçici 10. madde kapsamında verildiğini gösteren belge gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Aynı ayda başka bir neden de varken 28 kodu seçilir. Bu yanlıştır. Bu durumda 29 kodunu seçin.",
+          "Bu düzenleme salgın dönemine aittir. Kodu bugün kullanmadan önce SGK'ya ya da bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-29",
+      "eksik-gun-kodu-21",
+      "eksik-gun-kodu-18"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4447 sayılı İşsizlik Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun-kodu-29",
+    "terim": "Eksik gün kodu 29: Pandemi ücretsiz izin ve diğer nedenler",
+    "kod": "29",
+    "kisa": "Çalışan aynı ayda pandemi ücretsiz izni ile başka bir nedenle eksik çalışırsa eksik gün nedeni olarak 29 kodu kullanılır.",
+    "bolumler": [
+      {
+        "baslik": "Anlamı",
+        "paragraflar": [
+          "Eksik gün, çalışanın ay içinde 30 günden az bildirilen günleridir. Aylık bildirgede eksik günün nedeni kodla yazılır.",
+          "Bildirim, muhtasar ve prim hizmet beyannamesiyle ya da aylık prim ve hizmet belgesiyle yapılır.",
+          "Bu kod salgın döneminde oluşturuldu. Kod, pandemi ücretsiz izni ile başka bir nedeni birlikte gösterir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman kullanılır?",
+        "paragraflar": [
+          "Örneğin çalışan ayın bir bölümünde pandemi ücretsiz izni kullanır. Aynı ay birkaç gün de raporlu olur. Bu durumda 29 kodunu seçin.",
+          "Yabancı uyruklu çalışanlar için de bu kod seçilebilir."
+        ]
+      },
+      {
+        "baslik": "Belge gerekir mi?",
+        "paragraflar": [
+          "Bu kod için ücretsiz izin belgesi ve diğer nedenin belgesi birlikte gerekir.",
+          "Eksik güne ait belgeler SGK'ya gönderilmez. İşveren belgeleri saklar. SGK isterse belgeleri göstermek zorunludur.",
+          "SGK'nın istediği belge gösterilmezse eksik gün bildirimi geçersiz sayılabilir."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Yalnız pandemi ücretsiz izni varken 29 kodu seçilir. Bu yanlıştır. Bu durumda 28 kodunu seçin.",
+          "Bu düzenleme salgın dönemine aittir. Kodu bugün kullanmadan önce SGK'ya ya da bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun-kodu-28",
+      "eksik-gun-kodu-12",
+      "eksik-gun-kodu-27"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge V2 uygulama sayfası ve duyuruları",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      },
+      {
+        "ad": "SGK eksik gün belgelerinin verilmesine ilişkin duyuru",
+        "url": "https://www.sgk.gov.tr/Duyuru/Detay/Eksik-Gun-Belgelerinin-Verilmesine-Iliskin-Duyuru-2022-11-16-04-41-26"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  }
+]

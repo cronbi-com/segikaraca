@@ -1,0 +1,2173 @@
+[
+  {
+    "slug": "isyeri-sicil-numarasi",
+    "terim": "İşyeri sicil numarası",
+    "kisa": "İşyeri sicil numarası, SGK'nın işyerini kayda aldığında verdiği numaradır. Bütün SGK bildirimleri bu numarayla yapılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne işe yarar?",
+        "paragraflar": [
+          "SGK her işyerine ayrı bir sicil numarası verir.",
+          "Bu numara, Sosyal Sigorta İşlemleri Yönetmeliğinin 4. maddesinde tanımlanır.",
+          "İşe giriş, işten ayrılış ve aylık prim bildirimleri bu numarayla yapılır.",
+          "Numara, işyerinin hangi SGK birimine bağlı olduğunu da gösterir."
+        ]
+      },
+      {
+        "baslik": "Numarayı nasıl alırsınız?",
+        "paragraflar": [
+          "İlk çalışanı almadan önce işyerini SGK'ya bildirirsiniz. Bu bildirime işyeri bildirgesi denir.",
+          "Şirket kurarken ticaret siciline yaptığınız bildirim, SGK'ya da yapılmış sayılır.",
+          "SGK işyerini tescil edince sicil numarası oluşur.",
+          "Aynı işverenin birden fazla işyeri varsa her işyeri ayrı numara alabilir."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Numarayı bordro ve SGK kayıtlarında doğru yazın.",
+          "İşyeri başka ile taşınırsa numara değişebilir. Bu yüzden nakil bildirimini zamanında yapın.",
+          "Numaranızı e-Devlet üzerinden işyeri kaydı belgesiyle görebilirsiniz."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isyeri-bildirgesi",
+      "tescil",
+      "isyeri-devri-ve-nakli"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "e-Devlet İşyeri Kaydı ve Borcu Yoktur Belgesi Sorgulama",
+        "url": "https://www.turkiye.gov.tr/sosyal-guvenlik-isyeri-kaydi-borcu-yoktur-belgesi-sorgulama"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Sicil numaram değişir mi?",
+        "c": "İşyeri başka ile taşınırsa ya da devredilirse yeni kayıt açılabilir. Bu durumda SGK'nın bildirdiği numarayı kullanın."
+      }
+    ]
+  },
+  {
+    "slug": "isyeri-bildirgesi",
+    "terim": "İşyeri bildirgesi",
+    "kisa": "İşyeri bildirgesi, işverenin işyerini SGK'ya bildirdiği belgedir. En geç ilk çalışanın işe başladığı tarihte verilir.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman verilir?",
+        "paragraflar": [
+          "İşveren işyeri bildirgesini en geç sigortalı çalıştırmaya başladığı tarihte verir.",
+          "Bu süre 5510 sayılı Kanunun 11. maddesinde yazılıdır.",
+          "Bildirge elektronik ortamda gönderilir. Bu kural Sosyal Sigorta İşlemleri Yönetmeliğinin 27. maddesindedir.",
+          "Bildirge geç verilse bile işverenin yükümlülükleri ortadan kalkmaz."
+        ]
+      },
+      {
+        "baslik": "Şirket kuruluşunda durum",
+        "paragraflar": [
+          "Şirket kuruluşunu ticaret siciline bildirdiğinizde bu bildirim SGK'ya yapılmış sayılır.",
+          "Bu durumda ayrıca işyeri bildirgesi düzenlemezsiniz.",
+          "Ticaret sicili bu bildirimi en geç 10 gün içinde SGK'ya iletir."
+        ]
+      },
+      {
+        "baslik": "Başka hangi durumlarda verilir?",
+        "maddeler": [
+          "İşyeri başka bir ile taşınırsa 10 gün içinde verilir.",
+          "İşyeri başka bir işverene devredilirse yeni işveren 10 gün içinde verir.",
+          "İşyeri miras yoluyla geçerse mirasçılar ölüm tarihinden itibaren en geç 3 ay içinde verir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isyeri-sicil-numarasi",
+      "tescil",
+      "isyeri-devri-ve-nakli"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan almadan işyeri bildirgesi vermem gerekir mi?",
+        "c": "Bildirge, sigortalı çalıştırmaya başlanınca verilir. Çalışan almayacaksanız bu yükümlülük doğmaz."
+      }
+    ]
+  },
+  {
+    "slug": "tescil",
+    "terim": "Tescil",
+    "kisa": "Tescil, bir işyerinin ya da sigortalının SGK kayıtlarına alınmasıdır. İşyeri tescili ve sigortalı tescili ayrı işlemlerdir.",
+    "bolumler": [
+      {
+        "baslik": "İşyeri tescili",
+        "paragraflar": [
+          "İşveren işyeri bildirgesini verince SGK işyerini tescil eder.",
+          "Tescilden sonra işyerine bir sicil numarası verilir.",
+          "Şirketlerde ticaret siciline yapılan kuruluş bildirimi tescil için yeterli olur."
+        ]
+      },
+      {
+        "baslik": "Sigortalı tescili",
+        "paragraflar": [
+          "İşveren çalışanı işe giriş bildirgesiyle SGK'ya bildirir.",
+          "Bu bildirimle çalışan sigortalı olarak kayda geçer.",
+          "Bildirim, çalışan işe başlamadan önce yapılmalıdır. Kural 5510 sayılı Kanunun 8. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Yersiz tescil",
+        "paragraflar": [
+          "Bazen sigortalı olmayan biri gerçeğe aykırı biçimde bildirilir.",
+          "SGK bunu tespit ederse kaydı iptal eder.",
+          "Bu kural Sosyal Sigorta İşlemleri Yönetmeliğinin 19. maddesindedir.",
+          "Örneğin hiç çalışmayan bir kişiyi sigortalı göstermek bu duruma girer."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isyeri-bildirgesi",
+      "isyeri-sicil-numarasi",
+      "sigortali-ise-giris-bildirgesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Sigortalı tescilinde çalışanın bir görevi var mı?",
+        "c": "Tescili işveren yapar. Çalışan da işe başladığı tarihten itibaren bir ay içinde durumunu SGK'ya bildirebilir."
+      }
+    ]
+  },
+  {
+    "slug": "sigortali-ise-giris-bildirgesi",
+    "terim": "Sigortalı işe giriş bildirgesi",
+    "kisa": "Sigortalı işe giriş bildirgesi, işverenin yeni çalışanı SGK'ya bildirdiği belgedir. Genel kurala göre çalışan işe başlamadan önce verilir.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman verilir?",
+        "paragraflar": [
+          "İşveren bildirgeyi sigortalılık başlamadan önce verir.",
+          "Yani bildirge en geç çalışanın işe başladığı günden önceki gün verilmelidir.",
+          "Bu kural 5510 sayılı Kanunun 8. maddesinin birinci fıkrasındadır."
+        ]
+      },
+      {
+        "baslik": "Süre istisnaları",
+        "maddeler": [
+          "İnşaat, balıkçılık ve tarım işyerlerinde bildirge en geç çalışanın işe başladığı gün verilebilir.",
+          "İlk kez işyeri bildirgesi verilen işyerinde ilk bir ay içinde başlayanlar için özel süre vardır. Bu süre ilk çalıştırma tarihinden itibaren bir aydır.",
+          "Yabancı ülkelere sefer yapan araçlarda seferde işe alınanlar için de bir aylık süre uygulanır.",
+          "Bazı kamu sözleşmeli personeli için süre çalışmaya başlama tarihinden itibaren bir aydır."
+        ]
+      },
+      {
+        "baslik": "Geç verirseniz ne olur?",
+        "paragraflar": [
+          "Bildirgeyi süresinde vermezseniz idari para cezası uygulanır.",
+          "Ceza her sigortalı için ayrı hesaplanır. Kural 5510 sayılı Kanunun 102. maddesindedir.",
+          "Güncel tutarı SGK duyurularından öğrenin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "sigortali-isten-ayrilis-bildirgesi",
+      "sigortalilik-baslangici",
+      "idari-para-cezasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "sigortali-isten-ayrilis-bildirgesi",
+    "terim": "Sigortalı işten ayrılış bildirgesi",
+    "kisa": "Sigortalı işten ayrılış bildirgesi, çalışanın işten ayrıldığını SGK'ya bildiren belgedir. İşveren bu bildirgeyi en geç 10 gün içinde verir.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman verilir?",
+        "paragraflar": [
+          "Hizmet akdi biten çalışanın durumunu işveren SGK'ya bildirir.",
+          "Bildirim en geç 10 gün içinde yapılır.",
+          "Bu süre 5510 sayılı Kanunun 9. maddesinde yazılıdır.",
+          "Örneğin çalışan istifa ederse işveren ayrılış bildirgesini 10 gün içinde verir."
+        ]
+      },
+      {
+        "baslik": "Bildirgede neler yer alır?",
+        "maddeler": [
+          "Çalışanın işten ayrılış tarihi.",
+          "İşten çıkış nedeni kodu. Örneğin istifa ya da emeklilik.",
+          "Ayrılış ayına ait kazanç ve gün bilgileri."
+        ]
+      },
+      {
+        "baslik": "SGK kendisi düzenleyebilir mi?",
+        "paragraflar": [
+          "Evet, bazı durumlarda SGK bildirgeyi kendisi düzenleyebilir.",
+          "Örneğin işyeri kapanmışsa ya da işverene ulaşılamıyorsa bu olabilir.",
+          "Bu durumda aylık prim ve hizmet belgesinde bildirilen son tarih esas alınır.",
+          "Kural Sosyal Sigorta İşlemleri Yönetmeliğinin 18. maddesindedir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "sigortali-ise-giris-bildirgesi",
+      "aylik-prim-ve-hizmet-belgesi",
+      "isyeri-kapatma"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan ayrıldıktan sonra bildirge verilmezse ne olur?",
+        "c": "Bildirge süresinde verilmezse işverene idari para cezası uygulanabilir. Ayrıca çalışan bazı haklarını geç alabilir."
+      }
+    ]
+  },
+  {
+    "slug": "aylik-prim-ve-hizmet-belgesi",
+    "terim": "Aylık prim ve hizmet belgesi",
+    "kisa": "Aylık prim ve hizmet belgesi, çalışanların aylık gün ve kazanç bilgisini SGK'ya bildiren belgedir. Bu belgeyi her ay işveren verir.",
+    "bolumler": [
+      {
+        "baslik": "Belgede neler bildirilir?",
+        "maddeler": [
+          "Çalışanların kimlik bilgileri.",
+          "Her çalışanın o aydaki prim ödeme gün sayısı.",
+          "Her çalışanın prime esas kazancı.",
+          "Ay içinde eksik çalışma varsa eksik gün sayısı ve nedeni.",
+          "Her çalışan için seçilen belge türü."
+        ]
+      },
+      {
+        "baslik": "Ne zaman verilir?",
+        "paragraflar": [
+          "Özel sektör işverenleri belgeyi ilgili olduğu ayı izleyen ayın 26'sına kadar verir.",
+          "Bu süre Sosyal Sigorta İşlemleri Yönetmeliğinin 102. maddesinde yazılıdır.",
+          "Belge e-Bildirge sistemiyle elektronik ortamda gönderilir."
+        ]
+      },
+      {
+        "baslik": "MUHSGK ile ilişkisi",
+        "paragraflar": [
+          "Hizmet akdiyle çalışanların bildirimi çoğu işyerinde muhtasar ve prim hizmet beyannamesiyle yapılır.",
+          "Bu beyannameye kısaca MUHSGK denir.",
+          "MUHSGK, vergi ve SGK bildirimini tek beyannamede birleştirir.",
+          "Belgenin şekli ve süresi 5510 sayılı Kanunun 86. maddesine göre yönetmelikle belirlenir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "muhtasar-ve-prim-hizmet-beyannamesi",
+      "belge-turu",
+      "e-bildirge",
+      "eksik-gun"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Hiç çalışanım yoksa belge vermem gerekir mi?",
+        "c": "Sigortalı çalıştırmaya ara verdiyseniz bunu 15 gün içinde SGK'ya bildirin. Bu bildirimden sonra her ay ayrıca bildirim yapmanız gerekmez."
+      }
+    ]
+  },
+  {
+    "slug": "muhtasar-ve-prim-hizmet-beyannamesi",
+    "terim": "Muhtasar ve prim hizmet beyannamesi (MUHSGK)",
+    "kisa": "Muhtasar ve prim hizmet beyannamesi, vergi kesintilerini ve SGK bildirimini birleştiren beyannamedir. Kısaca MUHSGK denir.",
+    "bolumler": [
+      {
+        "baslik": "Neyi birleştirir?",
+        "paragraflar": [
+          "Muhtasar beyanname, işverenin yaptığı vergi kesintilerini bildirir.",
+          "Aylık prim ve hizmet belgesi, çalışanların gün ve kazancını SGK'ya bildirir.",
+          "MUHSGK bu iki bildirimi tek beyannamede toplar.",
+          "Tanım Sosyal Sigorta İşlemleri Yönetmeliğinin 4. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Kimler için verilir?",
+        "paragraflar": [
+          "Beyanname, hizmet akdiyle çalışan, yani 4a kapsamındaki sigortalılar için verilir.",
+          "Beyannameye kesilen vergiler ve sigortalıların kazanç ve hizmet bilgileri yazılır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Beyannameyi süresinde verin. Aylık prim ve hizmet belgesi için süre izleyen ayın 26'sıdır.",
+          "Gün ve kazanç bilgisini bordroyla karşılaştırın.",
+          "Yanlış bilgiden işveren ile yetki verdiği mali müşavir birlikte sorumlu olabilir. Bu kural 5510 sayılı Kanunun 12. maddesindedir.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "aylik-prim-ve-hizmet-belgesi",
+      "4a-sigortaliligi",
+      "prime-esas-kazanc"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "MUHSGK'yı kim gönderir?",
+        "c": "Beyannameyi işveren ya da yetki verdiği mali müşavir gönderir."
+      }
+    ]
+  },
+  {
+    "slug": "e-bildirge",
+    "terim": "e-Bildirge",
+    "kisa": "e-Bildirge, işverenlerin SGK bildirimlerini internetten yaptığı uygulamadır. Aylık prim ve hizmet belgesi bu uygulamayla gönderilir.",
+    "bolumler": [
+      {
+        "baslik": "Ne işe yarar?",
+        "paragraflar": [
+          "e-Bildirge, SGK'nın işverenlere sunduğu elektronik bildirim uygulamasıdır.",
+          "Hizmet akdiyle çalışanların hizmet ve kazanç bildirimi bu uygulamayla yapılır.",
+          "Uygulamanın güncel sürümüne e-Bildirge V2 denir."
+        ]
+      },
+      {
+        "baslik": "Nasıl giriş yapılır?",
+        "maddeler": [
+          "e-SGK sayfasından e-Bildirge V2 uygulamasını açın.",
+          "Kullanıcı adınızı girin.",
+          "Sistem şifrenizi ve işyeri şifrenizi girin.",
+          "Bildirmek istediğiniz dönemi seçin."
+        ],
+        "sirali": true
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Şifrelerinizi yalnız yetkili kişilerle paylaşın.",
+          "Belgeyi gönderdikten sonra tahakkuk fişini indirip saklayın.",
+          "Hatalı belge gönderdiyseniz düzeltme belgesi verin.",
+          "Belge türünü doğru seçin. Örneğin emekli çalışan için genellikle 02 belge türü seçilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu",
+      "belge-turu-02"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge V2 uygulaması",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Bildirge-V2-2026-11-12-02-07-09"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "e-Bildirge şifresini kim alır?",
+        "c": "Şifreyi işveren alır. İşveren, yetki verdiği mali müşavire de kullanıcı tanımlayabilir."
+      },
+      {
+        "s": "Belgeyi gece gönderebilir miyim?",
+        "c": "Evet, uygulama internet üzerinden çalışır. Ancak son gün yoğunluk olabilir. Belgeyi son güne bırakmayın."
+      }
+    ]
+  },
+  {
+    "slug": "vizite",
+    "terim": "Vizite (çalışılmadığına dair bildirim)",
+    "kisa": "Vizite, işverenin raporlu çalışanın o günlerde çalışmadığını SGK'ya bildirmesidir. Bu bildirim, geçici iş göremezlik ödeneği için gerekir.",
+    "bolumler": [
+      {
+        "baslik": "Ne işe yarar?",
+        "paragraflar": [
+          "Çalışan rapor alınca SGK ona geçici iş göremezlik ödeneği öder.",
+          "SGK ödeme yapmadan önce çalışanın raporlu günlerde çalışmadığını bilmek ister.",
+          "Bu bilgiyi işveren elektronik ortamda verir. Bu işleme halk arasında vizite denir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman yapılır?",
+        "paragraflar": [
+          "Bildirim, istirahatin bittiği aya ait aylık prim ve hizmet belgesinin verileceği süre içinde yapılır.",
+          "Kural Sosyal Sigorta İşlemleri Yönetmeliğinin 40. maddesindedir.",
+          "Bildirim yapılmazsa ya da geç yapılırsa idari para cezası uygulanabilir."
+        ]
+      },
+      {
+        "baslik": "Adım adım bildirim",
+        "maddeler": [
+          "e-SGK sayfasından çalışılmadığına dair bildirim uygulamasını açın.",
+          "Çalışanın rapor kaydını bulun.",
+          "Çalışanın raporlu günlerde çalışıp çalışmadığını seçin.",
+          "Bildirimi onaylayın ve kaydedin."
+        ],
+        "sirali": true
+      }
+    ],
+    "ilgili": [
+      "istirahat-raporu",
+      "gecici-is-goremezlik-odenegi",
+      "idari-para-cezasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK Çalışılmadığına Dair Bildirim Girişi (4A)",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/Calisilmadigina-Dair-Bildirim-Girisi-4A-2025-12-19-11-26-07"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan raporluyken çalıştıysa ne yapılır?",
+        "c": "Bu durumda bildirimde çalıştığını seçersiniz. SGK o günler için ödenek ödemez."
+      }
+    ]
+  },
+  {
+    "slug": "istirahat-raporu",
+    "terim": "İstirahat raporu",
+    "kisa": "İstirahat raporu, hekimin çalışana dinlenmesi için verdiği rapordur. Bu rapor geçici iş göremezlik ödeneğinin temel şartıdır.",
+    "bolumler": [
+      {
+        "baslik": "Kim verir?",
+        "paragraflar": [
+          "İstirahat raporunu Sağlık Bakanlığının yetkilendirdiği hekimler düzenler.",
+          "Ayakta tedavide tek hekim bir defada en çok 10 gün istirahat verebilir.",
+          "Bu kurallar Sosyal Sigorta İşlemleri Yönetmeliğinin 39. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Rapor işverene nasıl ulaşır?",
+        "paragraflar": [
+          "Rapor elektronik ortamda SGK'ya gönderilir.",
+          "Elektronik rapor, düzenlendiği tarihten itibaren 3 iş günü içinde onaylanır.",
+          "İşveren raporu SGK sisteminden görebilir.",
+          "Bu yüzden ayrıca kâğıt rapor istemeniz gerekmez."
+        ]
+      },
+      {
+        "baslik": "İşverenin yapacakları",
+        "maddeler": [
+          "Raporlu günleri aylık prim ve hizmet belgesinde eksik gün olarak bildirin.",
+          "Çalışanın raporlu günlerde çalışıp çalışmadığını SGK'ya bildirin.",
+          "Raporlu günler için ücret ödeyip ödemeyeceğinizi iş sözleşmesine göre belirleyin.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "vizite",
+      "gecici-is-goremezlik-odenegi",
+      "eksik-gun"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan raporu işverene getirmek zorunda mı?",
+        "c": "Elektronik raporu işveren SGK sisteminden görebilir. Yine de iç düzeniniz için çalışandan bilgi isteyebilirsiniz."
+      }
+    ]
+  },
+  {
+    "slug": "gecici-is-goremezlik-odenegi",
+    "terim": "Geçici iş göremezlik ödeneği",
+    "kisa": "Geçici iş göremezlik ödeneği, çalışan raporlu olduğu için çalışamadığı günlerde SGK'nın ödediği paradır.",
+    "bolumler": [
+      {
+        "baslik": "Hangi durumlarda ödenir?",
+        "maddeler": [
+          "İş kazası ya da meslek hastalığı nedeniyle çalışamama. Bu durumda raporlu her gün için ödenir.",
+          "Hastalık nedeniyle çalışamama. Bu durumda ödeme raporun 3. gününden başlar.",
+          "Analık hali. Bu durumda doğumdan önceki 8 ve sonraki 16 hafta için ödenir."
+        ]
+      },
+      {
+        "baslik": "Şartlar nelerdir?",
+        "paragraflar": [
+          "Çalışanın yetkili hekimden istirahat raporu alması gerekir.",
+          "Hastalıkta çalışanın son bir yılda en az 90 gün kısa vadeli sigorta primi bildirilmiş olmalıdır.",
+          "Analıkta da doğumdan önceki bir yılda en az 90 gün prim şartı aranır.",
+          "Bu kurallar 5510 sayılı Kanunun 18. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Ödeme nasıl yapılır?",
+        "paragraflar": [
+          "SGK ödemeyi, bilgiler kendisine ulaştıktan sonra 7 iş günü içinde yapar.",
+          "Ödeme çalışana ya da tanımlı banka hesabına yapılır.",
+          "İşveren isterse SGK ile protokol yapıp ödeneği kendisi ödeyebilir. Bu tutar prim borcuna mahsup edilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "istirahat-raporu",
+      "vizite",
+      "is-kazasi",
+      "mahsup"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ödeneği çalışana kim öder?",
+        "c": "Ödeneği SGK öder. İşveren SGK ile protokol yaparsa ödeneği işveren de ödeyebilir."
+      }
+    ]
+  },
+  {
+    "slug": "is-kazasi",
+    "terim": "İş kazası",
+    "kisa": "İş kazası, çalışanın işyerinde ya da işi nedeniyle başına gelen olaydır. Bu olay çalışanı bedenen ya da ruhen engelli hâle getirir.",
+    "bolumler": [
+      {
+        "baslik": "Hangi olaylar iş kazasıdır?",
+        "maddeler": [
+          "Çalışan işyerindeyken olan olaylar.",
+          "İşveren tarafından yürütülen iş nedeniyle olan olaylar.",
+          "Çalışan görevle işyeri dışına gönderildiğinde olan olaylar.",
+          "Emziren kadın çalışanın süt izni sırasında olan olaylar.",
+          "İşverenin sağladığı servis aracıyla işe gidiş gelişte olan olaylar."
+        ]
+      },
+      {
+        "baslik": "İşveren ne yapar?",
+        "maddeler": [
+          "Kazayı hemen o yerin kolluk kuvvetlerine bildirin.",
+          "Kazayı en geç kazadan sonraki 3 iş günü içinde SGK'ya bildirin.",
+          "Bildirimi iş kazası ve meslek hastalığı bildirgesiyle yapın."
+        ],
+        "sirali": true
+      },
+      {
+        "baslik": "Süre ne zaman başlar?",
+        "paragraflar": [
+          "Kaza işverenin kontrolü dışındaki bir yerde olduysa süre öğrenildiği tarihte başlar.",
+          "Bu kurallar 5510 sayılı Kanunun 13. maddesindedir.",
+          "Bildirimi yapmayan işverene idari para cezası uygulanabilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "meslek-hastaligi",
+      "gecici-is-goremezlik-odenegi",
+      "kisa-vadeli-sigorta-kollari"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Servis yerine kendi aracıyla gelen çalışanın kazası iş kazası mıdır?",
+        "c": "Kanunda sayılan durum, işverenin sağladığı taşıtla gidiş geliştir. Diğer durumlar için SGK'ya ya da bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "prim-odeme-gun-sayisi",
+    "terim": "Prim ödeme gün sayısı (prim günü)",
+    "kisa": "Prim ödeme gün sayısı, çalışan adına SGK'ya prim bildirilen gün sayısıdır. Emeklilik ve ödenek hakları bu güne bağlıdır.",
+    "bolumler": [
+      {
+        "baslik": "Nasıl hesaplanır?",
+        "paragraflar": [
+          "5510 sayılı Kanun ayı 30 gün olarak sayar.",
+          "Ay boyunca tam çalışan için 30 gün bildirilir.",
+          "Çalışan ay içinde bazı günler çalışmadıysa eksik gün bildirilir.",
+          "Örneğin 5 gün ücretsiz izin kullanan çalışan için 25 gün bildirilir."
+        ]
+      },
+      {
+        "baslik": "Neden önemlidir?",
+        "maddeler": [
+          "Emeklilik için belli bir prim günü gerekir.",
+          "Hastalık ödeneği için son bir yılda en az 90 gün kısa vadeli prim gerekir.",
+          "İşsizlik ödeneği gibi haklarda da prim günü şartı vardır."
+        ]
+      },
+      {
+        "baslik": "Prim gününüzü nasıl görürsünüz?",
+        "paragraflar": [
+          "Çalışan prim günlerini e-Devlet'teki hizmet dökümünden görebilir.",
+          "Eksik ya da hatalı gün görürse önce işverenine sormalıdır.",
+          "Sorun çözülmezse SGK'ya başvurabilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "eksik-gun",
+      "hizmet-dokumu",
+      "fiili-hizmet-suresi-zammi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "e-Devlet 4A Hizmet Dökümü",
+        "url": "https://www.turkiye.gov.tr/4a-hizmet-dokumu"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Şubat ayı 28 gün çektiğinde kaç gün bildirilir?",
+        "c": "Ay boyunca tam çalışan için ay 30 gün sayılır. Bu yüzden şubatta da 30 gün bildirilir."
+      }
+    ]
+  },
+  {
+    "slug": "prime-esas-kazanc",
+    "terim": "Prime esas kazanç (PEK)",
+    "kisa": "Prime esas kazanç, SGK priminin hesaplandığı brüt kazançtır. Kısaca PEK denir.",
+    "bolumler": [
+      {
+        "baslik": "Hangi kazançlar dahildir?",
+        "maddeler": [
+          "Çalışanın hak ettiği ücret.",
+          "O ay ödenen prim, ikramiye ve benzeri ödemeler.",
+          "Mahkeme ya da idare kararıyla o ay ödenen bu nitelikteki tutarlar."
+        ]
+      },
+      {
+        "baslik": "Nasıl hesaplanır?",
+        "paragraflar": [
+          "Bu kazançların brüt toplamı esas alınır.",
+          "Bazı ödemeler prime esas kazanca girmez. Bunlara istisna kazançlar denir.",
+          "Kurallar 5510 sayılı Kanunun 80. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Alt ve üst sınır",
+        "paragraflar": [
+          "Prime esas kazancın bir alt sınırı ve bir üst sınırı vardır.",
+          "Sınırlar 5510 sayılı Kanunun 82. maddesinde düzenlenir.",
+          "Tutarlar her yıl değişir. Güncel tutarları SGK duyurularından öğrenin.",
+          "Bordro ve eski belgelerde aynı kavram için SPEK kısaltması da kullanılır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "spek",
+      "istisna-kazanclar",
+      "aylik-prim-ve-hizmet-belgesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK işveren prim oranları",
+        "url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kıdem tazminatından prim kesilir mi?",
+        "c": "Hayır. Kıdem ve ihbar tazminatı prime esas kazanca girmez. Bu ödemeler 5510 sayılı Kanunun 80. maddesinde istisna olarak sayılır."
+      }
+    ]
+  },
+  {
+    "slug": "spek",
+    "terim": "SPEK (sigorta primine esas kazanç)",
+    "kisa": "SPEK, sigorta primine esas kazanç ifadesinin kısaltmasıdır. Prime esas kazanç (PEK) ile aynı kavramı anlatır.",
+    "bolumler": [
+      {
+        "baslik": "SPEK ile PEK aynı mı?",
+        "paragraflar": [
+          "Evet, iki kısaltma da SGK priminin hesaplandığı kazancı anlatır.",
+          "5510 sayılı Kanun bu kavram için prime esas kazanç ifadesini kullanır.",
+          "Bordrolarda ve eski belgelerde ise çoğu zaman SPEK yazar."
+        ]
+      },
+      {
+        "baslik": "Bordroda nerede görülür?",
+        "paragraflar": [
+          "Bordroda brüt ücretin altında SPEK satırı bulunur.",
+          "Bu satır, prim hesabında esas alınan tutarı gösterir.",
+          "Çalışan payı ve işveren payı bu tutar üzerinden hesaplanır.",
+          "Prim oranlarını SGK'nın güncel prim oranları sayfasından öğrenin."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "SPEK tutarı, aylık prim ve hizmet belgesindeki kazançla aynı olmalıdır.",
+          "Yemek ve yol gibi bazı ödemeler istisna olabilir. Bunları ayrıca kontrol edin.",
+          "Tutar alt sınırdan düşük olamaz, üst sınırı da aşamaz.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "prime-esas-kazanc",
+      "istisna-kazanclar"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK işveren prim oranları",
+        "url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38"
+      }
+    ],
+    "sss": [
+      {
+        "s": "SPEK ile brüt ücret aynı mı?",
+        "c": "Her zaman aynı değildir. İstisna ödemeler brüt ücrette olur ama SPEK'e girmez."
+      }
+    ]
+  },
+  {
+    "slug": "istisna-kazanclar",
+    "terim": "Prime esas kazançtan istisna ödemeler",
+    "kisa": "İstisna kazançlar, çalışana ödendiği hâlde SGK primine esas kazanca girmeyen ödemelerdir. Listesi 5510 sayılı Kanunun 80. maddesindedir.",
+    "bolumler": [
+      {
+        "baslik": "Hangi ödemeler istisnadır?",
+        "maddeler": [
+          "Ayni yardımlar. Örneğin para yerine verilen eşya.",
+          "Ölüm, doğum ve evlenme yardımları.",
+          "Görev yollukları.",
+          "Seyyar görev, kıdem, ihbar ve kasa tazminatı.",
+          "Keşif ücreti.",
+          "İşverenin ödediği bazı özel sağlık sigortası ve bireysel emeklilik tutarları, belli sınıra kadar."
+        ]
+      },
+      {
+        "baslik": "Sınırları olan istisnalar",
+        "paragraflar": [
+          "Bazı istisnaların tutar sınırı vardır.",
+          "Örneğin yemek bedeli için günlük bir sınır uygulanır.",
+          "Sınırı aşan kısım prime esas kazanca eklenir."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Bu liste 2 Nisan 2026 tarihli 7577 sayılı Kanunla değişti. Güncel metni mevzuat sayfasından okuyun.",
+          "Sınır tutarları her yıl değişir. Güncel tutarları SGK duyurularından öğrenin.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "prime-esas-kazanc",
+      "spek"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İstisna ödemeler bordroda görünür mü?",
+        "c": "Evet, ödeme bordroda yer alır. Ancak prim hesabına esas tutara eklenmez."
+      }
+    ]
+  },
+  {
+    "slug": "eksik-gun",
+    "terim": "Eksik gün",
+    "kisa": "Eksik gün, çalışanın ay içinde çalışmadığı ve ücret almadığı günlerdir. İşveren bu günleri nedeniyle birlikte SGK'ya bildirir.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman eksik gün bildirilir?",
+        "paragraflar": [
+          "Çalışan bazı iş günlerinde çalışmaz ve ücret almazsa eksik gün oluşur.",
+          "Örneğin raporlu günler, ücretsiz izin ve devamsızlık eksik gün olabilir.",
+          "Kısmi süreli çalışanın çalışmadığı günler de eksik gün olarak bildirilir."
+        ]
+      },
+      {
+        "baslik": "Nasıl bildirilir?",
+        "paragraflar": [
+          "İşveren eksik gün sayısını ve nedenini aylık prim ve hizmet belgesinde bildirir.",
+          "Bildirim MUHSGK ile de yapılabilir.",
+          "Bu kural 5510 sayılı Kanunun 86. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Belgeleri saklayın",
+        "maddeler": [
+          "Eksik günü ispatlayan belgeleri saklayın. Örneğin ücretsiz izin dilekçesi.",
+          "Bu belgelerin şekli ve saklanması yönetmelikle belirlenir.",
+          "İşyeri kayıtlarını izleyen yıldan başlayarak 10 yıl saklayın. Bu süre 5510 sayılı Kanunun 86. maddesindedir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "aylik-prim-ve-hizmet-belgesi",
+      "prim-odeme-gun-sayisi",
+      "kismi-sureli-calisma"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Eksik gün kodunu nereden öğrenirim?",
+        "c": "Eksik gün nedenlerinin kod listesi e-Bildirge uygulamasında yer alır. Doğru kodu seçmek için nedeni belgeyle eşleştirin."
+      }
+    ]
+  },
+  {
+    "slug": "belge-turu",
+    "terim": "Belge türü",
+    "kisa": "Belge türü, aylık prim ve hizmet belgesinde çalışanın hangi sigorta kollarına tabi olduğunu gösteren koddur.",
+    "bolumler": [
+      {
+        "baslik": "Ne işe yarar?",
+        "paragraflar": [
+          "Her çalışan aynı sigorta kollarına tabi değildir.",
+          "Örneğin emekli çalışan için sosyal güvenlik destek primi ödenir.",
+          "Belge türü, hangi primlerin hesaplanacağını belirler."
+        ]
+      },
+      {
+        "baslik": "Sık kullanılan belge türleri",
+        "maddeler": [
+          "01: Tüm sigorta kollarına tabi çalışanlar.",
+          "02: Sosyal güvenlik destek primine tabi çalışanlar.",
+          "07: Çırak ve mesleki eğitim gören öğrencilerden bakmakla yükümlü olunanlar.",
+          "13: İşsizlik sigortası primi kesilmeyen çalışanlar."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "paragraflar": [
+          "Bazı belge türlerini yalnız belli işyerleri seçebilir.",
+          "Örneğin çırak belgelerini MEB işyeri olarak tanımlanan işyerleri seçer.",
+          "Belge türünü yanlış seçerseniz düzeltme amaçlı yeni belge verin.",
+          "Tam liste SGK'nın e-Bildirge belge türleri tablosundadır."
+        ]
+      }
+    ],
+    "ilgili": [
+      "aylik-prim-ve-hizmet-belgesi",
+      "belge-turu-01",
+      "belge-turu-02",
+      "belge-turu-07",
+      "belge-turu-13"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK e-Bildirge belge türleri tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bir çalışan için iki belge türü seçilebilir mi?",
+        "c": "Çalışanın durumu ay içinde değişirse bu olabilir. Örneğin çalışan ay ortasında emekli olabilir. Bu durumda bir mali müşavire danışın."
+      }
+    ]
+  },
+  {
+    "slug": "alt-isveren",
+    "terim": "Alt işveren",
+    "kisa": "Alt işveren, bir işverenin işyerindeki işin bir bölümünü alan kişidir. Bu işte kendi çalışanlarını çalıştırır.",
+    "bolumler": [
+      {
+        "baslik": "Kimler alt işveren olur?",
+        "paragraflar": [
+          "Alt işveren, asıl işverenin işyerinde iş alır.",
+          "Bu iş yardımcı bir iş olabilir. Örneğin temizlik ya da yemek hizmeti.",
+          "Asıl işin bir bölümü de verilebilir. Bunun için işin gereği ve teknolojik nedenle uzmanlık gerekmelidir.",
+          "Kurallar 4857 sayılı İş Kanununun 2. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "SGK açısından sorumluluk",
+        "paragraflar": [
+          "Alt işveren kendi çalışanları için SGK yükümlülüklerini yerine getirir.",
+          "Asıl işveren de bu yükümlülüklerden alt işverenle birlikte sorumludur.",
+          "Bu kural 5510 sayılı Kanunun 12. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Asıl işverenin eski çalışanıyla alt işveren ilişkisi kurulamaz.",
+          "Alt işveren, asıl işverenin sicil numarasına eklenen üç haneli numarayla işlem yapar. Kural Sosyal Sigorta İşlemleri Yönetmeliğinin 31. maddesindedir.",
+          "Alt işverenin prim borçlarını düzenli kontrol edin.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "asil-isveren",
+      "isveren-vekili",
+      "isyeri-sicil-numarasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Alt işveren ayrı işyeri dosyası açar mı?",
+        "c": "Hayır. Alt işveren adına ayrı işyeri dosyası açılmaz. İşlemler asıl işverenin işyeri dosyası üzerinden yürür."
+      }
+    ]
+  },
+  {
+    "slug": "asil-isveren",
+    "terim": "Asıl işveren",
+    "kisa": "Asıl işveren, işyerindeki işin bir bölümünü alt işverene veren işverendir. Alt işverenin SGK yükümlülüklerinden onunla birlikte sorumludur.",
+    "bolumler": [
+      {
+        "baslik": "Sorumluluğu nedir?",
+        "paragraflar": [
+          "Çalışanlar alt işveren aracılığıyla işe girmiş olabilir.",
+          "Asıl işveren yine de onların SGK yükümlülüklerinden sorumludur.",
+          "Sorumluluk alt işverenle birliktedir. Kural 5510 sayılı Kanunun 12. maddesindedir.",
+          "İş Kanununa göre de asıl işveren, alt işverenin çalışanlarına karşı birlikte sorumludur."
+        ]
+      },
+      {
+        "baslik": "Kendinizi nasıl korursunuz?",
+        "maddeler": [
+          "Alt işverenin SGK işyeri kaydını kontrol edin.",
+          "Alt işverenin çalışanlarının SGK bildirimlerini isteyin.",
+          "Alt işverenin prim borcu olup olmadığını düzenli sorun.",
+          "Sözleşmeye bu kontrolleri yazın."
+        ],
+        "sirali": true
+      },
+      {
+        "baslik": "Muvazaa riski",
+        "paragraflar": [
+          "Muvazaa, gerçekte olmayan bir ilişkiyi varmış gibi göstermektir.",
+          "Alt işveren ilişkisi muvazaalıysa alt işverenin çalışanları baştan beri asıl işverenin çalışanı sayılır.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "alt-isveren",
+      "isveren-vekili"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "borcu-yoktur-yazisi",
+    "terim": "Borcu yoktur yazısı",
+    "kisa": "Borcu yoktur yazısı, işverenin SGK'ya prim borcu olmadığını gösteren belgedir. Kamu ihalelerinde sık istenir.",
+    "bolumler": [
+      {
+        "baslik": "Nerede kullanılır?",
+        "maddeler": [
+          "Kamu ihalelerine katılırken.",
+          "Hakediş ödemesi alırken.",
+          "Teminat iadesi isterken.",
+          "Bazı teşvik ve destek başvurularında."
+        ]
+      },
+      {
+        "baslik": "Nasıl alınır?",
+        "maddeler": [
+          "e-SGK'da e-Borcu Yoktur uygulamasını açın.",
+          "Uygulamayı kullanmak için daha önce aktivasyon yaptırın.",
+          "Belgeyi oluşturup indirin.",
+          "Aktivasyon yoksa SGK il müdürlüğüne ya da sosyal güvenlik merkezine başvurun."
+        ],
+        "sirali": true
+      },
+      {
+        "baslik": "Belgeyi kim doğrular?",
+        "paragraflar": [
+          "Belgenin üzerinde bir barkod numarası bulunur.",
+          "Belgeyi alan kurum bu numarayla belgenin aslını kontrol eder.",
+          "e-Devlet üzerinden de işyeri kaydı ve borcu yoktur belgesi alınabilir.",
+          "Kamu kurumları belgeyi vergi numarası ya da kimlik numarasıyla da sorgulayabilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kamu-idaresi-borc-sorgulama",
+      "tecil-ve-taksitlendirme"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "SGK E-Borcu Yoktur uygulaması",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/E-Borcu-Yoktur-2025-04-16-04-15-18"
+      },
+      {
+        "ad": "e-Devlet İşyeri Kaydı ve Borcu Yoktur Belgesi Sorgulama",
+        "url": "https://www.turkiye.gov.tr/sosyal-guvenlik-isyeri-kaydi-borcu-yoktur-belgesi-sorgulama"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Belgenin geçerlilik süresi var mı?",
+        "c": "Belgedeki bilgi, belgenin alındığı tarihteki durumu gösterir. Belgeyi isteyen kurum daha yeni bir belge isteyebilir. Bu yüzden belgeyi kullanacağınız tarihe yakın alın."
+      }
+    ]
+  },
+  {
+    "slug": "kamu-idaresi-borc-sorgulama",
+    "terim": "Kamu idaresi borç sorgulama",
+    "kisa": "Kamu idaresi borç sorgulama, kamu kurumunun yükleniciye ödeme yapmadan önce yüklenicinin SGK borcunu kontrol etmesidir.",
+    "bolumler": [
+      {
+        "baslik": "Neden yapılır?",
+        "paragraflar": [
+          "Kamu idareleri ihaleyle yaptırdıkları işlerde yükleniciye hakediş öder.",
+          "5510 sayılı Kanuna göre hakediş, SGK borcu yoksa ödenir.",
+          "Kesin teminat da SGK borcu olmadığı tespit edilince iade edilir.",
+          "Bu kurallar 5510 sayılı Kanunun 90. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Kamu idaresinin yükümlülükleri",
+        "maddeler": [
+          "İşi üstlenen kişiyi ve adresini 15 gün içinde SGK'ya bildirir.",
+          "Ödeme yapmadan önce yüklenicinin borcunu sorgular.",
+          "Borç varsa SGK alacağını ayırdıktan sonra kalanı öder."
+        ]
+      },
+      {
+        "baslik": "Nasıl sorgulanır?",
+        "paragraflar": [
+          "SGK, kamu idarelerine Türkiye geneli işveren borç sorgu uygulaması sunar.",
+          "Kamu idaresi bu uygulamayla yüklenicinin borcunu görür.",
+          "Yüklenici, ödemenin gecikmemesi için borcunu önceden kontrol etmelidir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "borcu-yoktur-yazisi",
+      "asgari-iscilik"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK Kamu İdarelerince Türkiye Geneli İşveren Borç Sorgu",
+        "url": "https://e.sgk.gov.tr/Uygulamalar/Detay/Kamu-Idarelerince-Turkiye-Geneli-Isveren-Borc-Sorgu-2022-09-30-11-07-00"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Borcum varsa hakedişim hiç ödenmez mi?",
+        "c": "Kanuna göre SGK alacağını karşılayan kısım ayrılır. Kalan tutar size ödenir. Ayrıntı için ihaleyi yapan idareyle görüşün."
+      }
+    ]
+  },
+  {
+    "slug": "idari-para-cezasi",
+    "terim": "İdari para cezası (SGK)",
+    "kisa": "İdari para cezası, SGK'ya karşı yükümlülüğünü süresinde ya da doğru yapmayan işverene SGK'nın verdiği cezadır.",
+    "bolumler": [
+      {
+        "baslik": "Hangi durumlarda verilir?",
+        "maddeler": [
+          "İşe giriş bildirgesi süresinde verilmezse.",
+          "Aylık prim ve hizmet belgesi süresinde verilmezse.",
+          "İşyeri bildirgesi süresinde verilmezse.",
+          "Çalışılmadığına dair bildirim yapılmazsa.",
+          "İşyeri kayıtları istendiğinde gösterilmezse."
+        ]
+      },
+      {
+        "baslik": "Tutar nasıl belirlenir?",
+        "paragraflar": [
+          "Cezaların çoğu asgari ücrete bağlı olarak hesaplanır.",
+          "Bazı cezalar her sigortalı için ayrı uygulanır.",
+          "Kurallar 5510 sayılı Kanunun 102. maddesindedir.",
+          "Tutarlar her yıl değişir. Güncel tutarı SGK duyurularından öğrenin."
+        ]
+      },
+      {
+        "baslik": "Cezaya itiraz",
+        "paragraflar": [
+          "Cezaya itiraz etmek için belli bir süre vardır.",
+          "İtiraz yolunu ve süresini ceza yazısında okuyun.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "sigortali-ise-giris-bildirgesi",
+      "aylik-prim-ve-hizmet-belgesi",
+      "gecikme-cezasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bildirimi geç ama kendiliğinden yaparsam ceza azalır mı?",
+        "c": "Kanunda kendiliğinden yapılan bazı bildirimler için indirim kuralları vardır. Durumunuzu SGK'ya ya da bir mali müşavire sorun."
+      }
+    ]
+  },
+  {
+    "slug": "gecikme-cezasi",
+    "terim": "Gecikme cezası",
+    "kisa": "Gecikme cezası, SGK primi süresinde ve tam ödenmezse ödenmeyen tutara eklenen cezadır.",
+    "bolumler": [
+      {
+        "baslik": "Ne zaman uygulanır?",
+        "paragraflar": [
+          "Prim borcu süresinde ödenmezse gecikme cezası uygulanır.",
+          "Ceza, ödeme süresinin bittiği tarihten itibaren ilk üç ay için hesaplanır.",
+          "Kural 5510 sayılı Kanunun 89. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Gecikme zammından farkı",
+        "paragraflar": [
+          "Gecikme cezası ilk üç aylık süre için uygulanır.",
+          "Gecikme zammı ise borç ödenene kadar her ay ayrıca eklenir.",
+          "İki tutar birlikte borca eklenir."
+        ]
+      },
+      {
+        "baslik": "Cezadan nasıl kaçınırsınız?",
+        "maddeler": [
+          "Primi son ödeme gününden önce ödeyin.",
+          "Ödeyemiyorsanız tecil ve taksitlendirme imkânını araştırın.",
+          "Ödemeyi yaptıktan sonra borç durumunu tekrar kontrol edin.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "gecikme-zammi",
+      "tecil-ve-taksitlendirme",
+      "yapilandirma"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Primi bir gün geç ödersem ceza uygulanır mı?",
+        "c": "Evet. Süre geçtikten sonra yapılan ödemeye gecikme cezası eklenir. Bu yüzden ödemeyi son güne bırakmayın."
+      }
+    ]
+  },
+  {
+    "slug": "gecikme-zammi",
+    "terim": "Gecikme zammı",
+    "kisa": "Gecikme zammı, ödenmeyen SGK prim borcuna borç ödenene kadar her ay eklenen tutardır.",
+    "bolumler": [
+      {
+        "baslik": "Nasıl hesaplanır?",
+        "paragraflar": [
+          "Gecikme zammı, ödeme süresinin bittiği tarihten başlar.",
+          "Borç ödenene kadar her ay ayrı ayrı hesaplanır.",
+          "Oranı, 5510 sayılı Kanunun 89. maddesindeki usule göre belirlenir."
+        ]
+      },
+      {
+        "baslik": "Gecikme cezasıyla ilişkisi",
+        "paragraflar": [
+          "Borç önce gecikme cezasıyla artar.",
+          "Gecikme zammı bu artışa ek olarak uygulanır.",
+          "Bu yüzden borç beklettikçe hızla büyür."
+        ]
+      },
+      {
+        "baslik": "Güncel oranı nereden öğrenirsiniz?",
+        "maddeler": [
+          "SGK'nın yürürlük tarihlerine göre gecikme zammı oranları sayfasına bakın.",
+          "Borcunuzu e-SGK işveren uygulamalarından sorgulayın.",
+          "Yapılandırma kanunu çıktığında gecikme zammı silinebilir ya da azalabilir. SGK duyurularını izleyin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "gecikme-cezasi",
+      "yapilandirma",
+      "tecil-ve-taksitlendirme"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Gecikme zammı ile faiz aynı şey mi?",
+        "c": "Benzer bir etki yapar ama hukuki adı farklıdır. SGK borcuna faiz değil, gecikme zammı uygulanır."
+      },
+      {
+        "s": "Gecikme zammı ne zaman durur?",
+        "c": "Borç tamamen ödenince durur. Kısmi ödeme yaparsanız kalan borca uygulanmaya devam eder."
+      }
+    ]
+  },
+  {
+    "slug": "tecil-ve-taksitlendirme",
+    "terim": "Tecil ve taksitlendirme",
+    "kisa": "Tecil ve taksitlendirme, SGK prim borcunun ertelenip taksitle ödenmesidir. 6183 sayılı Kanunun 48. maddesine göre yapılır.",
+    "bolumler": [
+      {
+        "baslik": "Ne işe yarar?",
+        "paragraflar": [
+          "Tecil, borcun ödenmesinin ertelenmesidir.",
+          "Taksitlendirme, borcun parçalara bölünerek ödenmesidir.",
+          "Borcunu bir defada ödeyemeyen işveren bu yolu kullanabilir."
+        ]
+      },
+      {
+        "baslik": "Hangi kurala dayanır?",
+        "paragraflar": [
+          "SGK prim borçları 6183 sayılı Kanunun 48. maddesine göre tecil ve taksitlendirilebilir.",
+          "5510 sayılı Kanun da bu yolla taksitlendirilen borçlara atıf yapar.",
+          "Taksitler düzenli ödendiği sürece bazı haklar korunabilir."
+        ]
+      },
+      {
+        "baslik": "Başvurmadan önce",
+        "maddeler": [
+          "Toplam borcunuzu e-SGK'dan öğrenin.",
+          "Taksitleri ödeyebileceğinizden emin olun.",
+          "Başvuru şartlarını SGK il müdürlüğüne ya da sosyal güvenlik merkezine sorun.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "yapilandirma",
+      "gecikme-zammi",
+      "borcu-yoktur-yazisi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6183&MevzuatTur=1&MevzuatTertip=4"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Taksit ödemesini kaçırırsam ne olur?",
+        "c": "Taksitler zamanında ödenmezse tecil bozulabilir. Bu durumda borcun tamamı istenebilir. Ödeyemeyeceğinizi anlarsanız hemen SGK'ya başvurun."
+      }
+    ]
+  },
+  {
+    "slug": "yapilandirma",
+    "terim": "Yapılandırma",
+    "kisa": "Yapılandırma, birikmiş SGK borcunun özel bir kanunla yeni şartlarla ödenmesine imkân verilmesidir.",
+    "bolumler": [
+      {
+        "baslik": "Nasıl ortaya çıkar?",
+        "paragraflar": [
+          "Yapılandırma imkânı her zaman açık değildir.",
+          "Bunun için ayrı bir kanun çıkması gerekir.",
+          "Örneğin 2006 yılında 5458 sayılı yapılandırma kanunu çıkmıştır.",
+          "Her kanunun şartları ve başvuru süresi farklıdır."
+        ]
+      },
+      {
+        "baslik": "Tecil ve taksitlendirmeden farkı",
+        "paragraflar": [
+          "Tecil ve taksitlendirme için ayrı bir kanun çıkması gerekmez.",
+          "Yapılandırma ise yalnız kanunun belirlediği dönemde yapılır.",
+          "Yapılandırmada gecikme cezası ve zammında indirim olabilir."
+        ]
+      },
+      {
+        "baslik": "Yeni bir kanun çıkınca",
+        "maddeler": [
+          "SGK duyurusunu okuyun.",
+          "Hangi borçların kapsama girdiğini kontrol edin.",
+          "Başvuru süresi içinde başvurun.",
+          "Taksitleri zamanında ödeyin. Aksi halde yapılandırma bozulabilir."
+        ],
+        "sirali": true
+      }
+    ],
+    "ilgili": [
+      "tecil-ve-taksitlendirme",
+      "gecikme-cezasi",
+      "gecikme-zammi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Şu anda açık bir yapılandırma var mı?",
+        "c": "Bunu SGK'nın güncel duyurularından öğrenin. Yapılandırma ancak kanunla açılır ve süreyle sınırlıdır."
+      },
+      {
+        "s": "Yapılandırma her borcu kapsar mı?",
+        "c": "Hayır. Her kanun kapsamına giren borçları ve dönemleri ayrıca belirler."
+      }
+    ]
+  },
+  {
+    "slug": "mahsup",
+    "terim": "Mahsup",
+    "kisa": "Mahsup, bir alacağın bir borçtan düşülmesidir. SGK işlemlerinde işverenin alacağı prim borcuna sayılabilir.",
+    "bolumler": [
+      {
+        "baslik": "SGK'da mahsup örnekleri",
+        "maddeler": [
+          "Geçici iş göremezlik ödeneğini çalışana işveren ödeyebilir. SGK bu tutarı işverenin prim borcundan düşer.",
+          "İşverenin katma değer vergisi iade alacağı prim borcuna mahsup edilebilir.",
+          "Fazla ya da yersiz ödenen primler, sonraki prim borcuna mahsup edilebilir."
+        ]
+      },
+      {
+        "baslik": "Ödenek mahsuplaşması",
+        "paragraflar": [
+          "İşveren SGK ile protokol yaparsa ödeneği çalışana kendisi öder.",
+          "SGK hesapladığı ödenek toplamını işverenin borcundan düşer.",
+          "Borç yoksa tutar ilk prim borcundan düşülür.",
+          "Kural Sosyal Sigorta İşlemleri Yönetmeliğinin 40. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Mahsup talebini süresinde yapın. Mahsup edilmeyen kısım için gecikme cezası işler.",
+          "Mahsup sonrası kalan borcu kontrol edin.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "gecici-is-goremezlik-odenegi",
+      "gecikme-cezasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Mahsup talebi nereden yapılır?",
+        "c": "Talebin yolu mahsubun türüne göre değişir. Hangi yolu kullanacağınızı bağlı olduğunuz SGK birimine sorun."
+      }
+    ]
+  },
+  {
+    "slug": "hizmet-dokumu",
+    "terim": "Hizmet dökümü",
+    "kisa": "Hizmet dökümü, bir kişinin SGK'ya bildirilen çalışma günlerini ve kazançlarını gösteren listedir. e-Devlet'ten alınır.",
+    "bolumler": [
+      {
+        "baslik": "Hizmet dökümünde neler görülür?",
+        "maddeler": [
+          "Hangi işyerinde çalıştığınız.",
+          "Her ay için bildirilen prim günü.",
+          "Her ay için bildirilen kazanç.",
+          "İşe giriş ve işten çıkış tarihleri."
+        ]
+      },
+      {
+        "baslik": "Nasıl alınır?",
+        "maddeler": [
+          "e-Devlet'e giriş yapın.",
+          "4A Hizmet Dökümü hizmetini açın.",
+          "Dökümü ekranda görün ya da barkodlu belge olarak indirin."
+        ],
+        "sirali": true
+      },
+      {
+        "baslik": "Neden kontrol etmelisiniz?",
+        "paragraflar": [
+          "Emeklilik hakkınız prim günlerinize bağlıdır.",
+          "Eksik gün varsa erken fark etmeniz önemlidir.",
+          "Örneğin çalıştığınız bir ay hiç bildirilmemiş olabilir.",
+          "Böyle bir durumda önce işverenle görüşün. Sorun çözülmezse SGK'ya başvurun."
+        ]
+      }
+    ],
+    "ilgili": [
+      "prim-odeme-gun-sayisi",
+      "4a-sigortaliligi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "e-Devlet 4A Hizmet Dökümü",
+        "url": "https://www.turkiye.gov.tr/4a-hizmet-dokumu"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Hizmet dökümünde eksik gün görürsem ne yaparım?",
+        "c": "Önce işvereninize sorun. Bildirim hatalıysa işveren düzeltme belgesi verebilir."
+      },
+      {
+        "s": "İşveren çalıştığım ayı hiç bildirmediyse ne yaparım?",
+        "c": "SGK'ya başvurabilirsiniz. Gerekirse hizmet tespiti için iş mahkemesine başvurma yolu da vardır. Bu konuda bir iş hukuku avukatına danışın."
+      }
+    ]
+  },
+  {
+    "slug": "4a-sigortaliligi",
+    "terim": "4a sigortalılığı (hizmet akdiyle çalışanlar)",
+    "kisa": "4a sigortalılığı, hizmet akdiyle bir ya da birden fazla işveren yanında çalışanların sigortalılığıdır. Halk arasında SSK'lı denir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler 4a sigortalısıdır?",
+        "paragraflar": [
+          "İş sözleşmesiyle bir işveren yanında çalışan kişiler 4a sigortalısıdır.",
+          "Adını 5510 sayılı Kanunun 4. maddesinin birinci fıkrasının (a) bendinden alır.",
+          "Örneğin bir fabrikada maaşla çalışan işçi bu kapsamdadır."
+        ]
+      },
+      {
+        "baslik": "Bildirimleri kim yapar?",
+        "maddeler": [
+          "İşe giriş bildirgesini işveren verir.",
+          "Aylık prim ve hizmet belgesini işveren verir.",
+          "İşten ayrılış bildirgesini işveren verir.",
+          "Primi işveren öder. Çalışan payı ücretten kesilir."
+        ]
+      },
+      {
+        "baslik": "Diğer statüler",
+        "paragraflar": [
+          "Kendi adına bağımsız çalışanlar 4b kapsamındadır.",
+          "Kamu idarelerinde kadrolu çalışanlar ise 4c kapsamındadır.",
+          "Bir kişi aynı anda birden fazla statüye girerse hangi statünün esas alınacağı Kanunda düzenlenir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "4b-sigortaliligi",
+      "4c-sigortaliligi",
+      "sigortali-ise-giris-bildirgesi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bir kişi aynı anda iki işverende 4a'lı çalışabilir mi?",
+        "c": "Evet. Kanun, bir ya da birden fazla işveren yanında çalışmayı sayar. Her işveren kendi bildirimini yapar."
+      }
+    ]
+  },
+  {
+    "slug": "4b-sigortaliligi",
+    "terim": "4b sigortalılığı (bağımsız çalışanlar)",
+    "kisa": "4b sigortalılığı, hizmet akdi olmadan kendi adına ve hesabına çalışanların sigortalılığıdır. Halk arasında Bağ-Kur'lu denir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler 4b sigortalısıdır?",
+        "maddeler": [
+          "Ticari ya da serbest meslek kazancı nedeniyle gelir vergisi mükellefi olanlar.",
+          "Gelir vergisinden muaf olup esnaf ve sanatkâr siciline kayıtlı olanlar.",
+          "Anonim şirketlerin yönetim kurulu üyesi olan ortakları.",
+          "Limited şirket gibi diğer şirketlerin bütün ortakları.",
+          "Tarımsal faaliyette bulunanlar ile köy ve mahalle muhtarları."
+        ]
+      },
+      {
+        "baslik": "Kural nerede yazılıdır?",
+        "paragraflar": [
+          "Bu liste 5510 sayılı Kanunun 4. maddesinin birinci fıkrasının (b) bendindedir.",
+          "4b sigortalısı primini kendisi öder."
+        ]
+      },
+      {
+        "baslik": "İşverenler için önemi",
+        "paragraflar": [
+          "Şirket kuran kişi çoğu zaman 4b sigortalısı olur.",
+          "Bu kişi aynı zamanda işveren olarak 4a'lı çalışan çalıştırabilir.",
+          "İki statü çakışırsa hangisinin esas alınacağını önceden öğrenin.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "4a-sigortaliligi",
+      "4c-sigortaliligi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Şirket ortağı çalışan gibi 4a'lı olabilir mi?",
+        "c": "Bu durum ortaklık türüne ve çakışma kurallarına bağlıdır. Bir mali müşavire danışın."
+      }
+    ]
+  },
+  {
+    "slug": "4c-sigortaliligi",
+    "terim": "4c sigortalılığı (kamu görevlileri)",
+    "kisa": "4c sigortalılığı, kamu idarelerinde kadro ya da sözleşmeyle çalışan ve 4a kapsamına girmeyenlerin sigortalılığıdır. Halk arasında Emekli Sandıklı denir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler 4c sigortalısıdır?",
+        "maddeler": [
+          "Kamu idarelerinde kadroda sürekli çalışanlar. Örneğin devlet memurları.",
+          "Kamu idarelerinde sözleşmeli çalışıp 4a gibi sigortalı olması öngörülmeyenler.",
+          "657 sayılı Kanuna göre açıktan vekil atananlar."
+        ]
+      },
+      {
+        "baslik": "Kural nerede yazılıdır?",
+        "paragraflar": [
+          "Bu liste 5510 sayılı Kanunun 4. maddesinin birinci fıkrasının (c) bendindedir.",
+          "Bu kişilerin işvereni kamu idaresidir.",
+          "Bildirimleri ve primleri kamu idaresi yapar."
+        ]
+      },
+      {
+        "baslik": "Özel sektör işverenleri için önemi",
+        "paragraflar": [
+          "Özel sektör işverenleri 4c sigortalısı çalıştırmaz.",
+          "Ancak 4c'li bir kişi emekli olup özel sektörde çalışabilir.",
+          "Bu durumda kişinin özel sektördeki bildirimi farklı kurallara tabi olabilir.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "4a-sigortaliligi",
+      "4b-sigortaliligi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "4c'li bir kişi özel sektörde ek iş yapabilir mi?",
+        "c": "Bu konuda kişinin kendi kurumunun kuralları da önemlidir. Durumu kişinin kurumuna ve SGK'ya sorun."
+      }
+    ]
+  },
+  {
+    "slug": "sosyal-guvenlik-destek-primi",
+    "terim": "Sosyal güvenlik destek primi (SGDP)",
+    "kisa": "Sosyal güvenlik destek primi, emekli olduktan sonra yeniden çalışan kişiler için ödenen primdir. Kısaca SGDP denir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler için ödenir?",
+        "paragraflar": [
+          "Yaşlılık aylığı alan kişi yeniden çalışabilir.",
+          "Bu kişi için tüm sigorta kolları yerine sosyal güvenlik destek primi ödenebilir.",
+          "Kural 5510 sayılı Kanunun 30. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Çalışanın seçimi",
+        "paragraflar": [
+          "Emekli çalışan iki yoldan birini seçebilir.",
+          "Birinci yolda aylığı devam eder ve SGDP ödenir.",
+          "İkinci yolda aylığı kesilir ve tüm sigorta kollarına tabi olur.",
+          "Seçim SGK'ya dilekçeyle bildirilir."
+        ]
+      },
+      {
+        "baslik": "İşveren için önemi",
+        "maddeler": [
+          "SGDP'li çalışan aylık prim ve hizmet belgesinde genellikle 02 belge türüyle bildirilir.",
+          "Yer altında çalışan emekliler için 48 belge türü kullanılır.",
+          "Prim oranı ayrıdır. Güncel oranı SGK'nın prim oranları sayfasından öğrenin.",
+          "SGDP'ye tabi çalışanlar için bazı prim destekleri uygulanmaz."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-02",
+      "belge-turu-48",
+      "belge-turu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK işveren prim oranları",
+        "url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38"
+      },
+      {
+        "ad": "SGK e-Bildirge belge türleri tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      }
+    ],
+    "sss": [
+      {
+        "s": "SGDP'li çalışan işsizlik sigortasına tabi midir?",
+        "c": "SGK tablosuna göre 02 belge türünde işsizlik sigortası primi yer almaz. Bu belgede yalnız SGDP ve kısa vadeli sigorta kolları vardır."
+      }
+    ]
+  },
+  {
+    "slug": "isyeri-kapatma",
+    "terim": "İşyeri kapatma (sigortalı çalıştırmaya son verme)",
+    "kisa": "İşyeri kapatma, işverenin sigortalı çalıştırmaya son vermesi ve bunu SGK'ya bildirmesidir. Bildirim 15 gün içinde yapılır.",
+    "bolumler": [
+      {
+        "baslik": "İşveren ne yapar?",
+        "maddeler": [
+          "Bütün çalışanlar için işten ayrılış bildirgesini 10 gün içinde verin.",
+          "Son aya ait aylık prim ve hizmet belgesini süresinde verin.",
+          "Sigortalı çalıştırmaya son verdiğinizi 15 gün içinde SGK'ya bildirin.",
+          "Kalan prim borcunuzu ödeyin."
+        ],
+        "sirali": true
+      },
+      {
+        "baslik": "Kural nerede yazılıdır?",
+        "paragraflar": [
+          "15 günlük süre Sosyal Sigorta İşlemleri Yönetmeliğinin 102. maddesindedir.",
+          "Bu bildirimi yapan işveren her ay ayrıca bildirim yapmak zorunda kalmaz.",
+          "İşten ayrılış için 10 günlük süre 5510 sayılı Kanunun 9. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Vergi kaydı ayrıdır",
+        "paragraflar": [
+          "İşi bırakma, yani terk, vergi dairesinde ayrı bir işlemdir.",
+          "Vergi kaydını kapatmak SGK kaydını kendiliğinden kapatmaz.",
+          "Bu yüzden iki kuruma da ayrı ayrı bildirim yapın.",
+          "Hangi belgeleri vereceğinizi bağlı olduğunuz sosyal güvenlik merkezine sorun."
+        ]
+      }
+    ],
+    "ilgili": [
+      "sigortali-isten-ayrilis-bildirgesi",
+      "isyeri-devri-ve-nakli",
+      "isyeri-sicil-numarasi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Vergi kaydımı kapattım, SGK kaydım da kapanır mı?",
+        "c": "Hayır, kendiliğinden kapanmaz. SGK'ya ayrıca bildirim yapmanız gerekir."
+      }
+    ]
+  },
+  {
+    "slug": "isyeri-devri-ve-nakli",
+    "terim": "İşyeri devri ve nakli",
+    "kisa": "İşyeri devri, işyerinin başka işverene geçmesidir. İşyeri nakli, işyerinin başka adrese taşınmasıdır. İkisi de SGK'ya bildirilir.",
+    "bolumler": [
+      {
+        "baslik": "Bildirim süreleri",
+        "maddeler": [
+          "İşyeri başka ile taşınırsa 10 gün içinde işyeri bildirgesi verilir.",
+          "İşyeri başka işverene devredilirse yeni işveren 10 gün içinde işyeri bildirgesi verir.",
+          "İşyeri miras yoluyla geçerse mirasçılar 3 ay içinde bildirir.",
+          "Aynı il içinde başka SGK birimine taşınmada yazılı adres bildirimi yeterlidir."
+        ]
+      },
+      {
+        "baslik": "Kural nerede yazılıdır?",
+        "paragraflar": [
+          "Bu süreler 5510 sayılı Kanunun 11. maddesindedir.",
+          "Bu işlerde çalışanların sigorta hakları devam eder."
+        ]
+      },
+      {
+        "baslik": "Eski borçlar ne olur?",
+        "paragraflar": [
+          "İşyeri devredilirse eski işverenin prim borçlarından yeni işveren de sorumludur.",
+          "Bu sorumluluk müştereken ve müteselsilen sorumluluktur.",
+          "Bu kurala aykırı sözleşme hükmü SGK'ya karşı geçersizdir. Kural 5510 sayılı Kanunun 89. maddesindedir.",
+          "Bu yüzden devir almadan önce borcu sorgulayın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "isyeri-bildirgesi",
+      "isyeri-sicil-numarasi",
+      "borcu-yoktur-yazisi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Devir alırken eski borcu nasıl öğrenirim?",
+        "c": "Eski işverenden güncel borcu yoktur belgesi isteyin. Belgeyi devir tarihine yakın bir günde aldırın."
+      }
+    ]
+  },
+  {
+    "slug": "asgari-iscilik",
+    "terim": "Asgari işçilik",
+    "kisa": "Asgari işçilik, bir işin yapılması için gereken en az işçilik tutarıdır. SGK, bildirilen işçiliğin bu tutardan az olup olmadığını inceler.",
+    "bolumler": [
+      {
+        "baslik": "Hangi işlerde incelenir?",
+        "maddeler": [
+          "Kamu idarelerinin ihaleyle yaptırdığı işler.",
+          "Bankaların ve döner sermayeli kuruluşların yaptırdığı işler.",
+          "Özel nitelikteki inşaat işleri. Örneğin bir apartman inşaatı."
+        ]
+      },
+      {
+        "baslik": "Nasıl işler?",
+        "paragraflar": [
+          "SGK işin niteliğine, kullanılan teknolojiye ve büyüklüğüne bakar.",
+          "Bu bilgilere göre gereken en az işçilik tutarını belirler.",
+          "Bildirilen tutar azsa fark üzerinden prim istenir.",
+          "Kurallar 5510 sayılı Kanunun 85. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Uzlaşma imkânı",
+        "paragraflar": [
+          "Devamlı işyerlerinde yapılan incelemede işverenle uzlaşma yapılabilir.",
+          "Uzlaşma, rapor ilgili SGK birimine gönderilmeden önce yapılır.",
+          "İnceleme ve uzlaşma kuralları karmaşıktır.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kamu-idaresi-borc-sorgulama",
+      "prime-esas-kazanc"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Asgari işçilik incelemesi ne zaman yapılır?",
+        "c": "İnceleme genelde iş bitince yapılır. Örneğin inşaatta yapı kullanma izni aşamasında gündeme gelir. Ayrıntı için SGK'ya danışın."
+      }
+    ]
+  },
+  {
+    "slug": "fiili-hizmet-suresi-zammi",
+    "terim": "Fiili hizmet süresi zammı",
+    "kisa": "Fiili hizmet süresi zammı, ağır ve riskli işlerde çalışanların prim gününe eklenen ek gündür. 5510 sayılı Kanunun 40. maddesinde düzenlenir.",
+    "bolumler": [
+      {
+        "baslik": "Nasıl hesaplanır?",
+        "paragraflar": [
+          "Kanundaki tabloda bazı işyerleri ve işler sayılır.",
+          "Bu işlerde geçen her 360 günlük çalışmaya belli bir gün eklenir.",
+          "Eklenen gün işe göre 60, 90 ya da 180 gün olabilir.",
+          "360 günden az çalışmada ek gün orantılı hesaplanır."
+        ]
+      },
+      {
+        "baslik": "Şartı nedir?",
+        "paragraflar": [
+          "Çalışan bu işlerde fiilen çalışmalıdır.",
+          "Çalışan bu işlerin risklerine maruz kalmalıdır.",
+          "Bu şartın bazı istisnaları tabloda yazılıdır."
+        ]
+      },
+      {
+        "baslik": "İşveren ne yapar?",
+        "maddeler": [
+          "Çalışanı uygun belge türüyle bildirin. Örneğin 60 gün için 29 belge türü kullanılır.",
+          "90 gün için 32, 180 gün için 35 belge türü kullanılır.",
+          "Prim oranı bu belge türlerinde farklıdır. Güncel oranları SGK'dan öğrenin.",
+          "Durumunuz karmaşıksa bir mali müşavire ya da iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "ilgili": [
+      "belge-turu-29",
+      "belge-turu-32",
+      "belge-turu-35",
+      "prim-odeme-gun-sayisi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK e-Bildirge belge türleri tablosu",
+        "url": "https://ebildirge.sgk.gov.tr/WPEB/jsp/duyuru/belgeturleri.pdf"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bu ek günler emeklilik yaşını etkiler mi?",
+        "c": "Kanuna göre bu süreler prim ödeme gün sayısına eklenir. Emeklilik hesabındaki etkisini SGK'ya sorun."
+      }
+    ]
+  },
+  {
+    "slug": "kisa-vadeli-sigorta-kollari",
+    "terim": "Kısa vadeli sigorta kolları",
+    "kisa": "Kısa vadeli sigorta kolları, iş kazası ve meslek hastalığı, hastalık ve analık sigortalarıdır. Tanım 5510 sayılı Kanunun 3. maddesindedir.",
+    "bolumler": [
+      {
+        "baslik": "Hangi kolları kapsar?",
+        "maddeler": [
+          "İş kazası ve meslek hastalığı sigortası.",
+          "Hastalık sigortası.",
+          "Analık sigortası."
+        ]
+      },
+      {
+        "baslik": "Çalışana ne sağlar?",
+        "paragraflar": [
+          "Bu kollar, çalışan kısa süre çalışamadığında gelir sağlar.",
+          "Örneğin raporlu günlerde geçici iş göremezlik ödeneği ödenir.",
+          "İş kazasında sürekli iş göremezlik geliri de bağlanabilir."
+        ]
+      },
+      {
+        "baslik": "Primi kim öder?",
+        "paragraflar": [
+          "Hizmet akdiyle çalışanlarda bu primi yalnız işveren öder.",
+          "Prim çalışanın ücretinden kesilmez.",
+          "Prim oranını SGK'nın güncel prim oranları sayfasından öğrenin.",
+          "Çırak gibi bazı çalışanlar yalnız bu kollara tabidir. Örneğin 07 belge türü."
+        ]
+      }
+    ],
+    "ilgili": [
+      "uzun-vadeli-sigorta-kollari",
+      "genel-saglik-sigortasi",
+      "gecici-is-goremezlik-odenegi",
+      "belge-turu-07"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK işveren prim oranları",
+        "url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kısa vadeli sigorta kolları emekliliği etkiler mi?",
+        "c": "Hayır. Emeklilik, uzun vadeli sigorta kollarına bağlıdır. Kısa vadeli kollar kaza, hastalık ve analık hâllerini korur."
+      },
+      {
+        "s": "Emekli çalışan için bu kollar uygulanır mı?",
+        "c": "Evet. Sosyal güvenlik destek primine tabi emekli çalışan için de kısa vadeli sigorta kolları primi bildirilir."
+      }
+    ]
+  },
+  {
+    "slug": "uzun-vadeli-sigorta-kollari",
+    "terim": "Uzun vadeli sigorta kolları",
+    "kisa": "Uzun vadeli sigorta kolları, malullük, yaşlılık ve ölüm sigortalarıdır. Kısaca MYÖ denir. Tanım 5510 sayılı Kanunun 3. maddesindedir.",
+    "bolumler": [
+      {
+        "baslik": "Hangi kolları kapsar?",
+        "maddeler": [
+          "Malullük sigortası. Çalışma gücünü kaybedene aylık sağlar.",
+          "Yaşlılık sigortası. Emeklilik aylığını sağlar.",
+          "Ölüm sigortası. Ölen sigortalının hak sahiplerine aylık sağlar."
+        ]
+      },
+      {
+        "baslik": "Primi kim öder?",
+        "paragraflar": [
+          "Hizmet akdiyle çalışanlarda bu primi işveren ve çalışan birlikte öder.",
+          "Çalışan payı ücretten kesilir.",
+          "Oranlar SGK'nın güncel prim oranları sayfasında yazılıdır."
+        ]
+      },
+      {
+        "baslik": "Neden önemlidir?",
+        "paragraflar": [
+          "Emeklilik için gereken prim günleri bu kollara ödenen primlerle oluşur.",
+          "Fiili hizmet süresi zammı olan işlerde bu kolun prim oranı farklıdır.",
+          "Emekli çalışanlar için bu kol yerine sosyal güvenlik destek primi ödenebilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kisa-vadeli-sigorta-kollari",
+      "genel-saglik-sigortasi",
+      "sosyal-guvenlik-destek-primi"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK işveren prim oranları",
+        "url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38"
+      }
+    ],
+    "sss": [
+      {
+        "s": "MYÖ ne demektir?",
+        "c": "MYÖ, malullük, yaşlılık ve ölüm kelimelerinin baş harfleridir. Uzun vadeli sigorta kolları için kullanılır."
+      },
+      {
+        "s": "Bu kollara prim ödenmeyen çalışan var mı?",
+        "c": "Evet. Örneğin çırak için yalnız kısa vadeli sigorta kolları primi bildirilir."
+      }
+    ]
+  },
+  {
+    "slug": "genel-saglik-sigortasi",
+    "terim": "Genel sağlık sigortası",
+    "kisa": "Genel sağlık sigortası, kişilerin sağlık hizmeti giderlerini karşılayan sigortadır. Kısaca GSS denir.",
+    "bolumler": [
+      {
+        "baslik": "Kimler kapsamdadır?",
+        "paragraflar": [
+          "Türkiye'de oturan ve 4a, 4b ya da 4c kapsamında sigortalı olanlar GSS kapsamındadır.",
+          "Bu kural 5510 sayılı Kanunun 60. maddesindedir.",
+          "Sigortalının bakmakla yükümlü olduğu eş ve çocuklar da bu sigortadan yararlanabilir."
+        ]
+      },
+      {
+        "baslik": "Primi kim öder?",
+        "paragraflar": [
+          "Hizmet akdiyle çalışanlarda GSS primini işveren ve çalışan birlikte öder.",
+          "Çalışan payı ücretten kesilir.",
+          "Güncel oranları SGK'nın prim oranları sayfasından öğrenin."
+        ]
+      },
+      {
+        "baslik": "Belge türlerindeki yeri",
+        "maddeler": [
+          "Bazı belge türlerinde GSS primi bildirilmez.",
+          "Örneğin ailesinin GSS'sinden yararlanan çırak için 07 belge türü kullanılır.",
+          "Ailesinin GSS'sinden yararlanmayan çırak için 42 belge türü kullanılır.",
+          "Belge türünü seçerken bu farka dikkat edin."
+        ]
+      }
+    ],
+    "ilgili": [
+      "kisa-vadeli-sigorta-kollari",
+      "uzun-vadeli-sigorta-kollari",
+      "belge-turu-07",
+      "belge-turu-42"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK işveren prim oranları",
+        "url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan işten ayrılınca sağlık hakkı hemen biter mi?",
+        "c": "Hayır, her zaman hemen bitmez. Kanunda prim gününe bağlı bir koruma süresi vardır. Ayrıntıyı SGK'ya sorun."
+      }
+    ]
+  },
+  {
+    "slug": "sigortalilik-baslangici",
+    "terim": "Sigortalılık başlangıcı",
+    "kisa": "Sigortalılık başlangıcı, bir kişinin sigorta hak ve yükümlülüklerinin başladığı tarihtir. 4a'lı çalışanda bu tarih işe başlama tarihidir.",
+    "bolumler": [
+      {
+        "baslik": "4a'lı çalışanda ne zaman başlar?",
+        "paragraflar": [
+          "Hizmet akdiyle çalışanın sigortalılığı işe başladığı tarihte başlar.",
+          "Mesleki eğitim, staj ya da bursiyer görevine başlama tarihi de aynı şekilde sayılır.",
+          "Kural 5510 sayılı Kanunun 7. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "İşverenin yükümlülüğü",
+        "paragraflar": [
+          "İşveren çalışanı sigortalılık başlamadan önce SGK'ya bildirir.",
+          "Bildirim sigortalı işe giriş bildirgesiyle yapılır.",
+          "İnşaat, balıkçılık ve tarım gibi işlerde bazı istisnalar vardır."
+        ]
+      },
+      {
+        "baslik": "Çalışan da bildirebilir",
+        "paragraflar": [
+          "Çalışan, işe başladığı tarihten itibaren en geç bir ay içinde durumunu SGK'ya bildirir.",
+          "Çalışanın bildirim yapmaması kendi aleyhine delil sayılmaz.",
+          "Bu kural 5510 sayılı Kanunun 8. maddesindedir.",
+          "Çalışan işe girişinin yapıldığını e-Devlet'ten kontrol edebilir."
+        ]
+      }
+    ],
+    "ilgili": [
+      "sigortali-ise-giris-bildirgesi",
+      "4a-sigortaliligi",
+      "hizmet-dokumu"
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Deneme süresinde çalışan sigortalı mıdır?",
+        "c": "Evet. Deneme süresi de çalışmadır. Sigortalılık işe başlama tarihinde başlar."
+      }
+    ]
+  }
+]

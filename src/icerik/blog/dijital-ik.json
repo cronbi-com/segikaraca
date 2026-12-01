@@ -1,0 +1,1372 @@
+[
+  {
+    "slug": "aylik-ik-takvimi-nasil-kurulur",
+    "baslik": "Aylık İK takvimi nasıl kurulur?",
+    "ozet": "Bildirim, bordro ve izin işleri her ay aynı sırayla gelir. Bir aylık takvim bu işleri unutmadan yapmanızı sağlar.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "ik takvimi",
+      "planlama",
+      "verimlilik"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Takvim neden gerekli?",
+        "paragraflar": [
+          "İK işlerinin çoğu belli bir güne bağlıdır. Gün kaçarsa ceza ya da hak kaybı olabilir.",
+          "Takvim, işleri kişiye değil sisteme bağlar. Biri izindeyken de iş yürür."
+        ]
+      },
+      {
+        "baslik": "Takvime yazılacak sabit işler",
+        "maddeler": [
+          "Ayın son iş günü puantajı kapatın.",
+          "Ayın ilk haftası bordroyu hazırlayın.",
+          "Ücret ödemesiyle birlikte hesap pusulasını verin.",
+          "Aylık prim ve hizmet bilgisi izleyen ayın 26'sına kadar verilir.",
+          "Rapor bildirimlerini aylık bildirim süresinde yapın."
+        ]
+      },
+      {
+        "baslik": "Olaya bağlı işler",
+        "maddeler": [
+          "İşe giriş bildirgesini çalışan başlamadan önce verin.",
+          "İşten çıkış bildirgesini 10 gün içinde verin.",
+          "İş kazasını SGK'ya 3 iş günü içinde bildirin."
+        ]
+      },
+      {
+        "baslik": "Kurulum adımları",
+        "sirali": true,
+        "maddeler": [
+          "Sabit işleri bir takvime yazın.",
+          "Her işe bir sorumlu atayın.",
+          "Her iş için son günden önce hatırlatma kurun.",
+          "Ay sonunda takvimi gözden geçirin."
+        ]
+      },
+      {
+        "baslik": "Örnek bir ay",
+        "paragraflar": [
+          "Ayın son iş günü puantaj kapanır. Ayın ilk haftası bordro hazırlanır ve ücret ödenir.",
+          "Ayın 26'sına kadar aylık bildirim verilir. Ay boyunca işe giriş, çıkış ve kaza bildirimleri olay olduğunda yapılır."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Sosyal Sigorta İşlemleri Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13973&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Takvimi kim tutmalı?",
+        "c": "Takvimi İK sorumlusu tutar. Yedek bir kişi de takvimi görebilmelidir."
+      },
+      {
+        "s": "Ayın 26'sı tatile denk gelirse ne olur?",
+        "c": "Gelir İdaresi bazı aylarda süreyi uzatabilir. Uzatma duyurusunu görünce takvimi güncelleyin."
+      },
+      {
+        "s": "Yıllık işler de takvime yazılmalı mı?",
+        "c": "Evet. Örneğin vergi levhası mayıs sonuna kadar alınır. Kâğıt defterlerin açılış onayı da aralık sonuna kadar yapılır."
+      }
+    ]
+  },
+  {
+    "slug": "ik-kontrol-listesi-sablonu",
+    "baslik": "İK kontrol listesi şablonu: işe girişten çıkışa",
+    "ozet": "Bir çalışanın işe girişinden çıkışına kadar yapılacak işler bellidir. Bu şablonu kendi işyerinize göre uyarlayabilirsiniz.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "kontrol listesi",
+      "şablon",
+      "özlük dosyası"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden şablon?",
+        "paragraflar": [
+          "Aynı işi her seferinde hafızadan yapmak hataya açıktır. Şablon her adımı görünür kılar.",
+          "Şablon yeni bir İK çalışanının işi öğrenmesini de hızlandırır."
+        ]
+      },
+      {
+        "baslik": "İşe girişte",
+        "maddeler": [
+          "Yazılı iş sözleşmesi imzalandı mı?",
+          "İşe giriş bildirgesi başlamadan önce verildi mi?",
+          "KVKK aydınlatma metni verildi mi?",
+          "İSG işe başlama eğitimi verildi mi?",
+          "Fazla çalışma onayı gerekiyorsa alındı mı?"
+        ]
+      },
+      {
+        "baslik": "Her ay",
+        "maddeler": [
+          "Puantaj kapatıldı mı?",
+          "Hesap pusulası verildi mi?",
+          "Rapor bildirimleri yapıldı mı?",
+          "İzinler kayıt belgesine yazıldı mı?"
+        ]
+      },
+      {
+        "baslik": "İşten çıkışta",
+        "maddeler": [
+          "Çıkış bildirgesi 10 gün içinde verildi mi?",
+          "Çalışma belgesi verildi mi?",
+          "Kullanılmayan izin hesaplandı mı?",
+          "Şirket eşyaları teslim alındı mı?"
+        ]
+      },
+      {
+        "baslik": "Kullanım önerisi",
+        "paragraflar": [
+          "Her çalışan için şablonun bir kopyasını açın. Tamamlanan maddeyi tarihle işaretleyin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Şablonu kâğıtta mı tutmalıyım, dijitalde mi?",
+        "c": "İkisi de olur. Önemli olan her maddenin tarihle işaretlenmesidir."
+      },
+      {
+        "s": "Şablona işyerine özel madde ekleyebilir miyim?",
+        "c": "Evet. Örneğin iş araçlarının teslimi gibi maddeler ekleyin."
+      },
+      {
+        "s": "Listeyi kim kontrol etmeli?",
+        "c": "Listeyi dolduran kişiden farklı biri ayda bir kontrol etsin."
+      }
+    ]
+  },
+  {
+    "slug": "excelden-ik-yazilimina-gecis",
+    "baslik": "Excel'den İK yazılımına geçiş nasıl planlanır?",
+    "ozet": "Excel küçük ekipte iş görür. Çalışan sayısı artınca hata ve sürüm karmaşası başlar. Bu yazı geçişi adım adım anlatır.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "excel",
+      "ik yazılımı",
+      "dijital dönüşüm"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Ne zaman geçmeli?",
+        "maddeler": [
+          "Aynı dosyanın birden çok sürümü dolaşıyorsa",
+          "Bir hücre hatası bordroyu bozuyorsa",
+          "Kimin neyi değiştirdiği görünmüyorsa",
+          "Kişisel veriler herkesin açabildiği bir dosyadaysa"
+        ]
+      },
+      {
+        "baslik": "Geçiş adımları",
+        "sirali": true,
+        "maddeler": [
+          "Bugün hangi veriyi nerede tuttuğunuzu listeleyin.",
+          "Gereksiz ve eski verileri ayıklayın.",
+          "Yazılımdan ne beklediğinizi yazın.",
+          "Birkaç yazılımı kendi verinizle deneyin.",
+          "Seçtiğiniz yazılıma önce bir ayı aktarın.",
+          "İki sistemi bir ay birlikte çalıştırın.",
+          "Sonuçlar aynıysa Excel'i kapatın."
+        ]
+      },
+      {
+        "baslik": "KVKK açısından",
+        "paragraflar": [
+          "Verileri yeni bir sisteme taşımak da veri işlemedir. KVKK 12. madde uygun güvenlik önlemi ister.",
+          "Yazılım sağlayıcısı verinizi işlerse önlemler için onunla birlikte sorumlusunuz. Sözleşmede bu konuyu netleştirin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Eski Excel dosyalarını silmeyi unutmak sık görülür. Saklama süresi biten dosyaları güvenli şekilde silin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "KVKK Kişisel Veri Güvenliği Rehberi",
+        "url": "https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/7512d0d4-f345-41cb-bc5b-8d5cf125e3a1.pdf"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Geçiş ne kadar sürer?",
+        "c": "Bu, veri miktarına ve çalışan sayısına bağlıdır. İki sistemi birlikte çalıştırdığınız bir ayı plana ekleyin."
+      },
+      {
+        "s": "Eski Excel dosyalarını hemen silmeli miyim?",
+        "c": "Hayır. Önce saklama sürelerini kontrol edin. Süresi biten dosyaları güvenli şekilde silin."
+      },
+      {
+        "s": "Yazılım seçerken neye bakmalıyım?",
+        "c": "Verinin nerede saklandığına, kimlerin erişebildiğine ve yedek alınıp alınmadığına bakın."
+      }
+    ]
+  },
+  {
+    "slug": "elektronik-ozluk-dosyasi-nasil-tutulur",
+    "baslik": "Elektronik özlük dosyası nasıl tutulur?",
+    "ozet": "Özlük dosyası kâğıt yerine elektronik ortamda da düzenlenebilir. Erişim, imza ve yedek kurallarını baştan koymanız gerekir.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "elektronik özlük",
+      "özlük dosyası",
+      "arşiv"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural",
+        "paragraflar": [
+          "İş Kanunu 75. maddeye göre işveren her çalışan için özlük dosyası tutar. Yetkili memur isterse dosya gösterilir.",
+          "Kanun dosyanın kâğıt olmasını şart koşmaz. Ama belgenin geçerliliği imzaya bağlı olabilir."
+        ]
+      },
+      {
+        "baslik": "Elektronik dosyada neler olmalı?",
+        "maddeler": [
+          "İş sözleşmesi",
+          "İşe giriş bildirgesi kaydı",
+          "Fazla çalışma onayı ve belgeleri",
+          "İSG eğitim tutanakları ve belgeleri",
+          "Yıllık izin kayıtları",
+          "KVKK aydınlatma kaydı"
+        ]
+      },
+      {
+        "baslik": "Kurulum adımları",
+        "sirali": true,
+        "maddeler": [
+          "Her çalışan için aynı klasör yapısını kurun.",
+          "Dosya adlarını tarih ve belge türüyle verin.",
+          "Erişimi yalnız yetkili kişilere açın.",
+          "Belgeleri güvenli elektronik imzayla imzalatın.",
+          "Düzenli yedek alın."
+        ]
+      },
+      {
+        "baslik": "İmza konusu",
+        "paragraflar": [
+          "5070 sayılı Kanuna göre güvenli elektronik imza, elle atılan imzayla aynı sonucu doğurur.",
+          "Bakanlık rehberine göre İSG eğitim belgeleri elektronik imzayla imzalanabilir. Bu belgeler elektronik ortamda arşivlenebilir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5070 sayılı Elektronik İmza Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5070&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Bakanlık İSG eğitimleri uygulama rehberi",
+        "url": "https://www.csgb.gov.tr/Media/5cgjmjgo/%C3%A7al%C4%B1%C5%9Fanlar%C4%B1n-i%C5%9F-sa%C4%9Fl%C4%B1%C4%9F%C4%B1-ve-g%C3%BCvenli%C4%9Fi-e%C4%9Fitimleri-uygulama-rehberi.pdf"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kâğıt dosyaları taradıktan sonra atabilir miyim?",
+        "c": "Bu, belgenin türüne bağlıdır. Islak imzalı aslın gerekip gerekmediğini bir uzmana sorun."
+      },
+      {
+        "s": "Denetimde elektronik dosya nasıl gösterilir?",
+        "c": "Belgeyi ekranda ya da çıktı olarak gösterebilirsiniz. SGK denetiminde sistem ve şifreler de gösterilir."
+      },
+      {
+        "s": "Kimler erişebilmeli?",
+        "c": "Yalnız işi gereği gören kişiler erişsin. İşveren çalışan bilgisini dürüstlük kuralına göre kullanır."
+      }
+    ]
+  },
+  {
+    "slug": "e-imza-ve-kep-ile-ik-belgeleri",
+    "baslik": "E-imza ve KEP ile İK belgeleri nasıl gönderilir?",
+    "ozet": "Güvenli e-imza elle atılan imzayla aynı sonucu doğurur. KEP ise gönderimi ve teslimi kanıtlar. İkisinin farkı bu yazıda.",
+    "kitle": [
+      "ik",
+      "isveren",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "e-imza",
+      "kep",
+      "elektronik belge"
+    ],
+    "bolumler": [
+      {
+        "baslik": "E-imza nedir?",
+        "paragraflar": [
+          "E-imza, elektronik belgeye atılan imzadır. 5070 sayılı Kanun bu imzayı düzenler.",
+          "Kanunun 5. maddesine göre güvenli elektronik imza, elle atılan imzayla aynı hukuki sonucu doğurur.",
+          "Resmî şekle bağlı işlemler e-imzayla yapılamaz. Örneğin bazı noter işlemleri bu kapsamdadır."
+        ]
+      },
+      {
+        "baslik": "KEP nedir?",
+        "paragraflar": [
+          "KEP, kayıtlı elektronik posta demektir. KEP, e-postanın hukuki delil sağlayan şeklidir.",
+          "KEP, iletinin gönderildiğini ve teslim edildiğini kanıtlar."
+        ]
+      },
+      {
+        "baslik": "Hangisi ne için?",
+        "maddeler": [
+          "Belgeyi imzalamak için e-imza kullanılır.",
+          "Belgeyi kanıtlı göndermek için KEP kullanılır.",
+          "İkisi birlikte de kullanılabilir."
+        ]
+      },
+      {
+        "baslik": "Başlarken",
+        "sirali": true,
+        "maddeler": [
+          "Hangi belgeleri elektronik göndermek istediğinizi listeleyin.",
+          "Yetkili kişiler için e-imza alın.",
+          "Şirket için bir KEP adresi açın.",
+          "Çalışanlara yeni yöntemi duyurun."
+        ]
+      },
+      {
+        "baslik": "Dikkat",
+        "paragraflar": [
+          "Bazı iş hukuku bildirimlerinin şekli tartışmalı olabilir. Önemli bir bildirimde bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5070 sayılı Elektronik İmza Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5070&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Kayıtlı Elektronik Posta Sistemine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=15224&MevzuatTur=7&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışanların da e-imzası olmalı mı?",
+        "c": "Belgeyi çalışan imzalayacaksa evet. Aksi durumda ıslak imza gerekir."
+      },
+      {
+        "s": "KEP adresi kimden alınır?",
+        "c": "KEP adresi yetkili hizmet sağlayıcılardan alınır. Bu sağlayıcıları Bilgi Teknolojileri ve İletişim Kurumu yetkilendirir."
+      },
+      {
+        "s": "E-imza her belge için kullanılabilir mi?",
+        "c": "Hayır. Kanunun resmî şekle bağladığı işlemler e-imzayla yapılamaz."
+      }
+    ]
+  },
+  {
+    "slug": "calisan-devir-hizi-nasil-hesaplanir",
+    "baslik": "Çalışan devir hızı nasıl hesaplanır?",
+    "ozet": "Devir hızı, bir dönemde ayrılan çalışanların ortalama çalışan sayısına oranıdır. Hesap basittir, yorum dikkat ister.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "devir hızı",
+      "ik metrikleri",
+      "raporlama"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Devir hızı nedir?",
+        "paragraflar": [
+          "Devir hızı, işyerinden ayrılan çalışanların oranıdır. Yüksek oran işe alım yükünü artırır.",
+          "Bu oran yasal bir zorunluluk değildir. İşyerinin kendi takibi için kullanılır."
+        ]
+      },
+      {
+        "baslik": "Hesap adımları",
+        "sirali": true,
+        "maddeler": [
+          "Dönemi seçin. Örneğin bir yıl.",
+          "Dönem başındaki çalışan sayısını yazın.",
+          "Dönem sonundaki çalışan sayısını yazın.",
+          "İkisini toplayıp ikiye bölün. Bu ortalama çalışan sayısıdır.",
+          "Dönemde ayrılan çalışan sayısını bulun.",
+          "Ayrılan sayısını ortalamaya bölün ve 100 ile çarpın."
+        ]
+      },
+      {
+        "baslik": "Örnek",
+        "paragraflar": [
+          "Yıl başında 40, yıl sonunda 60 çalışan var. Ortalama 50 çalışandır.",
+          "Yıl içinde 10 kişi ayrıldı. Devir hızı yüzde 20 olur."
+        ]
+      },
+      {
+        "baslik": "Veri nereden gelir?",
+        "paragraflar": [
+          "Ayrılan çalışan sayısını SGK'ya verilen çıkış bildirgelerinden sayabilirsiniz.",
+          "Çıkış nedenlerini ayrı sayın. İstifa ile emeklilik aynı sorunu göstermez."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Devir hızı için iyi bir oran var mı?",
+        "c": "Tek bir doğru oran yoktur. Kendi işyerinizin önceki dönemleriyle karşılaştırın."
+      },
+      {
+        "s": "Deneme süresinde ayrılanlar sayılır mı?",
+        "c": "Sayılabilir. Bunları ayrı gösterirseniz işe alım sorunlarını daha kolay görürsünüz."
+      },
+      {
+        "s": "Aylık devir hızı hesaplanabilir mi?",
+        "c": "Evet. Aynı formülü bir ay için uygulayın. Ama aylık oranlar daha çok dalgalanır."
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-maliyeti-nasil-olculur",
+    "baslik": "İşe alım maliyeti nasıl ölçülür?",
+    "ozet": "İşe alım maliyeti yalnız ilan ücreti değildir. Görüşme saati, eğitim ve boş kalan pozisyon da maliyete girer.",
+    "kitle": [
+      "ik",
+      "isveren",
+      "girisimci"
+    ],
+    "etiketler": [
+      "işe alım",
+      "maliyet",
+      "ik metrikleri"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden ölçmeli?",
+        "paragraflar": [
+          "Maliyeti bilmezseniz hangi kanalın işe yaradığını da bilemezsiniz.",
+          "Ölçüm, devir hızını azaltmanın değerini de gösterir."
+        ]
+      },
+      {
+        "baslik": "Maliyet kalemleri",
+        "maddeler": [
+          "İlan ve aday bulma giderleri",
+          "Görüşmelere ayrılan çalışan saatleri",
+          "Sağlık raporu gibi işe giriş giderleri",
+          "İşe başlama eğitimi ve uyum süresi",
+          "Pozisyon boş kaldığı sürece kaybedilen iş"
+        ]
+      },
+      {
+        "baslik": "Ölçüm adımları",
+        "sirali": true,
+        "maddeler": [
+          "Bir dönem seçin.",
+          "Dönemdeki bütün işe alım giderlerini toplayın.",
+          "Toplamı işe alınan kişi sayısına bölün.",
+          "Sonucu kanallara göre ayırın.",
+          "Sonucu bir önceki dönemle karşılaştırın."
+        ]
+      },
+      {
+        "baslik": "Ücretsiz kanal",
+        "paragraflar": [
+          "İŞKUR, Türkiye İş Kurumu demektir. İŞKUR işverenlere ücretsiz ilan ve aday yönlendirme hizmeti verir.",
+          "İşe giren her çalışan için yazılı sözleşme yapın. İşe giriş bildirgesini başlamadan önce verin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Türkiye İş Kurumu",
+        "url": "https://www.iskur.gov.tr/"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan saatini nasıl maliyete çeviririm?",
+        "c": "Görüşmelere ayrılan saatleri toplayın. Sonra bu saatleri çalışanın saatlik maliyetiyle çarpın."
+      },
+      {
+        "s": "Ölçümü ne sıklıkla yapmalıyım?",
+        "c": "Yılda bir ya da altı ayda bir yapın. Böylece dönemleri karşılaştırabilirsiniz."
+      },
+      {
+        "s": "Maliyete hangi giderleri eklememeliyim?",
+        "c": "İşe alınan kişinin ilk ay ücretini işe alım maliyetine eklemeyin. Bu ücret çalışmanın karşılığıdır."
+      },
+      {
+        "s": "İŞKUR'dan kimler yararlanabilir?",
+        "c": "İşverenler İŞKUR'a ilan verebilir. Güncel hizmetleri İŞKUR sayfasından öğrenin."
+      }
+    ]
+  },
+  {
+    "slug": "yillik-izin-talebi-sureci-nasil-kurulur",
+    "baslik": "Yıllık izin talebi süreci nasıl kurulur?",
+    "ozet": "Çalışan izin isteğini yazılı verir. İşveren isteği iş durumuna göre değerlendirir ve kayda geçirir. Süreç bu yazıda.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "yıllık izin",
+      "izin talebi",
+      "süreç"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Yönetmelik ne diyor?",
+        "paragraflar": [
+          "Yıllık Ücretli İzin Yönetmeliğine göre çalışan izin isteğini yazılı bildirir. Bildirim, izinden en az bir ay önce yapılır.",
+          "İstekte ad, soyad, izin tarihleri ve yol izni isteği yazılır.",
+          "İşveren çalışanın istediği tarihe bağlı değildir. Ama çizelgeyi çalışanın isteğini dikkate alarak hazırlar."
+        ]
+      },
+      {
+        "baslik": "Süreç adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışan izin formunu doldurur.",
+          "Yönetici iş durumunu değerlendirir.",
+          "İK izin hakkını kayıttan kontrol eder.",
+          "Onaylanan izin kayıt belgesine yazılır.",
+          "Çalışana onay yazılı bildirilir."
+        ]
+      },
+      {
+        "baslik": "Aynı tarihe çok istek gelirse",
+        "paragraflar": [
+          "Yönetmeliğe göre kıdem ve bir önceki yıl iznin kullanıldığı tarih dikkate alınır."
+        ]
+      },
+      {
+        "baslik": "Bölme kuralı",
+        "paragraflar": [
+          "Yıllık izin taraflar anlaşırsa bölünebilir. Bölümlerden biri 10 günden az olamaz."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Yıllık Ücretli İzin Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5451&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İzin isteği e-postayla verilebilir mi?",
+        "c": "Yönetmelik yazılı bildirim ister. E-posta ya da yazılım kaydı saklanırsa yazılı kanıt olarak kullanılabilir. Emin değilseniz bir uzmana danışın."
+      },
+      {
+        "s": "İzin hakkı hangi tarihte doğar?",
+        "c": "Deneme süresi dahil en az bir yıl çalışan işçi yıllık izne hak kazanır. Hak kazanma tarihi izin kayıt belgesine yazılır."
+      },
+      {
+        "s": "Yol izni nedir?",
+        "c": "İznini başka bir yerde geçirecek işçi belgelerse işveren toplam 4 güne kadar ücretsiz yol izni verir."
+      }
+    ]
+  },
+  {
+    "slug": "vardiya-planlama-kurallari",
+    "baslik": "Vardiya planlarken hangi kurallara uymalısınız?",
+    "ozet": "Vardiyalı işte gece süresi, posta değişimi ve dinlenme süresi için kurallar vardır. Bu yazı temel kuralları toplar.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "vardiya",
+      "gece çalışması",
+      "postalar"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Temel kavramlar",
+        "paragraflar": [
+          "Kanun vardiyaya “posta” der. Gece, en geç saat 20.00'de başlar ve en erken 06.00'ya kadar sürer. Gece en fazla 11 saattir."
+        ]
+      },
+      {
+        "baslik": "Kurallar",
+        "maddeler": [
+          "Gece postasında çalışma genel olarak 7,5 saati geçemez.",
+          "Gece postasında çalışan, en fazla bir iş haftası sonra gündüz postasına geçer.",
+          "Posta değişiminde en az 11 saat kesintisiz dinlenme verilir.",
+          "Haftada bir gün en az 24 saat hafta tatili verilir.",
+          "18 yaşını doldurmamış işçi gece postasında çalıştırılamaz."
+        ]
+      },
+      {
+        "baslik": "Planlama adımları",
+        "sirali": true,
+        "maddeler": [
+          "İhtiyaç duyulan kişi sayısını saat saat yazın.",
+          "Postaları ve saatlerini belirleyin.",
+          "Gece ve gündüz nöbetini sırayla dağıtın.",
+          "Dinlenme ve tatil sürelerini kontrol edin.",
+          "Planı çalışanlara önceden duyurun."
+        ]
+      },
+      {
+        "baslik": "İstisnalar",
+        "paragraflar": [
+          "Turizm, özel güvenlik ve sağlık gibi bazı işlerde istisna vardır. Bu işlerde çalışanın yazılı onayıyla gece 7,5 saati aşılabilir.",
+          "İşiniz istisnaya giriyor mu bilmiyorsanız bir uzmana danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Postalar Halinde İşçi Çalıştırılarak Yürütülen İşlerde Çalışmalara İlişkin Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6252&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Gece postasında çalışan gündüze geçmek isterse ne olur?",
+        "c": "Gece çalışması nedeniyle sağlığı bozulan ve bunu raporla gösteren işçiye işveren olanak varsa gündüz işi verir."
+      },
+      {
+        "s": "Vardiya planı ne kadar önce duyurulmalı?",
+        "c": "Kanun genel bir süre koymaz. Çalışanın hayatını planlayabilmesi için en az bir hafta önce duyurun."
+      },
+      {
+        "s": "Posta sayısı artınca ücret düşer mi?",
+        "c": "Hayır. Posta sayısı arttığı için çalışma süresi azalırsa ücretten indirim yapılamaz."
+      }
+    ]
+  },
+  {
+    "slug": "uzaktan-ekip-yonetimi-kurallari",
+    "baslik": "Uzaktan çalışan ekip nasıl yönetilir, hangi kurallar geçerli?",
+    "ozet": "Uzaktan çalışma ilişkisi yazılı kurulur. Sözleşmede iş araçları, iletişim ve veri koruma kuralları yer alır.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "uzaktan çalışma",
+      "ekip yönetimi",
+      "veri koruma"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Hukuki çerçeve",
+        "paragraflar": [
+          "İş Kanunu 14. maddeye göre uzaktan çalışma yazılı kurulan bir iş ilişkisidir.",
+          "Uzaktan Çalışma Yönetmeliği 10 Mart 2021 günü yürürlüğe girdi."
+        ]
+      },
+      {
+        "baslik": "Sözleşmede neler olmalı?",
+        "maddeler": [
+          "İşin tanımı ve yapılma şekli",
+          "İşin süresi ve yeri",
+          "Ücret ve ödeme bilgisi",
+          "İşverenin verdiği iş araçları",
+          "İletişim yolu ve zamanı",
+          "Korunması gereken verilerin tanımı"
+        ]
+      },
+      {
+        "baslik": "Yönetim önerileri",
+        "sirali": true,
+        "maddeler": [
+          "İletişim kanalını ve saatini birlikte belirleyin.",
+          "Haftalık kısa bir toplantı yapın.",
+          "Görevleri yazılı ve tarihli verin.",
+          "İş araçlarının listesini çalışana imzalatın.",
+          "Veri koruma kurallarını yazılı anlatın."
+        ]
+      },
+      {
+        "baslik": "İşverenin yükümlülükleri",
+        "paragraflar": [
+          "İşveren uzaktan çalışanı veri koruma kuralları hakkında bilgilendirir. Gerekli önlemleri de alır.",
+          "İşveren İSG önlemleri konusunda da bilgilendirir ve eğitim verir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Uzaktan Çalışma Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38393&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Uzaktan çalışana fazla çalışma yaptırılabilir mi?",
+        "c": "Yönetmeliğe göre fazla çalışma işverenin yazılı isteği ve çalışanın kabulüyle yapılır."
+      },
+      {
+        "s": "Her iş uzaktan yapılabilir mi?",
+        "c": "Hayır. Örneğin tehlikeli kimyasallarla yapılan bazı işler uzaktan yapılamaz."
+      },
+      {
+        "s": "Hem ofiste hem evde çalışma mümkün mü?",
+        "c": "Evet. 25 Eylül 2026 günü yapılan değişiklikle işin bir kısmının işyerinde, bir kısmının uzaktan yapılması kararlaştırılabilir."
+      }
+    ]
+  },
+  {
+    "slug": "cok-subeli-isyerinde-ik-bilgi-akisi",
+    "baslik": "Çok şubeli işyerinde İK bilgisi nasıl akmalı?",
+    "ozet": "Şube işe giriş haberini geç verirse SGK süresi kaçar. Tek bir bilgi akışı kuralı bu riski azaltır.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "şube yönetimi",
+      "bilgi akışı",
+      "işe giriş"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Sorun nerede?",
+        "paragraflar": [
+          "Şubede işe başlayan kişiyi merkez geç öğrenebilir. Oysa işe giriş bildirgesi işe başlamadan önce verilir.",
+          "Rapor ve kaza bilgisi de geç gelebilir. İş kazası SGK'ya 3 iş günü içinde bildirilir."
+        ]
+      },
+      {
+        "baslik": "Bilgi akışı kuralları",
+        "maddeler": [
+          "Şube yeni çalışanı başlamadan en az bir gün önce bildirir.",
+          "Şube raporu aldığı gün merkeze iletir.",
+          "Şube kazayı aynı gün merkeze bildirir.",
+          "Şube ay sonu puantajını son iş günü gönderir."
+        ]
+      },
+      {
+        "baslik": "Kurulum adımları",
+        "sirali": true,
+        "maddeler": [
+          "Her şubede bir İK sorumlusu belirleyin.",
+          "Tüm şubeler için aynı formları kullanın.",
+          "Bilgiyi tek bir ortak sisteme toplayın.",
+          "Ayda bir şube sorumlularıyla kısa toplantı yapın."
+        ]
+      },
+      {
+        "baslik": "Şubeye özgü belgeler",
+        "paragraflar": [
+          "Her şubede tahliye planı asılır. Çalışma saatleri de her şubede duyurulur.",
+          "Vergi levhasının bir çıktısı şubelerde bulundurulabilir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "GİB özelgesi: Vergi levhasının şubelerde kullanılması",
+        "url": "https://gib.gov.tr/mevzuat/kanun/434/ozelge/24977"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Her şube ayrı işyeri sayılır mı?",
+        "c": "Bu, şubenin SGK tescil durumuna bağlıdır. Emin değilseniz bir mali müşavire danışın."
+      },
+      {
+        "s": "Şube sorumlusu bildirgeyi kendisi verebilir mi?",
+        "c": "Yetki verilirse verebilir. Ama aynı bilginin merkezde de kayıtlı olması gerekir."
+      },
+      {
+        "s": "Formlar nasıl ortak tutulur?",
+        "c": "Formları tek bir ortak klasörde tutun. Her şube aynı formun güncel sürümünü kullansın."
+      }
+    ]
+  },
+  {
+    "slug": "ik-raporlari-hangi-soruyu-cevaplar",
+    "baslik": "İK raporları hangi soruyu cevaplamalı?",
+    "ozet": "İyi bir İK raporu bir karara yardım eder. Bu yazı sık kullanılan raporları ve cevapladıkları soruları eşleştirir.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "ik raporları",
+      "raporlama",
+      "karar verme"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Önce soru, sonra rapor",
+        "paragraflar": [
+          "Raporu bir soruyla başlatın. Soru yoksa rapor okunmaz.",
+          "Her rapor tek bir soruya cevap versin."
+        ]
+      },
+      {
+        "baslik": "Rapor ve soru eşleşmesi",
+        "maddeler": [
+          "Devir hızı raporu kaç kişinin ayrıldığını gösterir.",
+          "İzin bakiyesi raporu kullanılmayan izinleri gösterir.",
+          "Fazla çalışma raporu yıllık 270 saat sınırına yaklaşanı gösterir.",
+          "Eğitim raporu İSG eğitim tekrarı yaklaşanı gösterir.",
+          "Rapor ve devamsızlık raporu hangi bölümde artış olduğunu gösterir."
+        ]
+      },
+      {
+        "baslik": "Rapor hazırlama adımları",
+        "sirali": true,
+        "maddeler": [
+          "Soruyu bir cümleyle yazın.",
+          "Cevap için gereken veriyi belirleyin.",
+          "Veriyi aynı dönem için toplayın.",
+          "Sonucu tek bir tablo ya da grafikle gösterin.",
+          "Altına bir cümlelik yorum yazın."
+        ]
+      },
+      {
+        "baslik": "Gizlilik",
+        "paragraflar": [
+          "Raporda gerekmedikçe isim kullanmayın. Sağlık verisi özel nitelikli veridir ve ayrıca korunur."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Raporu kime göndermeliyim?",
+        "c": "Raporu kararı verecek kişiye gönderin. Gereksiz kişilere kişisel veri içeren rapor göndermeyin."
+      },
+      {
+        "s": "Rapor ne sıklıkla hazırlanmalı?",
+        "c": "Sorunun hızına bakın. Fazla çalışma raporu aylık, devir hızı raporu yıllık olabilir."
+      },
+      {
+        "s": "Grafik mi tablo mu kullanmalıyım?",
+        "c": "Zaman içindeki değişimi grafikle, tek bir ayın sonucunu tabloyla gösterin."
+      }
+    ]
+  },
+  {
+    "slug": "ik-otomasyonu-nerede-ise-yarar",
+    "baslik": "İK otomasyonu nerede işe yarar, nerede yaramaz?",
+    "ozet": "Tekrarlanan ve kuralı belli işler otomasyona uygundur. Yorum ve insan ilişkisi gerektiren işler uygun değildir.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "otomasyon",
+      "verimlilik",
+      "ik yazılımı"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Otomasyon işe yarar",
+        "maddeler": [
+          "Son gün hatırlatmaları. Örneğin çıkış bildirgesi için 10 günlük süre.",
+          "Yıllık izin hakkının hesabı",
+          "Fazla çalışma saatlerinin toplanması",
+          "İSG eğitim tekrar tarihlerinin izlenmesi",
+          "Standart belgelerin hazırlanması"
+        ]
+      },
+      {
+        "baslik": "Otomasyon işe yaramaz",
+        "maddeler": [
+          "İşten çıkarma kararı",
+          "Disiplin görüşmesi",
+          "Çalışanın şikâyetini dinlemek",
+          "Çıkış nedeninin hukuki değerlendirmesi"
+        ]
+      },
+      {
+        "baslik": "Karar adımları",
+        "sirali": true,
+        "maddeler": [
+          "Her ay tekrarlanan işleri listeleyin.",
+          "Kuralı belli olanları işaretleyin.",
+          "Hatanın bedeli yüksek olanları seçin.",
+          "Bu işlerden birini otomatikleştirin.",
+          "Sonucu bir ay boyunca elle kontrol edin."
+        ]
+      },
+      {
+        "baslik": "KVKK notu",
+        "paragraflar": [
+          "Otomatik sistem de kişisel veri işler. Çalışan, aleyhine çıkan sonuca itiraz etme hakkına sahiptir. Bu sonuç yalnız otomatik sistemle analiz edilmiş olmalıdır.",
+          "Bu hak KVKK 11. maddededir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Otomasyon hata yapabilir mi?",
+        "c": "Evet. Kural yanlış girilirse hata her ay tekrar eder. Bu yüzden ilk ay sonucu elle kontrol edin."
+      },
+      {
+        "s": "Küçük işyerine otomasyon gerekir mi?",
+        "c": "Gerekmeyebilir. Basit bir takvim hatırlatması bile işe yarar."
+      },
+      {
+        "s": "Otomasyona nereden başlamalıyım?",
+        "c": "Hatası en pahalı olan tekrarlı işten başlayın. Örneğin bildirim son günü hatırlatması."
+      }
+    ]
+  },
+  {
+    "slug": "ik-verisi-nasil-yedeklenir",
+    "baslik": "İK verisi nasıl yedeklenir?",
+    "ozet": "Bordro ve özlük verisi kaybolursa yasal saklama süresi de tehlikeye girer. Düzenli ve korunan yedek bu riski azaltır.",
+    "kitle": [
+      "ik",
+      "isveren",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "veri yedekleme",
+      "veri güvenliği",
+      "kvkk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden yedek?",
+        "paragraflar": [
+          "SGK belgeleri 10 yıl saklanır. Bu süre boyunca veri okunabilir olmalıdır.",
+          "KVKK 12. madde verinin muhafazası için önlem ister. Yedek bu önlemlerden biridir."
+        ]
+      },
+      {
+        "baslik": "İyi yedeğin özellikleri",
+        "maddeler": [
+          "Düzenli alınır. Örneğin her gün.",
+          "Asıl veriden ayrı bir yerde durur.",
+          "Şifrelenir.",
+          "Yalnız yetkili kişiler erişir.",
+          "Geri yükleme düzenli denenir."
+        ]
+      },
+      {
+        "baslik": "Kurulum adımları",
+        "sirali": true,
+        "maddeler": [
+          "Hangi verilerin yedekleneceğini listeleyin.",
+          "Yedek sıklığını belirleyin.",
+          "Yedeği ayrı bir ortama alın.",
+          "Yedeği şifreleyin.",
+          "Ayda bir geri yükleme denemesi yapın.",
+          "Saklama süresi bitince yedekteki veriyi de silin."
+        ]
+      },
+      {
+        "baslik": "Kaynak",
+        "paragraflar": [
+          "Kişisel Verileri Koruma Kurumu bir veri güvenliği rehberi yayımladı. Rehber yedeklemeyi teknik önlemler arasında sayar."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "KVKK Kişisel Veri Güvenliği Rehberi",
+        "url": "https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/7512d0d4-f345-41cb-bc5b-8d5cf125e3a1.pdf"
+      },
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Yedeği bulutta tutabilir miyim?",
+        "c": "Tutabilirsiniz. Verinin yurt dışına aktarılıp aktarılmadığını kontrol edin. Bu konuda KVKK'nın ayrı kuralları vardır."
+      },
+      {
+        "s": "Kâğıt belgelerin de yedeği alınmalı mı?",
+        "c": "Önemli belgelerin taranmış kopyasını almak faydalıdır. Asıl belgeyi de saklama süresince koruyun."
+      },
+      {
+        "s": "Yedeği kim kontrol etmeli?",
+        "c": "Yedeği alan kişiden farklı biri geri yükleme denemesini yapsın."
+      }
+    ]
+  },
+  {
+    "slug": "ik-hata-onleme-aliskanliklari",
+    "baslik": "İK'da hatayı önleyen 8 alışkanlık",
+    "ozet": "Çoğu İK hatası küçük bir unutkanlıktan doğar. Bu sekiz alışkanlık en sık hataları baştan önler.",
+    "kitle": [
+      "ik",
+      "isveren",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "hata önleme",
+      "verimlilik",
+      "iyi uygulama"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Hatalar nereden çıkar?",
+        "paragraflar": [
+          "İK hatalarının çoğu kural bilmemekten değil, unutmaktan çıkar. Örneğin işe giriş bildirgesi bir gün geç kalır.",
+          "Geç bildirim idari para cezasına yol açabilir. Güncel tutarı SGK duyurularından öğrenin."
+        ]
+      },
+      {
+        "baslik": "Sekiz alışkanlık",
+        "sirali": true,
+        "maddeler": [
+          "Her işi takvime yazın.",
+          "Her işe bir sorumlu atayın.",
+          "Gönderimden önce ikinci bir kişi kontrol etsin.",
+          "Aynı işler için aynı formu kullanın.",
+          "Bilgiyi sözlü değil yazılı alın.",
+          "Her bildirimin kaydını saklayın.",
+          "Hataları ay sonunda konuşun.",
+          "Mevzuat değişikliklerini haftada bir kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Örnek",
+        "paragraflar": [
+          "Yeni çalışan pazartesi başlayacaksa bildirim pazartesiden önce verilir. Bilgiyi bir önceki hafta isteyin.",
+          "Çalışan istifa ederse çıkış bildirgesini 10 gün içinde verin. Takvime hemen yazın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Hangi alışkanlıkla başlamalıyım?",
+        "c": "Takvimle başlayın. Diğer alışkanlıklar takvim üzerine kurulur."
+      },
+      {
+        "s": "Hata olunca ne yapmalıyım?",
+        "c": "Hatayı hemen düzeltin. Sonra hatanın nedenini yazın ve bir alışkanlık ekleyin."
+      },
+      {
+        "s": "İkinci kontrol zaman kaybı değil mi?",
+        "c": "Kısa bir kontrol, hatayı düzeltmekten daha az zaman alır. Önce yalnız bildirimlerde uygulayın."
+      }
+    ]
+  },
+  {
+    "slug": "ik-kisisel-veri-envanteri-nasil-cikarilir",
+    "baslik": "İK için kişisel veri envanteri nasıl çıkarılır?",
+    "ozet": "Envanter, hangi kişisel veriyi neden ve ne kadar süre tuttuğunuzu gösterir. Düzen ve KVKK uyumu buradan başlar.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "veri envanteri",
+      "kvkk",
+      "veri düzeni"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Envanter nedir?",
+        "paragraflar": [
+          "Kişisel veri envanteri, tuttuğunuz verilerin listesidir. Listede verinin amacı ve saklama süresi de yazar.",
+          "Kişisel Verileri Koruma Kurumu envanter hazırlama için bir rehber yayımladı."
+        ]
+      },
+      {
+        "baslik": "İK'da sık görülen veri grupları",
+        "maddeler": [
+          "Kimlik ve iletişim bilgileri",
+          "Özlük ve sözleşme bilgileri",
+          "Ücret ve banka bilgileri",
+          "Sağlık raporları",
+          "İSG eğitim kayıtları",
+          "Aday özgeçmişleri"
+        ]
+      },
+      {
+        "baslik": "Hazırlama adımları",
+        "sirali": true,
+        "maddeler": [
+          "İK'nın tuttuğu bütün veri gruplarını yazın.",
+          "Her grubun işlenme amacını yazın.",
+          "Her grubun hukuki sebebini yazın.",
+          "Her grubun saklama süresini yazın.",
+          "Verilere kimin eriştiğini yazın.",
+          "Listeyi yılda bir güncelleyin."
+        ]
+      },
+      {
+        "baslik": "Faydası",
+        "paragraflar": [
+          "Envanter aydınlatma metnini doğru yazmanıza yardım eder. Süresi dolan veriyi bulmayı da kolaylaştırır.",
+          "KVKK 7. maddeye göre işleme sebebi kalmayan veri silinir, yok edilir ya da anonim hale getirilir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "KVKK Kişisel Veri İşleme Envanteri Hazırlama Rehberi",
+        "url": "https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/14a17049-71da-4417-a07b-961f75a0070e.PDF"
+      },
+      {
+        "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Aday özgeçmişlerini ne kadar saklamalıyım?",
+        "c": "Kanun bu veri için belli bir süre yazmaz. İşleme amacı bitince veriyi silin. Süreyi aydınlatma metninde belirtin."
+      },
+      {
+        "s": "Envanteri kim hazırlamalı?",
+        "c": "İK hazırlar. Bilgi işlem ve hukuk birimi varsa onlardan da destek alın."
+      },
+      {
+        "s": "Envanter VERBİS'e kayıtla aynı şey mi?",
+        "c": "Hayır. VERBİS, veri sorumluları siciline kayıt sistemidir. Kayıt zorunluluğu işyerine göre değişir. Durumunuzu KVKK sayfasından kontrol edin."
+      }
+    ]
+  },
+  {
+    "slug": "ise-baslama-sureci-kontrol-listesi",
+    "baslik": "Yeni çalışanın ilk haftası nasıl planlanır?",
+    "ozet": "İlk hafta yasal işler ve uyum birlikte yürür. Bu plan, bildirimden eğitime kadar ilk haftanın işlerini sıralar.",
+    "kitle": [
+      "ik",
+      "isveren",
+      "girisimci"
+    ],
+    "etiketler": [
+      "işe başlama",
+      "uyum süreci",
+      "kontrol listesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İşe başlamadan önce",
+        "sirali": true,
+        "maddeler": [
+          "Yazılı iş sözleşmesini hazırlayın.",
+          "İşe giriş bildirgesini SGK'ya verin.",
+          "Çalışma alanını ve iş araçlarını hazırlayın."
+        ]
+      },
+      {
+        "baslik": "İlk gün",
+        "sirali": true,
+        "maddeler": [
+          "Sözleşmeyi imzalatın.",
+          "KVKK aydınlatma metnini verin.",
+          "İSG işe başlama eğitimini verin. Bu eğitim en az 2 saattir.",
+          "Eğitim tutanağını imzalatın ve özlük dosyasına koyun.",
+          "Çalışma saatlerini ve dinlenme saatlerini anlatın."
+        ]
+      },
+      {
+        "baslik": "İlk hafta",
+        "maddeler": [
+          "Çalışanı ekibe tanıtın.",
+          "Görev tanımını yazılı verin.",
+          "Haftanın sonunda kısa bir görüşme yapın."
+        ]
+      },
+      {
+        "baslik": "İlk üç ay",
+        "paragraflar": [
+          "Temel İSG eğitimi işe başladıktan sonra en kısa sürede verilir. Bu süre her durumda 3 ayı geçemez.",
+          "Fazla çalışma gerekecekse çalışanın yazılı onayını alın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Çalışanların İSG Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=45087&MevzuatTur=7&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İşe başlama eğitimini kim verir?",
+        "c": "İş güvenliği uzmanı, işyeri hekimi ya da işverenin görevlendirdiği deneyimli çalışan verebilir."
+      },
+      {
+        "s": "Deneme süresi ilk haftayı etkiler mi?",
+        "c": "Hayır. Deneme süresinde de bütün bildirimler ve eğitimler yapılır."
+      },
+      {
+        "s": "Eğitim tutanağında kimlerin imzası olur?",
+        "c": "Eğitimi verenin, çalışanın ve işverenin ya da vekilinin imzası olur."
+      },
+      {
+        "s": "İşe başlama eğitimi temel eğitimden sayılır mı?",
+        "c": "Hayır. Yönetmeliğe göre işe başlama eğitiminde geçen süre temel eğitimden sayılmaz."
+      }
+    ]
+  },
+  {
+    "slug": "ik-belge-arsivi-nasil-duzenlenir",
+    "baslik": "İK belge arşivi nasıl düzenlenir?",
+    "ozet": "Arşiv, belgeyi denetimde 15 gün içinde bulmanızı sağlar. Klasör yapısı ve saklama süreleri baştan belli olmalıdır.",
+    "kitle": [
+      "ik",
+      "isveren",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "arşiv",
+      "belge saklama",
+      "düzen"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden düzen?",
+        "paragraflar": [
+          "SGK denetim memuru belge isterse 15 gün içinde göstermeniz gerekir.",
+          "Düzensiz arşivde belgeyi bulmak günler alabilir."
+        ]
+      },
+      {
+        "baslik": "Önerilen yapı",
+        "maddeler": [
+          "Her çalışan için bir özlük klasörü",
+          "Her yıl için bir bordro klasörü",
+          "Her ay için bir bildirim klasörü",
+          "İSG belgeleri için ayrı bir klasör"
+        ]
+      },
+      {
+        "baslik": "Saklama süreleri",
+        "maddeler": [
+          "SGK ile ilgili belgeler 10 yıl saklanır.",
+          "Ticari defterler ve dayanak belgeler 10 yıl saklanır.",
+          "Vergi defterleri ve belgeleri 5 yıl saklanır."
+        ]
+      },
+      {
+        "baslik": "Düzenleme adımları",
+        "sirali": true,
+        "maddeler": [
+          "Klasör yapısını yazın ve herkesle paylaşın.",
+          "Belge adlarını aynı biçimde verin.",
+          "Her belgeye saklama bitiş yılını yazın.",
+          "Yılda bir süresi dolan belgeleri ayırın.",
+          "Kişisel veri içerenleri güvenli şekilde yok edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "6102 sayılı Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "213 sayılı Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Saklama süresi ne zaman başlar?",
+        "c": "SGK ve vergi süreleri belgenin ait olduğu yılı izleyen yılın başında başlar. Ticari süre kaydın yapıldığı yılın sonunda başlar."
+      },
+      {
+        "s": "Belgeleri elektronik ortamda saklayabilir miyim?",
+        "c": "Ticaret Kanunu bazı belgelerin veri taşıyıcılarda saklanmasına izin verir. Belgenin her an okunabilir olması gerekir."
+      },
+      {
+        "s": "Belge adlarını nasıl vermeliyim?",
+        "c": "Önce yıl ve ay, sonra belge türü, sonra kişi gelsin. Örneğin 2026-11-bordro gibi."
+      }
+    ]
+  }
+]

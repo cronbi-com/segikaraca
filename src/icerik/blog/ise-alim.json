@@ -1,0 +1,1185 @@
+[
+  {
+    "slug": "ise-alim-ise-giris-evraklari-listesi",
+    "baslik": "İşe giriş için hangi evraklar istenir?",
+    "ozet": "Yeni çalışandan hangi belgeleri alacağınızı bu listeyle kontrol edin. Liste işin türüne göre değişebilir.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "işe giriş evrakları",
+      "özlük dosyası",
+      "kontrol listesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden belge toplarsınız?",
+        "paragraflar": [
+          "İşe giriş belgeleri, çalışanın kişisel dosyasını oluşturur. Bu dosyaya özlük dosyası da denir.",
+          "Belgeler SGK bildirimi, bordro ve denetim için gerekir. Ancak yalnız işe gerçekten gereken belgeyi isteyin.",
+          "Gereğinden fazla kişisel veri toplamak KVKK açısından sorun doğurabilir. KVKK, kişisel verileri koruyan 6698 sayılı Kanundur."
+        ]
+      },
+      {
+        "baslik": "Sık istenen belgeler",
+        "maddeler": [
+          "Kimlik kartının fotokopisi.",
+          "Adres bilgisi. Bu bilgi e-Devlet yerleşim yeri belgesiyle alınabilir.",
+          "Diploma ya da mesleki yeterlilik belgesi. İş bunu gerektiriyorsa istenir.",
+          "İşe giriş sağlık muayenesi raporu.",
+          "Banka hesap bilgisi. Ücret bankadan ödenecekse gerekir.",
+          "İmzalı iş sözleşmesi.",
+          "KVKK aydınlatma metninin alındığını gösteren imzalı belge.",
+          "İş sağlığı ve güvenliği eğitim katılım belgesi."
+        ]
+      },
+      {
+        "baslik": "Belge toplama sırası",
+        "sirali": true,
+        "maddeler": [
+          "İşe başlama tarihini çalışanla netleştirin.",
+          "Belge listesini çalışana yazılı gönderin.",
+          "Sağlık muayenesini işe başlamadan önce yaptırın.",
+          "Belgeleri kontrol edin ve dosyaya koyun.",
+          "İşe giriş bildirgesini SGK'ya verin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Adli sicil kaydı isteyebilir miyim?",
+        "c": "Bu konu işin niteliğine bağlıdır. Her iş için istemeyin. Emin değilseniz bir iş hukuku avukatına danışın."
+      },
+      {
+        "s": "Fotoğraf istemek gerekli mi?",
+        "c": "Kural olarak zorunlu değildir. Kart ya da kimlik kartı basılacaksa isteyebilirsiniz."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "6331 sayılı Kanun 15. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun 8. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-ise-giris-bildirgesi-ne-zaman-verilir",
+    "baslik": "İşe giriş bildirgesi ne zaman verilir?",
+    "ozet": "Sigortalı işe giriş bildirgesi kural olarak çalışan işe başlamadan önce verilir. Bu yazı istisnaları da anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "işe giriş bildirgesi",
+      "sgk",
+      "e-bildirge"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Temel kural",
+        "paragraflar": [
+          "İşveren, çalışanı sigortalılık başlangıcından önce SGK'ya bildirir. Bu bildirime sigortalı işe giriş bildirgesi denir.",
+          "Sigortalılık çalışanın işe başladığı gün başlar. Bu yüzden bildirgeyi en geç işe başlamadan bir gün önce verin.",
+          "Bu kural 5510 sayılı Kanun 8. maddede yazılıdır."
+        ]
+      },
+      {
+        "baslik": "İstisnalar",
+        "maddeler": [
+          "İnşaat, balıkçılık ve tarım işyerlerinde bildirge en geç çalışmaya başlanan gün verilebilir.",
+          "İlk kez işyeri bildirgesi verilen işyerlerinde özel bir süre vardır. İlk sigortalıdan sonraki bir ay içinde başlayanlar bu ayın sonuna kadar bildirilebilir.",
+          "Yurt dışına sefer yapan araçlara sefer sırasında alınan çalışanlar için de özel süre vardır."
+        ]
+      },
+      {
+        "baslik": "Bildirge verme adımları",
+        "sirali": true,
+        "maddeler": [
+          "SGK e-Bildirge sistemine işyeri şifrenizle girin.",
+          "Sigortalı işe giriş bildirgesini seçin.",
+          "Çalışanın kimlik numarasını ve işe başlama tarihini yazın.",
+          "Meslek kodunu ve belge türünü seçin.",
+          "Bildirgeyi onaylayın ve çıktısını saklayın."
+        ]
+      },
+      {
+        "baslik": "Geç bildirimin sonucu",
+        "paragraflar": [
+          "Bildirgeyi süresinde vermezseniz SGK idari para cezası uygular. Güncel tutarı SGK duyurularından öğrenin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çalışan işe gelmezse ne yaparım?",
+        "c": "Bildirgeyi verdiyseniz ve çalışan hiç başlamadıysa SGK'ya durumu bildirin. Bunun için SGK il müdürlüğüne başvurun."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun 8. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK e-Bildirge",
+        "url": "https://ebildirge.sgk.gov.tr/EBildirgeV2"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-is-sozlesmesinde-olmasi-gerekenler",
+    "baslik": "İş sözleşmesinde neler yazmalı?",
+    "ozet": "İyi bir iş sözleşmesi ileride çıkacak anlaşmazlıkları azaltır. Bu yazı sözleşmede bulunması gereken bilgileri listeler.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "iş sözleşmesi",
+      "4857",
+      "işe alım"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Yazılı sözleşme şart mı?",
+        "paragraflar": [
+          "Süresi bir yıl ya da daha uzun olan iş sözleşmeleri yazılı yapılır. Bu kural İş Kanunu 8. maddededir.",
+          "Daha kısa işlerde de yazılı sözleşme yapmanız sizin yararınızadır.",
+          "Yazılı sözleşme yoksa işveren iki ay içinde çalışma koşullarını gösteren yazılı bir belge verir."
+        ]
+      },
+      {
+        "baslik": "Sözleşmede bulunması gerekenler",
+        "maddeler": [
+          "Tarafların adı ve adresi.",
+          "İşe başlama tarihi.",
+          "Çalışanın unvanı ve yapacağı iş.",
+          "Çalışma yeri.",
+          "Günlük ya da haftalık çalışma süresi.",
+          "Temel ücret ve varsa ücret ekleri.",
+          "Ücretin ödeneceği dönem.",
+          "Sözleşmenin süresi. Süre belirliyse bitiş tarihi yazılır.",
+          "Varsa deneme süresi.",
+          "Sözleşme biterse tarafların uyacağı kurallar."
+        ]
+      },
+      {
+        "baslik": "Hazırlarken dikkat edin",
+        "sirali": true,
+        "maddeler": [
+          "Sözleşmeyi işe başlamadan önce imzalatın.",
+          "Bir kopyasını çalışana verin.",
+          "Fazla çalışma onayı gerekiyorsa ayrıca yazılı alın.",
+          "Kanuna aykırı maddeler eklemeyin. Örneğin yıllık izin hakkından vazgeçme maddesi geçersizdir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Sözleşme damga vergisine tabi mi?",
+        "c": "İş Kanunu 8. maddeye göre iş sözleşmeleri damga vergisi ve harçtan muaftır."
+      },
+      {
+        "s": "Hazır şablon kullanabilir miyim?",
+        "c": "Kullanabilirsiniz. Ancak şablonu işinize göre uyarlayın. Karmaşık durumda bir iş hukuku avukatına danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu 8. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-deneme-suresi-nasil-yazilir",
+    "baslik": "Deneme süresi sözleşmeye nasıl yazılır?",
+    "ozet": "Deneme süresi en çok iki ay olabilir. Bu yazı deneme süresini doğru yazmanın ve uygulamanın yolunu anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "deneme süresi",
+      "iş sözleşmesi",
+      "4857"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Deneme süresi nedir?",
+        "paragraflar": [
+          "Deneme süresi, tarafların birbirini tanıdığı ilk dönemdir. Bu dönemde iş ilişkisinin uygun olup olmadığı görülür.",
+          "Deneme süresi en çok iki ay olabilir. Toplu iş sözleşmesiyle dört aya kadar uzatılabilir. Bu kural İş Kanunu 15. maddededir."
+        ]
+      },
+      {
+        "baslik": "Deneme süresinde fesih",
+        "paragraflar": [
+          "Deneme süresinde taraflar sözleşmeyi bildirim süresi beklemeden bitirebilir. Tazminat ödenmez.",
+          "Ancak çalışanın çalıştığı günlerin ücreti ve diğer hakları ödenir."
+        ]
+      },
+      {
+        "baslik": "Sözleşmeye yazma adımları",
+        "sirali": true,
+        "maddeler": [
+          "Deneme süresini sözleşmede açıkça yazın.",
+          "Süreyi gün ya da ay olarak belirtin. Örneğin “iki ay” yazın.",
+          "Süre iki ayı aşmasın. Toplu iş sözleşmesi varsa ona bakın.",
+          "Sözleşmeyi işe başlamadan önce imzalatın."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hatalar",
+        "maddeler": [
+          "Deneme süresini sözleşmeye yazmamak. Bu durumda deneme süresi yoktur.",
+          "Deneme süresinde çalışanı SGK'ya bildirmemek. Çalışan ilk günden sigortalıdır.",
+          "Deneme süresini kanundaki sınırdan uzun yazmak."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Deneme süresi yıllık izin süresine sayılır mı?",
+        "c": "Evet, deneme süresi kıdem süresine sayılır. Yıllık izin hakkı da işe başlama gününden itibaren hesaplanır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu 15. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-yabanci-calisan-calisma-izni",
+    "baslik": "Yabancı çalışan için çalışma izni nasıl alınır?",
+    "ozet": "Yabancıyı çalışma izni olmadan çalıştıramazsınız. Bu yazı başvurunun nereye ve nasıl yapılacağını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "çalışma izni",
+      "yabancı çalışan",
+      "6735"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Temel kural",
+        "paragraflar": [
+          "Yabancıların çalışma izni olmadan Türkiye'de çalışması ve çalıştırılması yasaktır. Bu kural 6735 sayılı Uluslararası İşgücü Kanunu 6. maddededir.",
+          "Bazı yabancılar için kanunda ya da anlaşmalarda istisna olabilir. Bu durumu başvurudan önce kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Başvuru nereye yapılır?",
+        "maddeler": [
+          "Yabancı Türkiye'deyse başvuru doğrudan Çalışma ve Sosyal Güvenlik Bakanlığına yapılır.",
+          "Yabancı yurt dışındaysa kendi ülkesindeki Türk büyükelçiliği ya da başkonsolosluğuna başvurur.",
+          "Başvuru yetkili aracı kurum tarafından da yapılabilir."
+        ]
+      },
+      {
+        "baslik": "Başvuru adımları",
+        "sirali": true,
+        "maddeler": [
+          "Yabancının pasaport ve diploma bilgilerini toplayın.",
+          "İş sözleşmesini hazırlayın.",
+          "Bakanlığın elektronik başvuru sistemine işveren olarak kaydolun.",
+          "Başvuruyu yapın ve istenen belgeleri yükleyin.",
+          "Bakanlığın kararını bekleyin.",
+          "İzin çıkınca çalışanı SGK'ya bildirin."
+        ]
+      },
+      {
+        "baslik": "İzin uzatma",
+        "paragraflar": [
+          "Uzatma başvurusu, iznin bitmesine 60 gün kala yapılabilir. Başvuru her durumda izin bitmeden yapılır.",
+          "İzin bittikten sonra yapılan uzatma başvurusu reddedilir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "İzin çıkmadan işe başlatabilir miyim?",
+        "c": "Hayır. İzin olmadan çalıştırmak yasaktır ve idari para cezası doğurur."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6735 sayılı Uluslararası İşgücü Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6735&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Uluslararası İşgücü Genel Müdürlüğü",
+        "url": "https://www.csgb.gov.tr/uigm/"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-stajyer-ve-cirak-calistirma",
+    "baslik": "Stajyer ve çırak çalıştırırken nelere dikkat etmelisiniz?",
+    "ozet": "Stajyer ve çırak çalıştırmak mesleki eğitim kurallarına bağlıdır. Bu yazı sözleşme, ücret ve sigorta tarafını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "stajyer",
+      "çırak",
+      "mesleki eğitim"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Hangi kanun geçerli?",
+        "paragraflar": [
+          "Çırak ve meslek lisesi stajyerleri için 3308 sayılı Mesleki Eğitim Kanunu geçerlidir.",
+          "On ya da daha fazla personeli olan işletmeler, belli sayıda öğrenciye beceri eğitimi ya da staj yaptırır. Bu kural Kanunun 18. maddesindedir."
+        ]
+      },
+      {
+        "baslik": "Ücret kuralı",
+        "paragraflar": [
+          "Öğrenciye ödenecek ücret sözleşmeyle belirlenir. Kanun bu ücret için bir alt sınır koyar.",
+          "Alt sınır işyerindeki personel sayısına göre değişir. Güncel tutarı okulunuzdan ya da Kanunun 25. maddesinden öğrenin."
+        ]
+      },
+      {
+        "baslik": "Sigorta",
+        "paragraflar": [
+          "Çırak ve stajyer öğrenciler iş kazası ve meslek hastalığı sigortası kapsamındadır. Bu kural 5510 sayılı Kanun 5. maddededir.",
+          "Primi kimin ödeyeceği öğrencinin türüne göre değişir. Bunu okulla yazılı olarak netleştirin."
+        ]
+      },
+      {
+        "baslik": "Stajyer alırken adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Okulla ya da mesleki eğitim merkeziyle görüşün.",
+          "Öğrenciyle yazılı sözleşme yapın.",
+          "Öğrenciye bir usta öğretici ya da eğitim sorumlusu atayın.",
+          "İş güvenliği eğitimini işe başlamadan önce verin.",
+          "Sigorta bildirimini kimin yapacağını kontrol edin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Üniversite stajyeri aynı kurala mı tabidir?",
+        "c": "Zorunlu stajda kurallar farklı olabilir. Üniversitenin staj birimiyle sigorta ve ücret konusunu yazılı netleştirin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "3308 sayılı Mesleki Eğitim Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3308&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun 5. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-emekli-calistirma-sgdp",
+    "baslik": "Emekli çalışan nasıl işe alınır? SGDP nedir?",
+    "ozet": "Emekli birini işe alınca sosyal güvenlik destek primi ödersiniz. Bu yazı SGDP'yi ve işe giriş adımlarını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "emekli çalıştırma",
+      "sgdp",
+      "işe giriş"
+    ],
+    "bolumler": [
+      {
+        "baslik": "SGDP nedir?",
+        "paragraflar": [
+          "SGDP, sosyal güvenlik destek primi demektir. Emekli aylığı alan biri çalışınca bu prim ödenir.",
+          "Emekli çalışan için normal sigorta priminin yerine SGDP kesilir. Bu sayede emekli aylığı kesilmeden çalışabilir.",
+          "Prim oranları kanunla belirlenir ve değişebilir. Güncel oranı SGK duyurularından öğrenin."
+        ]
+      },
+      {
+        "baslik": "Emekli çalışanın seçimi",
+        "paragraflar": [
+          "Emekli çalışan isterse aylığını kestirip tam sigortalı olarak çalışabilir. Bu karar çalışana aittir.",
+          "Bu iki seçeneğin sonuçları farklıdır. Çalışana SGK'dan bilgi almasını önerin."
+        ]
+      },
+      {
+        "baslik": "İşe alma adımları",
+        "sirali": true,
+        "maddeler": [
+          "Çalışandan emekli olduğunu gösteren belgeyi isteyin.",
+          "Çalışanın SGDP mi yoksa tam sigorta mı istediğini yazılı alın.",
+          "İşe giriş bildirgesini doğru belge türüyle verin.",
+          "Bordroda SGDP kesintisini doğru hesaplayın.",
+          "Aylık bildirimde çalışanı SGDP kapsamında gösterin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Bazı işverenler emekliyi normal sigortalı gibi bildirir. Bu hata prim farkı ve düzeltme işi doğurur."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Emekliye de iş sözleşmesi gerekir mi?",
+        "c": "Evet. Emekli çalışan da İş Kanunu kapsamında işçidir. Aynı haklara sahiptir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun 30. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK duyuruları",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-part-time-calisan",
+    "baslik": "Part-time çalışan nasıl işe alınır?",
+    "ozet": "Part-time çalışan, tam süreli çalışandan daha az saat çalışır. Bu yazı sözleşme, ücret ve SGK bildirimini anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "part-time",
+      "kısmi süreli çalışma",
+      "eksik gün"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kısmi süreli çalışma nedir?",
+        "paragraflar": [
+          "Part-time çalışmanın kanundaki adı kısmi süreli çalışmadır. İş Kanunu 13. madde bu çalışmayı düzenler.",
+          "Kısmi süreli çalışanın haftalık süresi, tam süreli emsal çalışandan önemli ölçüde azdır. Emsal çalışan, aynı ya da benzer işi tam süreli yapan kişidir."
+        ]
+      },
+      {
+        "baslik": "Çalışanın hakları",
+        "paragraflar": [
+          "Kısmi süreli çalışana yalnız part-time olduğu için farklı davranılamaz.",
+          "Ücret ve paraya ilişkin bölünebilir haklar, çalıştığı süreye orantılı ödenir. Örneğin yarım gün çalışan, ücretin yarısını alır."
+        ]
+      },
+      {
+        "baslik": "İşe alma adımları",
+        "sirali": true,
+        "maddeler": [
+          "Yazılı iş sözleşmesi yapın.",
+          "Sözleşmeye haftalık çalışma saatini ve günlerini yazın.",
+          "İşe giriş bildirgesini verin.",
+          "Puantajda çalışılan saatleri günlük tutun.",
+          "Aylık bildirimde eksik günleri doğru nedenle gösterin."
+        ]
+      },
+      {
+        "baslik": "SGK bildirimi",
+        "paragraflar": [
+          "Part-time çalışan ay boyunca 30 günden az gün için bildirilebilir. Bu durumda eksik gün nedeni olarak kısmi istihdam seçilir.",
+          "Eksik günü gösteren belgeleri işyerinde saklayın. SGK isteyince bu belgeleri göstermeniz gerekir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu 13. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun 86. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-engelli-calisan-yukumlulugu",
+    "baslik": "Engelli çalıştırma yükümlülüğü kimleri kapsar?",
+    "ozet": "Elli ya da daha fazla işçi çalıştıran özel sektör işyerleri engelli çalıştırır. Bu yazı kuralı ve adımları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "engelli çalıştırma",
+      "işkur",
+      "4857"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural nedir?",
+        "paragraflar": [
+          "Elli ya da daha fazla işçi çalıştıran özel sektör işyerleri belli oranda engelli işçi çalıştırır. Bu kural İş Kanunu 30. maddededir.",
+          "Aynı ilde birden fazla işyeriniz varsa işçi sayısı toplam olarak hesaplanır.",
+          "Kesin oranı ve hesap kuralını İş Kanunu 30. maddeden kontrol edin."
+        ]
+      },
+      {
+        "baslik": "İşçi nasıl bulunur?",
+        "paragraflar": [
+          "İşverenler bu kapsamdaki işçileri İŞKUR aracılığıyla sağlar. İŞKUR, Türkiye İş Kurumunun kısa adıdır.",
+          "Engelli işçi, meslek, beden ve ruh durumuna uygun işte çalıştırılır."
+        ]
+      },
+      {
+        "baslik": "Yapılacaklar",
+        "sirali": true,
+        "maddeler": [
+          "Her ay işçi sayınızı kontrol edin.",
+          "Yükümlü olduğunuz engelli işçi sayısını hesaplayın.",
+          "Açık pozisyonu İŞKUR'a bildirin.",
+          "İşe alınan çalışan için iş yerini uygun hâle getirin.",
+          "Çalışanı işe giriş bildirgesiyle SGK'ya bildirin."
+        ]
+      },
+      {
+        "baslik": "Prim desteği",
+        "paragraflar": [
+          "Kanun, kontenjan içindeki engelli çalışanların işveren primini belli koşullarla Hazineye yükler. Koşulların başında primlerin süresinde bildirilmesi ve ödenmesi gelir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Yükümlülüğü yerine getirmezsem ne olur?",
+        "c": "İdari para cezası uygulanır. Güncel tutarı Çalışma ve Sosyal Güvenlik Bakanlığı duyurularından öğrenin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu 30. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Türkiye İş Kurumu",
+        "url": "https://www.iskur.gov.tr"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-eski-hukumlu-yukumlulugu",
+    "baslik": "Özel sektörde eski hükümlü çalıştırma zorunluluğu var mı?",
+    "ozet": "Eski hükümlü çalıştırma zorunluluğu bugün yalnız kamu işyerleri için geçerlidir. Bu yazı kuralın güncel hâlini anlatır.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "eski hükümlü",
+      "4857",
+      "kamu işyeri"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kısa cevap",
+        "paragraflar": [
+          "İş Kanunu 30. maddenin güncel metni bu konuyu düzenler. Bu metne göre özel sektör işyerleri yalnız engelli çalıştırma yükümlülüğü taşır.",
+          "Eski hükümlü çalıştırma yükümlülüğü yalnız kamu işyerleri için yazılıdır. Kamu işyerleri bu kuralı elli ya da daha fazla işçi olunca uygular."
+        ]
+      },
+      {
+        "baslik": "Eski hükümlü kimdir?",
+        "paragraflar": [
+          "Eski hükümlü, bir suçtan ceza almış ve cezasını tamamlamış kişidir.",
+          "Özel sektör işvereni eski hükümlüyü isteğe bağlı olarak işe alabilir. Bu kişiler de diğer çalışanlarla aynı haklara sahiptir."
+        ]
+      },
+      {
+        "baslik": "Özel sektör işvereni için kontrol listesi",
+        "sirali": true,
+        "maddeler": [
+          "İşçi sayınızı aynı il içindeki bütün işyerleri için toplayın.",
+          "Sayı elliyi geçiyorsa engelli çalıştırma yükümlülüğünüzü hesaplayın.",
+          "Eski hükümlü yükümlülüğü için kamu işyeri olup olmadığınızı kontrol edin.",
+          "Emin değilseniz İŞKUR il müdürlüğüne sorun."
+        ]
+      },
+      {
+        "baslik": "Neden karışıklık var?",
+        "paragraflar": [
+          "Kanun geçmişte özel sektöre de eski hükümlü yükümlülüğü getiriyordu. Bu yüzden eski kaynaklarda farklı bilgi görebilirsiniz.",
+          "Her zaman kanunun güncel metnine bakın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu 30. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Türkiye İş Kurumu",
+        "url": "https://www.iskur.gov.tr"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-ise-giris-saglik-muayenesi",
+    "baslik": "İşe giriş sağlık muayenesi zorunlu mu?",
+    "ozet": "İşveren her çalışanın işe girişte sağlık muayenesini yaptırır. Bu yazı raporu kimin vereceğini ve masrafı anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "sağlık muayenesi",
+      "işe giriş",
+      "6331"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural nedir?",
+        "paragraflar": [
+          "İşveren, çalışanların işe girişte sağlık muayenesini yaptırmak zorundadır. Bu kural 6331 sayılı Kanun 15. maddededir.",
+          "Tehlikeli ve çok tehlikeli işlerde kural daha sıkıdır. Bu işlerde çalışan, işe uygun olduğunu gösteren rapor olmadan işe başlatılamaz."
+        ]
+      },
+      {
+        "baslik": "Raporu kim verir?",
+        "maddeler": [
+          "Rapor kural olarak işyeri hekiminden alınır.",
+          "Elliden az çalışanı olan az tehlikeli işyerleri raporu başka yerlerden de alabilir. Örneğin aile hekimi raporu verebilir.",
+          "Rapora itiraz edilirse Sağlık Bakanlığının belirlediği hakem hastaneye başvurulur."
+        ]
+      },
+      {
+        "baslik": "Masrafı kim öder?",
+        "paragraflar": [
+          "Sağlık gözetiminin maliyetini işveren karşılar. Bu maliyet çalışana yansıtılamaz."
+        ]
+      },
+      {
+        "baslik": "Muayene ne zaman tekrarlanır?",
+        "maddeler": [
+          "Çalışanın işi değişince.",
+          "İş kazası ya da hastalık sonrası işe dönüşte, çalışan isterse.",
+          "İşin süresince, tehlike sınıfına göre belirlenen aralıklarla."
+        ]
+      },
+      {
+        "baslik": "Adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Muayeneyi işe başlamadan önce planlayın.",
+          "Raporu alın ve çalışanın sağlık dosyasına koyun.",
+          "Raporu yalnız yetkili kişilerin görmesini sağlayın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı Kanun 15. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Rapor gelmeden çalışan işe başlayabilir mi?",
+        "c": "Tehlikeli ve çok tehlikeli işlerde başlayamaz. Az tehlikeli işlerde de muayeneyi işe girişte tamamlayın."
+      },
+      {
+        "s": "Raporu çalışan kendisi getirebilir mi?",
+        "c": "Raporun yetkili yerden alınması gerekir. Raporu kimin vereceğini işyeri hekiminize sorun."
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-is-ilaninda-ayrimcilik-yasagi",
+    "baslik": "İş ilanında neleri yazamazsınız?",
+    "ozet": "İş ilanında ayrımcılık yapmak yasaktır. Bu yazı ilan yazarken kaçınılacak ifadeleri ve doğru örnekleri verir.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "iş ilanı",
+      "ayrımcılık yasağı",
+      "6701"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural nedir?",
+        "paragraflar": [
+          "İşveren, işle ilgili hiçbir süreçte ayrımcılık yapamaz. Bu yasak iş ilanını da kapsar. Kural 6701 sayılı Kanun 6. maddededir.",
+          "Yasak bilgilenme, başvuru, seçim ölçütleri ve işe alım şartlarını da kapsar.",
+          "İşveren başvuruyu gebelik, annelik ya da çocuk bakımı gerekçesiyle reddedemez."
+        ]
+      },
+      {
+        "baslik": "Kaçınılacak ifadeler",
+        "maddeler": [
+          "Cinsiyet şartı. Örneğin “yalnız erkek adaylar” yazmayın.",
+          "İşle ilgisi olmayan yaş sınırı.",
+          "Medeni durum şartı. Örneğin “bekâr olmalı” yazmayın.",
+          "Dış görünüşle ilgili ifadeler.",
+          "Din, mezhep, etnik köken ya da siyasi görüşle ilgili ifadeler."
+        ]
+      },
+      {
+        "baslik": "Doğru ilan nasıl yazılır?",
+        "sirali": true,
+        "maddeler": [
+          "İşin görevlerini açıkça yazın.",
+          "Gerekli bilgi ve becerileri yazın. Örneğin “ehliyet sahibi” yazın.",
+          "Çalışma saatlerini ve yerini yazın.",
+          "Başvuru yolunu yazın.",
+          "Kişisel veriler için kısa bir bilgilendirme ekleyin."
+        ]
+      },
+      {
+        "baslik": "Şikâyet olursa",
+        "paragraflar": [
+          "Ayrımcılığa uğradığını düşünen kişi Türkiye İnsan Hakları ve Eşitlik Kurumuna başvurabilir. Bu kurumun kısa adı TİHEK'tir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6701 sayılı Kanun 6. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6701&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu 5. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Türkiye İnsan Hakları ve Eşitlik Kurumu",
+        "url": "https://www.tihek.gov.tr"
+      }
+    ],
+    "sss": [
+      {
+        "s": "İş gerçekten bir özellik istiyorsa ne yaparım?",
+        "c": "İşin gerektirdiği beceriyi yazın. Örneğin ağır yük taşıma gerekiyorsa bunu görev olarak yazın."
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-oryantasyon-kontrol-listesi",
+    "baslik": "Yeni çalışanın ilk haftası için oryantasyon kontrol listesi",
+    "ozet": "İyi bir oryantasyon yeni çalışanın işe hızlı uyum sağlamasına yardım eder. Bu yazı ilk hafta için kontrol listesi verir.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "oryantasyon",
+      "işe uyum",
+      "kontrol listesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Oryantasyon nedir?",
+        "paragraflar": [
+          "Oryantasyon, yeni çalışanın işyerini, ekibi ve işini tanıdığı ilk dönemdir.",
+          "Bu dönemin bir kısmı kanun gereğidir. Örneğin iş sağlığı ve güvenliği eğitimi işe başlamadan önce verilir. Bu kural 6331 sayılı Kanun 17. maddededir."
+        ]
+      },
+      {
+        "baslik": "İlk günden önce",
+        "sirali": true,
+        "maddeler": [
+          "İşe giriş bildirgesini verin.",
+          "Çalışma alanını ve araçları hazırlayın.",
+          "Bilgisayar ve e-posta hesabını açın.",
+          "Çalışana bir rehber arkadaş seçin."
+        ]
+      },
+      {
+        "baslik": "İlk gün",
+        "sirali": true,
+        "maddeler": [
+          "İş sağlığı ve güvenliği eğitimini verin.",
+          "Acil çıkışları ve ilk yardım dolabını gösterin.",
+          "Ekibi tanıştırın.",
+          "Çalışma saatlerini ve mola düzenini anlatın.",
+          "KVKK aydınlatma metnini verin ve imzasını alın."
+        ]
+      },
+      {
+        "baslik": "İlk hafta",
+        "maddeler": [
+          "Görev tanımını birlikte okuyun.",
+          "İzin isteme ve rapor bildirme yolunu anlatın.",
+          "Ücretin ödeneceği günü ve ücret pusulasını anlatın.",
+          "Hafta sonunda kısa bir görüşme yapın ve soruları cevaplayın."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Oryantasyon eğitimine katılım belgesi gerekir mi?",
+        "c": "İş güvenliği eğitimi için katılım kaydı tutulmalıdır. Diğer eğitimler için de kayıt tutmanız yararlıdır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı Kanun 17. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Kişisel Verileri Koruma Kurumu",
+        "url": "https://www.kvkk.gov.tr"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-referans-kontrolu-kvkk",
+    "baslik": "Referans kontrolünü KVKK'ya uygun nasıl yaparsınız?",
+    "ozet": "Aday hakkında eski işverenden bilgi alırken kişisel verileri korumanız gerekir. Bu yazı güvenli bir yol önerir.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "referans kontrolü",
+      "kvkk",
+      "işe alım"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Referans kontrolü nedir?",
+        "paragraflar": [
+          "Referans kontrolü, adayın eski iş yerinden ya da tanıdığından bilgi almaktır.",
+          "Bu sırada adayın kişisel verilerini işlersiniz. Bu yüzden 6698 sayılı Kişisel Verilerin Korunması Kanunu geçerlidir."
+        ]
+      },
+      {
+        "baslik": "Temel ilkeler",
+        "maddeler": [
+          "Adayı önceden bilgilendirin. Bu, Kanunun 10. maddesindeki aydınlatma yükümlülüğüdür.",
+          "Yalnız işle ilgili bilgiyi sorun.",
+          "Adayın verdiği referans kişilerini arayın.",
+          "Sağlık, din ya da siyasi görüş gibi özel bilgileri sormayın.",
+          "Topladığınız bilgiyi gereğinden uzun saklamayın."
+        ]
+      },
+      {
+        "baslik": "Adım adım",
+        "sirali": true,
+        "maddeler": [
+          "Başvuru formuna referans kontrolü yapılacağını yazın.",
+          "Adaydan referans kişilerinin adını ve iletişim bilgisini isteyin.",
+          "Görüşmede önceden hazırladığınız soruları sorun.",
+          "Cevapları kısa notlarla kaydedin.",
+          "Aday işe alınmazsa notları belirlediğiniz sürenin sonunda silin."
+        ]
+      },
+      {
+        "baslik": "Örnek sorular",
+        "maddeler": [
+          "Aday sizinle hangi tarihler arasında çalıştı?",
+          "Adayın görevi neydi?",
+          "Aday ekip içinde nasıl çalışırdı?"
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Kişisel Verileri Koruma Kurumu",
+        "url": "https://www.kvkk.gov.tr"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Adayın izni olmadan eski işverenini arayabilir miyim?",
+        "c": "Bu risklidir. Adayı önceden bilgilendirin ve aradığınız kişileri adayın vermesini isteyin."
+      },
+      {
+        "s": "Eski işveren olumsuz bilgi verirse ne yaparım?",
+        "c": "Bilgiyi tek başına karar nedeni yapmayın. Gerekirse adaya açıklama fırsatı verin."
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-uzaktan-calisan-alma",
+    "baslik": "Uzaktan çalışan işe alırken neleri yazılı yapmalısınız?",
+    "ozet": "Uzaktan çalışma yazılı sözleşmeyle kurulur. Bu yazı sözleşmeye yazılacakları ve SGK tarafını anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "uzaktan çalışma",
+      "iş sözleşmesi",
+      "evden çalışma"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Uzaktan çalışma nedir?",
+        "paragraflar": [
+          "Uzaktan çalışmada çalışan, işini evden ya da işyeri dışından teknoloji araçlarıyla yapar.",
+          "Bu iş ilişkisi yazılı olarak kurulur. Kural İş Kanunu 14. maddededir.",
+          "Uzaktan çalışan, işyerinde çalışan emsaline göre farklı işleme tabi tutulamaz. Ayırımı haklı kılan bir neden olursa bu kural değişebilir."
+        ]
+      },
+      {
+        "baslik": "Sözleşmeye yazılacaklar",
+        "maddeler": [
+          "Yapılacak iş ve görevler.",
+          "Çalışma süresi ve çalışma saatleri.",
+          "Ücret ve ödeme günü.",
+          "İşveren tarafından verilecek araç ve ekipman.",
+          "Bu araçların korunmasıyla ilgili kurallar.",
+          "Çalışanla iletişim yolu.",
+          "Verilerin korunmasıyla ilgili kurallar."
+        ]
+      },
+      {
+        "baslik": "İşe alma adımları",
+        "sirali": true,
+        "maddeler": [
+          "Yazılı iş sözleşmesini hazırlayın ve imzalatın.",
+          "İşe giriş bildirgesini işe başlamadan önce verin.",
+          "Ekipmanı teslim edin ve teslim tutanağı alın.",
+          "Çalışana iş sağlığı ve güvenliği bilgisi verin.",
+          "Çalışma saatlerini kaydetmek için bir yöntem belirleyin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Uzaktan çalışan başka şehirde yaşıyorsa nereden bildirilir?",
+        "c": "Çalışan genelde bağlı olduğu işyerinin dosyasından bildirilir. Emin değilseniz SGK il müdürlüğüne sorun."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Kişisel Verileri Koruma Kurumu",
+        "url": "https://www.kvkk.gov.tr"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-belirli-sureli-is-sozlesmesi",
+    "baslik": "Belirli süreli iş sözleşmesi ne zaman yapılır?",
+    "ozet": "Belirli süreli sözleşme yalnız objektif bir nedenle yapılabilir. Bu yazı ne zaman yapılacağını ve riskleri anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "belirli süreli sözleşme",
+      "iş sözleşmesi",
+      "4857"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İki tür sözleşme vardır",
+        "paragraflar": [
+          "İş sözleşmesi belirsiz süreli ya da belirli süreli olabilir. Süre yazılmadıysa sözleşme belirsiz süreli sayılır.",
+          "Belirli süreli sözleşme yazılı yapılır. Bu kural İş Kanunu 11. maddededir."
+        ]
+      },
+      {
+        "baslik": "Ne zaman yapılabilir?",
+        "paragraflar": [
+          "Belirli süreli sözleşme objektif koşullara bağlı olmalıdır. Kanun bu koşullara üç örnek verir."
+        ],
+        "maddeler": [
+          "Belirli süreli işler. Örneğin yalnız yaz sezonunda yapılan iş.",
+          "Belli bir işin tamamlanması. Örneğin bir projenin bitmesi.",
+          "Belirli bir olgunun ortaya çıkması. Örneğin izindeki çalışanın işe dönmesi."
+        ]
+      },
+      {
+        "baslik": "Zincirleme sözleşme",
+        "paragraflar": [
+          "Belirli süreli sözleşme esaslı bir neden olmadan üst üste yapılamaz. Buna zincirleme sözleşme denir.",
+          "Esaslı neden yoksa sözleşme başlangıçtan itibaren belirsiz süreli sayılır."
+        ]
+      },
+      {
+        "baslik": "Sözleşmeyi hazırlarken",
+        "sirali": true,
+        "maddeler": [
+          "Sözleşmenin nedenini açıkça yazın.",
+          "Başlangıç ve bitiş tarihini yazın.",
+          "Yenileme gerekirse esaslı nedeni yeniden değerlendirin.",
+          "Karmaşık durumda bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Belirli süreli çalışana farklı davranabilir miyim?",
+        "c": "Hayır. Haklı bir neden yoksa belirli süreli çalışana belirsiz süreli emsaline göre farklı davranılamaz."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu 11 ve 12. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-cagri-uzerine-calisma",
+    "baslik": "Çağrı üzerine çalışma nedir ve nasıl kurulur?",
+    "ozet": "Çağrı üzerine çalışmada çalışan ihtiyaç olunca işe çağrılır. Bu yazı kanunun koyduğu kuralları anlatır.",
+    "kitle": [
+      "isveren",
+      "ik"
+    ],
+    "etiketler": [
+      "çağrı üzerine çalışma",
+      "kısmi süreli",
+      "4857"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Tanım",
+        "paragraflar": [
+          "Çağrı üzerine çalışmada çalışan, işverenin ihtiyacı olunca işe çağrılır. Bu ilişki kısmi süreli bir iş sözleşmesidir.",
+          "Sözleşme yazılı yapılır. Kural İş Kanunu 14. maddededir."
+        ]
+      },
+      {
+        "baslik": "Kanunun kuralları",
+        "maddeler": [
+          "Taraflar çalışma süresini belirlemezse haftalık süre 20 saat kabul edilir.",
+          "Çalışan, belirlenen sürede çalıştırılmasa da ücrete hak kazanır.",
+          "İşveren çağrıyı, aksi kararlaştırılmadıysa çalışmadan en az dört gün önce yapar.",
+          "Süreye uygun çağrı yapılınca çalışan işe gelmekle yükümlüdür."
+        ]
+      },
+      {
+        "baslik": "Sözleşme hazırlama adımları",
+        "sirali": true,
+        "maddeler": [
+          "Haftalık, aylık ya da yıllık çalışma süresini yazın.",
+          "Günlük çalışma süresini yazın.",
+          "Çağrının nasıl yapılacağını yazın. Örneğin telefon ya da e-posta.",
+          "Ücreti ve ödeme gününü yazın.",
+          "İşe giriş bildirgesini işe başlamadan önce verin."
+        ]
+      },
+      {
+        "baslik": "Kayıt tutun",
+        "paragraflar": [
+          "Her çağrının tarihini ve saatini kaydedin. Çalışılan saatleri puantajda gösterin.",
+          "Bu kayıtlar ücret ve SGK bildiriminde size kanıt olur."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu 14. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Çağrı üzerine çalışan SGK'ya nasıl bildirilir?",
+        "c": "İşe giriş bildirgesi normal şekilde verilir. Aylık bildirimde çalışılmayan günler eksik gün olarak gösterilir."
+      }
+    ]
+  },
+  {
+    "slug": "ise-alim-is-gorusmesinde-sorulmamasi-gerekenler",
+    "baslik": "İş görüşmesinde hangi soruları sormamalısınız?",
+    "ozet": "Bazı sorular ayrımcılık ve kişisel veri sorunu doğurur. Bu yazı sorulmaması gereken soruları ve yerine ne sorulacağını anlatır.",
+    "kitle": [
+      "ik",
+      "isveren"
+    ],
+    "etiketler": [
+      "iş görüşmesi",
+      "ayrımcılık yasağı",
+      "kvkk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden dikkat etmelisiniz?",
+        "paragraflar": [
+          "İşveren işe alım sürecinde ayrımcılık yapamaz. Bu kural 6701 sayılı Kanun 6. maddededir.",
+          "Görüşmede sorduğunuz her soru kişisel veri toplar. Bu yüzden KVKK kuralları da geçerlidir."
+        ]
+      },
+      {
+        "baslik": "Sormamanız gereken sorular",
+        "maddeler": [
+          "Hamile misiniz ya da çocuk yapmayı düşünüyor musunuz?",
+          "Evli misiniz?",
+          "Hangi dine inanıyorsunuz?",
+          "Hangi partiye oy veriyorsunuz?",
+          "Hastalığınız var mı? İşle ilgisi yoksa sormayın."
+        ]
+      },
+      {
+        "baslik": "Yerine ne sorabilirsiniz?",
+        "maddeler": [
+          "Bu işin çalışma saatleri size uygun mu?",
+          "İş seyahat gerektiriyor. Seyahat etmeniz mümkün mü?",
+          "Bu işi yaparken hangi araçları kullandınız?",
+          "Benzer bir sorunu daha önce nasıl çözdünüz?"
+        ]
+      },
+      {
+        "baslik": "Görüşme için adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Bütün adaylara aynı temel soruları sorun.",
+          "Soruları işin gereklerine göre hazırlayın.",
+          "Notlarınızı yalnız işle ilgili bilgilerle sınırlayın.",
+          "Adaya kişisel verileri hakkında bilgi verin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Aday kendisi bilgi verirse ne yaparım?",
+        "c": "Bu bilgiyi karar için kullanmayın. Notlarınıza da yazmayın."
+      },
+      {
+        "s": "Yaş sorabilir miyim?",
+        "c": "İşin yasal bir yaş şartı varsa sorabilirsiniz. Örneğin bazı işler için 18 yaş sınırı vardır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6701 sayılı Kanun 6. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6701&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  }
+]

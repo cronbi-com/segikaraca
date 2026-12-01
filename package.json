@@ -7,9 +7,9 @@
   "license": "MIT",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/site-haritasi.mjs",
     "preview": "astro preview",
-    "check": "astro check && node scripts/ui-kapisi.mjs",
+    "check": "astro check && node scripts/ui-kapisi.mjs && node scripts/icerik-denetimi.mjs",
     "test": "playwright test",
     "verify": "npm run check && npm run birim && npm run build && npm run baglanti && playwright test",
     "birim": "node --experimental-strip-types --test tests/*.birim.test.mjs",

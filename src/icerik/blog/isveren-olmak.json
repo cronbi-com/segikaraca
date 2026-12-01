@@ -1,0 +1,1250 @@
+[
+  {
+    "slug": "isveren-sirket-nasil-kurulur",
+    "baslik": "Şirket nasıl kurulur? Adım adım kuruluş rehberi",
+    "ozet": "Limited ya da anonim şirketi MERSİS üzerinden kurarsınız. Bu yazı kuruluş adımlarını sırayla anlatır.",
+    "kitle": [
+      "girisimci",
+      "isveren"
+    ],
+    "etiketler": [
+      "şirket kuruluşu",
+      "mersis",
+      "ticaret sicili"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Şirket kuruluşu nereden başlar?",
+        "paragraflar": [
+          "Limited ve anonim şirket kuruluşu MERSİS üzerinden başlar. MERSİS, Ticaret Bakanlığının merkezi sicil kayıt sistemidir.",
+          "Şirket sözleşmesi yazılı yapılır. Kurucular sözleşmeyi ticaret sicili müdürlüğünde yetkili personelin önünde imzalar. Bu kural Türk Ticaret Kanunu 575. maddede yazılıdır.",
+          "Limited şirketi tek bir kişi de kurabilir. Ortak sayısı elliyi aşamaz."
+        ]
+      },
+      {
+        "baslik": "Adım adım kuruluş",
+        "sirali": true,
+        "maddeler": [
+          "Şirket türünü seçin. Örneğin limited ya da anonim şirket seçin.",
+          "Ticaret unvanını ve işletme konusunu belirleyin.",
+          "MERSİS'e e-Devlet ile girin ve kuruluş başvurusunu oluşturun.",
+          "Şirket sözleşmesini sistemde hazırlayın.",
+          "Sermaye için gereken ödemeyi bankaya yapın.",
+          "Ticaret sicili müdürlüğünde randevu alın ve sözleşmeyi imzalayın.",
+          "Tescil sonrası şirketin ilanını Türkiye Ticaret Sicili Gazetesinde kontrol edin."
+        ]
+      },
+      {
+        "baslik": "Kuruluştan sonra ne olur?",
+        "paragraflar": [
+          "Ticaret sicili müdürlüğü işe başlamayı vergi dairesine bildirir. Bu bildirim kuruluştan sonraki 10 gün içinde yapılır.",
+          "Şirket kuruluşu ticaret siciline bildirilince SGK'ya da bildirilmiş sayılır. Siz ayrıca işyeri bildirgesi vermezsiniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Kuruluş ücreti ne kadar?",
+        "c": "Harç ve ücretler her yıl değişir. Güncel tutarı ticaret sicili müdürlüğünden öğrenin."
+      },
+      {
+        "s": "Mali müşavir şart mı?",
+        "c": "Kuruluş için zorunlu değildir. Ancak defter ve beyanname işleri için genelde bir mali müşavirle çalışılır."
+      },
+      {
+        "s": "Şirket kurulunca hemen çalışan alabilir miyim?",
+        "c": "Evet, alabilirsiniz. Ancak önce SGK işyeri dosyanızın açıldığını kontrol edin. Sonra çalışanın işe giriş bildirgesini işe başlamadan önce verin."
+      },
+      {
+        "s": "Kuruluş ne kadar sürer?",
+        "c": "Belgeler tamamsa kuruluş genelde kısa sürer. Süre, ticaret sicili müdürlüğünün randevu durumuna göre değişir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Türk Ticaret Kanunu (6102)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "MERSİS, Ticaret Bakanlığı",
+        "url": "https://mersis.ticaret.gov.tr"
+      },
+      {
+        "ad": "5510 sayılı Kanun 11. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isveren-sahis-sirketi-mi-limited-mi",
+    "baslik": "Şahıs şirketi mi, limited şirket mi kurmalıyım?",
+    "ozet": "Şahıs şirketi ile limited şirket arasında sorumluluk, kuruluş ve vergi farkı vardır. Bu yazı farkları sade biçimde anlatır.",
+    "kitle": [
+      "girisimci"
+    ],
+    "etiketler": [
+      "şahıs şirketi",
+      "limited şirket",
+      "şirket türü"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Şahıs şirketi nedir?",
+        "paragraflar": [
+          "Şahıs şirketi aslında bir kişinin kendi adına yürüttüğü işletmedir. İşletme ile kişi hukuken birbirinden ayrılmaz.",
+          "İşe başlamayı vergi dairesine bildirirsiniz. Gerçek kişiler bu bildirimi işe başladıktan sonra 10 gün içinde yapar.",
+          "Kazanç gelir vergisine tabidir. İşletmenin borçlarından kişisel malvarlığınızla sorumlu olursunuz."
+        ]
+      },
+      {
+        "baslik": "Limited şirket nedir?",
+        "paragraflar": [
+          "Limited şirket ayrı bir tüzel kişidir. Tüzel kişi, hukukta kendi adına hak ve borç taşıyan yapıdır.",
+          "Ortaklar kural olarak şirket borçlarından sorumlu değildir. Yalnız taahhüt ettikleri sermaye payını öderler.",
+          "Ancak vergi ve SGK prim borçlarında ortaklar ve müdürler için ayrı sorumluluk kuralları vardır.",
+          "Şirket kazancı kurumlar vergisine tabidir. Kuruluş daha çok belge ve adım ister."
+        ]
+      },
+      {
+        "baslik": "Karar verirken sorun",
+        "maddeler": [
+          "İşiniz büyük borç ve risk taşıyor mu?",
+          "Ortakla mı, tek başınıza mı çalışacaksınız?",
+          "Müşterileriniz kurumsal mı? Bazı firmalar şirketle çalışmayı tercih eder.",
+          "Yıllık kazancınız ne kadar olacak? Vergi yükü kazanca göre değişir."
+        ]
+      },
+      {
+        "baslik": "Kısa karşılaştırma",
+        "maddeler": [
+          "Kuruluş: Şahıs işletmesi daha az belgeyle açılır. Limited şirket ticaret sicilinde kurulur.",
+          "Sorumluluk: Şahıs işletmesinde kişisel malvarlığınız risk altındadır. Limited şirkette kural olarak sermaye payınızla sınırlısınız.",
+          "Defter: İki türde de defter tutulur. Defter türü işin büyüklüğüne göre değişir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Sonradan türü değiştirebilir miyim?",
+        "c": "Evet, şahıs işletmesini şirkete devretmek mümkündür. Bu iş vergi sonucu doğurur. Bir mali müşavire danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Türk Ticaret Kanunu 573. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Vergi Usul Kanunu 153 ve 168. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "isveren-ilk-calisandan-once-yapilacaklar",
+    "baslik": "İlk çalışanı almadan önce neler yapmalısınız?",
+    "ozet": "İlk çalışanınızı işe başlatmadan önce SGK, sözleşme ve iş güvenliği işlerini tamamlayın. Bu yazı kontrol listesi verir.",
+    "kitle": [
+      "isveren",
+      "girisimci"
+    ],
+    "etiketler": [
+      "ilk çalışan",
+      "işe giriş",
+      "kontrol listesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Neden önceden hazırlanmalısınız?",
+        "paragraflar": [
+          "İşe giriş bildirgesi kural olarak çalışan işe başlamadan önce verilir. Geç bildirim idari para cezası doğurabilir.",
+          "İlk kez sigortalı çalıştıran işyerleri için kanunda bir kolaylık vardır. İlk sigortalıdan sonraki bir ay içinde başlayanların bildirimi bu ayın sonuna kadar verilebilir."
+        ]
+      },
+      {
+        "baslik": "Kontrol listesi",
+        "sirali": true,
+        "maddeler": [
+          "İşyerinizin SGK'da tescilli olduğunu kontrol edin.",
+          "SGK e-Bildirge için kullanıcı şifrenizi alın.",
+          "Çalışanla yazılı iş sözleşmesi yapın.",
+          "Çalışanın kimlik ve adres bilgilerini toplayın.",
+          "İşe giriş sağlık muayenesini yaptırın.",
+          "Çalışana iş başlamadan önce iş sağlığı ve güvenliği eğitimi verin.",
+          "İşe giriş bildirgesini SGK'ya verin.",
+          "Çalışan için kişisel dosya açın."
+        ]
+      },
+      {
+        "baslik": "İş güvenliği tarafı",
+        "paragraflar": [
+          "İşveren risk değerlendirmesi yapmak ya da yaptırmakla yükümlüdür. Bu kural 6331 sayılı Kanun 10. maddededir.",
+          "İşyerinizin tehlike sınıfı yükümlülükleri değiştirir. Örneğin tehlikeli işlerde sağlık raporu olmadan işe başlatamazsınız."
+        ]
+      },
+      {
+        "baslik": "Bilgileri saklayın",
+        "paragraflar": [
+          "Topladığınız her belgeyi çalışanın kişisel dosyasına koyun. Çalışanın kişisel verilerini yalnız yetkili kişiler görsün."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun 8. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK e-Bildirge",
+        "url": "https://ebildirge.sgk.gov.tr/EBildirgeV2"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Deneme süresinde de sigorta gerekir mi?",
+        "c": "Evet, gerekir. Çalışan ilk günden itibaren sigortalıdır. İşe giriş bildirgesini deneme süresi için de verin."
+      },
+      {
+        "s": "Aile bireyim çalışırsa bildirim gerekir mi?",
+        "c": "Aile bireyi de iş sözleşmesiyle ve ücretle çalışıyorsa sigortalı olabilir. Durumu bir mali müşavirle netleştirin."
+      }
+    ]
+  },
+  {
+    "slug": "isveren-isyeri-tescili-nasil-yapilir",
+    "baslik": "İşyeri tescili nasıl yapılır?",
+    "ozet": "İlk çalışanı almadan önce işyerinin SGK'da tescilli olması gerekir. Bu yazı tescilin yolunu ve süresini anlatır.",
+    "kitle": [
+      "isveren",
+      "girisimci",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "işyeri tescili",
+      "sgk",
+      "işyeri bildirgesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İşyeri tescili nedir?",
+        "paragraflar": [
+          "İşyeri tescili, işyerinizin SGK'ya kaydedilmesidir. Tescilden sonra işyerine bir sicil numarası verilir.",
+          "İşveren işyeri bildirgesini en geç sigortalı çalıştırmaya başladığı gün SGK'ya verir. Bu kural 5510 sayılı Kanun 11. maddededir."
+        ]
+      },
+      {
+        "baslik": "Şirketler için kolay yol",
+        "paragraflar": [
+          "Şirket kuruluşunu ticaret siciline bildirdiğinizde SGK'ya da bildirmiş sayılırsınız. Bu durumda ayrıca işyeri bildirgesi vermezsiniz.",
+          "Ticaret sicili bu bildirimi en geç 10 gün içinde SGK'ya iletir."
+        ]
+      },
+      {
+        "baslik": "Şahıs işletmesi için adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Vergi kaydınızı tamamlayın.",
+          "SGK işyeri bildirgesini doldurun.",
+          "Bildirgeyi e-Devlet üzerinden ya da SGK il müdürlüğüne verin.",
+          "İşyeri sicil numaranızı kaydedin.",
+          "e-Bildirge şifresi için başvurun."
+        ]
+      },
+      {
+        "baslik": "Tescilden sonra ne yaparsınız?",
+        "paragraflar": [
+          "SGK size işyeri sicil numarası verir. Bu numarayı bütün bildirimlerde kullanırsınız.",
+          "Ardından e-Bildirge şifresi alırsınız. İşe giriş, çıkış ve aylık bildirimleri bu sistemden yaparsınız.",
+          "İşyeri bilgileriniz değişirse SGK'ya ayrıca bildirim yapın. Örneğin adres ya da işveren değişebilir."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bildirgeyi geç verirsem ne olur?",
+        "c": "SGK idari para cezası uygular. Güncel ceza tutarını SGK duyurularından öğrenin."
+      },
+      {
+        "s": "Her işyeri için ayrı tescil gerekir mi?",
+        "c": "Farklı adreste sigortalı çalıştırılan her işyeri için ayrı dosya açılır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun 11. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "SGK duyuruları",
+        "url": "https://www.sgk.gov.tr/Duyuru"
+      }
+    ]
+  },
+  {
+    "slug": "isveren-isyeri-acma-ruhsati",
+    "baslik": "İşyeri açma ve çalışma ruhsatı nasıl alınır?",
+    "ozet": "İşyerinizi açmadan önce belediyeden ruhsat almanız gerekir. Bu yazı ruhsatın türlerini ve başvuru adımlarını anlatır.",
+    "kitle": [
+      "isveren",
+      "girisimci"
+    ],
+    "etiketler": [
+      "işyeri açma ruhsatı",
+      "belediye",
+      "işyeri"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Ruhsat nedir?",
+        "paragraflar": [
+          "İşyeri açma ve çalışma ruhsatı, işyerinin o adreste faaliyet gösterebileceğini gösteren izindir.",
+          "Ruhsatı çoğu durumda belediye verir. Belediye sınırı dışındaki yerlerde il özel idaresi verir.",
+          "Kurallar İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte yazılıdır."
+        ]
+      },
+      {
+        "baslik": "İşyeri türleri",
+        "maddeler": [
+          "Sıhhi işyerleri: Çevreye ve sağlığa önemli etkisi olmayan yerlerdir. Örneğin büro ve dükkân.",
+          "Gayrisıhhi müesseseler: Çevreye ve sağlığa etkisi olabilen yerlerdir. Örneğin bazı atölye ve fabrikalar.",
+          "Umuma açık istirahat ve eğlence yerleri: Örneğin kafe ve restoran türü yerler."
+        ]
+      },
+      {
+        "baslik": "Başvuru adımları",
+        "sirali": true,
+        "maddeler": [
+          "Adresin imar durumunun bu iş için uygun olduğunu belediyeye sorun.",
+          "Gerekli belgeleri belediyeden öğrenin.",
+          "Başvuru formunu doldurun ve belgeleri ekleyin.",
+          "Belediyenin yapacağı kontrolü bekleyin.",
+          "Ruhsatı alın ve işyerinde saklayın."
+        ]
+      },
+      {
+        "baslik": "Başvurudan önce",
+        "paragraflar": [
+          "Kira sözleşmesini imzalamadan önce ruhsat koşullarını sorun. Bazı adreslerde bazı işler için ruhsat verilmez."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ev ofis için ruhsat gerekir mi?",
+        "c": "Bu durum işin türüne ve belediyeye göre değişir. Belediyenize yazılı olarak sorun."
+      },
+      {
+        "s": "Ruhsatsız çalışırsam ne olur?",
+        "c": "Belediye işyerini kapatabilir ve ceza uygulayabilir. Güncel yaptırımı belediyenizden öğrenin."
+      },
+      {
+        "s": "İşyerini devralırsam ruhsat bana geçer mi?",
+        "c": "Ruhsat işyerine ve işletene göre verilir. Devirde yeni ruhsat gerekip gerekmediğini belediyeye sorun."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20059207&MevzuatTur=21&MevzuatTertip=5"
+      }
+    ]
+  },
+  {
+    "slug": "isveren-vergi-levhasi-nasil-alinir",
+    "baslik": "Vergi levhası nasıl alınır?",
+    "ozet": "Vergi levhasını internet üzerinden alırsınız. Bu yazı levhayı nereden indireceğinizi ve nerede tutacağınızı anlatır.",
+    "kitle": [
+      "isveren",
+      "girisimci",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "vergi levhası",
+      "gib",
+      "dijital vergi dairesi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Vergi levhası nedir?",
+        "paragraflar": [
+          "Vergi levhası, vergi mükellefi olduğunuzu gösteren belgedir. Belgede vergi kimlik numaranız ve vergi daireniz yazar.",
+          "Levha artık elektronik ortamda alınır. 2011 yılından beri levhayı işyerine asma zorunluluğu yoktur.",
+          "Ancak levhayı almanız ve istenince göstermeniz gerekir."
+        ]
+      },
+      {
+        "baslik": "Levhayı indirme adımları",
+        "sirali": true,
+        "maddeler": [
+          "Gelir İdaresinin Dijital Vergi Dairesine girin.",
+          "e-Devlet şifrenizle ya da size verilen şifreyle oturum açın.",
+          "Vergi levhası bölümünü açın.",
+          "Levhayı oluşturun ve PDF olarak indirin.",
+          "Levhayı işyerinizde saklayın."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "paragraflar": [
+          "Mali müşaviriniz levhayı sizin adınıza alabilir. Bu durumda bir kopyasını isteyin.",
+          "Levhada adres yanlışsa vergi dairesine değişiklik bildirimi yapın. Bu bildirim bir ay içinde yapılır."
+        ]
+      },
+      {
+        "baslik": "Levhada neler yazar?",
+        "maddeler": [
+          "Adınız ya da şirket unvanınız.",
+          "Vergi kimlik numaranız.",
+          "Bağlı olduğunuz vergi dairesi.",
+          "Faaliyet konunuz ve işe başlama tarihiniz."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Levhayı her yıl almalı mıyım?",
+        "c": "Levha her yıl yeni beyana göre güncellenir. Güncel levhayı Dijital Vergi Dairesinden indirin."
+      },
+      {
+        "s": "Levhayı müşteri isterse ne yaparım?",
+        "c": "Levhanın PDF kopyasını gönderebilirsiniz. Karşı taraf levhayı Gelir İdaresi sisteminden doğrulayabilir."
+      },
+      {
+        "s": "Levhayı kaybedersem ne olur?",
+        "c": "Levha elektronik olduğu için kaybolmaz. Dijital Vergi Dairesinden yeniden indirebilirsiniz."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Dijital Vergi Dairesi",
+        "url": "https://dijital.gib.gov.tr"
+      },
+      {
+        "ad": "Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "isveren-kep-adresi-neden-gerekir",
+    "baslik": "KEP adresi nedir ve şirketinize neden gerekir?",
+    "ozet": "KEP, hukuken geçerli e-posta adresidir. Bu yazı KEP adresinin ne işe yaradığını ve nasıl alındığını anlatır.",
+    "kitle": [
+      "isveren",
+      "girisimci",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "kep",
+      "kayıtlı elektronik posta",
+      "ihtar"
+    ],
+    "bolumler": [
+      {
+        "baslik": "KEP nedir?",
+        "paragraflar": [
+          "KEP, kayıtlı elektronik posta demektir. Gönderilen iletinin ne zaman gönderildiği ve alındığı kayıt altına alınır.",
+          "Bu yüzden KEP iletisi hukuken delil olarak kullanılabilir. Taahhütlü mektubun elektronik karşılığı gibi düşünebilirsiniz."
+        ]
+      },
+      {
+        "baslik": "Şirketler KEP'i nerede kullanır?",
+        "paragraflar": [
+          "Türk Ticaret Kanunu 18. madde tacirler arasındaki önemli bildirimleri düzenler. Örneğin sözleşmeyi feshetme bildirimi böyledir.",
+          "Bu bildirimler noter, taahhütlü mektup, telgraf ya da KEP ile yapılır. KEP için güvenli elektronik imza kullanılır.",
+          "Bazı şirketler fatura ve sözleşme yazışmalarında da KEP kullanır."
+        ]
+      },
+      {
+        "baslik": "KEP adresi alma adımları",
+        "sirali": true,
+        "maddeler": [
+          "Yetkili bir KEP hizmet sağlayıcısı seçin. PTT de bu hizmeti verir.",
+          "Şirket yetkilisinin kimlik ve imza belgelerini hazırlayın.",
+          "Başvuruyu yapın ve KEP adresinizi alın.",
+          "Gönderim için elektronik imza edinin."
+        ]
+      },
+      {
+        "baslik": "KEP ve e-Tebligat aynı şey mi?",
+        "paragraflar": [
+          "Hayır, ikisi ayrı sistemdir. Resmî kurumların tebligatı için ayrıca elektronik tebligat adresi gerekir."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Türk Ticaret Kanunu 18. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Bilgi Teknolojileri ve İletişim Kurumu",
+        "url": "https://www.btk.gov.tr"
+      }
+    ],
+    "sss": [
+      {
+        "s": "KEP iletisi normal e-postadan ne farkı taşır?",
+        "c": "Normal e-postada gönderim ve alım kanıtlanamaz. KEP sisteminde bu bilgiler kayıt altına alınır."
+      },
+      {
+        "s": "KEP adresimi kim kontrol etmeli?",
+        "c": "Şirket yetkilisi ya da yetkili bir çalışan düzenli kontrol etmelidir. Önemli bildirimler bu adrese gelebilir."
+      }
+    ]
+  },
+  {
+    "slug": "isveren-e-tebligat-adresi",
+    "baslik": "e-Tebligat adresi nedir? Şirketler için zorunlu mu?",
+    "ozet": "Limited ve anonim şirketler resmî yazıları elektronik tebligatla alır. Bu yazı e-Tebligat adresini ve takibini anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "e-tebligat",
+      "elektronik tebligat",
+      "uets"
+    ],
+    "bolumler": [
+      {
+        "baslik": "e-Tebligat nedir?",
+        "paragraflar": [
+          "Tebligat, resmî bir belgenin size usulüne uygun ulaştırılmasıdır. e-Tebligat bunu kâğıt yerine elektronik yolla yapar.",
+          "Mahkeme ve kamu kurumları belgeleri bu adrese gönderir.",
+          "Elektronik Tebligat Yönetmeliği, sermaye şirketleri için e-Tebligat adresini zorunlu tutar. Limited ve anonim şirketler bu kapsamdadır."
+        ]
+      },
+      {
+        "baslik": "Neden önemlidir?",
+        "paragraflar": [
+          "Belge adrese ulaştıktan sonra belli bir süre geçince tebliğ edilmiş sayılır. Siz açmasanız da süre işler.",
+          "Bu yüzden itiraz ya da ödeme süresini kaçırabilirsiniz. Adresi düzenli kontrol etmek çok önemlidir."
+        ]
+      },
+      {
+        "baslik": "Takip için öneriler",
+        "sirali": true,
+        "maddeler": [
+          "Şirketin e-Tebligat adresini öğrenin.",
+          "Adrese kimlerin bakacağını belirleyin.",
+          "Bildirim için güncel bir e-posta ve telefon tanımlayın.",
+          "Adresi her gün kontrol edin.",
+          "Gelen belgeyi mali müşavirinize ya da avukatınıza iletin."
+        ]
+      },
+      {
+        "baslik": "Vergi dairesi tebligatı",
+        "paragraflar": [
+          "Gelir İdaresi de kendi elektronik tebligat sistemini kullanır. Bu tebligatlar Dijital Vergi Dairesinde görünür."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Ulusal Elektronik Tebligat Sistemi",
+        "url": "https://etebligat.gov.tr"
+      },
+      {
+        "ad": "Tebligat Kanunu (7201)",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7201&MevzuatTur=1&MevzuatTertip=3"
+      },
+      {
+        "ad": "Dijital Vergi Dairesi",
+        "url": "https://dijital.gib.gov.tr"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Şahıs işletmesi için e-Tebligat zorunlu mu?",
+        "c": "Zorunluluk kişiye ve kuruma göre değişir. Vergi dairesi için durumunuzu mali müşavirinize sorun."
+      },
+      {
+        "s": "Tebligatı açmazsam ne olur?",
+        "c": "Belge açılmasa da belli bir süre sonra tebliğ edilmiş sayılır. Bu yüzden adresi her gün kontrol edin."
+      }
+    ]
+  },
+  {
+    "slug": "isveren-sube-acmak",
+    "baslik": "Şube açmak için hangi kurumlara bildirim yapılır?",
+    "ozet": "Yeni şube açarken ticaret sicili, vergi dairesi, belediye ve SGK işlemleri gerekir. Bu yazı sırayı anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "şube açmak",
+      "ticaret sicili",
+      "sgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Şube nedir?",
+        "paragraflar": [
+          "Şube, merkeze bağlı olan ama ayrı yerde iş yapan birimdir. Şube kendi adresinde müşteriyle iş yapabilir.",
+          "Şube ayrı bir şirket değildir. Ancak birçok kurumda ayrı kayıt ister."
+        ]
+      },
+      {
+        "baslik": "Şube açma adımları",
+        "sirali": true,
+        "maddeler": [
+          "Şube açma kararını yetkili organda alın. Limited şirkette bu genelde müdür ya da genel kurul kararıdır.",
+          "Şubeyi bulunduğu yerin ticaret sicili müdürlüğünde tescil ettirin.",
+          "Şube adresi için vergi dairesine bildirim yapın.",
+          "Belediyeden işyeri açma ve çalışma ruhsatı alın.",
+          "Şubede sigortalı çalışacaksa SGK'ya işyeri bildirgesi verin.",
+          "Çalışanların işe giriş bildirgelerini şube sicil numarasından verin."
+        ]
+      },
+      {
+        "baslik": "Sık yapılan hata",
+        "paragraflar": [
+          "Bazı işverenler şube çalışanlarını merkez dosyasından bildirir. Bu durum teşvik ve denetimde soruna yol açabilir.",
+          "Çalışanı fiilen çalıştığı işyerinin dosyasından bildirin."
+        ]
+      },
+      {
+        "baslik": "Şubeye özel belgeler",
+        "paragraflar": [
+          "Şubede de iş sağlığı ve güvenliği kuralları geçerlidir. Örneğin şube için ayrı risk değerlendirmesi gerekir.",
+          "Şubenin çalışma izinleri ve ruhsatları şubenin adresinde saklanır."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Aynı ilde şube için ayrı SGK dosyası gerekir mi?",
+        "c": "Ayrı adreste sigortalı çalıştırılıyorsa genelde ayrı dosya açılır. Emin değilseniz SGK il müdürlüğüne sorun."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Türk Ticaret Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun 11. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Ticaret sicili işlemleri",
+        "url": "https://www.ticaret.gov.tr/ic-ticaret/ticaret-sicili"
+      }
+    ]
+  },
+  {
+    "slug": "isveren-adres-degisikligi-bildirimi",
+    "baslik": "İşyeri adresi değişince kime, ne zaman bildirirsiniz?",
+    "ozet": "Adres değişince ticaret sicili, vergi dairesi ve SGK'ya bildirim gerekir. Bu yazı süreleri ve sırayı anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir",
+      "ik"
+    ],
+    "etiketler": [
+      "adres değişikliği",
+      "nakil",
+      "sgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Hangi kurumlar bilmeli?",
+        "paragraflar": [
+          "Adres değişikliği birçok kurumu ilgilendirir. Her kurumun kendi süresi vardır.",
+          "Vergi dairesine değişiklik bildirimi bir ay içinde yapılır. Bu süre Vergi Usul Kanunu 168. maddededir.",
+          "Şirketler adres değişikliğini ticaret siciline de tescil ettirir."
+        ]
+      },
+      {
+        "baslik": "SGK'ya bildirim",
+        "paragraflar": [
+          "İşyeri başka bir ile taşınırsa işveren yeni işyeri bildirgesi verir. Bu bildirge taşınmadan sonraki 10 gün içinde verilir.",
+          "İşyeri aynı il içinde başka bir SGK merkezinin bölgesine taşınabilir. Bu durumda adres değişikliğini yazıyla bildirmek yeterlidir.",
+          "Çalışanların sigorta hakları taşınmadan etkilenmez."
+        ]
+      },
+      {
+        "baslik": "Adım adım",
+        "sirali": true,
+        "maddeler": [
+          "Yeni adres için kira ya da tapu belgesini hazırlayın.",
+          "Şirketseniz adres değişikliği kararını alın ve tescil ettirin.",
+          "Vergi dairesine değişiklik bildirimi yapın.",
+          "SGK'ya işyeri bildirgesi ya da yazı verin.",
+          "Yeni adres için belediye ruhsatını alın.",
+          "Fatura, sözleşme ve internet sitesindeki adresi güncelleyin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun 11. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Vergi Usul Kanunu 168. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bildirimi geç yaparsam ne olur?",
+        "c": "SGK ve vergi dairesi ceza uygulayabilir. Güncel tutarları ilgili kurumun duyurularından öğrenin."
+      },
+      {
+        "s": "Taşınma sırasında çalışanlar ne olur?",
+        "c": "Çalışanların sigortası kesilmez. Taşınma çalışma koşullarını değiştiriyorsa çalışanla yazılı anlaşın."
+      }
+    ]
+  },
+  {
+    "slug": "isveren-ev-ofiste-sirket",
+    "baslik": "Evinizi şirket adresi olarak kullanabilir misiniz?",
+    "ozet": "Birçok girişimci şirketini ev adresiyle kurar. Bu yazı ev ofisin dikkat edilecek yönlerini anlatır.",
+    "kitle": [
+      "girisimci"
+    ],
+    "etiketler": [
+      "ev ofis",
+      "şirket adresi",
+      "girişimci"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Ev adresiyle şirket kurulur mu?",
+        "paragraflar": [
+          "Evet, birçok iş ev adresiyle başlar. Örneğin yazılım ve danışmanlık işleri böyledir.",
+          "Vergi dairesi işe başlarken adresinizde yoklama yapabilir. Yoklama, adreste gerçekten iş yapıldığının kontrol edilmesidir.",
+          "Bu yüzden adreste tabelanız ya da şirket adınızı gösteren bir işaret olması faydalıdır."
+        ]
+      },
+      {
+        "baslik": "Dikkat edilecekler",
+        "maddeler": [
+          "Kiracıysanız ev sahibinin onayını yazılı alın.",
+          "Site ya da apartman yönetim planına bakın. Bazı yönetim planları ticari kullanımı sınırlar.",
+          "Müşteri kabul edecekseniz belediyeye ruhsat gerekip gerekmediğini sorun.",
+          "Evde çalışan istihdam ederseniz iş güvenliği kurallarını uygulayın.",
+          "Ev giderlerini işle ilgili gider yazmadan önce mali müşavirinize danışın."
+        ]
+      },
+      {
+        "baslik": "Sanal ofis seçeneği",
+        "paragraflar": [
+          "Bazı girişimciler sanal ofis adresi kullanır. Sanal ofis, şirkete yasal adres ve yazışma hizmeti veren yerdir.",
+          "Sanal ofisle çalışırsanız sözleşmeyi ve yoklama koşullarını önceden kontrol edin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vergi Usul Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      },
+      {
+        "ad": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20059207&MevzuatTur=21&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ev adresi şirket kayıtlarında görünür mü?",
+        "c": "Evet, şirket adresi ticaret sicilinde herkese açık olabilir. Bunu kabul etmeden önce düşünün."
+      },
+      {
+        "s": "Sonra ofise taşınabilir miyim?",
+        "c": "Evet, taşınabilirsiniz. Taşınınca ticaret sicili, vergi dairesi ve SGK'ya adres değişikliği bildirin."
+      }
+    ]
+  },
+  {
+    "slug": "isveren-limited-sirkete-ortak-almak",
+    "baslik": "Limited şirkete yeni ortak nasıl alınır?",
+    "ozet": "Limited şirkete ortak almak için pay devri ya da sermaye artırımı yapılır. Bu yazı pay devrinin adımlarını anlatır.",
+    "kitle": [
+      "girisimci",
+      "isveren",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "ortak almak",
+      "pay devri",
+      "limited şirket"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İki yol vardır",
+        "maddeler": [
+          "Pay devri: Mevcut ortak payının bir kısmını yeni ortağa satar ya da devreder.",
+          "Sermaye artırımı: Şirket sermayesini artırır ve yeni pay yeni ortağa verilir."
+        ]
+      },
+      {
+        "baslik": "Pay devrinin kuralları",
+        "paragraflar": [
+          "Pay devri yazılı yapılır. Tarafların imzası noterde onaylanır. Bu kural Türk Ticaret Kanunu 595. maddededir.",
+          "Şirket sözleşmesinde aksi yazmıyorsa ortaklar genel kurulunun onayı gerekir. Devir bu onayla geçerli olur."
+        ]
+      },
+      {
+        "baslik": "Adım adım pay devri",
+        "sirali": true,
+        "maddeler": [
+          "Devredilecek payı ve bedeli ortaklarla konuşun.",
+          "Şirket sözleşmesinde devirle ilgili özel kural olup olmadığına bakın.",
+          "Devir sözleşmesini yazın ve imzaları noterde onaylatın.",
+          "Genel kurul onay kararını alın.",
+          "Pay defterine yeni ortağı yazın.",
+          "Devri ticaret siciline tescil ettirin."
+        ]
+      },
+      {
+        "baslik": "Vergi sonucu",
+        "paragraflar": [
+          "Pay satışı vergi doğurabilir. İşlemden önce bir mali müşavire danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Türk Ticaret Kanunu 595. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Ticaret sicili işlemleri",
+        "url": "https://www.ticaret.gov.tr/ic-ticaret/ticaret-sicili"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Yeni ortak şirketin eski borçlarından sorumlu olur mu?",
+        "c": "Bu konu borcun türüne göre değişir. Vergi ve SGK borçlarında özel kurallar vardır. Bir avukata danışın."
+      },
+      {
+        "s": "Sermaye artırımı mı, pay devri mi daha iyi?",
+        "c": "Şirkete yeni para girecekse genelde sermaye artırımı seçilir. Mevcut ortak çıkıyorsa pay devri seçilir."
+      }
+    ]
+  },
+  {
+    "slug": "isveren-sirket-kapatma-adimlari",
+    "baslik": "Şirket nasıl kapatılır? Tasfiye adımları",
+    "ozet": "Limited şirketi kapatmak için tasfiye yapılır. Bu yazı tasfiyenin temel adımlarını ve SGK tarafını anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "şirket kapatma",
+      "tasfiye",
+      "terk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Tasfiye nedir?",
+        "paragraflar": [
+          "Tasfiye, şirketin işlerini bitirip borçlarını ödediği ve kalan malı dağıttığı süreçtir.",
+          "Tasfiye bitince şirket ticaret sicilinden silinir. Bu sürecin kuralları Türk Ticaret Kanununda yazılıdır."
+        ]
+      },
+      {
+        "baslik": "Temel adımlar",
+        "sirali": true,
+        "maddeler": [
+          "Genel kurulda tasfiye kararı alın ve tasfiye memurunu seçin.",
+          "Kararı ticaret siciline tescil ettirin.",
+          "Vergi dairesine tasfiye kararını bildirin.",
+          "Alacaklıları çağıran ilanı birer hafta arayla üç kez yapın.",
+          "Şirketin alacaklarını toplayın ve borçlarını ödeyin.",
+          "Üçüncü ilandan sonra üç ay geçmeden kalan malı dağıtmayın.",
+          "Tasfiye sonu kararını alın ve sicilden silinmek için başvurun."
+        ]
+      },
+      {
+        "baslik": "Çalışanlar ve SGK",
+        "paragraflar": [
+          "Çalışanların iş sözleşmesi bitince çıkış bildirgesi verilir. Bu bildirge 10 gün içinde verilir.",
+          "Kıdem ve ihbar tazminatı gibi hakları hesaplayın ve ödeyin.",
+          "Son çalışan da çıkınca SGK işyeri dosyasını kapatın."
+        ]
+      },
+      {
+        "baslik": "Ticari defterler",
+        "paragraflar": [
+          "Şirket silinse de defter ve belgelerin saklanması gerekir. Kimin saklayacağını tasfiye sonunda yazılı belirleyin."
+        ]
+      }
+    ],
+    "sss": [
+      {
+        "s": "Borcu olan şirket kapatılabilir mi?",
+        "c": "Borçlar ödenmeden tasfiye tamamlanmaz. Bu durumda bir mali müşavire ya da avukata danışın."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Türk Ticaret Kanunu 541 ve 543. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun 9. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Vergi Usul Kanunu 162. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4"
+      }
+    ]
+  },
+  {
+    "slug": "isveren-mali-musavir-secmek",
+    "baslik": "Mali müşavir seçerken nelere bakmalısınız?",
+    "ozet": "Doğru mali müşavir vergi ve SGK hatalarını önler. Bu yazı seçim için sorulacak soruları listeler.",
+    "kitle": [
+      "isveren",
+      "girisimci"
+    ],
+    "etiketler": [
+      "mali müşavir",
+      "muhasebe",
+      "sözleşme"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Mali müşavir ne yapar?",
+        "paragraflar": [
+          "Serbest muhasebeci mali müşavir, defterlerinizi tutar ve beyannamelerinizi verir. Bu meslek 3568 sayılı Kanunla düzenlenir.",
+          "Birçok mali müşavir bordro ve SGK bildirimlerini de yapar. Bu hizmetin kapsamını önceden konuşun."
+        ]
+      },
+      {
+        "baslik": "Sorulacak sorular",
+        "maddeler": [
+          "Ruhsatı ve oda kaydı var mı?",
+          "Sizin sektörünüzde başka müşterisi var mı?",
+          "Bordro ve SGK işlerini kim yapacak?",
+          "Beyanname sürelerinden kaç gün önce sizden belge istiyor?",
+          "Size hangi raporları, ne sıklıkla gönderecek?",
+          "Acil sorunuz olunca size nasıl ulaşacak?"
+        ]
+      },
+      {
+        "baslik": "Sözleşmede neler olmalı?",
+        "sirali": true,
+        "maddeler": [
+          "Verilecek hizmetleri tek tek yazın.",
+          "Ücreti ve ödeme gününü yazın.",
+          "Belge teslim sürelerini yazın.",
+          "Hata olursa sorumluluğun nasıl paylaşılacağını yazın.",
+          "Sözleşmenin nasıl bitirileceğini yazın."
+        ]
+      },
+      {
+        "baslik": "Siz de sorumlusunuz",
+        "paragraflar": [
+          "Mali müşavirle çalışsanız da bazı sorumluluklar sizde kalır. Örneğin belgeleri zamanında vermek sizin işinizdir.",
+          "Her ay beyannamelerin verildiğini ve ödemelerin yapıldığını kontrol edin. Bunun için tahakkuk fişlerini isteyin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "3568 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3568&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Mali müşaviri değiştirebilir miyim?",
+        "c": "Evet, değiştirebilirsiniz. Sözleşmedeki bitiş koşullarına uyun ve belgelerin teslimini yazılı alın."
+      }
+    ]
+  },
+  {
+    "slug": "isveren-ilk-ayin-takvimi",
+    "baslik": "İşveren olarak ilk ayınızda neleri, ne zaman yaparsınız?",
+    "ozet": "İlk çalışanla birlikte aylık bir takvim başlar. Bu yazı ilk ayın temel işlerini sırayla gösterir.",
+    "kitle": [
+      "isveren",
+      "girisimci"
+    ],
+    "etiketler": [
+      "işveren takvimi",
+      "muhsgk",
+      "ilk ay"
+    ],
+    "bolumler": [
+      {
+        "baslik": "İşe başlamadan önce",
+        "sirali": true,
+        "maddeler": [
+          "İşyeri tescilinin tamamlandığını kontrol edin.",
+          "İş sözleşmesini imzalatın.",
+          "İşe giriş sağlık muayenesini ve iş güvenliği eğitimini tamamlayın.",
+          "İşe giriş bildirgesini SGK'ya verin."
+        ]
+      },
+      {
+        "baslik": "Ay boyunca",
+        "maddeler": [
+          "Çalışanın her gün giriş ve çıkış saatini kaydedin.",
+          "İzin, rapor ve devamsızlık günlerini not edin.",
+          "Fazla çalışma varsa saatleri ayrıca yazın."
+        ]
+      },
+      {
+        "baslik": "Ay sonunda ve sonraki ay",
+        "sirali": true,
+        "maddeler": [
+          "Ücret bordrosunu hazırlayın.",
+          "Ücreti ödeyin ve çalışana ücret hesap pusulası verin.",
+          "Muhtasar ve prim hizmet beyannamesini verin. Bu beyanname genelde izleyen ayın 26. günü akşamına kadar verilir.",
+          "Vergi ve SGK primlerini süresinde ödeyin."
+        ]
+      },
+      {
+        "baslik": "Süreler değişebilir",
+        "paragraflar": [
+          "Beyanname son günü bayram ya da tatile denk gelirse uzatılabilir. Güncel süreleri Gelir İdaresi duyurularından takip edin."
+        ]
+      },
+      {
+        "baslik": "Takvimi düzenli tutun",
+        "paragraflar": [
+          "Bütün tarihleri tek bir takvime yazın. Örneğin ücret günü, beyanname günü ve ödeme gününü işaretleyin."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "4857 sayılı İş Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "5510 sayılı Kanun",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Gelir İdaresi Başkanlığı",
+        "url": "https://www.gib.gov.tr"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Ücreti ne zaman ödemeliyim?",
+        "c": "Ücret en geç ayda bir ödenir. Ödeme gününü iş sözleşmesine yazın."
+      },
+      {
+        "s": "Bildirimleri kim yapar?",
+        "c": "Bildirimler işverenin sorumluluğundadır. Bu işi mali müşavir sizin adınıza yapabilir."
+      }
+    ]
+  },
+  {
+    "slug": "isveren-hangi-belgeleri-saklamali",
+    "baslik": "İşveren hangi belgeleri, kaç yıl saklamalı?",
+    "ozet": "SGK denetiminde işyeri kayıtlarını göstermeniz gerekir. Bu yazı saklama süresini ve belge listesini verir.",
+    "kitle": [
+      "isveren",
+      "ik",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "belge saklama",
+      "özlük dosyası",
+      "sgk denetimi"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Saklama süresi",
+        "paragraflar": [
+          "İşverenler işyeri defter, kayıt ve belgelerini 10 yıl saklar. Süre, belgenin ait olduğu yılı izleyen yılın başından başlar.",
+          "SGK denetim elemanı isterse belgeleri 15 gün içinde gösterirsiniz. Bu kurallar 5510 sayılı Kanun 86. maddededir."
+        ]
+      },
+      {
+        "baslik": "Saklanacak başlıca belgeler",
+        "maddeler": [
+          "İş sözleşmeleri ve ekleri.",
+          "Ücret bordroları ve ücret hesap pusulaları.",
+          "Puantaj kayıtları ve fazla çalışma onayları.",
+          "İzin belgeleri ve yıllık izin kayıtları.",
+          "Sağlık raporları ve eksik gün belgeleri.",
+          "İş güvenliği eğitim kayıtları.",
+          "İşe giriş ve çıkış bildirgeleri."
+        ]
+      },
+      {
+        "baslik": "Düzenli saklama için",
+        "sirali": true,
+        "maddeler": [
+          "Her çalışan için ayrı bir dosya açın.",
+          "Aylık belgeleri ay adıyla klasörleyin.",
+          "Elektronik kopyaları yedekleyin.",
+          "Kişisel verileri yalnız yetkili kişilerin görmesini sağlayın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun 86. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Kişisel Verileri Koruma Kurumu",
+        "url": "https://www.kvkk.gov.tr"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Elektronik kopya yeterli mi?",
+        "c": "Bazı belgelerin ıslak imzalı aslı gerekebilir. Örneğin iş sözleşmesinin aslını saklayın."
+      },
+      {
+        "s": "Çalışan ayrılınca belgeleri silebilir miyim?",
+        "c": "Hayır, saklama süresi dolmadan silmeyin. Süre dolunca kişisel verileri güvenli biçimde yok edin."
+      }
+    ]
+  },
+  {
+    "slug": "isveren-is-sagligi-guvenligi-ilk-adimlar",
+    "baslik": "Yeni işveren iş sağlığı ve güvenliği için ne yapmalı?",
+    "ozet": "Tek çalışanınız olsa da iş sağlığı ve güvenliği kuralları geçerlidir. Bu yazı ilk adımları sırayla anlatır.",
+    "kitle": [
+      "isveren",
+      "girisimci"
+    ],
+    "etiketler": [
+      "iş sağlığı ve güvenliği",
+      "risk değerlendirmesi",
+      "6331"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Kural kimi kapsar?",
+        "paragraflar": [
+          "6331 sayılı İş Sağlığı ve Güvenliği Kanunu çalışan sayısına bakmaz. Tek çalışanı olan işveren de bu kurallara uyar.",
+          "Yükümlülükler işyerinin tehlike sınıfına göre değişir. Tehlike sınıfları az tehlikeli, tehlikeli ve çok tehlikelidir."
+        ]
+      },
+      {
+        "baslik": "İlk adımlar",
+        "sirali": true,
+        "maddeler": [
+          "İşyerinizin tehlike sınıfını öğrenin.",
+          "İş güvenliği uzmanı ve işyeri hekimi görevlendirin. Bu hizmeti ortak sağlık ve güvenlik biriminden de alabilirsiniz.",
+          "Risk değerlendirmesini yapın ya da yaptırın.",
+          "Acil durum planını hazırlayın.",
+          "Çalışanlara işe başlamadan önce eğitim verin.",
+          "İşe giriş sağlık muayenesini yaptırın."
+        ]
+      },
+      {
+        "baslik": "Maliyet kime aittir?",
+        "paragraflar": [
+          "Sağlık gözetiminin maliyetini işveren karşılar. Bu maliyet çalışana yansıtılamaz.",
+          "Çalışanlara verilen koruyucu donanım da işverenin yükümlülüğüdür."
+        ]
+      },
+      {
+        "baslik": "Kayıt tutun",
+        "paragraflar": [
+          "Yaptığınız her işi belgeleyin. Örneğin risk değerlendirmesi raporunu ve eğitim katılım listesini saklayın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "Çalışma ve Sosyal Güvenlik Bakanlığı",
+        "url": "https://www.csgb.gov.tr"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Tehlike sınıfımı nereden öğrenirim?",
+        "c": "Tehlike sınıfı işyerinizin faaliyet koduna göre belirlenir. Kodunuzu SGK işyeri kaydınızda görebilirsiniz."
+      },
+      {
+        "s": "Eğitimi kim verir?",
+        "c": "Eğitimi genelde iş güvenliği uzmanı ve işyeri hekimi verir. Eğitim kayıtlarını çalışanın dosyasında saklayın."
+      }
+    ]
+  },
+  {
+    "slug": "isveren-isyeri-devri-sgk-bildirimi",
+    "baslik": "İşyerini devralırsanız SGK'ya ne zaman bildirirsiniz?",
+    "ozet": "İşyeri devri ya da miras yoluyla geçişte SGK'ya işyeri bildirgesi verilir. Bu yazı süreleri anlatır.",
+    "kitle": [
+      "isveren",
+      "mali-musavir"
+    ],
+    "etiketler": [
+      "işyeri devri",
+      "işyeri bildirgesi",
+      "sgk"
+    ],
+    "bolumler": [
+      {
+        "baslik": "Devirde ne olur?",
+        "paragraflar": [
+          "İşyeri başka bir işverene devredilebilir. Bu durumda yeni işveren SGK'ya işyeri bildirgesi verir.",
+          "Bildirge, yeni işverenin işyerini devraldığı tarihten sonraki 10 gün içinde verilir.",
+          "Çalışanların sigorta hak ve yükümlülükleri devam eder."
+        ]
+      },
+      {
+        "baslik": "Miras yoluyla geçiş",
+        "paragraflar": [
+          "İşveren ölürse işyeri mirasçılara geçer. Mirasçılar işyeri bildirgesini ölüm tarihinden sonra en geç üç ay içinde verir."
+        ]
+      },
+      {
+        "baslik": "Devralan işveren için kontrol listesi",
+        "sirali": true,
+        "maddeler": [
+          "Devir sözleşmesini yazılı yapın.",
+          "Eski işverenin SGK prim borcu olup olmadığını öğrenin.",
+          "Çalışanların kıdem sürelerini ve izin haklarını listeleyin.",
+          "İşyeri bildirgesini 10 gün içinde verin.",
+          "Vergi dairesine gerekli bildirimi yapın."
+        ]
+      },
+      {
+        "baslik": "Çalışanların hakları",
+        "paragraflar": [
+          "İş Kanunu 6. madde işyeri devrini düzenler. Devirde iş sözleşmeleri yeni işverene geçer. Ayrıntı için bir iş hukuku avukatına danışın."
+        ]
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "5510 sayılı Kanun 11. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+      },
+      {
+        "ad": "4857 sayılı İş Kanunu 6. madde",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+      }
+    ],
+    "sss": [
+      {
+        "s": "Bildirgeyi geç verirsem ne olur?",
+        "c": "SGK idari para cezası uygulayabilir. Güncel tutarı SGK duyurularından öğrenin."
+      },
+      {
+        "s": "Çalışanlar için yeni işe giriş bildirgesi gerekir mi?",
+        "c": "Uygulama devrin türüne göre değişir. SGK il müdürlüğüne ya da bir mali müşavire danışın."
+      }
+    ]
+  }
+]

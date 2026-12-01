@@ -1,0 +1,162 @@
+---
+import Taban from '../../layouts/Taban.astro';
+import Ikon from '../../components/Ikon.astro';
+import IcerikGovde from '../../components/IcerikGovde.astro';
+import CtaBandi from '../../components/CtaBandi.astro';
+import '../../styles/yazi.css';
+import { blogYazilari, blogKategoriAdi, kitleAdi, stokGorsel, stokBilgisi, gorselDosyasi, ilgiliYazilar, yaziyaUygunMaddeler, guncelleme, type BlogYazisi } from '../../lib/icerik';
+import { blogKategoriListesi } from '../../lib/kartlar';
+import { y } from '../../lib/yol';
+
+export function getStaticPaths() {
+  return blogYazilari.map((b) => ({ params: { slug: b.slug }, props: { yazi: b } }));
+}
+const { yazi } = Astro.props as { yazi: BlogYazisi };
+const katAdi = blogKategoriAdi(yazi.kategori);
+const ilgili = ilgiliYazilar(yazi);
+const terimler = yaziyaUygunMaddeler(yazi);
+const gorselBilgi = stokBilgisi(yazi.kategori, yazi.gorselNo);
+const site = new URL(import.meta.env.BASE_URL, Astro.site);
+const adres = new URL(yazi.yol.slice(1), site).href;
+const veri = [
+  {
+    '@context': 'https://schema.org', '@type': 'Article', headline: yazi.baslik, description: yazi.ozet,
+    image: new URL(`gorsel/stok/${gorselDosyasi(yazi.kategori, yazi.gorselNo)}.jpg`, site).href, dateModified: guncelleme.iso, inLanguage: 'tr-TR',
+    author: { '@type': 'Organization', name: 'Segika' }, publisher: { '@type': 'Organization', name: 'Segika' }, mainEntityOfPage: adres,
+    articleSection: katAdi, keywords: yazi.etiketler.join(', '), wordCount: yazi.kelime,
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: site.href },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: new URL('blog/', site).href },
+      { '@type': 'ListItem', position: 3, name: katAdi, item: new URL(`blog/kategori/${yazi.kategori}/`, site).href },
+      { '@type': 'ListItem', position: 4, name: yazi.baslik, item: adres },
+    ],
+  },
+  ...(yazi.sss?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: yazi.sss.map((q) => ({ '@type': 'Question', name: q.s, acceptedAnswer: { '@type': 'Answer', text: q.c } })) }] : []),
+];
+---
+<Taban baslik={yazi.baslik} aciklama={yazi.ozet}>
+  <article class="tb">
+    <header class="tb__bas">
+      <div class="kap">
+        <nav class="tb__yol" aria-label="Sayfa yolu">
+          <ol>
+            <li><a href={y('/')}>Ana sayfa</a></li>
+            <li><a href={y('/blog/')}>Blog</a></li>
+            <li><a href={y(`/blog/kategori/${yazi.kategori}/`)}>{katAdi}</a></li>
+          </ol>
+        </nav>
+        <h1>{yazi.baslik}</h1>
+        <p class="tb__ozet">{yazi.ozet}</p>
+        <ul class="tb__bilgi">
+          <li><Ikon ad="saat" boyut={18} />{yazi.dakika} dakikalık okuma</li>
+          <li>Güncelleme: <time datetime={guncelleme.iso}>{guncelleme.metin}</time></li>
+          <li>Kimin için: {yazi.kitle.map(kitleAdi).join(', ')}</li>
+        </ul>
+        <figure class="tb__gorsel">
+          <img src={stokGorsel(yazi.kategori, false, yazi.gorselNo)} alt="" width="1200" height="675" fetchpriority="high" />
+          {gorselBilgi && <figcaption>Görsel: {gorselBilgi.yazar ?? gorselBilgi.kaynak}, <a href={gorselBilgi.sayfa} rel="noopener" target="_blank">{gorselBilgi.kaynak}</a>, CC0.</figcaption>}
+        </figure>
+      </div>
+    </header>
+
+    <div class="kap tb__duzen">
+      <aside class="tb__yan" aria-label="Yazının bölümleri">
+        <nav class="tb__icindekiler">
+          <p class="tb__yan-baslik">Bu yazıda</p>
+          <ol>
+            {yazi.bolumler.map((b, i) => <li><a href={`#bolum-${i + 1}`}>{b.baslik}</a></li>)}
+            {yazi.sss?.length ? <li><a href="#bolum-sss">Sık sorulan sorular</a></li> : null}
+            <li><a href="#bolum-kaynak">Kaynaklar</a></li>
+          </ol>
+        </nav>
+      </aside>
+      <div class="tb__govde">
+        <IcerikGovde bolumler={yazi.bolumler} sss={yazi.sss} kaynaklar={yazi.kaynaklar} ad={yazi.slug} />
+        <ul class="tb__etiketler" aria-label="Etiketler">
+          {yazi.etiketler.map((e) => <li><a href={y(`/blog/tum-yazilar/?q=${encodeURIComponent(e)}`)}>{e}</a></li>)}
+        </ul>
+        {terimler.length > 0 && (
+          <section class="tb__terim" aria-labelledby="terim-baslik">
+            <h2 id="terim-baslik">Wiki’de bu terimler</h2>
+            <ul>{terimler.map((w) => <li><a href={y(w.yol)}>{w.terim}</a></li>)}</ul>
+          </section>
+        )}
+      </div>
+    </div>
+  </article>
+
+  {ilgili.length > 0 && (
+    <section class="bolum" aria-labelledby="ilgili-baslik">
+      <div class="kap">
+        <h2 id="ilgili-baslik">Bunları da okuyun</h2>
+        <ul class="tb__ilgili">
+          {ilgili.map((b) => (
+            <li>
+              <img src={stokGorsel(b.kategori, true, b.gorselNo)} alt="" width="640" height="360" loading="lazy" decoding="async" />
+              <div>
+                <p class="tb__ilgili-kat">{blogKategoriAdi(b.kategori)}</p>
+                <h3><a href={y(b.yol)}>{b.baslik}</a></h3>
+                <p>{b.ozet}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <nav class="tb__kategoriler" aria-label="Blog kategorileri">
+          {blogKategoriListesi().map((k) => <a href={y(k.yol)} aria-current={k.kod === yazi.kategori ? 'page' : undefined}>{k.ad}</a>)}
+        </nav>
+      </div>
+    </section>
+  )}
+
+  <section class="bolum bolum--sik"><div class="kap"><CtaBandi baslik="SGK işlerini Segika kendiliğinden yapsın." metin="Teşvik hesabı, sağlık raporu onayı ve bildirimler tek panelde. Ücretsiz deneyin." /></div></section>
+  <script type="application/ld+json" set:html={JSON.stringify(veri)} />
+</Taban>
+
+<style>
+  .tb__bas { padding-block: var(--b-5) var(--b-6); background: radial-gradient(90% 90% at 100% 0%, var(--renk-nane) 0%, transparent 55%), var(--renk-zemin); }
+  .tb__yol ol { list-style: none; margin: 0 0 var(--b-5); padding: 0; display: flex; flex-wrap: wrap; gap: var(--b-1) var(--b-2); font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+  .tb__yol li + li::before { content: '/'; margin-right: var(--b-2); opacity: 0.6; }
+  .tb__yol a { color: inherit; }
+  .tb h1 { font-size: clamp(2rem, 1.4rem + 2.8vw, 3.5rem); max-width: 50rem; }
+  .tb__ozet { font-size: var(--boy-buyuk); color: var(--renk-soluk); max-width: 46rem; }
+  .tb__bilgi { list-style: none; margin: var(--b-4) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--b-2) var(--b-5); color: var(--renk-soluk); font-size: var(--boy-kucuk); }
+  .tb__bilgi li { display: inline-flex; align-items: center; gap: var(--b-2); }
+  .tb__gorsel { margin: var(--b-6) 0 0; max-width: 60rem; }
+  .tb__gorsel img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--r-panel); }
+  .tb__gorsel figcaption { margin-top: var(--b-2); font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+
+  .tb__duzen { display: grid; gap: var(--b-6); padding-block: var(--b-6) var(--b-8); }
+  @media (min-width: 64rem) { .tb__duzen { grid-template-columns: 16rem minmax(0, 1fr); gap: var(--b-8); } .tb__yan { order: 0; } }
+  .tb__govde { min-width: 0; }
+  .tb__icindekiler { padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  @media (min-width: 64rem) { .tb__icindekiler { position: sticky; top: 6rem; } }
+  .tb__yan-baslik { margin: 0 0 var(--b-3); font-weight: 600; font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+  .tb__icindekiler ol { margin: 0; padding-left: 1.25rem; display: grid; gap: var(--b-2); font-size: var(--boy-govde); }
+  .tb__icindekiler a { color: var(--renk-murekkep); }
+  .tb__icindekiler a:hover { color: var(--renk-yesil-koyu); }
+
+  .tb__etiketler { list-style: none; margin: var(--b-6) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--b-2); }
+  .tb__etiketler a { display: inline-flex; align-items: center; min-height: var(--dokunma); padding: var(--b-2) var(--b-3); border-radius: var(--r-control); background: var(--renk-yuzey-2); color: var(--renk-murekkep); text-decoration: none; font-size: var(--boy-kucuk); transition: background-color var(--sure-kisa) var(--egri); }
+  .tb__etiketler a:hover { background: var(--renk-nane); }
+  .tb__terim { margin-top: var(--b-6); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-nane); }
+  .tb__terim h2 { margin: 0 0 var(--b-3); font-size: var(--boy-orta); }
+  .tb__terim ul { margin: 0; padding-left: 1.25rem; display: grid; gap: var(--b-2); }
+
+  .tb__ilgili { list-style: none; margin: var(--b-5) 0 0; padding: 0; display: grid; gap: var(--b-4); }
+  @media (min-width: 48rem) { .tb__ilgili { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .tb__ilgili li { position: relative; overflow: hidden; border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); transition: box-shadow var(--sure-orta) var(--egri); }
+  .tb__ilgili li:hover { box-shadow: var(--golge-2); }
+  .tb__ilgili img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+  .tb__ilgili div { padding: var(--b-4) var(--b-5) var(--b-5); }
+  .tb__ilgili-kat { margin: 0 0 var(--b-2); font-size: var(--boy-kucuk); font-weight: 600; color: var(--renk-turkuaz-koyu); }
+  .tb__ilgili h3 { margin: 0 0 var(--b-2); font-size: var(--boy-orta); }
+  .tb__ilgili h3 a { color: var(--renk-murekkep); text-decoration: none; }
+  .tb__ilgili h3 a::after { content: ''; position: absolute; inset: 0; }
+  .tb__ilgili p { margin: 0; color: var(--renk-soluk); }
+  .tb__kategoriler { display: flex; flex-wrap: wrap; gap: var(--b-2); margin-top: var(--b-6); }
+  .tb__kategoriler a { display: inline-flex; align-items: center; min-height: var(--dokunma); padding: var(--b-2) var(--b-4); border-radius: var(--r-control); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: inset 0 0 0 1px var(--renk-cizgi); transition: box-shadow var(--sure-kisa) var(--egri), background-color var(--sure-kisa) var(--egri); }
+  .tb__kategoriler a:hover { box-shadow: inset 0 0 0 1px var(--renk-turkuaz); }
+  .tb__kategoriler a[aria-current='page'] { background: var(--renk-gece); color: var(--renk-gece-yazi); box-shadow: none; }
+</style>
