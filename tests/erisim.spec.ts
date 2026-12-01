@@ -254,3 +254,36 @@ test('kutulardaki yazı sığar ve kenara yapışmaz', async ({ page }, info) =>
     expect(sorunlar, `/${s}`).toEqual([]);
   }
 });
+
+// Düğme yazısı normal ve üzerine gelinmiş hâlde okunur kalır (WCAG AA 4,5:1).
+test('düğmelerin yazı kontrastı normal ve hover hâlinde yeterlidir', async ({ page }, info) => {
+  test.skip(info.project.name !== 'chromium-masaustu', 'Fareyle ölçülür.');
+  const olc = () => page.evaluate(() => {
+    const parca = (c: string) => (c.match(/[\d.]+/g) ?? []).map(Number);
+    const L = ([r, g, b]: number[]) => { const f = (v: number) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
+    const zemin = (e: Element | null): number[] => { for (let x = e; x; x = x.parentElement) { const p = parca(getComputedStyle(x).backgroundColor); if (p.length === 3 || (p.length === 4 && p[3] > 0.5)) return p.slice(0, 3); } return [255, 255, 255]; };
+    const e = document.querySelector('[data-olc]')!;
+    const y = parca(getComputedStyle(e).color).slice(0, 3), z = zemin(e);
+    const [a, b] = [L(y), L(z)].sort((m, n) => n - m);
+    return (a + 0.05) / (b + 0.05);
+  });
+  for (const s of ['', 'is-ortakligi/', 'program-ozellikleri/fiyatlandirma/', 'kampanya/tesvik/']) {
+    await page.goto(s);
+    const sayi = await page.locator('main .dugme, footer .dugme').count();
+    for (let i = 0; i < sayi; i++) {
+      const d = page.locator('main .dugme, footer .dugme').nth(i);
+      if (!(await d.isVisible())) continue;
+      await d.evaluate((e) => { document.querySelectorAll('[data-olc]').forEach((x) => x.removeAttribute('data-olc')); e.setAttribute('data-olc', ''); });
+      await page.mouse.move(0, 0);
+      await d.scrollIntoViewIfNeeded();
+      await page.waitForTimeout(250);
+      const normal = await olc();
+      await d.hover();
+      await page.waitForTimeout(400);
+      const ustunde = await olc();
+      const ad = `/${s} ${(await d.innerText()).trim()}`;
+      expect(normal, `${ad} normal`).toBeGreaterThanOrEqual(4.5);
+      expect(ustunde, `${ad} hover`).toBeGreaterThanOrEqual(4.5);
+    }
+  }
+});

@@ -48,17 +48,17 @@
   --renk-hata: #b3261e;
 
   /* Vurgu rengi: yavaş hareket eden bulut. Segika yeşili zemindir ve en çok görünür.
-     Bulutlar sarıya yakın yeşil, turkuaz-mavi ve mordur. Kırmızı, pembe, magenta ve turuncu yoktur.
-     Her renk ölçüldü: açık zeminde en düşük 4,84:1, koyu zeminde en düşük 5,28:1 (WCAG AA).
+     Bulutlar yalnız turkuaz, mavi ve laciverttir. Mor, kırmızı, pembe, magenta, turuncu ve sarı yoktur.
+     Her renk ölçüldü: açık zeminlerde en düşük 4,56:1, koyu zeminde en düşük 5,96:1 (WCAG AA).
      Ölçüm betiği: scripts/gecis-kontrast.mjs */
   --bulut-zemin-acik: #146f39;
-  --bulut-1-acik: #437208;
+  --bulut-1-acik: #0b6f6c;
   --bulut-2-acik: #1a55a8;
-  --bulut-3-acik: #6a3fb0;
+  --bulut-3-acik: #1e3a8a;
   --bulut-zemin-koyu: #5fd38d;
-  --bulut-1-koyu: #c6f06a;
+  --bulut-1-koyu: #6fdcd6;
   --bulut-2-koyu: #8cc3ff;
-  --bulut-3-koyu: #c8a8ff;
+  --bulut-3-koyu: #8fb0ea;
   --sure-bulut: 14s;
 
   /* Çizgi */

@@ -185,6 +185,6 @@ Simge rengi `--renk-turkuaz-koyu` tokenıdır. Bu renk beyaz zeminde 5,99:1 kont
 ## 13. Vurgu rengi ve alt bilgi kararları
 
 1. Gökkuşağı geçişi kaldırıldı. Kullanıcı 1 Aralık 2026 Salı günü kırmızı, pembe, magenta ve turuncu tonları istemedi.
-2. Vurgu kelimesinin içinde renk bulutları yavaşça kayar. Zemin Segika yeşilidir. Bulutlar sarıya yakın yeşil, mavi ve mordur.
-3. Bütün renkler ve karışımları ölçüldü. Açık zeminde en düşük oran 4,84:1, koyu zeminde 6,42:1 çıktı.
+2. Vurgu kelimesinin içinde renk bulutları yavaşça kayar. Zemin Segika yeşilidir. Bulutlar turkuaz, mavi ve laciverttir. Mor ve sarıya yakın yeşil de kullanıcı isteğiyle çıkarıldı.
+3. Bütün renkler ve karışımları ölçüldü. Sonuçlar `scripts/gecis-kontrast.mjs` betiğindedir.
 4. Alt bilgideki yasal bağlantı kabının zemini %35 siyahtır. Segika yeşili bu zeminde 7,24:1 kontrast verir.

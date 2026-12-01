@@ -9,7 +9,7 @@ const enDusuk = (renkler, zeminler) => {
   for (const a of renkler) for (const b of renkler) for (let t = 0; t <= 1; t += 0.05) for (const z of zeminler) min = Math.min(min, k(karis(a, b, t), z));
   return min.toFixed(2);
 };
-const acik = ['#146f39', '#437208', '#1a55a8', '#6a3fb0'];
-const koyu = ['#5fd38d', '#c6f06a', '#8cc3ff', '#c8a8ff'];
-console.log('açık zemin en düşük', enDusuk(acik, ['#ffffff', '#f5f7f5', '#d7f2e1']));
+const acik = ['#146f39', '#0b6f6c', '#1a55a8', '#1e3a8a'];
+const koyu = ['#5fd38d', '#6fdcd6', '#8cc3ff', '#8fb0ea'];
+console.log('açık zemin en düşük', enDusuk(acik, ['#ffffff', '#f5f7f5', '#d7f2e1', '#d6e6f1', '#dbefc4', '#dde2da']));
 console.log('koyu zemin en düşük', enDusuk(koyu, ['#10272a', '#183538', '#000000']));

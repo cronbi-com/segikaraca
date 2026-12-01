@@ -103,9 +103,9 @@ main > section.bolum:not(.bolum--gece):nth-child(4n + 4) { background: var(--ton
 .gecis-yazi {
   --z: var(--bulut-zemin-acik); --b1: var(--bulut-1-acik); --b2: var(--bulut-2-acik); --b3: var(--bulut-3-acik);
   background:
-    radial-gradient(closest-side, var(--b1), transparent) 0% 30% / 55% 170% no-repeat,
-    radial-gradient(closest-side, var(--b2), transparent) 100% 70% / 50% 160% no-repeat,
-    radial-gradient(closest-side, var(--b3), transparent) 50% 50% / 40% 150% no-repeat,
+    radial-gradient(closest-side, var(--b1), transparent) 0% 30% / 45% 150% no-repeat,
+    radial-gradient(closest-side, var(--b2), transparent) 100% 70% / 40% 140% no-repeat,
+    radial-gradient(closest-side, var(--b3), transparent) 50% 50% / 32% 130% no-repeat,
     var(--z);
   -webkit-background-clip: text; background-clip: text; color: transparent;
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
@@ -134,7 +134,9 @@ main > section.bolum:not(.bolum--gece):nth-child(4n + 4) { background: var(--ton
   text-decoration: none; cursor: pointer;
   transition: background-color var(--sure-kisa) var(--egri), color var(--sure-kisa) var(--egri), transform var(--sure-kisa) var(--egri), box-shadow var(--sure-kisa) var(--egri);
 }
-.dugme:hover { color: var(--d-yazi); transform: translateY(-1px); box-shadow: var(--golge-2); }
+.dugme:hover { transform: translateY(-1px); box-shadow: var(--golge-2); }
+/* Düğme yazısı her bağlamda kendi tokenını kullanır. Koyu bölümün bağlantı rengi düğmeyi ezmez. */
+.dugme, .dugme:hover, .dugme:active, .dugme:visited { color: var(--d-yazi) !important; }
 .dugme:active { transform: translateY(0); box-shadow: none; }
 .dugme svg { width: 1.1em; height: 1.1em; transition: transform var(--sure-kisa) var(--egri); }
 .dugme:hover svg { transform: translateX(3px); }
