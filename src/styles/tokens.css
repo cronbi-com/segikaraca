@@ -114,6 +114,7 @@
   --sure-uzun: 560ms;
   --sure-sira: 90ms; /* sıralı girişte her öğenin gecikmesi */
   --sure-dongu: 6s;
+  --sure-sayac: 1400ms; /* sayı sayacının süresi */
   --sure-kayan: 48s;
   /* Logo dalgası: her 2,4 saniyede bir yayılır. Yazının dalgası noktanınkinden soluktur. */
   --dalga-sure: 2400ms;

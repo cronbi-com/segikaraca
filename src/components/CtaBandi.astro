@@ -4,12 +4,12 @@ import CizgiSekil from './CizgiSekil.astro';
 import { uygulama, iletisim } from '../data/site';
 import { y } from '../lib/yol';
 interface Props { baslik?: string; metin?: string }
-const { baslik = 'SGK işlerinizi bu ay Segika’ya bırakın.', metin = 'Hesabınızı açın ve programı deneyin. Kapsam ve fiyat için ekibimizle görüşün.' } = Astro.props;
+const { baslik = 'Bu ayın teşvikini kaçırmayın.', metin = 'Hesabınızı bugün açın. Kapsam ve fiyat için ekibimizle görüşün.' } = Astro.props;
 ---
 <section class="cta bolum--gece kenar-canli" aria-labelledby="cta-baslik">
   <div class="cta__cizim" aria-hidden="true"><CizgiSekil tur="gunes" boyut={160} /></div>
   <div class="cta__metin">
-    <h2 id="cta-baslik" set:html={baslik.replace(/(kendiliğinden|bu ay|Segika)/, '<span class="gecis-yazi">$1</span>')} />
+    <h2 id="cta-baslik" set:html={baslik.replace(/(kaçırmayın|kendiliğinden|Segika)/, '<span class="gecis-yazi gecis-kayan">$1</span>')} />
     <p>{metin}</p>
   </div>
   <div class="dugme-sira">

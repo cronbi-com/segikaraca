@@ -173,3 +173,25 @@ html[data-js] .belir { transition: opacity var(--sure-uzun) var(--egri), transfo
 
 /* Hareketi durdur düğmesi bütün döngülü hareketi durdurur. */
 html[data-hareketsiz] *, html[data-hareketsiz] *::before, html[data-hareketsiz] *::after { animation-play-state: paused !important; }
+
+/* Yazı hareketleri. Tetikleyici: src/scripts/yazi-hareket.ts. Hareket azaltılınca son hâl hemen görünür. */
+/* Kelime kelime belirme: başlık görününce kelimeler sırayla gelir. */
+.kelime-belir .kb { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  html[data-js] .kelime-belir:not(.yh--gorundu) .kb { opacity: 0; transform: translateY(0.4em); }
+  html[data-js] .kelime-belir .kb { transition: opacity var(--sure-uzun) var(--egri), transform var(--sure-uzun) var(--egri); transition-delay: calc(var(--i) * var(--sure-sira)); }
+}
+/* Vurgu kelimesinin altına çizgi çizilir. Çizgi metin dekorasyonu değil, arka plan katmanıdır. */
+.cizgi-vurgu { background-image: linear-gradient(var(--renk-yesil), var(--renk-yesil)); background-repeat: no-repeat; background-position: 0 92%; background-size: 100% 0.12em; padding-bottom: 0.04em; }
+@media (prefers-reduced-motion: no-preference) {
+  html[data-js] .cizgi-vurgu { transition: background-size var(--sure-uzun) var(--egri); transition-delay: var(--sure-orta); }
+  html[data-js] .cizgi-vurgu:not(.yh--gorundu) { background-size: 0% 0.12em; }
+}
+/* Renk geçişi kelimenin üstünde ileri geri kayar. */
+.gecis-kayan { background-size: 220% 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .gecis-kayan { animation: gecis-kay var(--sure-dongu) var(--egri) infinite alternate; }
+}
+@keyframes gecis-kay { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
+/* Sayı sayacı: sayan kopya görünür, gerçek değer ekran okuyucuya kalır. */
+.sayac__gercek { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

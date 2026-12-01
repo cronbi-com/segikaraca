@@ -48,7 +48,7 @@ const { baslik, satirlar, menu = ['Teşvik', 'Vizite', 'Kimlik', 'İŞKUR', 'Ara
   .panel__satirlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
   .panel__satir { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr) auto; gap: var(--b-3); align-items: center; padding: var(--b-2); background: var(--renk-zemin); border-radius: var(--r-surface); /* baş harf 5 + boşluk 8 */ }
   .panel__bas { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: var(--r-control); background: var(--renk-gece); color: var(--renk-gece-yazi); font-family: var(--yazi-es); font-size: var(--boy-kucuk); font-weight: 600; }
-  .panel__metin { display: grid; min-width: 0; }
+  .panel__metin { display: grid; gap: 2px; min-width: 0; line-height: 1.35; }
   .panel__metin strong { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .panel__metin small { color: var(--renk-soluk); font-size: var(--boy-kucuk); }
   @media (min-width: 40rem) { .panel__govde { grid-template-columns: 8.5rem 1fr; } .panel__menu { display: block; } }

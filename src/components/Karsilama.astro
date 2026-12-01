@@ -41,7 +41,7 @@ const p = Astro.props;
     <div class="kap ks__ic">
       <div class="ks__metin">
         <p class="ust-etiket">{p.ust}</p>
-        <h1>{p.vurgu.split('|')[0]}<span class="gecis-yazi">{p.vurgu.split('|')[1]}</span>{p.vurgu.split('|')[2]}</h1>
+        <h1>{p.vurgu.split('|')[0]}<span class="gecis-yazi cizgi-vurgu">{p.vurgu.split('|')[1]}</span>{p.vurgu.split('|')[2]}</h1>
         <p class="ks__giris">{p.giris}</p>
         <ul class="tik-liste ks__maddeler">{p.maddeler.map((m) => <li>{m}</li>)}</ul>
         <div class="ks__panel"><YoneticiPaneli baslik={p.panelBaslik} satirlar={p.satirlar} /></div>

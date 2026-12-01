@@ -13,6 +13,8 @@ import FiyatHesabi from '../components/FiyatHesabi.astro';
 import DanismanlikKartlari from '../components/DanismanlikKartlari.astro';
 import Sss from '../components/Sss.astro';
 import CtaBandi from '../components/CtaBandi.astro';
+import DonenKelime from '../components/DonenKelime.astro';
+import KelimeBaslik from '../components/KelimeBaslik.astro';
 import { urunler } from '../data/urunler';
 import { uygulama, iletisim } from '../data/site';
 import { genelSss } from '../data/sss';
@@ -28,8 +30,8 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap kh__ic">
       <div class="kh__metin">
         <p class="ust-etiket">SGK teşvik ve otomasyon yazılımı</p>
-        <h1>SGK işleri <span class="gecis-yazi">kendiliğinden</span> yürür.</h1>
-        <p class="kh__giris">Segika teşvik hesabını dakikalar içinde yapar. Sağlık raporu, kimlik ve İŞKUR bildirimlerini sizin yerinize yürütür.</p>
+        <h1><DonenKelime kelimeler={['Teşviki', 'Sağlık raporunu', 'Kimlik bildirimini', 'İŞKUR çizelgesini']} sonra=" bir daha kaçırmayın." tam="Teşviki, sağlık raporunu, kimlik bildirimini ve İŞKUR çizelgesini bir daha kaçırmayın." /></h1>
+        <p class="kh__giris">Kaçan teşvik, fazladan ödenen primdir. Segika teşviki her çalışan için dakikalar içinde hesaplar. Bildirimleri sizin yerinize gönderir.</p>
         <div class="dugme-sira">
           <a class="dugme dugme--ana dugme--buyuk" href={uygulama.kayit}>Ücretsiz deneyin<Ikon ad="ok" /></a>
           <a class="dugme dugme--ikincil dugme--buyuk" href={y('/iletisim/#form')}>Sizi arayalım</a>
@@ -59,7 +61,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap">
       <div class="bolum-baslik">
         <p class="ust-etiket">Tek panel, yedi ürün</p>
-        <h2 id="urun-baslik">Hangi işi <span class="gecis-yazi">kolaylaştırmak</span> istiyorsunuz?</h2>
+        <KelimeBaslik id="urun-baslik" metin="Hangi iş size *her* ay saat kaybettiriyor?" />
         <p>Bir ürün seçin. Ekranda örnek veriyle nasıl çalıştığını görün.</p>
       </div>
       <UrunSekmeleri />
@@ -70,7 +72,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap">
       <div class="bolum-baslik">
         <p class="ust-etiket">Nasıl çalışır</p>
-        <h2 id="nasil-baslik">Üç adımda sonuç.</h2>
+        <h2 id="nasil-baslik">Üç adımda iş <span class="gecis-yazi">biter</span>.</h2>
       </div>
       <AdimBantlari adimlar={[
         { baslik: 'Verileriniz bir araya gelir.', metin: 'Segika SGK’ya ve bordro programınıza bağlanır. İşyeri, sicil ve çalışan bilgisi tek yerde toplanır.', sekil: 'gunes' },
@@ -84,7 +86,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap belir">
       <div class="bolum-baslik">
         <p class="ust-etiket">Karşılaştırma</p>
-        <h2 id="matris-baslik">Hangi modül hangi işi yapıyor?</h2>
+        <h2 id="matris-baslik">Derdinizi bulun, <span class="gecis-yazi">modülü</span> görün.</h2>
         <p>Soldaki sütunda sizi uğraştıran işi bulun. Satırı takip edin.</p>
       </div>
       <ModulMatrisi />
@@ -95,7 +97,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap">
       <div class="bolum-baslik">
         <p class="ust-etiket">Sektörler</p>
-        <h2 id="sektor-baslik">Mali müşavirlikten çok şubeli üreticiye.</h2>
+        <h2 id="sektor-baslik">Sektörünüz ne olursa olsun, <span class="gecis-yazi">teşvik</span> masada.</h2>
         <p>Şartları sağlayan her özel sektör işletmesi teşvik alabilir. Her sektörün ihtiyacı farklıdır.</p>
       </div>
       <SektorAkordeonu />
@@ -106,8 +108,8 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap">
       <div class="bolum-baslik">
         <p class="ust-etiket">Entegrasyon</p>
-        <h2 id="entegrasyon-baslik">Bordro programınızı değiştirmeyin.</h2>
-        <p>Segika kullandığınız programla birlikte çalışır.</p>
+        <h2 id="entegrasyon-baslik">Bordro programınızı <span class="gecis-yazi">değiştirmeyin</span>.</h2>
+        <p>Segika sizin programınıza bağlanır. Veriyi elle taşımazsınız.</p>
       </div>
     </div>
     <LogoSeridi />
@@ -117,7 +119,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap">
       <div class="bolum-baslik">
         <p class="ust-etiket">Fiyatlar</p>
-        <h2 id="fiyat-baslik">Çalışan sayınızı seçin, <span class="gecis-yazi">fiyatı görün.</span></h2>
+        <h2 id="fiyat-baslik">Fiyat <span class="gecis-yazi">açık</span>. Çalışan sayınızı seçin.</h2>
         <p>Kaydırıcıyı çekin. Fiyatlar her pakette hemen değişir.</p>
       </div>
       <FiyatHesabi />
@@ -129,7 +131,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap">
       <div class="bolum-baslik">
         <p class="ust-etiket">Danışmanlık</p>
-        <h2 id="danisman-baslik">Yazılımın yanında uzman desteği.</h2>
+        <h2 id="danisman-baslik">Ceza gelmeden <span class="gecis-yazi">uzmanla</span> konuşun.</h2>
         <p>İş hukuku, insan kaynakları ve işe alımda kurumunuza özel destek verilir.</p>
       </div>
       <DanismanlikKartlari />
@@ -140,7 +142,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     <div class="kap rh">
       <div class="bolum-baslik">
         <p class="ust-etiket">SGK işveren rehberi</p>
-        <h2 id="rehber-baslik">Yükümlülüğü bilmek cezadan ucuzdur.</h2>
+        <h2 id="rehber-baslik">Yükümlülüğü bilmek cezadan <span class="gecis-yazi">ucuzdur</span>.</h2>
         <p>Bildirim süreleri, denetim ve idari para cezaları tek rehberde.</p>
         <a class="dugme dugme--gece" href={y('/kategori/sgk-isveren-rehberi/')}>Rehberi açın<Ikon ad="ok" /></a>
       </div>

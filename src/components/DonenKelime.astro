@@ -1,0 +1,51 @@
+---
+// Cümle sabit durur, içindeki tek kelime değişir.
+// Yeni kelime yukarıdan gelir, hizada durur, sonra aşağı kayıp saydamlaşarak gider.
+// Ekran okuyucu tam cümleyi bir kez ve sabit okur. Değişen kelimeler aria-hidden taşır. aria-live yoktur.
+// JavaScript yoksa ya da hareket azaltıldıysa tam ve sabit cümle görünür.
+// Yuva en uzun kelime kadar geniştir. Kelime değişince yerleşim kaymaz.
+interface Props { once?: string; kelimeler: string[]; sonra?: string; tam: string }
+const { once = '', kelimeler, sonra = '', tam } = Astro.props;
+---
+<span class="dk" data-donen-kelime>
+  <span class="dk__tam">{tam}</span>
+  <span class="dk__gorsel" aria-hidden="true">{once}<span class="dk__yuva">{kelimeler.map((k, i) => <span class:list={['dk__kelime gecis-yazi', { 'dk__kelime--etkin': i === 0 }]}>{k}</span>)}</span>{sonra}</span>
+</span>
+
+<style>
+  .dk__gorsel { display: none; }
+  .dk__yuva { display: inline-grid; vertical-align: bottom; overflow: hidden; padding-block: 0.06em; margin-block: -0.06em; }
+  .dk__kelime { grid-area: 1 / 1; opacity: 0; transform: translateY(-70%); transition: opacity var(--sure-uzun) var(--egri), transform var(--sure-uzun) var(--egri); }
+  .dk__kelime--etkin { opacity: 1; transform: translateY(0); }
+  .dk__kelime--giden { opacity: 0; transform: translateY(70%); }
+
+  /* JavaScript çalışıyor ve hareket serbestse görsel cümle açılır. Tam cümle ekran okuyucuya kalır. */
+  @media (prefers-reduced-motion: no-preference) {
+    :global(html[data-donen]) .dk__gorsel { display: inline; }
+    :global(html[data-donen]) .dk__tam { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  }
+</style>
+
+<script>
+  const azalt = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const kok = document.documentElement;
+  const hepsi = [...document.querySelectorAll<HTMLElement>('[data-donen-kelime]')];
+  if (hepsi.length) kok.setAttribute('data-donen', '');
+  hepsi.forEach((dk) => {
+    const kelimeler = [...dk.querySelectorAll<HTMLElement>('.dk__kelime')];
+    let i = 0;
+    window.setInterval(() => {
+      // Hareketi durdur düğmesi ve hareketi azalt tercihi değişimi durdurur.
+      if (azalt.matches || kok.hasAttribute('data-hareketsiz') || document.hidden) return;
+      const eski = kelimeler[i];
+      i = (i + 1) % kelimeler.length;
+      const yeni = kelimeler[i];
+      eski.classList.remove('dk__kelime--etkin');
+      eski.classList.add('dk__kelime--giden');
+      yeni.classList.remove('dk__kelime--giden');
+      // Yeni kelime yukarıdan başlar. Bir kare sonra hizaya iner.
+      requestAnimationFrame(() => requestAnimationFrame(() => yeni.classList.add('dk__kelime--etkin')));
+      window.setTimeout(() => eski.classList.remove('dk__kelime--giden'), 700);
+    }, 2600);
+  });
+</script>

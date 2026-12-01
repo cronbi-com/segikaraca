@@ -1,0 +1,13 @@
+---
+// Başlık ekranda görününce kelime kelime belirir.
+// Kelimeler ayrı satırlara bölünmez. Ekran okuyucu başlığı tek cümle olarak okur.
+// Vurgu kelimesi * ile işaretlenir. Örnek: "Teşviki *kaçırmayın*."
+interface Props { metin: string; etiket?: 'h1' | 'h2' | 'h3'; id?: string }
+const { metin, etiket: E = 'h2', id } = Astro.props;
+const kelimeler = metin.split(' ');
+---
+<E id={id} class="kelime-belir">{kelimeler.map((k, i) => {
+  const vurgu = /^\*.*\*[.,!?]?$/.test(k);
+  const temiz = k.replace(/\*/g, '');
+  return <><span class:list={['kb', { 'gecis-yazi': vurgu }]} style={`--i:${i}`}>{temiz}</span>{i < kelimeler.length - 1 ? ' ' : ''}</>;
+})}</E>
