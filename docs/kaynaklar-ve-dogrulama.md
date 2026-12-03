@@ -250,3 +250,542 @@ Ajanların bildirdiği önemli noktalar şunlardır:
 Görseller StockSnap kaynağındandır ve lisansları CC0'dır. Kaynak bilgisi `src/data/stok-gorseller.json` dosyasındadır. İlk denemede rawpixel görselleri seçildi. Bu görsellerde filigran vardı. Bu yüzden hepsi kaldırıldı.
 
 İçerik bir iş hukuku uzmanınca okunmadı. Yayından sonra uzman okuması önerilir.
+
+## 18. Kimlik bildirimi sayfasının aktarım kontrolü (3 Aralık 2026)
+
+Kaynak: https://www.segika.com/program-ozellikleri/otomatik-kimlik-bildirimi/
+Yeni sayfa aynı `/program-ozellikleri/otomatik-kimlik-bildirimi/` yolundadır.
+Ana açıklama metni ve program ekranı mevcut aktarımda bulundu; metin korundu.
+Emniyet ve Jandarma görselleri ilgili akordeon bölümlerine eklendi.
+
+Aşağıdaki dosyaların kaynak kökü `https://www.segika.com/wp-content/uploads/2025/07/`, yeni kökü `/gorsel/urun/` olur:
+
+| Dosya | Kullanım |
+|---|---|
+| `sgk-otomatik-kimlik-bildirimi-1000x528-1.jpg` | Mevcut program ekranı |
+| `sgk-emniyet-kimlik-bildirimi-logo.png` | Emniyet Kimlik Bildirimi bölümü |
+| `sgk-jandarma-kimlik-bildirimi-logo.png` | Jandarma Kimlik Bildirim bölümü |
+| `sgk-otomatik-kimlik-bildirimi-800.jpg` | Open Graph ve Twitter paylaşım görseli |
+
+Canlı kaynak iki ayrı description ve og:description içeriyor. Yeni sayfada
+tek açıklama kullanılır. Kaynaktaki yazım hataları ve “hata riskini sıfırlar”
+iddiası meta açıklamasına alınmadı. Kaynak başlık ve robots politikası taşındı.
+Yalnız bu sayfada etkin SEO kaydı `src/data/sayfa-seo.ts` içindedir.
+Ortak şablon ve yerleşimdeki SEO desteği diğer geliştiricinin değişiklikleriyle
+birleştirilirken dikkate alınmalıdır.
+
+Eski medya URL'lerinin üretimde aynı dosyayı sunması veya birebir HTTP 301 ile
+yönlenmesi hâlâ yayın görevidir; yerel dosyaların eklenmesi bu işi tamamlamaz.
+Canlının tekrar eden danışmanlık alanları ve işlem hacmi bölümü bu sayfaya
+eklenmedi; mevcut tasarım ve daha önceki içerik kararları korundu.
+
+Doğrulama: tip, arayüz ve içerik denetimi geçti; 16 birim testi geçti.
+Önizleme derlemesinde 620 sayfada kırık iç bağlantı bulunmadı ve mevcut
+63 eski adres kontrolü geçti. Tarayıcı paketi 470 başarılı, 206 atlanan
+testle tamamlandı. İlk `verify` çalışmasında Astro önizleme sürecinin erken
+çıkışı nedeniyle testler başlamadı; önizleme hazırken tarayıcı paketi ayrıca
+çalıştırıldı. Kimlik sayfası 390 ve 1366 px genişlikte yatay taşmadı;
+iki kurum görseli yüklendi ve akordeonlardan açıldı. Ayrı üretim derlemesinde
+canonical, og:url, og:image ve kök görsel yolları doğrulandı.
+
+## 19. Akordeon içerik boşluğu (3 Aralık 2026)
+
+Kullanıcının Emniyet ve Jandarma görselleri için bildirdiği başlığa bitişme
+sorunu ortak `AkordeonMetin` bileşeninde düzeltildi. İçerik dört tarafta
+`--b-4` (16 px) boşluk alır. HTML olarak eklenen ilk ve son öğenin dış
+boşluğu da sınırlandırılır; böylece metin ve görsel bölümlerinde aynı iç
+boşluk korunur. Başlık ile kurum görseli arası tarayıcıda 0 px'ten 16 px'e
+çıktı. Masaüstünde ve 390 px telefonda yatay taşma görülmedi.
+
+Bu işin önce/sonra ekran görüntüleri ve kontrol günlüğü depo dışındaki
+`/tmp/segika-bosluk-inceleme/` klasöründedir; son temizlikte kaldırılacaktır.
+`npm run verify` başarılı tamamlandı: 16 birim testi ve 470 tarayıcı testi
+geçti; 206 tarayıcı testi mevcut koşulları gereği atlandı.
+
+## 20. Kimlik bildirimi grubu (3 Aralık 2026)
+
+Kaynak ve yeni üretim yolları aynıdır:
+
+- https://www.segika.com/kimlik-bildirimi-programi/
+- https://www.segika.com/program-ozellikleri/otomatik-kimlik-bildirimi/
+- https://www.segika.com/portfolio-items/ab-otomatik-kimlik-bildirimi/
+
+Ürün ana sayfasının mevcut paneli, ekranı, özellik kartı ve işlem sayıları
+korundu. Kaynakta bulunan açıklama, tanıtım videosu ve Emniyet/Jandarma
+bölümleri ortak tasarım tokenlarıyla eklendi. Video mevcut
+`/video/segika-otomatik-kimlik-bildirimi.webm` dosyasını kullanır.
+Kaynak video URL'si `/wp-content/uploads/2026/02/segika-otomatik-kimlik-bildirimi.webm` olur.
+
+Eksik banner sayfası yönlendirmesiz içerik üretir. Kaynak başlık, slogan,
+açıklama ve `/kimlik-bildirimi-programi/` adresine giden “İnceleyin” hedefi
+taşındı. Dekoratif çizim, kaynak `/wp-content/uploads/2025/08/kimlik-bildirimi4.svg`
+adresinden `/gorsel/urun/kimlik-bildirimi4.svg` dosyasına indirildi; kaynakta
+arka plan olduğundan yeni kullanımda alt metni boştur. Banner adresi eski
+adres denetimine eklendi.
+
+Ana sayfanın mevcut `sgk-otomatik-kimlik-bildirimi-1280x781-1.png` dosyası
+(kaynak: `/wp-content/uploads/2025/08/`) video kapağı ve paylaşım görseli
+olarak kullanılır. İki kurum görselinin kaynak/yeni yol eşlemesi 18. bölümdedir.
+Yeni dosya gerekmeyen görseller yeniden indirilmedi.
+
+Üç sayfa ayrı SEO kaydı kullanır. Ana sayfanın kaynak başlık ve kısa
+açıklaması taşındı. Bannerın kaynak meta açıklamasında kimlik yerine sağlık
+raporundan söz edildiği için açıklama düzeltildi. Banner paylaşımında küçük
+ortak logo yerine aynı ürünün mevcut görseli kullanıldı. PNG/JPEG türleri
+ve boyutları eşleşir. Kaynakta birden fazla kez bulunan meta alanları yeni
+sayfada tektir.
+
+Üç yerel URL'nin yönlendirmesiz HTTP 200 yanıtı, gerçek gövdesi, medya
+istekleri ve site haritasında bulunması doğrulandı. Ayrı üretim derlemesinde
+canonical ve og:url her sayfanın kendi segika.com adresini gösterir.
+Eski medya URL'lerinin sunucu/CDN düzeyinde korunması yayın görevi olarak
+devam eder; bu paket canlı sunucuda değişiklik yapmaz.
+
+Önce/sonra görüntüleri, kaynak HTML'leri ve üretim kontrol çıktısı
+`/tmp/segika-kimlik-paket/` altında tutulur; son temizlikte kaldırılacaktır.
+`npm run verify` geçti: 16 birim testi, 470 başarılı ve 206 atlanan tarayıcı
+testi; kırık iç bağlantı yok, 64 eski adres kontrolü başarılı. Ana sayfa ve
+banner 320 ve 390 px genişlikte yatay taşmadı; kurum görselleri yüklendi.
+
+Kullanıcının boş alan ve hizalama geri bildirimi üzerine tek özellikli ürün
+gruplarında kart tam genişliğe yayıldı. Masaüstünde başlık/özet ile mevcut
+maddeler iki sütuna ayrılır; tek özellikte bütün maddeler gösterilir.
+Tek ekran görüntüsü bulunan özellik sayfalarında görsel en çok 60 rem
+genişlikte ortalanır; birden çok ekranın mevcut ızgarası korunur. Kimlik
+ana sayfasındaki kurum kartlarında başlık, amblem ve açıklama ortalandı.
+320 px telefonda bu düzenler yatay taşmadı. Bu düzenlemenin görüntüleri ve
+kontrol günlüğü `/tmp/segika-kimlik-duzen/` altındadır; son temizlikte silinir.
+
+“Diğer Segika ürünleri” kartları masaüstünde 3, tablette 2, telefonda 1
+sütun kullanır. Bütün satırlar eşit yüksekliktedir; bağlantı kutuları satırı
+doldurur. 1440, 768 ve 320 px genişliklerde altı kartın yükseklikleri eşit
+ölçüldü ve yatay taşma görülmedi. Bu işin ekran görüntüsü ve kontrol
+günlüğü `/tmp/segika-diger-urunler/` altındadır; son temizlikte silinir.
+
+## 21. Vizite grubu (3 Aralık 2026)
+
+Canlı kaynakları okunup aynı üretim yolunda hazırlanan altı sayfa:
+
+- `/sgk-vizite-programi/`
+- `/program-ozellikleri/sgk-saglik-raporu-takibi/`
+- `/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/`
+- `/program-ozellikleri/sgk-is-kazasi-takibi/`
+- `/konu/sgk-vizite-sistemi/`
+- `/portfolio-items/ab-otomatik-saglik-raporu-onaylama/`
+
+Kaynak kökü `https://www.segika.com` olur. Ürün ana sayfasının mevcut
+paneli, özellik kartları ve tarihli işlem sayıları korunur. Kaynak açıklama,
+tanıtım videosu ve üç ayrıntı bölümü eklendi. İş kazası metni mevcut destek
+toplantısı kararına göre takip/e-posta uyarısını anlatır; Segika'nın iş kazasını
+onayladığı söylenmez. Üç özellik sayfasının ana metni zaten aktarılmıştı.
+İş kazası metnindeki oynatıcıdan kalmış İngilizce hata cümlesi kaldırıldı.
+
+Vizite özelliklerinde dosya adına göre görsel elemesi kaldırıldı. Sağlık
+raporu takibindeki onaylı ve onay bekleyen ekranlar artık üçüncü sorgulama
+görseliyle birlikte gösterilir. Üç ekranlı ızgarada son görsel ortalanır.
+
+Konu arşivi canlıdaki üç kaydı aynı sırada listeler: otomatik onaylama,
+iş kazası takibi, sağlık raporu takibi. Kaynakta sayfalama yoktur.
+Bannerın başlığı, açıklaması ve `/sgk-vizite-programi/` adresine giden
+“İnceleyin” hedefi taşındı. Her iki eksik yol gerçek içerik üretir ve eski
+adres denetimine eklendi. Arşivin canonical ve og:url değerleri kendi
+arşiv adresini gösterir. Altı sayfanın SEO verisi `src/data/sayfa-seo.ts`
+dosyasındadır. Yinelenen meta alanları tekleştirilir; bannerın küçük ortak
+logo paylaşım görseli yerine ilgili ürünün görseli kullanılır.
+
+Yeni dosyaların kaynak ve servis eşlemesi:
+
+| Kaynak yol | Yeni servis yolu | Kullanım |
+|---|---|---|
+| `/wp-content/uploads/2025/08/sgk-vizite-programi-1280x629-1.png` | `/gorsel/urun/sgk-vizite-programi-1280x629-1.png` | Ana sayfa paylaşımı |
+| `/wp-content/uploads/2025/07/sgk-saglik-raporu-takibi-800.jpg` | `/gorsel/urun/sgk-saglik-raporu-takibi-800.jpg` | Takip paylaşımı |
+| `/wp-content/uploads/2025/07/sgk-saglik-raporu-otomatik-onaylama-800.jpg` | `/gorsel/urun/sgk-saglik-raporu-otomatik-onaylama-800.jpg` | Onay, arşiv ve banner paylaşımı |
+| `/wp-content/uploads/2025/07/sgk-is-kazasi-takibi-800.jpg` | `/gorsel/urun/sgk-is-kazasi-takibi-800.jpg` | İş kazası paylaşımı |
+| `/wp-content/uploads/2025/08/sgk-saglik-raporu-otomatik-onaylama-svg.png` | `/gorsel/urun/sgk-saglik-raporu-otomatik-onaylama-svg.png` | Bannerın dekoratif çizimi, boş alt |
+| `/wp-content/uploads/2025/08/sgk-otomatik-saglik-raporu-onaylama.webm` | `/video/sgk-otomatik-saglik-raporu-onaylama.webm` | Onay özellik sayfasının kaynak videosu |
+| `/wp-content/uploads/2025/07/sgk-is-kazasi-bildirimi.webm` | `/video/sgk-is-kazasi-bildirimi.webm` | İş kazası özellik sayfasının kaynak videosu |
+
+Ana sayfa videosu kaynakta `/wp-content/uploads/2026/02/segika-sgk-otomatik-saglik-raporu-onaylama.webm`
+adresindedir; mevcut `/video/segika-sgk-otomatik-saglik-raporu-onaylama.webm`
+kullanılır. Ana sayfa kapağı, mevcut `sgk-vizite-programi-1280x669-1.png`
+dosyasıdır (kaynak klasörü `/wp-content/uploads/2025/08/`). Ayrıntı kartları
+ve ekranlar, kaynak `/wp-content/uploads/2025/07/` klasöründen önceden
+alınmış aynı adlı `/gorsel/urun/` dosyalarını kullanır; tekrar indirilmedi.
+Anlamlı görsellerin kaynak alt metinleri korunur.
+
+Eski medya adreslerinin üretimde aynı dosyayı sunması veya birebir HTTP 301
+ile yönlenmesi yayın görevidir. Bu paket canlı sunucu kurallarını değiştirmez.
+Kaynak HTML'leri, önce/sonra görüntüleri, üretim kontrol derlemesi ve günlükler
+`/tmp/segika-vizite-paket/` altındadır; son temizlikte kaldırılacaktır.
+
+Doğrulama: altı sayfa 1440, 768 ve 320 px genişliklerde HTTP 200 ile açıldı,
+birer H1 içerdi ve yatay taşmadı. Medya istekleri, arşivdeki gerçek kayıtlar
+ve sıraları, banner hedefi, tek meta açıklaması ve site haritası kontrol edildi.
+Ayrı üretim derlemesinde altı canonical ve og:url doğru kök adresi gösterdi.
+`npm run verify` geçti: 16 birim testi, 470 başarılı ve 206 atlanan tarayıcı
+testi; kırık iç bağlantı yok, 66 eski adres denetimi başarılı.
+
+
+## 22. Teşvik programı grubu (3 Aralık 2026)
+
+Kaynak kökü `https://www.segika.com` olmak üzere aynı üretim yollarında
+sekiz sayfa karşılaştırıldı: `/sgk-tesvik-programi/`,
+`/program-ozellikleri/sgk-tesvik-hesaplama/`,
+`/program-ozellikleri/sgk-tesvik-raporlari/`,
+`/program-ozellikleri/sgk-tesvik-simulasyonu/`,
+`/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/`,
+`/program-ozellikleri/sgk-entegrasyonu/`,
+`/program-ozellikleri/sektorler/` ve `/konu/sgk-tesvik-hesaplama/`.
+
+Altı özellik sayfasındaki mevcut uzun paragraflar kaynakta bulundu; metinler
+korundu. Kaynaktaki tarih, oran ve tutarların güncel mevzuat olarak yeniden
+onaylandığı anlamına gelmez; mevcut doğrulama notları korunur. Ana sayfaya
+kaynağın hesaplama, raporlama ve entegrasyon açıklamaları ile üç gerçek ekran
+kartı eklendi. Mevcut panel, özellik kartları, logo şeridi ve tarihli sayılar
+korundu. Sağdaki ürün görüntüsü kaynak ana sayfanın görseli oldu.
+
+Hesaplama sayfasındaki dört içerik ikonu ilgili alt başlıklara eklendi.
+Rapor sayfasında dört görsel sınırı kaldırıldı; beşinci personel raporu artık
+sunulur. Teşvik grubunda aktarılan gerçek ekranlar dosya adına göre elenmez.
+Sektörlerde mevcut yatay akordeon korunur; ayrıntılı on iki sektör açıklaması
+kendi kaynak görselleriyle `AkordeonMetin` içinde sunulur. Alt metinler,
+boşluk tokenları ve mevcut yarıçap sistemi korunur.
+
+Konu arşivinde kaynak sırasıyla altı kayıt vardır: fiyatlandırma, sektörler,
+simülasyon, potansiyel sorgulama, raporlar, hesaplama. Kaynakta sayfalama yoktur.
+Kayıt başlıkları ve özetleri taşındı; kartlar gerçek ilgili sayfalara bağlanır.
+Fiyatlandırma kaydı kaynak `/program-ozellikleri/fiyatlandirma/` yolunu kullanır.
+Bu hedefteki mevcut HTML yönlendirmesinin gerçek içerikle değiştirilmesi
+Ahmet'in kapsamındaki ortak geçiş işidir; bu pakette değiştirilmedi.
+
+Sekiz sayfanın başlık/açıklama ve paylaşım görselleri SEO kayıtlarına eklendi.
+Arşivde kendi canonical ve og:url adresi, görünür içeriğe uygun açıklama ve
+ilgili ürünün paylaşım görseli kullanılır. Görsel boyutları gerçek dosyalardan
+okundu. Aynı meta alanı bir kez üretilir.
+
+Medya eşlemesi (tekrar eden dosya tek servis dosyasıdır):
+
+| Kaynak URL | Yeni servis yolu |
+|---|---|
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-ozeti-1000x983-1.jpg` | `/gorsel/urun/sgk-tesvik-hesaplama-ozeti-1000x983-1.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i02-800.jpg` | `/gorsel/urun/sgk-tesvik-hesaplama-i02-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-tesvik-raporlari-i01-800.jpg` | `/gorsel/urun/sgk-tesvik-raporlari-i01-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-tesvik-simulasyonu-i01-800.jpg` | `/gorsel/urun/sgk-tesvik-simulasyonu-i01-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-potansiyel-tesvik-sorgulama-i01-800.jpg` | `/gorsel/urun/sgk-potansiyel-tesvik-sorgulama-i01-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/08/sgk-entegrasyon-800.jpg` | `/gorsel/urun/sgk-entegrasyon-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/08/sgk-tesvik-sektorler-800.jpg` | `/gorsel/urun/sgk-tesvik-sektorler-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-kazanc-128.png` | `/gorsel/urun/sgk-tesvik-hesaplama-i-kazanc-128.png` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-maliyet-128.png` | `/gorsel/urun/sgk-tesvik-hesaplama-i-maliyet-128.png` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-sgk-araclari-128.png` | `/gorsel/urun/sgk-tesvik-hesaplama-i-sgk-araclari-128.png` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-entegrasyon-128.png` | `/gorsel/urun/sgk-tesvik-hesaplama-i-entegrasyon-128.png` |
+| `https://www.segika.com/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1.png` | `/gorsel/urun/sgk-tesvik-programi-1280x813-1.png` |
+
+Ana sayfanın diğer üç ekranı ve sektörlerin on iki görseli zaten projedeydi;
+kaynak dosya adı ve alt metniyle kullanıldı, tekrar indirilmedi. Eski medya
+adreslerinin üretimde korunması sunucu/CDN yayın görevi olarak devam eder.
+
+Doğrulama: sekiz adres yönlendirmesiz HTTP 200, birer H1, tek açıklama,
+çalışan medya istekleri ve doğru site haritası kaydıyla açıldı. 1440, 768 ve
+320 px genişlikte yatay taşma görülmedi. Beş rapor ekranı, on iki sektör
+görseli ve altı arşiv kaydının sırası kontrol edildi. Üretim kök derlemesinde
+canonical, og:url, og:image ve gerçek görsel boyutları doğrulandı.
+`npm run verify` geçti: 16 birim testi, 470 başarılı ve 206 atlanan tarayıcı
+testi. Kırık iç bağlantı yok; 67 eski adres kontrolü başarılı.
+
+Kaynak HTML'leri, medya eşleme kaydı, önce/sonra görüntüleri, üretim kontrol
+çıktısı ve günlükler `/tmp/segika-tesvik-paket/` altındadır. Son temizlikte
+kaldırılacaktır. Commit veya canlı sunucu değişikliği yapılmadı.
+
+
+## 23. SGK araçları ve raporlar grubu (3 Aralık 2026)
+
+Kaynak kökü `https://www.segika.com` olmak üzere aynı üretim yollarında
+ana ürün sayfası, beş özellik sayfası ve üç konu arşivi hazırlandı:
+
+- `/sgk-araclari-ve-raporlar/`
+- `/program-ozellikleri/insan-kaynaklari-raporlari/`
+- `/program-ozellikleri/sgk-hizmet-listesi/`
+- `/program-ozellikleri/sgk-ise-giris-cikis-listesi/`
+- `/program-ozellikleri/sgk-tahakkuk-raporu/`
+- `/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/`
+- `/konu/raporlar/`
+- `/konu/sgk-otomasyon/`
+- `/konu/sgk-yardimci-araclar/`
+
+Beş özellik sayfasının mevcut uzun paragrafları kaynakla eşleşti ve korundu.
+Yardımcı araçlar sayfasının dört görsel sınırı kaldırıldı; altı gerçek ekran
+artık gösterilir. Ana sayfaya kaynaktaki altı ayrıntı başlığı, açıklaması,
+ekranı ve ilgili bağlantısı eklendi. Kaynaktaki dört işlem sayısı mevcut
+merkezi veriden ve tarih/kaynak notuyla gösterilir; “en büyük” iddiası eklenmez.
+Ana sayfa görseli kaynağın `sgk-ise-giris-cikis-listesi-1280x824-1.png`
+dosyasıdır; aynı dosya paylaşımda da kullanılır.
+
+Üç arşiv ortak `[konu].astro` şablonu ve `src/data/konu-arsivleri.ts`
+verisinden üretilir. Kaynak sırası korunarak Raporlar'da 9, Otomasyon'da 5,
+Yardımcı Araçlar'da 4 kayıt vardır. Kaynaklarda sayfalama yoktur. Bütün kartlar
+ilgili gerçek sayfalara bağlanır. Otomasyon arşivindeki MYK kaydı kaynakta
+hatalı biçimde deneme/iş güvencesi süresini anlatıyordu; mevcut MYK sayfasındaki
+belge takibi içeriğine göre düzeltildi. Kimlik özeti daha önce gözden geçirilmiş
+kimlik sayfasının açıklamasıyla uyumlu hale getirildi.
+
+Yardımcı araçlar sayfasındaki eski bölüm adresleri korunur:
+`#borc-sorgulama`, `#emanet-raporu`, `#borcu-yoktur`,
+`#asgari-ucret-destegi`, `#mufredat-karti`, `#hatali-tesvik-sorgulama`.
+`AkordeonMetin` bileşenine isteğe bağlı başlık çapaları eklendi; doğrudan eski
+çapayla açılan sayfada ilgili bölüm açılır. Mevcut `#b-N` adresleri de çalışır.
+
+Dokuz sayfanın SEO kaydı eklendi. Arşiv canonical/og:url değerleri kendi
+adreslerini gösterir; açıklamalar görünür içerikle uyumludur. Meta görselinin
+gerçek dosya boyutları kullanılır. Medya eşlemesi:
+
+| Kaynak URL | Yeni servis yolu |
+|---|---|
+| `https://www.segika.com/wp-content/uploads/2025/08/sgk-entegrasyon-800.jpg` | `/gorsel/urun/sgk-entegrasyon-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-800x800-1.jpg` | `/gorsel/urun/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-800x800-1.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-yardimci-araclar-ve-raporlar-800.jpg` | `/gorsel/urun/sgk-yardimci-araclar-ve-raporlar-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/08/sgk-insan-kaynaklari-raporlari-800.jpg` | `/gorsel/urun/sgk-insan-kaynaklari-raporlari-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-hizmet-listesi-800.jpg` | `/gorsel/urun/sgk-hizmet-listesi-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-800.jpg` | `/gorsel/urun/sgk-ise-giris-cikis-listesi-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-tahakkuk-raporu-800.jpg` | `/gorsel/urun/sgk-tahakkuk-raporu-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/08/sgk-ise-giris-cikis-listesi-1280x824-1.png` | `/gorsel/urun/sgk-ise-giris-cikis-listesi-1280x824-1.png` |
+
+Altı ana sayfa ekranı ve özelliklerin içerik görselleri kaynak
+`/wp-content/uploads/2025/07/` klasöründen önceden alınmış aynı adlı
+`/gorsel/urun/` dosyalarını kullanır; tekrar indirilmedi. İnsan Kaynakları
+Raporları kaynağında özel ekran görüntüsü yoktur; ortak istatistik ikonları
+ve danışmanlık görselleri yeni bir ürün ekranı olarak eklenmedi.
+
+Kaynak HTML'leri, medya eşlemesi, önce/sonra görüntüleri, üretim kontrol
+çıktısı ve günlükler `/tmp/segika-araclar-paket/` altındadır; son temizlikte
+kaldırılacaktır. Eski medya URL'lerinin sunucu/CDN düzeyinde korunması
+üretim yayın görevidir; canlı sunucuda değişiklik yapılmadı.
+
+Doğrulama: dokuz sayfanın HTTP 200 yanıtı, tek H1 ve açıklaması, medya
+istekleri ve site haritası kaydı kontrol edildi. Arşivlerin 9/5/4 kaydı ve
+kaynak sıraları eşleşti. 1440, 768 ve 320 px genişliklerde yatay taşma yok.
+Altı eski bölüm çapası ve mevcut `#b-3` adresi ilgili akordeonu açtı.
+Üretim kök derlemesinde canonical, og:url ve paylaşım görsellerinin gerçek
+boyutları doğrulandı. `npm run verify` geçti: 16 birim testi, 470 başarılı ve
+206 atlanan tarayıcı testi; kırık iç bağlantı yok, 70 eski adres kontrolü başarılı.
+
+## 24. SGK teşvik kanunları grubu (3 Aralık 2026)
+
+Kaynak kökü `https://www.segika.com` olmak üzere kategori
+`/kategori/sgk-tesvikleri/` ve `/sgk-tesvikleri/` altındaki
+`14857-sgk-tesvik/`, `2828-sgk-tesvik/`, `3294-sgk-tesvik/`,
+`5510-sgk-tesvik/`, `5746-sgk-tesvik/`, `6111-sgk-tesvik/` ve
+`6322-sgk-tesvik/` sayfaları karşılaştırıldı.
+
+Yedi ayrıntı sayfasının mevcut metin ve tabloları kaynakla eşleşti;
+yeniden yazılmadı. Kaynakta görülen eski tarih, oran ve tutarlar güncel
+mevzuat olarak onaylanmadı. Görünür doğrulama notları genişletildi:
+
+- 6111 metni 31.12.2020 işe alım sınırı, 5746 metni 31.12.2023 tarihi içerir.
+- 5510 metninde 5 puan ifadesi ve eski prim tabloları bulunur.
+- 2828 tablosunda yılı belirtilmeyen 959,40 TL örneği vardır.
+- Diğer sayfalardaki prim oranları, süre, bölge ve koşullar da ayrıca
+  doğrulanması gereken kaynak içerik olarak işaretlendi.
+
+Notlar bir uzmanın çalışma başlattığı iddiasını taşımaz; doğrulama gereğini
+belirtir. Bu paket mevzuat araştırması veya hukuki güncellik onayı değildir.
+Kaynak oranları, süreleri ve parasal örnekleri yayına uygun hale getirecek
+uzman değerlendirmesi içerik aktarımından ayrı bir iştir.
+
+Kategori sayfasında kaynak sırası ve yedi özet korundu: 5510, 6322, 5746,
+2828, 3294, 14857, 6111. “Yürürlükteki teşvikler” başlığı yerine “Teşvik
+sayfaları” kullanılır; kaynak listesinin güncel yararlanma onayı olmadığı
+açıklanır. Geçmiş kodlar için de bugünkü yürürlük hakkında kesin hüküm
+verilmez. İç içe rozetleri etkileyen geniş `span` seçicisi doğrudan liste
+satırlarıyla sınırlandırıldı.
+
+Sekiz SEO kaydı eklendi. 5510 meta açıklaması güncelliği doğrulanmamış
+5 puan iddiasını tanıtım cümlesi olarak yinelemez. Canonical ve og:url
+her sayfanın kendi üretim yolunu gösterir. Kaynaktaki ortak paylaşım görseli
+tek dosya olarak kullanılır:
+`https://www.segika.com/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png`
+→ `/gorsel/urun/sgk-tesvik-logo-512b.png`. Gerçek boyutları dosyadan okundu.
+Ortak görünür SVG logo değiştirilmedi. Kaynaklarda özel ürün ekranı yoktur;
+ortak istatistik/danışmanlık görselleri ayrıntı görseli olarak eklenmedi.
+
+Doğrulama: sekiz sayfa HTTP 200 ile açıldı; 1440, 768 ve 320 px genişlikte
+yatay taşma görülmedi. Yedi sayfanın toplam 15 tablosu ve uyarıları kontrol
+edildi. Telefonda bütün akordeonlar açıkken de sayfa taşmadı; tablolar kendi
+kaydırma kaplarında kaldı. Kaynak sırası, tek H1/açıklama, site haritası,
+üretim canonical/og:url ve ortak görsel isteği doğrulandı.
+`npm run verify` geçti: 16 birim testi, 470 başarılı ve 206 atlanan tarayıcı
+testi. Kırık iç bağlantı yok; mevcut 70 eski adres kontrolü başarılı.
+
+Kaynak HTML'leri, önce/sonra görüntüleri, üretim kontrol derlemesi ve
+günlükler `/tmp/segika-kanunlar-paket/` altındadır; son temizlikte silinir.
+Canlı sunucu, commit veya GitHub işlemi yapılmadı.
+
+
+## 25. İK araçları ve MYK grubu (3 Aralık 2026)
+
+Kaynak kökü `https://www.segika.com` olmak üzere aynı üretim yollarında
+altı sayfa hazırlandı:
+
+- `/program-ozellikleri/calisan-maas-hesaplama/`
+- `/program-ozellikleri/calisan-tazminat-hesaplama/`
+- `/program-ozellikleri/deneme-ve-is-guvencesi-takibi/`
+- `/program-ozellikleri/myk-analizi-ve-takibi/`
+- `/konu/insan-kaynaklari-araclari/`
+- `/konu/myk-belge-sorgulama/`
+
+Dört özellik sayfasının ana metni ve gerçek ekranları zaten aktarılmıştı;
+kaynakla karşılaştırıldı. Deneme takibinde bitişik olarak iki kez yazılmış
+giriş cümlesi tekleştirildi. Deneme ve MYK metinlerinde video oynatıcısından
+kalan İngilizce hata cümlesi kaldırıldı; cümledeki HTML kodlanmış kesme
+karakteri de dikkate alındı. Aynı kalıntı önceki iş kazası sayfasında da
+bulundu ve temizlendi. Çalışan videoları mevcut dosyalarından sunulur;
+yeniden indirilmedi. Ürün açıklamalarının aktarımı güncel mevzuat onayı
+veya bu web sitesine maaş/tazminat hesaplama motoru eklenmesi değildir.
+
+İK arşivi kaynak sırasıyla beş kaydı, MYK arşivi tek kaydı listeler. Kaynakta
+sayfalama yoktur. MYK arşivinde yanlışlıkla deneme/iş güvencesi anlatılan
+özet, mevcut MYK belge takibi açıklamasına göre düzeltildi. Arşivler ortak
+veri ve şablonu kullanır. İK arşivinin üst yolu İK ürün sayfasına, MYK
+arşivininki MYK özellik sayfasına gider. Tek kayıtlı arşiv geniş ve ortalanmış
+bir kart gösterir; önceki arşivlerin üst yol davranışı korunur.
+
+Altı sayfanın SEO kaydı eklendi. Arşiv açıklamaları kendi içeriğini özetler;
+canonical ve og:url kendi adreslerini gösterir. Paylaşım görsellerinin
+boyutları gerçek dosyalardan okundu. Medya eşlemesi:
+
+| Kaynak URL | Yeni servis yolu |
+|---|---|
+| `https://www.segika.com/wp-content/uploads/2025/12/deneme-suresi-takibi-veis-guvencesi-takibi-800.jpg` | `/gorsel/urun/deneme-suresi-takibi-veis-guvencesi-takibi-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-800x800-1.jpg` | `/gorsel/urun/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-800x800-1.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/08/sgk-calisan-maas-hesaplama-800.jpg` | `/gorsel/urun/sgk-calisan-maas-hesaplama-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/08/sgk-calisan-tazminat-hesaplama-800.jpg` | `/gorsel/urun/sgk-calisan-tazminat-hesaplama-800.jpg` |
+
+Maaş ve tazminat ekranlarının kaynak klasörü `/wp-content/uploads/2025/08/`,
+deneme ekranınınki `/wp-content/uploads/2025/12/`, MYK ekranınınki
+`/wp-content/uploads/2026/02/` olur. Kaynaktaki aynı adlı mevcut
+`/gorsel/urun/` dosyaları ve alt metinler kullanıldı. Deneme videosu
+`/wp-content/uploads/2026/02/segika-deneme-suresi-ve-is-guvencesi-takibi.webm`,
+MYK videosu `/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-analizi-ve-takibi.webm`
+kaynağından önceden alınmış aynı adlı `/video/` dosyalarıdır.
+Eski medya adreslerinin üretimde korunması sunucu/CDN yayın görevidir.
+
+Kaynak HTML'leri, medya eşlemesi, önce/sonra görüntüleri, üretim kontrol
+çıktısı ve günlükler `/tmp/segika-ik-myk-paket/` altındadır; son temizlikte
+kaldırılacaktır. Canlı sunucu, commit veya GitHub işlemi yapılmadı.
+
+Doğrulama: altı sayfa 1440, 768 ve 320 px genişliklerde HTTP 200 ile açıldı;
+tek H1 ve meta açıklaması vardı, yatay taşma görülmedi. Arşivlerin kaynak
+sıraları, 5/1 kayıt sayıları ve MYK kartının ortalanması doğrulandı. Medya
+istekleri, temizlenen metinler, site haritası ve üretim canonical/og:url
+adresleri kontrol edildi. `npm run verify` son metin temizliğinden sonra da
+geçti: 16 birim testi, 470 başarılı ve 206 atlanan tarayıcı testi; kırık iç
+bağlantı yok, 72 eski adres kontrolü başarılı.
+
+
+## 26. İŞKUR ve tanıtım/medya grubu (3 Aralık 2026)
+
+Kaynak kökü `https://www.segika.com` olmak üzere aynı üretim yollarında
+son beş sayfa tamamlandı: `/iskur-bildirimi-programi/`,
+`/program-ozellikleri/iskur-isgucu-cizelgesi/`,
+`/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/`,
+`/konu/iskur-araclari/` ve
+`/program-ozellikleri/tanitim-videolari-ve-brosur/`.
+
+İŞKUR ana sayfasına kaynak açıklamaları, mevcut tanıtım videosu ve iki
+ayrıntı kartı eklendi. Kaynakta bu sayfaya yanlışlıkla konmuş kimlik bildirimi
+istatistikleri İŞKUR işlem sayısı olarak taşınmadı. İki özellik sayfasının
+metinleri zaten aktarılmıştı. Çizelge metnindeki özel sektör için 50 çalışan
+ifadesi, daha önce özellik özetine uygulanmış 10 işçi düzeltmesiyle çelişiyordu.
+İŞKUR'un resmî https://www.iskur.gov.tr/isveren/isgucu-cizelgesi/ sayfası
+3 Aralık 2026 tarihinde yeniden okundu: aynı ilde en az 10 işçisi bulunan
+özel sektör işvereni, en az 1 işçisi bulunan kamu işvereni ve takip eden ayın
+sonu bildirim süresi gövde metninde de tutarlı hale getirildi. İlgili bölüme
+resmî kaynak bağlantısı eklendi. Engelli istihdamındaki 50 işçi eşiği bu
+çizelge bildirimi eşiğiyle karıştırılmamalıdır.
+
+İŞKUR arşivi kaynak sırasıyla otomatik bildirim ve çizelge hazırlama kayıtlarını
+listeler. İki kart masaüstünde alanı eşit paylaşır; diğer arşiv düzenleri korunur.
+Beş sayfanın SEO kayıtları eklendi. Tanıtım sayfasında küçük ortak logo yerine
+mevcut tanıtım kapağı paylaşım görselidir. Kaynak videolar ve PDF'nin her biri
+uzaktan okunup SHA-256 ile yerel dosyalarla karşılaştırıldı: yedi video ve
+broşürün sekizi de birebir eşleşti. Dosyalar tekrar indirilmedi.
+
+Tanıtım videosu sırası korunur. Her video kendi ürün ekranını kapak olarak
+kullanır; kapaklar mevcut yerel dosyalardır. Yedinci video tablet ve masaüstünde
+aynı genişlikte ortalanır. Oynatma kullanıcı kontrolündedir; otomatik başlatma
+ve döngü eklenmedi. Broşür `/belge/segika-brosur.pdf` yolundan indirilir.
+
+Paylaşım görsellerinin kaynak/servis eşlemesi:
+
+| Kaynak URL | Yeni servis yolu |
+|---|---|
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1.jpg` | `/gorsel/urun/sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-otomatik-bildirimi-800.jpg` | `/gorsel/urun/sgk-iskur-isgucu-cizelgesi-raporu-otomatik-bildirimi-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-800.jpg` | `/gorsel/urun/sgk-iskur-isgucu-cizelgesi-raporu-800.jpg` |
+| `https://www.segika.com/wp-content/uploads/2025/12/segika-logo-130x40-1.png` | `/gorsel/urun/sgk-otomasyon-programi-tanitim-videosu-740x416-1.jpg` |
+
+Doğrulanan kaynak videolar ve broşür:
+
+| Kaynak URL | Yeni servis yolu | Bayt |
+|---|---|---:|
+| `https://www.segika.com/wp-content/uploads/2025/12/segika-brosur.pdf` | `/belge/segika-brosur.pdf` | 882660 |
+| `https://www.segika.com/wp-content/uploads/2026/02/segika-sgk-otomasyon-programi.webm` | `/video/segika-sgk-otomasyon-programi.webm` | 16130821 |
+| `https://www.segika.com/wp-content/uploads/2026/02/segika-sgk-otomatik-saglik-raporu-onaylama.webm` | `/video/segika-sgk-otomatik-saglik-raporu-onaylama.webm` | 6209618 |
+| `https://www.segika.com/wp-content/uploads/2026/02/segika-sgk-otomatik-is-kazasi-bildirimi.webm` | `/video/segika-sgk-otomatik-is-kazasi-bildirimi.webm` | 3037731 |
+| `https://www.segika.com/wp-content/uploads/2026/02/segika-otomatik-kimlik-bildirimi.webm` | `/video/segika-otomatik-kimlik-bildirimi.webm` | 5208405 |
+| `https://www.segika.com/wp-content/uploads/2026/02/segika-otomatik-iskur-is-gucu-cizelgesi-bildirimi.webm` | `/video/segika-otomatik-iskur-is-gucu-cizelgesi-bildirimi.webm` | 2038845 |
+| `https://www.segika.com/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-analizi-ve-takibi.webm` | `/video/segika-mesleki-yeterlilik-kurumu-analizi-ve-takibi.webm` | 5456971 |
+| `https://www.segika.com/wp-content/uploads/2026/02/segika-deneme-suresi-ve-is-guvencesi-takibi.webm` | `/video/segika-deneme-suresi-ve-is-guvencesi-takibi.webm` | 6597920 |
+
+Son beş sayfa 1440, 768 ve 320 px genişliklerde HTTP 200 ile açıldı ve yatay
+taşmadı. `npm run verify` geçti: 16 birim testi, 470 başarılı ve 206 atlanan
+tarayıcı testi. Teşvik kategorisi de eski adres denetimine dahil edilerek
+kapsam 74 adrese çıkarıldı; bağlantı denetimi yeniden geçti.
+
+## 27. Ali kapsamının toplu teslim kontrolü ve yayın işleri
+
+`docs/ali-url-ve-medya-haritasi.json` dosyası kullanıcı HTML planındaki Ali'ye
+ait 45 yolu ve bu sayfalardan bulunan 339 eski medya yolunu listeler. 94 medya
+yolu aynı adlı yerel dosyayla eşleşir. Diğerleri alternatif boyutlar ve ortak
+alan görsellerini de içerir; yayın sırasında mevcut `/wp-content/uploads/`
+arşivinden korunmalıdır. Bu dosya sunucu/CDN kuralı uygulamaz ve bir medya
+URL'sinin üretimde çalıştığına dair kanıt yerine geçmez.
+
+Toplu doğrulama: 45 adres hem `/segikaraca/` önizleme tabanında hem üretim
+kök derlemesinde gerçek gövdeyle HTTP 200 verdi; HTML yönlendirmesi bulunmadı.
+Her sayfanın tek H1, tek meta açıklaması, kendi canonical/og:url adresi ve
+paylaşım görseli kontrol edildi. İki ortamdaki 156 medya isteği HTTP 200 döndü.
+45 sayfa × iki ortam × iki ekran genişliği (1440/320 px) = 180 tarayıcı
+kontrolünde yatay taşma görülmedi. Kalıcı eski adres kontrolü Ali'nin 45 yolunun
+tamamını kapsar. Bu sonuç diğer geliştiricinin 46 sayfasının kabulü değildir.
+
+Yayın ve birleştirme öncesi kalan ortak işler:
+
+- Ahmet'in çalışmalarıyla birleşince 91 kaynak adresin tamamı birlikte
+  doğrulanmalı; ona ait yönlendirme, fiyatlandırma ve site haritası işleri bitmeli.
+- Canlı `/wp-content/uploads/` dosyaları sunucu/CDN'de eski adreslerinde
+  korunmalı veya doğrulanmış birebir HTTP 301 kuralları uygulanmalı. Haritadaki
+  bütün eski medya adresleri gerçek üretim ortamında kontrol edilmeli.
+- `formAdresi` hâlâ boş; mevcut WhatsApp/e-posta alternatifi çalışır. Canlı
+  teklif teslim kanalının beklenen davranışı yayın öncesinde doğrulanmalı.
+- Teşvik metinlerindeki eski oran, tutar ve tarihler için 24. bölümdeki uzman
+  incelemesi tamamlanmalı; içerik aktarımı mevzuat onayı olarak sunulmamalı.
+- Üretim kök ayarları, robots/indeksleme, uygulama giriş/kayıt bağlantıları,
+  form akışları ve geri dönüş yedeği birleşmiş sürümde yayın provasında denenmeli.
+
+Commit, push, main'e birleştirme, DNS veya canlı sunucu değişikliği yapılmadı.
+
+### Son temizlik
+
+Bu oturumun 19 geçici yolu ve 35 tarayıcı kayıt dosyası kaldırıldı.
+Karşılaştırma görüntüleri, kaynak HTML kopyaları, geçici üretim derlemeleri,
+test raporları ve yerel `dist/` çıktısı dahil yaklaşık 1,087 GB mantıksal
+dosya boyutu temizlendi; bu sayı dosya sistemi fiziksel alan tasarrufu ölçümü
+değildir. Önceki bölümlerde `/tmp/segika-*` altında tutulduğu yazan geçici
+kanıtlar artık bulunmaz; doğrulama sonuçları bu belgede kalıcı kaydedilmiştir.
+Test için açılan 4378 ve 4380 portları kapatıldı. Kullanıcının 4321 portundaki
+geliştirme sunucusu çalışmaya devam eder.
+
+Kullanıcının eklediği HTML planı korunur. Kullanılan kaynaklar, medya dosyaları,
+proje bağımlılıkları ve aktif geliştirme önbelleği korunur. Bu çalışmada eklenen
+medya dosyalarının tamamının kaynak kod/veride kullanıldığı kontrol edildi.
+URL ve medya haritası kalıcı yayın belgesidir; geçici çıktı değildir.

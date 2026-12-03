@@ -61,3 +61,14 @@
 /sgk-tesvikleri/6111-sgk-tesvik/
 /sgk-tesvikleri/6322-sgk-tesvik/
 /sgk-vizite-programi/
+/portfolio-items/ab-otomatik-kimlik-bildirimi/
+/konu/sgk-vizite-sistemi/
+/portfolio-items/ab-otomatik-saglik-raporu-onaylama/
+/konu/sgk-tesvik-hesaplama/
+/konu/raporlar/
+/konu/sgk-otomasyon/
+/konu/sgk-yardimci-araclar/
+/konu/insan-kaynaklari-araclari/
+/konu/myk-belge-sorgulama/
+/konu/iskur-araclari/
+/kategori/sgk-tesvikleri/
