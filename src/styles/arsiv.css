@@ -1,0 +1,67 @@
+.arsiv-bolumu { padding-block: var(--b-6) var(--b-8); }
+
+.arsiv {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--b-5);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.arsiv--yazar { grid-auto-rows: 1fr; }
+.arsiv > li:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: var(--b-4);
+  border-radius: var(--r-panel);
+  background: var(--renk-yuzey);
+  box-shadow: var(--golge-1);
+}
+.arsiv__kart {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto 1fr;
+  gap: var(--b-2) var(--b-3);
+  align-items: start;
+  flex: 1;
+  color: var(--renk-murekkep);
+  text-decoration: none;
+}
+.arsiv__kart:hover h2 { text-decoration: underline; }
+.arsiv__metin { grid-column: 1; grid-row: 1 / span 2; min-width: 0; overflow-wrap: anywhere; }
+.arsiv__kart > svg { grid-column: 2; grid-row: 1; justify-self: end; margin-block-start: var(--b-1); color: var(--renk-yesil-koyu); }
+.arsiv__gorsel { grid-column: 2; grid-row: 2; width: 3.5rem; }
+.arsiv__gorsel img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border-radius: var(--r-control); }
+.arsiv__kart h2 { font-size: var(--boy-buyuk); }
+.arsiv__kart p { margin-block: var(--b-3) 0; color: var(--renk-soluk); line-height: 1.55; }
+.arsiv__konular {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--b-1) var(--b-3);
+  margin-block-start: var(--b-4);
+  padding-block-start: var(--b-3);
+  border-block-start: var(--cizgi);
+  font-size: var(--boy-kucuk);
+  overflow-wrap: anywhere;
+}
+
+.arsiv--tanitim .arsiv__gorsel {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  border-radius: var(--r-control);
+  background: var(--renk-nane);
+}
+.arsiv--tanitim .arsiv__gorsel img { width: min(100%, 11rem); }
+.arsiv--tanitim .arsiv__metin, .arsiv--tanitim .arsiv__kart > svg { grid-row: 2; }
+.arsiv--tanitim .arsiv__metin { padding-block: var(--b-1); }
+
+@media (min-width: 64rem) {
+  .arsiv { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .arsiv--tanitim { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .arsiv > li:not([hidden]) { padding: var(--b-5); }
+  .arsiv__gorsel { width: 5rem; }
+}

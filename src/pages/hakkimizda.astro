@@ -1,50 +1,14 @@
 ---
 import Taban from '../layouts/Taban.astro';
 import SayfaBasi from '../components/SayfaBasi.astro';
-import OlcekBandi from '../components/OlcekBandi.astro';
-import AdimBantlari from '../components/AdimBantlari.astro';
-import DanismanlikKartlari from '../components/DanismanlikKartlari.astro';
+import CanliGovde from '../components/CanliGovde.astro';
 import CtaBandi from '../components/CtaBandi.astro';
-import { gorsel } from '../lib/yol';
+import { canliIcerik } from '../lib/canli-icerik';
+
+const kaynak = canliIcerik['/hakkimizda/'];
 ---
 <Taban baslik="Hakkımızda" aciklama="Segika insan kaynakları ve bordro işlerini otomatikleştirir. Türkiye genelinde firmalar ve muhasebe ofisleri Segika’yı kullanır.">
-  <SayfaBasi baslik="İnsan kaynaklarında dijital dönüşümün güvencesi." giris="Segika insan kaynakları ve bordro işlerini otomatikleştirir. Türkiye genelinde yüzlerce firma ve muhasebe ofisi Segika’yı kullanır." etiket="Hakkımızda" />
-  <section class="bolum bolum--sik">
-    <div class="kap hk">
-      <figure class="hk__gorsel belir"><img src={gorsel('sgk-tesvik-hakkimizda-1262x637-1.png')} alt="Segika teşvik programından ekran görünümleri" loading="lazy" decoding="async" /></figure>
-      <div>
-        <h2>Genel bakış</h2>
-        <p>Segika kurulduğundan beri tek bir amaçla çalışır. İnsan kaynakları ve bordro işlerini otomatik yapmak.</p>
-        <p>Segika her ay binlerce şirketin teşvik kontrolünü kendiliğinden yapar. Sağlık raporlarını otomatik onaylar. Kimlik bildirimlerini Emniyete ve Jandarmaya gönderir.</p>
-        <p>Yazılımın yanında danışmanlık da verilir. Bu hizmetler iş ve sosyal güvenlik hukuku, insan kaynakları yönetimi ve personel bulmadır.</p>
-      </div>
-    </div>
-  </section>
-  <section class="bolum bolum--sik"><div class="kap"><OlcekBandi /></div></section>
-  <section class="bolum bolum--gece" aria-labelledby="misyon-baslik">
-    <div class="kap hk-misyon">
-      <p class="ust-etiket">Misyonumuz</p>
-      <h2 id="misyon-baslik">Müşterilerimizin insan kaynakları işlerini kolaylaştırırız.</h2>
-      <p>Mevzuat değişince müşterimiz yalnız kalmaz. İnsan kaynakları işleri dijitalleşmenin hızı ve doğruluğuyla yürür. İşverenin yükü hafifler. Çalışan memnuniyeti ve performansı artar.</p>
-    </div>
-  </section>
-  <section class="bolum">
-    <div class="kap">
-      <AdimBantlari adimlar={[
-        { baslik: 'Hız', metin: 'Teşvik hesabı dakikalar içinde hazır olur. Rutin bildirimler kendiliğinden gider.', sekil: 'gunes' },
-        { baslik: 'Doğruluk', metin: 'Kontroller kurala göre yapılır. Her onay kayıt altına alınır.', sekil: 'kare' },
-        { baslik: 'Destek', metin: 'Mevzuat değişince program güncellenir. Ekip sorularınızı cevaplar.', sekil: 'cicek' },
-      ]} />
-    </div>
-  </section>
-  <section class="bolum bolum--beyaz"><div class="kap"><h2>Danışmanlık hizmetlerimiz</h2><DanismanlikKartlari /></div></section>
+  <SayfaBasi baslik={kaynak.baslik} etiket={kaynak.etiket} giris={kaynak.giris} />
+  <section class="bolum bolum--sik"><div class="kap"><CanliGovde html={kaynak.html} /></div></section>
   <section class="bolum bolum--sik"><div class="kap"><CtaBandi /></div></section>
 </Taban>
-<style>
-  .hk { display: grid; gap: var(--b-6); align-items: center; }
-  @media (min-width: 64rem) { .hk { grid-template-columns: 1.2fr 1fr; } }
-  .hk__gorsel { margin: 0; padding: var(--b-3); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); box-shadow: var(--golge-2); }
-  .hk__gorsel img { width: 100%; border-radius: var(--r-control); /* 17 − 12 */ }
-  .hk-misyon { max-width: 52rem; }
-  .hk-misyon p:last-child { color: var(--renk-gece-soluk); font-size: var(--boy-buyuk); }
-</style>

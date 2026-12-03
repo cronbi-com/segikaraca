@@ -1,28 +1,5 @@
 ---
-import Taban from '../layouts/Taban.astro';
-import SayfaBasi from '../components/SayfaBasi.astro';
-import Ikon from '../components/Ikon.astro';
-import { duyurular } from '../data/icerik';
-import { y } from '../lib/yol';
+import GecisArsivi from '../components/GecisArsivi.astro';
+import { gecisArsivleri } from '../lib/gecis';
 ---
-<Taban baslik="Duyurular" aciklama="Segika’ya eklenen yeni özellikler ve duyurular.">
-  <SayfaBasi baslik="Duyurular" giris="Segika’ya eklenen yeni özellikler burada yazar." etiket="Yenilikler" />
-  <section class="bolum bolum--sik">
-    <div class="kap">
-      <ol class="dy">
-        {duyurular.map((d) => (
-          <li class="belir"><a href={y(d.yol)}><time>{d.tarih}</time><strong>{d.baslik}</strong><Ikon ad="ok" /></a></li>
-        ))}
-      </ol>
-      <p class="kaynak">Kaynak: segika.com duyurular sayfası. Eski sitedeki diğer duyurular sayfa yayınlarıdır. O sayfaların hepsi bu sitede de vardır.</p>
-    </div>
-  </section>
-</Taban>
-<style>
-  .dy { list-style: none; margin: 0 0 var(--b-5); padding: 0; display: grid; gap: var(--b-3); max-width: 52rem; }
-  .dy a { display: grid; grid-template-columns: 1fr auto; gap: var(--b-1) var(--b-4); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); transition: box-shadow var(--sure-kisa) var(--egri); }
-  .dy a:hover { box-shadow: var(--golge-2); }
-  .dy time { grid-column: 1; font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-soluk); }
-  .dy strong { grid-column: 1; font-size: var(--boy-buyuk); }
-  .dy :global(.ikon) { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: var(--renk-yesil-koyu); }
-</style>
+<GecisArsivi kayit={gecisArsivleri['/duyurular/']} sayfa={1} />

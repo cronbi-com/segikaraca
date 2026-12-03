@@ -1,0 +1,20 @@
+---
+import { y } from '../lib/yol';
+
+interface Props { yol: string }
+const { yol } = Astro.props;
+const belgeler = [
+  { ad: 'Kullanım Koşulları', yol: '/kurallar/kullanim-kosullari/' },
+  { ad: 'Gizlilik Politikası', yol: '/kurallar/gizlilik-politikasi/' },
+  { ad: 'Çerez Ayarları', yol: '/kurallar/cerez-ayarlari/' },
+  { ad: 'Çerez Politikası (AB)', yol: '/cerez-politikasi-ab/' },
+];
+---
+<nav class="hukuk-baglari" aria-label="İlgili hukuk metinleri">
+  {belgeler.filter((belge) => belge.yol !== yol).map((belge) => (
+    <a class="dugme dugme--ikincil" href={y(belge.yol)}>{belge.ad}</a>
+  ))}
+</nav>
+<style>
+  .hukuk-baglari { display: flex; flex-wrap: wrap; gap: var(--b-2); margin-block-end: var(--b-5); }
+</style>

@@ -38,7 +38,12 @@ import { kariyerRolleri } from '../data/ortaklik';
   .kr__rol--1 { background: var(--renk-nane); }
   .kr__rol h2, .kr__rol h3, .kr__rol p { margin: 0; }
   .kr__rol h3 { margin-top: var(--b-3); font-size: var(--boy-orta); }
-  .kr__kimler { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--b-2); }
+  .kr__kimler { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-content: start; gap: var(--b-2); }
   .kr__kimler li { padding: var(--b-1) var(--b-3); border-radius: var(--r-control); background: color-mix(in srgb, var(--renk-yuzey) 85%, transparent); color: var(--renk-murekkep); }
+  @media (min-width: 64rem) {
+    @supports (grid-template-rows: subgrid) {
+      .kr__rol { display: grid; grid-template-rows: subgrid; grid-row: span 8; }
+    }
+  }
   .kr-form { max-width: 44rem; }
 </style>

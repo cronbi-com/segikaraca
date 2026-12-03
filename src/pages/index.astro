@@ -1,16 +1,15 @@
 ---
 import Taban from '../layouts/Taban.astro';
+import CanliGovde from '../components/CanliGovde.astro';
+import { canliIcerik } from '../lib/canli-icerik';
 import Ikon from '../components/Ikon.astro';
 import CizgiSekil from '../components/CizgiSekil.astro';
 import YoneticiPaneli from '../components/YoneticiPaneli.astro';
-import OlcekBandi from '../components/OlcekBandi.astro';
 import UrunSekmeleri from '../components/UrunSekmeleri.astro';
-import AdimBantlari from '../components/AdimBantlari.astro';
 import ModulMatrisi from '../components/ModulMatrisi.astro';
 import SektorAkordeonu from '../components/SektorAkordeonu.astro';
 import LogoSeridi from '../components/LogoSeridi.astro';
 import FiyatHesabi from '../components/FiyatHesabi.astro';
-import DanismanlikKartlari from '../components/DanismanlikKartlari.astro';
 import Sss from '../components/Sss.astro';
 import CtaBandi from '../components/CtaBandi.astro';
 import DonenKelime from '../components/DonenKelime.astro';
@@ -22,6 +21,7 @@ import { rehber } from '../data/icerik';
 import { y } from '../lib/yol';
 
 const vizite = urunler.find((u) => u.kod === 'vizite')!;
+const kaynak = canliIcerik['/'];
 ---
 <Taban baslik="Segika | SGK teşvik ve otomasyon yazılımı" aciklama="Segika SGK teşvik hesabını yapar. Sağlık raporu, kimlik ve İŞKUR bildirimlerini kendiliğinden yürütür.">
   <section class="kh">
@@ -50,28 +50,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     </div>
   </section>
 
-  <section class="bolum bolum--sik" aria-labelledby="olcek-baslik">
-    <div class="kap">
-      <h2 id="olcek-baslik" class="gizli">Segika’nın ölçeği</h2>
-      <OlcekBandi />
-    </div>
-  </section>
-
-  <section class="bolum" aria-labelledby="en-cok-baslik">
-    <div class="kap" data-en-cok>
-      <div class="bolum-baslik">
-        <p class="ust-etiket">En çok kullanılanlar</p>
-        <h2 id="en-cok-baslik">Müşterilerimiz en çok bu üç işi <span class="gecis-yazi">Segika’ya</span> bırakıyor.</h2>
-        <p>Üç iş de her ay tekrar eder. Üçü de gecikirse sorun çıkarır.</p>
-      </div>
-      <AdimBantlari adimlar={[
-        { baslik: 'Sağlık raporu onayı', metin: 'Elle onayda SMS kodu yöneticinize gider. Segika ile yöneticinizin SMS kodunu beklemezsiniz. Rapor gece de onaylanır.', sekil: 'gunes' },
-        { baslik: 'İŞKUR işgücü çizelgesi', metin: 'Çizelge tek tuşla hazırlanır ve tek tuşla gönderilir. İŞKUR sitesine girip şifre yazmazsınız.', sekil: 'kare' },
-        { baslik: 'Kimlik bildirimi', metin: 'İşe giren ve çıkan çalışan her gece Emniyete ya da Jandarmaya bildirilir. Otel ve fabrikalarda çok zaman kazandırır.', sekil: 'cicek' },
-      ]} />
-      <p class="en-cok__not">Segika iş kazasını sizin yerinize onaylamaz. SGK buna izin vermez. Segika yeni kaydı görünce yetkiliye e-posta gönderir. <a href={y('/program-ozellikleri/sgk-is-kazasi-takibi/')}>İş kazası takibini okuyun</a>.</p>
-    </div>
-  </section>
+  <section class="bolum bolum--sik"><div class="kap"><CanliGovde html={kaynak.html} id="ana-sayfa-icerigi" /></div></section>
 
   <section class="bolum bolum--beyaz" id="urunler" aria-labelledby="urun-baslik">
     <div class="kap">
@@ -81,20 +60,6 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
         <p>Bir ürün seçin. Ekranda örnek veriyle nasıl çalıştığını görün.</p>
       </div>
       <UrunSekmeleri />
-    </div>
-  </section>
-
-  <section class="bolum" aria-labelledby="nasil-baslik">
-    <div class="kap">
-      <div class="bolum-baslik">
-        <p class="ust-etiket">Nasıl çalışır</p>
-        <h2 id="nasil-baslik">Üç adımda iş <span class="gecis-yazi">biter</span>.</h2>
-      </div>
-      <AdimBantlari adimlar={[
-        { baslik: 'Verileriniz bir araya gelir.', metin: 'Segika SGK’ya ve bordro programınıza bağlanır. İşyeri, sicil ve çalışan bilgisi tek yerde toplanır.', sekil: 'gunes' },
-        { baslik: 'Segika kontrol eder.', metin: 'Teşvikler çalışan bazında hesaplanır. Yeni rapor, giriş ve çıkış kendiliğinden fark edilir.', sekil: 'kare' },
-        { baslik: 'Sonuç hazır olur.', metin: 'Raporlar indirilir. Bildirimler kurala göre gönderilir. Siz yalnız onay verirsiniz.', sekil: 'cicek' },
-      ]} />
     </div>
   </section>
 
@@ -139,18 +104,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
         <p>Kaydırıcıyı çekin. Fiyatlar her pakette hemen değişir.</p>
       </div>
       <FiyatHesabi />
-      <p class="tum-bag"><a class="dugme dugme--ikincil" href={y('/fiyatlar/')}>Paketleri karşılaştırın<Ikon ad="ok" /></a></p>
-    </div>
-  </section>
-
-  <section class="bolum" aria-labelledby="danisman-baslik">
-    <div class="kap">
-      <div class="bolum-baslik">
-        <p class="ust-etiket">Danışmanlık</p>
-        <h2 id="danisman-baslik">Ceza gelmeden <span class="gecis-yazi">uzmanla</span> konuşun.</h2>
-        <p>İş hukuku, insan kaynakları ve işe alımda kurumunuza özel destek verilir.</p>
-      </div>
-      <DanismanlikKartlari />
+      <p class="tum-bag"><a class="dugme dugme--ikincil" href={y('/program-ozellikleri/fiyatlandirma/')}>Paketleri karşılaştırın<Ikon ad="ok" /></a></p>
     </div>
   </section>
 
@@ -212,12 +166,11 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
     .kh__ic { grid-template-columns: 1.1fr 1fr; }
     .kh__rozet { left: -2.5rem; }
   }
-  .en-cok__not { margin-top: var(--b-5); max-width: 46rem; color: var(--renk-soluk); }
   .tum-bag { margin-top: var(--b-5); text-align: center; }
   .rh { display: grid; gap: var(--b-6); }
   .rh .bolum-baslik { margin-bottom: 0; }
   .rh__liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
-  .rh__liste a { display: flex; justify-content: space-between; align-items: center; gap: var(--b-3); min-height: 3.5rem; padding: var(--b-3) var(--b-4); border-radius: var(--r-surface-lg); background: var(--renk-gece-2); color: var(--renk-gece-yazi); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
+  .rh__liste a { display: flex; justify-content: space-between; align-items: center; gap: var(--b-3); height: 100%; min-height: 3.5rem; padding: var(--b-3) var(--b-4); border-radius: var(--r-surface-lg); background: var(--renk-gece-2); color: var(--renk-gece-yazi); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
   .rh__liste a:hover { background: var(--renk-turkuaz-koyu); color: var(--renk-yuzey); }
   @media (min-width: 64rem) { .rh { grid-template-columns: 1fr 1.2fr; align-items: start; } .rh__liste { grid-template-columns: 1fr 1fr; } }
   .sss-duzen { display: grid; gap: var(--b-5); }

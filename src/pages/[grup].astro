@@ -108,6 +108,12 @@ const otomasyonSayilari = u.kod === 'vizite' ? otomasyonOlcek.slice(0, 4) : u.ko
   .ug-ozellikler p { margin: 0; color: var(--renk-soluk); }
   .ug-no { font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-turkuaz-koyu); }
   .ug-bag { display: inline-flex; align-items: center; gap: var(--b-1); margin-top: auto; font-weight: 600; color: var(--renk-yesil-koyu); }
+  @media (min-width: 48rem) {
+    @supports (grid-template-rows: subgrid) {
+      .ug-ozellikler > li { display: grid; grid-template-rows: subgrid; grid-row: span 5; }
+      .ug-ozellikler > li > a { display: grid; grid-template-rows: subgrid; grid-row: 1 / -1; height: auto; align-items: start; }
+    }
+  }
   /* Teşvik listesi: tek kart içinde eşit satırlar. Kod sütunu sabit genişliktedir. */
   .ug-tesvik { list-style: none; margin: 0 0 var(--b-4); padding: 0; max-width: 52rem; border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); overflow: hidden; }
   .ug-tesvik li + li { border-top: var(--cizgi); }
@@ -120,7 +126,7 @@ const otomasyonSayilari = u.kod === 'vizite' ? otomasyonOlcek.slice(0, 4) : u.ko
   .ug-sayilar dd { margin: 0; font-size: var(--boy-baslik-2); font-weight: 700; letter-spacing: -0.03em; }
   .ug-sayilar dt { color: var(--renk-gece-soluk); }
   .ug-diger { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
-  .ug-diger a { display: grid; gap: var(--b-1); line-height: 1.35; padding: var(--b-4); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); color: var(--renk-murekkep); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
+  .ug-diger a { display: grid; align-content: start; gap: var(--b-1); height: 100%; line-height: 1.35; padding: var(--b-4); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); color: var(--renk-murekkep); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
   .ug-diger a:hover { background: var(--renk-nane); }
   .ug-diger span { color: var(--renk-soluk); font-size: var(--boy-kucuk); }
   .ug-sss { display: grid; gap: var(--b-5); max-width: 52rem; }

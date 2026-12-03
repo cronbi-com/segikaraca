@@ -127,11 +127,12 @@ const panelSatirlari = [
   .io-giris { font-size: var(--boy-buyuk); color: var(--renk-soluk); max-width: 36rem; margin-bottom: var(--b-5); }
   .io-panel { border-radius: var(--r-shell); }
   @media (min-width: 64rem) { .io-kh__ic { grid-template-columns: 1.15fr 1fr; } }
-  .io-neden { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+  .io-neden { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-4); }
   .io-neden li { display: flex; flex-direction: column; gap: var(--b-2); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); color: var(--renk-turkuaz-koyu); }
   .io-neden h3 { margin: 0; color: var(--renk-murekkep); font-size: var(--boy-buyuk); }
   .io-neden p { margin: 0; color: var(--renk-soluk); }
-  .io-yollar { list-style: none; margin: 0 0 var(--b-5); padding: 0; display: grid; gap: var(--b-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+  .io-yollar { list-style: none; margin: 0 0 var(--b-5); padding: 0; display: grid; gap: var(--b-4); }
+  @media (min-width: 64rem) { .io-neden, .io-yollar { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .io-yol a { display: flex; flex-direction: column; gap: var(--b-3); height: 100%; padding: var(--b-6); border-radius: var(--r-panel); text-decoration: none; transition: transform var(--sure-orta) var(--egri), box-shadow var(--sure-orta) var(--egri); }
   .io-yol a:hover { transform: translateY(-3px); box-shadow: var(--golge-3); }
   .io-yol--0 a { background: var(--renk-nane); color: var(--renk-murekkep); }

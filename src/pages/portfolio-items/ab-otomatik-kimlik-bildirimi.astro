@@ -1,0 +1,37 @@
+---
+import Taban from '../../layouts/Taban.astro';
+import SayfaBasi from '../../components/SayfaBasi.astro';
+import Ikon from '../../components/Ikon.astro';
+import { y } from '../../lib/yol';
+
+const baslik = 'AB Otomatik Kimlik Bildirimi';
+const aciklama = 'Segika, SGK verileriyle işe giriş ve çıkışları takip eder. Emniyet ve Jandarma için otomatik kimlik bildirimi yapar.';
+---
+<Taban baslik={baslik} aciklama={aciklama}>
+  <SayfaBasi baslik={baslik} yollar={[{ ad: 'Banner', yol: '/portfolio_category/banner/' }]} />
+  <section class="bolum bolum--sik bolum--gece" aria-labelledby="bildirim-baslik">
+    <div class="kap bildirim">
+      <div>
+        <h2 id="bildirim-baslik">SGK Verileriyle Otomatik Kimlik Bildirimi<span> Zahmetsiz, Hatasız ve Yasal Uyumlu</span></h2>
+        <p>Kuruluşunuzun bulunduğu bölgeye göre, işe giren ve işten çıkan tüm personelin <strong>kimlik bildirimi</strong> hem <strong>Jandarma</strong> hem de <strong>Emniyet</strong> birimlerine zamanında yapılmalıdır. <strong>Kimlik bildirimi programı</strong>, SGK verilerini çekerek personel hareketlerinizi izler ve kimlik bildirimlerini <strong>otomatik</strong> olarak gerçekleştirir.</p>
+        <div class="dugme-sira bildirim__bag">
+          <a class="dugme dugme--gece" href={y('/kimlik-bildirimi-programi/')}>İnceleyin<Ikon ad="ok" /></a>
+        </div>
+      </div>
+      <div class="bildirim__gorsel">
+        <img src={y('/wp-content/uploads/2025/08/kimlik-bildirimi4.svg')} width="500" height="500" alt="Ekranda personel kimlik bilgilerini gösteren çizim" decoding="async" />
+      </div>
+    </div>
+  </section>
+</Taban>
+<style>
+  .bildirim { display: grid; gap: var(--b-5); align-items: center; }
+  .bildirim h2 { font-size: var(--boy-baslik-2); }
+  .bildirim h2 span { display: block; margin-block-start: var(--b-2); color: var(--renk-nane); font-size: var(--boy-buyuk); }
+  .bildirim p { color: var(--renk-gece-soluk); }
+  .bildirim p strong { color: var(--renk-gece-yazi); }
+  .bildirim__bag { margin-top: var(--b-5); }
+  .bildirim__gorsel { display: grid; place-items: center; padding: var(--b-4); border-radius: var(--r-panel); background: var(--renk-nane); }
+  .bildirim__gorsel img { display: block; width: min(100%, 22rem); height: auto; }
+  @media (min-width: 48rem) { .bildirim { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
+</style>

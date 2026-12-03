@@ -1,5 +1,5 @@
 /* Uzun metin sayfaları: rehber, teşvik ve yasal metinler. */
-.yazi { font-size: var(--boy-orta); max-width: 46rem; }
+.yazi { font-size: var(--boy-orta); max-width: 46rem; overflow-wrap: anywhere; }
 .yazi > * + * { margin-top: var(--b-4); }
 .yazi h2 { font-size: var(--boy-baslik-3); margin-top: var(--b-7); scroll-margin-top: 6rem; }
 .yazi h3, .yazi h4 { font-size: var(--boy-buyuk); margin-top: var(--b-6); }

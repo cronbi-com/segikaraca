@@ -1,4 +1,7 @@
 ---
-import Yonlendir from '../components/Yonlendir.astro';
+import GecisPolitikasi from '../components/GecisPolitikasi.astro';
+import politikalar from '../icerik/gecis-politika.json';
+import { canliIcerik } from '../lib/canli-icerik';
+const kaynak = canliIcerik['/cerez-politikasi-ab/'];
 ---
-<Yonlendir hedef="/kurallar/cerez-ayarlari/" />
+<GecisPolitikasi baslik={kaynak.baslik} etiket={kaynak.etiket} aciklama="Avrupa Ekonomik Alanı ve İsviçre için Segika çerez politikası." html={politikalar['/cerez-politikasi-ab/']} />

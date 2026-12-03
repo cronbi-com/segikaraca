@@ -5,8 +5,8 @@
 import Ikon from './Ikon.astro';
 import { formAdresi, iletisim } from '../data/site';
 import { y } from '../lib/yol';
-interface Props { baslik?: string; aciklama?: string; kaynak: string; urun?: 'tesvik' | 'otomasyon' | 'genel' }
-const { baslik = 'Birlikte başlayalım.', aciklama = 'Bilgilerinizi bırakın. Segika ekibi sizi arar.', kaynak, urun = 'genel' } = Astro.props;
+interface Props { baslik?: string; aciklama?: string; kaynak: string; urun?: 'tesvik' | 'otomasyon' | 'genel'; notAlani?: boolean }
+const { baslik = 'Birlikte başlayalım.', aciklama = 'Bilgilerinizi bırakın. Segika ekibi sizi arar.', kaynak, urun = 'genel', notAlani = false } = Astro.props;
 const calisan = ['100’e kadar', '101–500', '501–2.000', '2.000’den fazla'];
 const ilgi = [
   { kod: 'tesvik', ad: 'Teşvik hesabı' },
@@ -59,6 +59,13 @@ const id = `form-${kaynak}`;
     </div>
   </fieldset>
 
+  {notAlani && (
+    <div class="bf__alan">
+      <label for={`${id}-not`}>Notlarınız (isteğe bağlı)</label>
+      <textarea id={`${id}-not`} name="not" rows={3}></textarea>
+    </div>
+  )}
+
   <label class="bf__onay">
     <input type="checkbox" name="onay" required aria-describedby={`${id}-onay-hata`} />
     <span>Bilgilerimin beni aramak için kullanılmasını kabul ediyorum. <a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik politikasını</a> okudum.</span>
@@ -79,10 +86,11 @@ const id = `form-${kaynak}`;
   .bf__iki { display: grid; gap: var(--b-4); }
   @media (min-width: 40rem) { .bf__iki { grid-template-columns: 1fr 1fr; } }
   .bf label, .bf legend { font-weight: 600; font-size: var(--boy-kucuk); }
-  .bf input[type='text'], .bf input[type='tel'], .bf input[type='email'] { width: 100%; min-height: 3rem; padding: var(--b-3) var(--b-4); border: 1px solid var(--renk-cizgi); border-radius: var(--r-control); background: var(--renk-zemin); color: var(--renk-murekkep); font: inherit; font-size: var(--boy-govde); transition: border-color var(--sure-kisa) var(--egri), background-color var(--sure-kisa) var(--egri); }
+  .bf input[type='text'], .bf input[type='tel'], .bf input[type='email'], .bf textarea { width: 100%; min-height: 3rem; padding: var(--b-3) var(--b-4); border: 1px solid var(--renk-cizgi); border-radius: var(--r-control); background: var(--renk-zemin); color: var(--renk-murekkep); font: inherit; font-size: var(--boy-govde); transition: border-color var(--sure-kisa) var(--egri), background-color var(--sure-kisa) var(--egri); }
+  .bf textarea { resize: vertical; }
   .bf input::placeholder { color: var(--renk-soluk); }
-  .bf input:hover { border-color: var(--renk-turkuaz); }
-  .bf input:focus { background: var(--renk-yuzey); border-color: var(--renk-turkuaz-koyu); }
+  .bf input:hover, .bf textarea:hover { border-color: var(--renk-turkuaz); }
+  .bf input:focus, .bf textarea:focus { background: var(--renk-yuzey); border-color: var(--renk-turkuaz-koyu); }
   .bf input[aria-invalid='true'] { border-color: var(--renk-hata); }
   .bf__hata { margin: 0; min-height: 0; color: var(--renk-hata); font-size: var(--boy-kucuk); }
   .bf__hata:empty { display: none; }

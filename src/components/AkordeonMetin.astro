@@ -2,10 +2,10 @@
 // Uzun metni bölüm bölüm akordeona çevirir. WAI-ARIA APG akordeon desenini izler.
 // Başlık bir button'dur ve aria-expanded taşır. Enter ve Space bölümü açar.
 // Sunucu bütün bölümleri açık üretir. JavaScript yoksa metin okunur.
-// JavaScript bölümleri kapatır. Kapalı metin hidden="until-found" ile gizlenir.
+// Kapalı bölümler hidden="until-found" ile gizlenir.
 // Böylece sayfa içi arama ve arama motoru metni bulur. Eski #b-N adresleri ilgili bölümü açar.
-interface Props { html: string }
-const { html } = Astro.props;
+interface Props { html: string; hizmetSimgesi?: string }
+const { html, hizmetSimgesi } = Astro.props;
 
 const parcalar = html.split(/<h2[^>]*>/);
 const giris = parcalar.shift() ?? '';
@@ -14,13 +14,24 @@ const bolumler = parcalar.map((p, i) => {
   return { id: `b-${i + 1}`, baslik: baslik.replace(/<[^>]+>/g, '').trim(), govde: govde.join('</h2>') };
 });
 ---
-<div class="ak-kap" data-akordeon>
+<div class="ak-kap" data-akordeon data-hizmet-metni={hizmetSimgesi ? '' : undefined}>
+  {hizmetSimgesi && (
+    <nav class="ak-dizin" id="hizmet-basliklari" aria-labelledby="hizmet-dizin-baslik">
+      <div class="ak-dizin__baslik">
+        <img src={hizmetSimgesi} width="64" height="64" alt="" loading="lazy" decoding="async" />
+        <h2 id="hizmet-dizin-baslik">Hizmet başlıkları</h2>
+      </div>
+      <ul>
+        {bolumler.slice(2).map((b) => <li><a href={`#${b.id}`}>{b.baslik}</a></li>)}
+      </ul>
+    </nav>
+  )}
   {giris.trim() && <div class="yazi ak-giris" set:html={giris} />}
   {bolumler.map((b) => (
     <section class="ak" id={b.id}>
       <h2 class="ak__baslik">
         <button type="button" class="ak__dugme" id={`${b.id}-dugme`} aria-expanded="true" aria-controls={`${b.id}-icerik`}>
-          <span>{b.baslik}</span><span class="ak__isaret" aria-hidden="true"></span>
+          <span set:html={b.baslik} /><span class="ak__isaret" aria-hidden="true"></span>
         </button>
       </h2>
       <div class="ak__govde" id={`${b.id}-icerik`} role="region" aria-labelledby={`${b.id}-dugme`}>
@@ -32,6 +43,12 @@ const bolumler = parcalar.map((p, i) => {
 
 <style>
   .ak-kap { display: grid; gap: var(--b-2); max-width: 46rem; }
+  .ak-dizin { padding: var(--b-4); margin-bottom: var(--b-3); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); scroll-margin-top: 6rem; }
+  .ak-dizin__baslik { display: flex; gap: var(--b-3); align-items: center; }
+  .ak-dizin__baslik h2 { font-size: var(--boy-baslik-3); margin: 0; }
+  .ak-dizin ul { padding-inline-start: var(--b-5); margin: var(--b-3) 0 0; }
+  .ak-dizin li { margin-bottom: var(--b-2); break-inside: avoid; }
+  @media (min-width: 48rem) { .ak-dizin ul { columns: 2; column-gap: var(--b-6); } }
   .ak-giris { margin-bottom: var(--b-4); }
   .ak { background: var(--renk-yuzey); border-radius: var(--r-surface-lg); /* işaret 5 + boşluk 12 */ box-shadow: var(--golge-1); scroll-margin-top: 6rem; }
   .ak__baslik { margin: 0; font-size: var(--boy-orta); }
@@ -52,6 +69,7 @@ const bolumler = parcalar.map((p, i) => {
 <script>
   document.querySelectorAll<HTMLElement>('[data-akordeon]').forEach((kok) => {
     const bolumler = [...kok.querySelectorAll<HTMLElement>('.ak')];
+    if (bolumler.length === 0) return;
     const parca = (b: HTMLElement) => ({ dugme: b.querySelector<HTMLButtonElement>('.ak__dugme')!, govde: b.querySelector<HTMLElement>('.ak__govde')! });
 
     const ac = (b: HTMLElement) => {
@@ -86,8 +104,11 @@ const bolumler = parcalar.map((p, i) => {
       return true;
     };
 
-    bolumler.forEach((b) => kapat(b, true));
-    if (!adrestenAc(true)) ac(bolumler[0]);
+    const ilgiliAdres = bolumler.some((b) => `#${b.id}` === location.hash);
+    if (!kok.hasAttribute('data-hizmet-metni') || ilgiliAdres) {
+      bolumler.forEach((b) => kapat(b, true));
+      if (!adrestenAc(true)) ac(bolumler[0]);
+    }
     window.addEventListener('hashchange', () => adrestenAc(true));
   });
 </script>

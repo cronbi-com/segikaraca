@@ -1,0 +1,100 @@
+{
+  "baslik": "SGK İşveren Rehberi",
+  "arama": {
+    "etiket": "Ara:",
+    "ipucu": "Anahtar Kelime...",
+    "dugme": "Ara"
+  },
+  "kayitlar": [
+    {
+      "ad": "SGK Kontrol Listesi",
+      "yol": "/sgk-isveren-rehberi/sgk-kontrol-listesi/",
+      "ozet": "İdari para cezası ve diğer yaptırımlarla karşılaşmamak için, SGK kontrol listesi ile yapılan her işlemin kontrol etmeniz faydalı olacaktır.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "SGK İdari Para Cezaları",
+      "yol": "/sgk-isveren-rehberi/sgk-idari-para-cezalari/",
+      "ozet": "İşverenler SGK mevzuatına uygun hareket etmedikleri durumda, SGK idari para cezaları ödemek zorunda kalırlar.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "İş Yeri Denetim Sonuçlarına İtiraz",
+      "yol": "/sgk-isveren-rehberi/is-yeri-denetim-sonuclarina-itiraz/",
+      "ozet": "İş yeri denetimlerinde, prim borçlarına ve idari para cezaları gibi gerçekleşen denetim sonuçlarına itiraz etme hakkınız bulunmaktadır.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "İş Yeri Denetim Şekilleri",
+      "yol": "/sgk-isveren-rehberi/is-yeri-denetim-sekilleri/",
+      "ozet": "İşyeri denetimleri, SGK denetim elemanları tarafından fiili denetim yapılması, iş yeri kayıtlarının incelenmesi, soruşturma ve asgari işçilik uygulaması gibi iş yeri denetim şekilleri ile gerçekleşebilir.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "İş Yeri Denetim Nedenleri",
+      "yol": "/sgk-isveren-rehberi/is-yeri-denetim-nedenleri/",
+      "ozet": "İş yeriniz pek çok nedenle denetlenebilir. İş yeri denetim nedenleri kaçak istihdam ya da iş kazası gibi nedenler olabilir.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "İş Yeri Denetimi",
+      "yol": "/sgk-isveren-rehberi/is-yeri-denetimi/",
+      "ozet": "İşverenlerin ve sigortalıların SGK mevzuatına uygun hareket edip etmediklerini belirlemek SGK denetleme memurları iş yeri denetimi yaparlar.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "SGK Rehberi",
+      "yol": "/sgk-isveren-rehberi/sgk-rehberi/",
+      "ozet": "SGK teşviklerinden eksik faydalanmamak için ve cezalı duruma düşmemek için işverenlerin dikkat etmesi gereken önemli hususlar var. İşverenler için ve insan kaynakları için SGK rehberi size bu konuda yardımcı olacaktır.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "Geçici İş Devri",
+      "yol": "/sgk-isveren-rehberi/gecici-is-devri/",
+      "ozet": "İşveren olarak çalıştırdığınız sigortalıyı, başka bir işverene iş görme edimini yerine getirmek üzere geçici işçi devri yapabilirsiniz.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "Alt İşverenle Çalışmak",
+      "yol": "/sgk-isveren-rehberi/alt-isverenle-calismak/",
+      "ozet": "Asıl işveren, alt işverenle çalışmak ile sigortalı personellerin, alt işverende işe girmiş ve bunlarla sözleşme yapmış olsalar dahi, alt işverenle birlikte SGK ile ilgili yükümlülükleri bulunmaktadır.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "Sigortalının İşten Ayrılması",
+      "yol": "/sgk-isveren-rehberi/sigortalinin-isten-ayrilmasi/",
+      "ozet": "Sigortalılığı sona eren çalışanı ile ilgili olarak sigortalının işten ayrılması durumunda işten çıkış bildirgesi düzenleyerek SGK’ya verilmesi, işveren yükümlülüklerindendir.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "Hastalık ve Geçici İş Göremezlik",
+      "yol": "/sgk-isveren-rehberi/hastalik-ve-gecici-is-goremezlik/",
+      "ozet": "Hastalık ve Geçici İş Göremezlik; sigortalının iş kazası, meslek hastalığı, hastalık ve analık hallerinde SGK tarafından yetkilendirilen hekim veya sağlık kurulu raporlarında belirtilen istirahat süresince geçici olarak çalışamama halidir.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "İş Kazası ve Meslek Hastalığı",
+      "yol": "/sgk-isveren-rehberi/is-kazasi-ve-meslek-hastaligi/",
+      "ozet": "İşveren, iş kazası ve meslek hastalığı için işçinin sağlık durumunun gerektirdiği sağlık hizmetini sağlamakla yükümlüdür.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "Sigorta Primleri Ödeme Yükümlülüğü",
+      "yol": "/sgk-isveren-rehberi/sigorta-primleri-odeme-yukumlulugu/",
+      "ozet": "İşverenlerin Sigorta Primleri Ödeme Yükümlülüğü; çalışanların sağlık hizmetlerinden faydalanması ve emeklilik hakkı kazanması için çalışan adına SGK’ya sigorta primleri için ödeme yapar.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "Sigortalıyı Bildirme Yükümlülüğü",
+      "yol": "/sgk-isveren-rehberi/sigortaliyi-bildirme-yukumlulugu/",
+      "ozet": "Sosyal güvenlik mevzuatı uyarınca, işverenin sigortalıyı bildirme yükümlülüğü vardır. Kayıt dışı işçi çalıştırdığı tespit edilen işverenlere, verilmesi gereken belgelere göre çeşitli idari para cezaları uygulanır.",
+      "kategori": "SGK İşveren Rehberi"
+    },
+    {
+      "ad": "İş Yerini Bildirme Yükümlülüğü",
+      "yol": "/sgk-isveren-rehberi/is-yerini-bildirme-yukumlulugu/",
+      "ozet": "İşverenlerin sosyal güvenlik mevzuatı açısından yükümlülükleri işçi çalıştırmakla başlar. Eğer işçi çalıştırmaya başlamış iseniz sosyal güvenlik mevzuatı açısından artık bir işverensiniz demektir. İş yerini bildirme yükümlülüğü çalışanın işe başladığı gün başlar.",
+      "kategori": "SGK İşveren Rehberi"
+    }
+  ]
+}

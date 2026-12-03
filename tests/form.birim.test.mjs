@@ -14,4 +14,10 @@ test('mesaj metni boş alanları atlar', () => {
   const m = mesajMetni({ ad: 'A B', telefon: '05551427171', eposta: '', firma: '', calisan: '101–500', ilgi: ['Teşvik hesabı'], kaynak: 'x' });
   assert.ok(m.includes('Çalışan sayısı: 101–500'));
   assert.ok(!m.includes('E-posta'));
+  assert.ok(!m.includes('Notlar:'));
+});
+
+test('iletişim formunda yazılan not hazır mesaja eklenir', () => {
+  const m = mesajMetni({ ad: 'Ayşe Yılmaz', telefon: '05551427171', eposta: '', firma: '', calisan: '101–500', ilgi: [], kaynak: 'iletisim', not: 'İki sicil için teklif istiyorum.' });
+  assert.ok(m.endsWith('Notlar: İki sicil için teklif istiyorum.'));
 });

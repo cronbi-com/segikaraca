@@ -1,0 +1,32 @@
+---
+interface Props { html: string; kosullar?: boolean }
+const { html, kosullar = false } = Astro.props;
+
+// Kaynak koşullardaki kısa kalın satırlar bölüm başlıklarıdır. İlk paragraf giriş olarak kalır.
+const metin = kosullar
+  ? html.replace(/<p>\s*<strong>([^<]+)<\/strong>\s*<\/p>/g, (paragraf, baslik, konum) =>
+    konum === 0 ? paragraf : `<h2>${baslik}</h2>`)
+  : html.replace(/<(\/?)(h3|h4)>/g, (_, kapanis, etiket) => `<${kapanis}${etiket === 'h3' ? 'h2' : 'h3'}>`);
+const bolumler: { ad: string; id: string }[] = [];
+const govde = metin.replace(/<h2>([^<]+)<\/h2>/g, (_, ad) => {
+  const id = `hukuk-bolum-${bolumler.length + 1}`;
+  bolumler.push({ ad, id });
+  return `<h2 id="${id}">${ad}</h2>`;
+});
+---
+{bolumler.length > 0 && (
+  <details class="hukuk-icindekiler">
+    <summary>İçindekiler</summary>
+    <nav aria-label="Metindeki bölümler">
+      <ul>
+        {bolumler.map(({ ad, id }) => <li><a href={`#${id}`} set:html={ad} /></li>)}
+      </ul>
+    </nav>
+  </details>
+)}
+<article class="yazi" set:html={govde} />
+<style>
+  .hukuk-icindekiler { margin-bottom: var(--b-5); padding: var(--b-4); border-radius: var(--r-panel); background: var(--renk-yuzey); }
+  summary { cursor: pointer; font-weight: 650; }
+  ul { display: grid; gap: var(--b-2); padding-inline-start: var(--b-5); margin-block: var(--b-3) 0; }
+</style>

@@ -111,22 +111,23 @@ const kisaAd = (terim: string) => terim.replace(/^[^:]*:\s*/, '');
   .wh__sayi { margin-top: var(--b-4); color: var(--renk-soluk); }
 
   .wh__kategoriler { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-4); }
-  @media (min-width: 40rem) { .wh__kategoriler { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 40rem) { .wh__kategoriler { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; } }
   @media (min-width: 80rem) { .wh__kategoriler { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-  .wh__kategoriler li { position: relative; overflow: hidden; border-radius: var(--r-panel); background: var(--renk-zemin); box-shadow: var(--golge-1); transition: box-shadow var(--sure-orta) var(--egri); }
+  .wh__kategoriler li { position: relative; display: flex; flex-direction: column; overflow: hidden; border-radius: var(--r-panel); background: var(--renk-zemin); box-shadow: var(--golge-1); transition: box-shadow var(--sure-orta) var(--egri); }
   .wh__kategoriler li:hover { box-shadow: var(--golge-2); }
   .wh__kategoriler img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
-  .wh__kategoriler div { padding: var(--b-4) var(--b-5) var(--b-5); }
+  .wh__kategoriler li > div { display: flex; flex: 1; flex-direction: column; padding: var(--b-4); }
+  @media (min-width: 48rem) { .wh__kategoriler li > div { padding: var(--b-5); } }
   .wh__kategoriler h3 { margin: 0 0 var(--b-2); font-size: var(--boy-orta); }
   .wh__kategoriler h3 a { color: var(--renk-murekkep); text-decoration: none; }
   .wh__kategoriler h3 a::after { content: ''; position: absolute; inset: 0; }
   .wh__kategoriler p { margin: 0; color: var(--renk-soluk); }
-  .wh__adet { margin-top: var(--b-3) !important; font-size: var(--boy-kucuk); font-weight: 600; }
+  .wh__kategoriler .wh__adet { margin-block-start: auto; padding-block-start: var(--b-3); font-size: var(--boy-kucuk); font-weight: 600; }
 
   .wh__kodlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
-  @media (min-width: 48rem) { .wh__kodlar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 48rem) { .wh__kodlar { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; } }
   @media (min-width: 80rem) { .wh__kodlar { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  .wh__kodlar a { display: flex; align-items: center; gap: var(--b-3); min-height: 3.5rem; padding: var(--b-2) var(--b-3); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); transition: box-shadow var(--sure-kisa) var(--egri); }
+  .wh__kodlar a { display: flex; align-items: center; gap: var(--b-3); height: 100%; min-height: 3.5rem; padding: var(--b-3); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); transition: box-shadow var(--sure-kisa) var(--egri); }
   .wh__kodlar a:hover { box-shadow: var(--golge-2); }
   .wh__kod { flex: none; display: inline-grid; place-items: center; min-width: 2.75rem; height: 2.25rem; border-radius: var(--r-control); background: var(--renk-gece); color: var(--renk-gece-yazi); font-family: var(--yazi-es); }
 
@@ -144,7 +145,7 @@ const kisaAd = (terim: string) => terim.replace(/^[^:]*:\s*/, '');
   .wh__blog { display: grid; gap: var(--b-6); }
   @media (min-width: 64rem) { .wh__blog { grid-template-columns: 1fr 1.2fr; align-items: start; } }
   .wh__blog-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
-  @media (min-width: 40rem) { .wh__blog-liste { grid-template-columns: 1fr 1fr; } }
-  .wh__blog-liste a { display: flex; justify-content: space-between; gap: var(--b-3); min-height: 3.5rem; align-items: center; padding: var(--b-3) var(--b-4); border-radius: var(--r-surface-lg); background: var(--renk-gece-2); color: var(--renk-gece-yazi); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
+  @media (min-width: 40rem) { .wh__blog-liste { grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; } }
+  .wh__blog-liste a { display: flex; justify-content: space-between; gap: var(--b-3); height: 100%; min-height: 3.5rem; align-items: center; padding: var(--b-3); border-radius: var(--r-surface-lg); background: var(--renk-gece-2); color: var(--renk-gece-yazi); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
   .wh__blog-liste a:hover { background: var(--renk-turkuaz-koyu); }
 </style>

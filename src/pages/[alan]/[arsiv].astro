@@ -1,0 +1,13 @@
+---
+import GecisArsivi from '../../components/GecisArsivi.astro';
+import { gecisArsivleri } from '../../lib/gecis';
+
+export function getStaticPaths() {
+  return Object.entries(gecisArsivleri).flatMap(([yol, kayit]) => {
+    const [alan, arsiv, alt] = yol.split('/').filter(Boolean);
+    return alan && arsiv && !alt ? [{ params: { alan, arsiv }, props: { kayit } }] : [];
+  });
+}
+const { kayit } = Astro.props;
+---
+<GecisArsivi kayit={kayit} />

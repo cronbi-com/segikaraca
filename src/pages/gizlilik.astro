@@ -1,4 +1,9 @@
 ---
-import Yonlendir from '../components/Yonlendir.astro';
+import GecisPolitikasi from '../components/GecisPolitikasi.astro';
+import { canliIcerik } from '../lib/canli-icerik';
+import { y } from '../lib/yol';
+const kaynak = canliIcerik['/gizlilik/'];
 ---
-<Yonlendir hedef="/kurallar/gizlilik-politikasi/" />
+<GecisPolitikasi baslik={kaynak.baslik} etiket={kaynak.etiket} bolumEtiketi="h3" aciklama="Segika kişisel verilerin işlenmesi ve veri sahibi hakları hakkında bilgilendirme." html={kaynak.html}>
+  <p>Segika’nın <a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik Politikası</a> sayfasına da bakabilirsiniz.</p>
+</GecisPolitikasi>
