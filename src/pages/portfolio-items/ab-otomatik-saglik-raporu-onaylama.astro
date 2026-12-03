@@ -1,37 +1,27 @@
 ---
 import Taban from '../../layouts/Taban.astro';
 import SayfaBasi from '../../components/SayfaBasi.astro';
-import Ikon from '../../components/Ikon.astro';
-import { y } from '../../lib/yol';
-
-const baslik = 'AB Otomatik Sağlık Raporu Onaylama';
-const aciklama = 'Sağlık Raporu Süreçlerinde Otomatik Konfor\nZahmetsiz, Hatasız ve Yasal Uyumlu. SGK sağlık raporlarını manuel olarak onaylamaya gerek kalmadan sağlık raporu otomasyon sistemimiz sayesinde, işletmeler hem zaman kazanıyor hem de insan hatasını minimize ediyor. Üstelik,\u00a0SMS onay sürecine gerek kalmadan\u00a0tüm SGK sağlık raporları sistem tarafından otomatik olarak gerçekleştiriliyor. İnceleyin';
+import { sayfaSeo } from '../../data/sayfa-seo';
+import { y, gorsel } from '../../lib/yol';
+const seo = sayfaSeo['/portfolio-items/ab-otomatik-saglik-raporu-onaylama/'];
 ---
-<Taban baslik={baslik} aciklama={aciklama}>
-  <SayfaBasi baslik={baslik} yollar={[{ ad: 'Banner', yol: '/portfolio_category/banner/' }]} />
-  <section class="bolum bolum--sik bolum--gece" aria-labelledby="rapor-baslik">
-    <div class="kap rapor">
+<Taban baslik="Sağlık Raporu Süreçlerinde Otomatik Konfor" aciklama={seo.aciklama} seo={seo}>
+  <SayfaBasi baslik="AB Otomatik Sağlık Raporu Onaylama" etiket="SGK Vizite Programı" yollar={[{ ad: 'SGK Vizite Programı', yol: '/sgk-vizite-programi/' }]} />
+  <section class="bolum" aria-labelledby="banner-baslik">
+    <div class="kap vizite-banner">
       <div>
-        <h2 id="rapor-baslik">Sağlık Raporu Süreçlerinde Otomatik Konfor<span> Zahmetsiz, Hatasız ve Yasal Uyumlu</span></h2>
-        <p>SGK sağlık raporlarını manuel olarak onaylamaya gerek kalmadan sağlık raporu otomasyon sistemimiz sayesinde, işletmeler hem zaman kazanıyor hem de insan hatasını minimize ediyor. Üstelik,&nbsp;<strong><u>SMS onay sürecine gerek kalmadan</u></strong>&nbsp;tüm SGK sağlık raporları sistem tarafından otomatik olarak gerçekleştiriliyor.</p>
-        <div class="dugme-sira rapor__bag">
-          <a class="dugme dugme--gece" href={y('/sgk-vizite-programi/')}>İnceleyin<Ikon ad="ok" /></a>
-        </div>
+        <h2 id="banner-baslik">Sağlık Raporu Süreçlerinde Otomatik Konfor</h2><p><strong>Zahmetsiz, Hatasız ve Yasal Uyumlu</strong></p>
+        <p>SGK sağlık raporlarını manuel olarak onaylamaya gerek kalmadan sağlık raporu otomasyon sistemimiz sayesinde, işletmeler hem zaman kazanıyor hem de insan hatasını minimize ediyor. Üstelik, SMS onay sürecine gerek kalmadan tüm SGK sağlık raporları sistem tarafından otomatik olarak gerçekleştiriliyor.</p>
+        <a class="dugme dugme--ana dugme--buyuk" href={y('/sgk-vizite-programi/')}>İnceleyin</a>
       </div>
-      <div class="rapor__gorsel">
-        <img src={y('/wp-content/uploads/2025/08/sgk-saglik-raporu-otomatik-onaylama-svg.png')} width="2000" height="2000" alt="" decoding="async" />
-      </div>
+      <img src={gorsel('sgk-saglik-raporu-otomatik-onaylama-svg.png')} alt="" loading="lazy" decoding="async" />
     </div>
   </section>
 </Taban>
 <style>
-  .rapor { display: grid; gap: var(--b-5); align-items: center; }
-  .rapor h2 { font-size: var(--boy-baslik-2); }
-  .rapor h2 span { display: block; margin-block-start: var(--b-2); color: var(--renk-nane); font-size: var(--boy-buyuk); }
-  .rapor p { color: var(--renk-gece-soluk); }
-  .rapor p strong { color: var(--renk-gece-yazi); }
-  .rapor__bag { margin-top: var(--b-5); }
-  .rapor__gorsel { display: grid; place-items: center; padding: var(--b-4); border-radius: var(--r-panel); background: var(--renk-nane); }
-  .rapor__gorsel img { display: block; width: min(100%, 22rem); height: auto; }
-  @media (min-width: 48rem) { .rapor { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
+  .vizite-banner { display: grid; gap: var(--b-6); align-items: center; }
+  .vizite-banner > * { min-width: 0; }
+  .vizite-banner p { max-width: 44rem; margin-bottom: var(--b-5); }
+  .vizite-banner img { display: block; width: 100%; max-width: 30rem; height: auto; justify-self: center; }
+  @media (min-width: 48rem) { .vizite-banner { grid-template-columns: 1.3fr 1fr; } }
 </style>

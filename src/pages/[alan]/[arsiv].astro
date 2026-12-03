@@ -5,7 +5,7 @@ import { gecisArsivleri } from '../../lib/gecis';
 export function getStaticPaths() {
   return Object.entries(gecisArsivleri).flatMap(([yol, kayit]) => {
     const [alan, arsiv, alt] = yol.split('/').filter(Boolean);
-    return alan && arsiv && !alt ? [{ params: { alan, arsiv }, props: { kayit } }] : [];
+    return alan && alan !== 'konu' && arsiv && !alt ? [{ params: { alan, arsiv }, props: { kayit } }] : [];
   });
 }
 const { kayit } = Astro.props;

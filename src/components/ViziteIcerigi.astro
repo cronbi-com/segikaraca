@@ -1,0 +1,47 @@
+---
+// Kaynak: segika.com/sgk-vizite-programi/, 3 Aralık 2026.
+import { y, gorsel } from '../lib/yol';
+const bolumler = [
+  { baslik: 'SMS Onayı Yok, Hızlı ve Hatasız Süreç Yönetimi', metin: 'SGK sağlık raporlarını manuel olarak onaylamak artık geçmişte kaldı. Yeni nesil sağlık raporu otomasyon sistemimiz sayesinde, işletmeler hem zaman kazanıyor hem de insan hatasını minimize ediyor. Üstelik, SMS onay sürecine gerek kalmadan tüm işlemler sistem tarafından otomatik olarak gerçekleştiriliyor.', gorsel: 'sgk-saglik-raporu-otomatik-onaylama-824x639-1.jpg', alt: 'SGK Sağlık Raporu Otomatik Onaylama', yol: '/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/' },
+  { baslik: 'Tüm SGK Sağlık Raporları Tek Panelde', metin: 'SGK Sağlık Raporu Takip Programı, tüm sicilleriniz için tek panel üzerinden, onaylı ve onaysız tüm sağlık raporlarını hızlıca tarar, listeler ve erişime açar. Filtreleme ve arama özellikleri sayesinde, yüzlerce sicil arasında dakikalar içinde ihtiyacınız olan veriye ulaşırsınız.', gorsel: 'sgk-onayli-saglik-raporu-800.jpg', alt: 'SGK Onaylı Sağlık Raporu', yol: '/program-ozellikleri/sgk-saglik-raporu-takibi/' },
+  { baslik: 'İş Kazası Bildirimlerini Kaçırmayın', metin: 'Segika işyeri sicillerine ait SGK iş kazası kayıtlarını düzenli tarar. Yeni bir kayıt tespit edildiğinde yetkili kişilere e-posta gönderir. İş kazasını sizin yerinize onaylamaz; yetkilinin süreci takip etmesine yardımcı olur.', gorsel: 'sgk-is-kazasi-takibi-917x520-1.jpg', alt: 'SGK İş Kazası Takibi', yol: '/program-ozellikleri/sgk-is-kazasi-takibi/' },
+];
+---
+<section class="bolum" aria-labelledby="vizite-anlatim-baslik">
+  <div class="kap vizite-giris">
+    <div>
+      <h2 id="vizite-anlatim-baslik">Sağlık Raporu Süreçlerinde Otomatik Konfor</h2>
+      <p>SGK sağlık raporlarını manuel olarak onaylamaya gerek kalmadan sağlık raporu otomasyon sistemimiz sayesinde, işletmeler hem zaman kazanıyor hem de insan hatasını minimize ediyor. Üstelik, SMS onay sürecine gerek kalmadan tüm SGK sağlık raporları sistem tarafından otomatik olarak gerçekleştiriliyor.</p>
+      <a class="dugme dugme--ikincil" href={y('/konu/sgk-vizite-sistemi/')}>Vizite yazılarını inceleyin</a>
+    </div>
+    <div>
+      <h3>Otomatik sağlık raporu onaylamayı izleyin</h3>
+      <video controls preload="none" playsinline poster={gorsel('sgk-vizite-programi-1280x669-1.png')} aria-label="SGK Vizite Programı tanıtım videosu">
+        <source src={y('/video/segika-sgk-otomatik-saglik-raporu-onaylama.webm')} type="video/webm" />
+        <a href={y('/video/segika-sgk-otomatik-saglik-raporu-onaylama.webm')}>Tanıtım videosunu indirin</a>
+      </video>
+    </div>
+  </div>
+  <div class="kap vizite-bolumler">
+    {bolumler.map((b) => (
+      <article class="vizite-kart">
+        <img src={gorsel(b.gorsel)} alt={b.alt} loading="lazy" decoding="async" />
+        <h3>{b.baslik}</h3>
+        <p>{b.metin}</p>
+        <a class="dugme dugme--ikincil" href={y(b.yol)}>Daha fazla bilgi edinin</a>
+      </article>
+    ))}
+  </div>
+</section>
+<style>
+  .vizite-giris { display: grid; gap: var(--b-6); align-items: start; }
+  .vizite-giris > * { min-width: 0; }
+  .vizite-giris video { display: block; width: 100%; aspect-ratio: 1280 / 669; border-radius: var(--r-control); background: var(--renk-gece); }
+  .vizite-bolumler { display: grid; gap: var(--b-4); margin-top: var(--b-6); }
+  .vizite-kart { min-width: 0; display: flex; flex-direction: column; align-items: start; gap: var(--b-4); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  .vizite-kart img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; border-radius: var(--r-control); }
+  .vizite-kart h3, .vizite-kart p { margin: 0; }
+  .vizite-kart a { margin-top: auto; }
+  @media (min-width: 48rem) { .vizite-giris { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 64rem) { .vizite-bolumler { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>

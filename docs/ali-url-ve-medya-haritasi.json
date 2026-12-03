@@ -1,0 +1,3217 @@
+{
+  "kapsam": "Ali — 45 sayfa",
+  "tarih": "2026-12-03",
+  "sayfalar": [
+    "/kimlik-bildirimi-programi/",
+    "/portfolio-items/ab-otomatik-kimlik-bildirimi/",
+    "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+    "/konu/sgk-tesvik-hesaplama/",
+    "/program-ozellikleri/sektorler/",
+    "/program-ozellikleri/sgk-entegrasyonu/",
+    "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+    "/program-ozellikleri/sgk-tesvik-hesaplama/",
+    "/program-ozellikleri/sgk-tesvik-raporlari/",
+    "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+    "/sgk-tesvik-programi/",
+    "/konu/sgk-vizite-sistemi/",
+    "/portfolio-items/ab-otomatik-saglik-raporu-onaylama/",
+    "/program-ozellikleri/sgk-is-kazasi-takibi/",
+    "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+    "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+    "/sgk-vizite-programi/",
+    "/konu/raporlar/",
+    "/konu/sgk-otomasyon/",
+    "/konu/sgk-yardimci-araclar/",
+    "/program-ozellikleri/insan-kaynaklari-raporlari/",
+    "/program-ozellikleri/sgk-hizmet-listesi/",
+    "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+    "/program-ozellikleri/sgk-tahakkuk-raporu/",
+    "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+    "/sgk-araclari-ve-raporlar/",
+    "/kategori/sgk-tesvikleri/",
+    "/sgk-tesvikleri/14857-sgk-tesvik/",
+    "/sgk-tesvikleri/2828-sgk-tesvik/",
+    "/sgk-tesvikleri/3294-sgk-tesvik/",
+    "/sgk-tesvikleri/5510-sgk-tesvik/",
+    "/sgk-tesvikleri/5746-sgk-tesvik/",
+    "/sgk-tesvikleri/6111-sgk-tesvik/",
+    "/sgk-tesvikleri/6322-sgk-tesvik/",
+    "/program-ozellikleri/tanitim-videolari-ve-brosur/",
+    "/konu/insan-kaynaklari-araclari/",
+    "/konu/myk-belge-sorgulama/",
+    "/program-ozellikleri/calisan-maas-hesaplama/",
+    "/program-ozellikleri/calisan-tazminat-hesaplama/",
+    "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+    "/program-ozellikleri/myk-analizi-ve-takibi/",
+    "/iskur-bildirimi-programi/",
+    "/konu/iskur-araclari/",
+    "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+    "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+  ],
+  "medyaKorumaNotu": "Bu harita sunucu/CDN kuralı uygulamaz. Canlı /wp-content/uploads arşivi yayın sırasında korunmalıdır. Yerel dosya varlığı eski URL için HTTP 200/301 kanıtı değildir.",
+  "medya": [
+    {
+      "eskiYol": "/wp-content/uploads/2020/08/turksab-logo-100x14-1.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/",
+        "/portfolio-items/ab-otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/konu/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/sgk-tesvik-programi/",
+        "/konu/sgk-vizite-sistemi/",
+        "/portfolio-items/ab-otomatik-saglik-raporu-onaylama/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/sgk-vizite-programi/",
+        "/konu/raporlar/",
+        "/konu/sgk-otomasyon/",
+        "/konu/sgk-yardimci-araclar/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/",
+        "/kategori/sgk-tesvikleri/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/tanitim-videolari-ve-brosur/",
+        "/konu/insan-kaynaklari-araclari/",
+        "/konu/myk-belge-sorgulama/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/iskur-bildirimi-programi/",
+        "/konu/iskur-araclari/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-asgari-ucret-destegi-raporu-1000x616-1-200x123.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-asgari-ucret-destegi-raporu-1000x616-1-400x246.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-asgari-ucret-destegi-raporu-1000x616-1-600x370.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-asgari-ucret-destegi-raporu-1000x616-1-800x493.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-asgari-ucret-destegi-raporu-1000x616-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-asgari-ucret-destegi-raporu-1000x616-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-borc-raporu-1000x756-1-200x151.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-borc-raporu-1000x756-1-400x302.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-borc-raporu-1000x756-1-600x454.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-borc-raporu-1000x756-1-800x605.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-borc-raporu-1000x756-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-borc-raporu-1000x756-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-borcu-yoktur-yazisi-857x365-1-200x85.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-borcu-yoktur-yazisi-857x365-1-400x170.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-borcu-yoktur-yazisi-857x365-1-600x256.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-borcu-yoktur-yazisi-857x365-1-800x341.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-borcu-yoktur-yazisi-857x365-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-borcu-yoktur-yazisi-857x365-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-emanet-listesi-1000x896-1-200x179.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-emanet-listesi-1000x896-1-400x358.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-emanet-listesi-1000x896-1-600x538.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-emanet-listesi-1000x896-1-800x717.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-emanet-listesi-1000x896-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-emanet-listesi-1000x896-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-emniyet-kimlik-bildirimi-logo.png",
+      "yeniYol": "/gorsel/urun/sgk-emniyet-kimlik-bildirimi-logo.png",
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/",
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hatali-tesvik-raporu-761x216-1-200x57.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hatali-tesvik-raporu-761x216-1-400x114.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hatali-tesvik-raporu-761x216-1-600x170.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hatali-tesvik-raporu-761x216-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-hatali-tesvik-raporu-761x216-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-100x560-1-200x112.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-100x560-1-400x224.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-100x560-1-600x336.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-100x560-1-800x448.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-100x560-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-hizmet-listesi-100x560-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-hizmet-listesi-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-excel-1000x561-1-200x112.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-excel-1000x561-1-400x224.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-excel-1000x561-1-600x337.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-excel-1000x561-1-800x449.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-excel-1000x561-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-hizmet-listesi-excel-1000x561-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-hizmet-listesi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-bildirimi.webm",
+      "yeniYol": "/video/sgk-is-kazasi-bildirimi.webm",
+      "kaynakSayfalar": [],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-gorgulama-1000x413-1-200x83.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-gorgulama-1000x413-1-400x165.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-gorgulama-1000x413-1-600x248.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-gorgulama-1000x413-1-800x330.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-gorgulama-1000x413-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-is-kazasi-gorgulama-1000x413-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-takibi-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-is-kazasi-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-takibi-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-is-kazasi-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-takibi-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-is-kazasi-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-takibi-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-is-kazasi-takibi-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-is-kazasi-takibi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-takibi-917x520-1-200x113.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-takibi-917x520-1-400x227.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-takibi-917x520-1-600x340.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-takibi-917x520-1-800x454.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-is-kazasi-takibi-917x520-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-is-kazasi-takibi-917x520-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-1000x897-1-200x179.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-1000x897-1-400x359.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-1000x897-1-600x538.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-1000x897-1-800x718.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-1000x897-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-ise-giris-cikis-listesi-1000x897-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-ise-giris-cikis-listesi-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-excel-830x585-1-200x141.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-excel-830x585-1-400x282.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-excel-830x585-1-600x423.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-excel-830x585-1-800x564.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-excel-830x585-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-ise-giris-cikis-listesi-excel-830x585-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1-200x163.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1-400x326.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1-600x489.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1-800x652.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1.jpg",
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-iskur-isgucu-cizelgesi-raporu-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-otomatik-bildirimi-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-otomatik-bildirimi-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-otomatik-bildirimi-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-otomatik-bildirimi-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-iskur-isgucu-cizelgesi-raporu-otomatik-bildirimi-800.jpg",
+      "kaynakSayfalar": [
+        "/konu/iskur-araclari/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-jandarma-kimlik-bildirimi-logo.png",
+      "yeniYol": "/gorsel/urun/sgk-jandarma-kimlik-bildirimi-logo.png",
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/",
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-mufredat-karti-1000x669-1-200x134.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-mufredat-karti-1000x669-1-400x268.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-mufredat-karti-1000x669-1-600x401.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-mufredat-karti-1000x669-1-800x535.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-mufredat-karti-1000x669-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-mufredat-karti-1000x669-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-onay-bekleyen-saglik-raporu-800-200x66.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-onay-bekleyen-saglik-raporu-800-400x131.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-onay-bekleyen-saglik-raporu-800-600x197.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-onay-bekleyen-saglik-raporu-800-800x262.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-onay-bekleyen-saglik-raporu-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-onay-bekleyen-saglik-raporu-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-onayli-saglik-raporu-800-200x105.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-onayli-saglik-raporu-800-400x210.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-onayli-saglik-raporu-800-600x316.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-onayli-saglik-raporu-800-800x421.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-onayli-saglik-raporu-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-onayli-saglik-raporu-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-otomatik-kimlik-bildirimi-1000x528-1-200x106.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/",
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-otomatik-kimlik-bildirimi-1000x528-1-400x211.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/",
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-otomatik-kimlik-bildirimi-1000x528-1-600x317.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/",
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-otomatik-kimlik-bildirimi-1000x528-1-800x422.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/",
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-otomatik-kimlik-bildirimi-1000x528-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-otomatik-kimlik-bildirimi-1000x528-1.jpg",
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/",
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-otomatik-kimlik-bildirimi-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-otomatik-kimlik-bildirimi-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-otomatik-kimlik-bildirimi-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-otomatik-kimlik-bildirimi-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-otomatik-kimlik-bildirimi-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-potansiyel-tesvik-sorgulama-i01-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-potansiyel-tesvik-sorgulama-i01-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-potansiyel-tesvik-sorgulama-i01-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-potansiyel-tesvik-sorgulama-i01-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-potansiyel-tesvik-sorgulama-i01-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-otomatik-onaylama-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-otomatik-onaylama-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-otomatik-onaylama-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-otomatik-onaylama-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-saglik-raporu-otomatik-onaylama-800.jpg",
+      "kaynakSayfalar": [
+        "/konu/sgk-vizite-sistemi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-otomatik-onaylama-824x639-1-200x155.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-otomatik-onaylama-824x639-1-400x310.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-otomatik-onaylama-824x639-1-600x465.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-otomatik-onaylama-824x639-1-800x620.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-otomatik-onaylama-824x639-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-saglik-raporu-otomatik-onaylama-824x639-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-takibi-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-takibi-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-takibi-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-saglik-raporu-takibi-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-saglik-raporu-takibi-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tahakkuk-raporu-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tahakkuk-raporu-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tahakkuk-raporu-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tahakkuk-raporu-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tahakkuk-raporu-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-danisman-i01-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-danisman-i01-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-danisman-i01-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-danisman-i01-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-danisman-i01-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-danismanlik-i-128.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-donemsel-rapor-1000x593-1-200x119.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-donemsel-rapor-1000x593-1-400x237.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-donemsel-rapor-1000x593-1-600x356.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-donemsel-rapor-1000x593-1-800x474.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-donemsel-rapor-1000x593-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-donemsel-rapor-1000x593-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-grup-firma-raporu-1000x608-1-200x122.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-grup-firma-raporu-1000x608-1-400x243.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-grup-firma-raporu-1000x608-1-600x365.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-grup-firma-raporu-1000x608-1-800x486.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-grup-firma-raporu-1000x608-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-grup-firma-raporu-1000x608-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-aylik-calisan-128.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-aylik-firma-128.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-aylik-sicil-128.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-aylik-tesvik-128.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-entegrasyon-128.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-i-entegrasyon-128.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-kazanc-128.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-i-kazanc-128.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-maliyet-128.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-i-maliyet-128.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-sgk-araclari-128.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-i-sgk-araclari-128.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i02-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i02-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i02-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i02-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-i02-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-icmal-raporu-1000x622-1-200x124.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-icmal-raporu-1000x622-1-400x249.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-icmal-raporu-1000x622-1-600x373.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-icmal-raporu-1000x622-1-800x498.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-icmal-raporu-1000x622-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-icmal-raporu-1000x622-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-kanun-maddeleri-533-301-200x113.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-kanun-maddeleri-533-301-400x226.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-kanun-maddeleri-533-301.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-kanun-maddeleri-533-301.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-ozeti-1000x983-1-200x197.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-ozeti-1000x983-1-400x393.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-ozeti-1000x983-1-600x590.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-ozeti-1000x983-1-800x786.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-ozeti-1000x983-1-800x786.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-ozeti-1000x983-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-ozeti-1000x983-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-programi-1000x491-1-200x98.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-programi-1000x491-1-400x196.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-programi-1000x491-1-600x295.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-programi-1000x491-1-800x393.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-programi-1000x491-1-800x393.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-programi-1000x491-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-programi-1000x491-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-insan-kaynaklari-128.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-logo-512b.png",
+      "kaynakSayfalar": [
+        "/kategori/sgk-tesvikleri/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-personel-bulma-128.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-potansiyel-tesvik-sorgulama-1000x760-1-200x152.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-potansiyel-tesvik-sorgulama-1000x760-1-400x304.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-potansiyel-tesvik-sorgulama-1000x760-1-600x456.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-potansiyel-tesvik-sorgulama-1000x760-1-800x608.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-potansiyel-tesvik-sorgulama-1000x760-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-potansiyel-tesvik-sorgulama-1000x760-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-raporlari-i01-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-raporlari-i01-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-raporlari-i01-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-raporlari-i01-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-raporlari-i01-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-simulasyonu-800x435-1-200x109.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-simulasyonu-800x435-1-400x218.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-simulasyonu-800x435-1-600x326.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-simulasyonu-800x435-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-simulasyonu-800x435-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-simulasyonu-i01-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-simulasyonu-i01-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-simulasyonu-i01-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-simulasyonu-i01-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-simulasyonu-i01-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-tahakkuk-raporu-1000x616-1-200x123.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-tahakkuk-raporu-1000x616-1-400x246.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-tahakkuk-raporu-1000x616-1-600x370.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-tahakkuk-raporu-1000x616-1-800x493.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-tahakkuk-raporu-1000x616-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-tahakkuk-raporu-1000x616-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-tahakkuk-raporu-excel-1000x728-1-200x146.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-tahakkuk-raporu-excel-1000x728-1-400x291.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-tahakkuk-raporu-excel-1000x728-1-600x437.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-tahakkuk-raporu-excel-1000x728-1-800x582.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvik-tahakkuk-raporu-excel-1000x728-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-tahakkuk-raporu-excel-1000x728-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tahakkuk-raporu/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvikli-personel-listesi-1000x480-1-200x96.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvikli-personel-listesi-1000x480-1-400x192.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvikli-personel-listesi-1000x480-1-600x288.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvikli-personel-listesi-1000x480-1-800x384.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-tesvikli-personel-listesi-1000x480-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvikli-personel-listesi-1000x480-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-tesvik-raporlari/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-yardimci-araclar-ve-raporlar-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-yardimci-araclar-ve-raporlar-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-yardimci-araclar-ve-raporlar-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/07/sgk-yardimci-araclar-ve-raporlar-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-yardimci-araclar-ve-raporlar-800.jpg",
+      "kaynakSayfalar": [
+        "/konu/sgk-yardimci-araclar/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/kimlik-bildirimi4.svg",
+      "yeniYol": "/gorsel/urun/kimlik-bildirimi4.svg",
+      "kaynakSayfalar": [
+        "/portfolio-items/ab-otomatik-kimlik-bildirimi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-calisan-maas-hesaplama-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-maas-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-calisan-maas-hesaplama-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-maas-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-calisan-maas-hesaplama-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-maas-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-calisan-maas-hesaplama-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-calisan-maas-hesaplama-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-maas-hesaplama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-calisan-tazminat-hesaplama-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-tazminat-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-calisan-tazminat-hesaplama-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-tazminat-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-calisan-tazminat-hesaplama-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-tazminat-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-calisan-tazminat-hesaplama-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-calisan-tazminat-hesaplama-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-tazminat-hesaplama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-entegrasyon-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-entegrasyonu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-entegrasyon-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-entegrasyonu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-entegrasyon-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-entegrasyonu/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-entegrasyon-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-entegrasyon-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/konu/raporlar/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-insan-kaynaklari-raporlari-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/insan-kaynaklari-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-insan-kaynaklari-raporlari-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/insan-kaynaklari-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-insan-kaynaklari-raporlari-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/insan-kaynaklari-raporlari/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-insan-kaynaklari-raporlari-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-insan-kaynaklari-raporlari-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/insan-kaynaklari-raporlari/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-ise-giris-cikis-listesi-1280x824-1-1024x659.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-ise-giris-cikis-listesi-1280x824-1-1200x773.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-ise-giris-cikis-listesi-1280x824-1-200x129.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-ise-giris-cikis-listesi-1280x824-1-300x193.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-ise-giris-cikis-listesi-1280x824-1-400x258.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-ise-giris-cikis-listesi-1280x824-1-460x295.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-ise-giris-cikis-listesi-1280x824-1-600x386.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-ise-giris-cikis-listesi-1280x824-1-768x494.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-ise-giris-cikis-listesi-1280x824-1-800x515.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-ise-giris-cikis-listesi-1280x824-1.png",
+      "yeniYol": "/gorsel/urun/sgk-ise-giris-cikis-listesi-1280x824-1.png",
+      "kaynakSayfalar": [
+        "/sgk-araclari-ve-raporlar/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-iskur-isgucu-cizelgesi-raporu-1278x1741-1-1128x1536.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-iskur-isgucu-cizelgesi-raporu-1278x1741-1-1200x1635.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-iskur-isgucu-cizelgesi-raporu-1278x1741-1-200x272.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-iskur-isgucu-cizelgesi-raporu-1278x1741-1-220x300.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-iskur-isgucu-cizelgesi-raporu-1278x1741-1-400x545.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-iskur-isgucu-cizelgesi-raporu-1278x1741-1-600x817.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-iskur-isgucu-cizelgesi-raporu-1278x1741-1-752x1024.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-iskur-isgucu-cizelgesi-raporu-1278x1741-1-768x1046.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-iskur-isgucu-cizelgesi-raporu-1278x1741-1-800x1090.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-iskur-isgucu-cizelgesi-raporu-1278x1741-1.png",
+      "yeniYol": "/gorsel/urun/sgk-iskur-isgucu-cizelgesi-raporu-1278x1741-1.png",
+      "kaynakSayfalar": [
+        "/iskur-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-maas-hesaplama-1000x509-1-200x102.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-maas-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-maas-hesaplama-1000x509-1-400x204.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-maas-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-maas-hesaplama-1000x509-1-600x305.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-maas-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-maas-hesaplama-1000x509-1-800x407.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-maas-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-maas-hesaplama-1000x509-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-maas-hesaplama-1000x509-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-maas-hesaplama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-otomatik-kimlik-bildirimi-1280x781-1-1024x625.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-otomatik-kimlik-bildirimi-1280x781-1-1200x732.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-otomatik-kimlik-bildirimi-1280x781-1-200x122.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-otomatik-kimlik-bildirimi-1280x781-1-300x183.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-otomatik-kimlik-bildirimi-1280x781-1-400x244.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-otomatik-kimlik-bildirimi-1280x781-1-600x366.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-otomatik-kimlik-bildirimi-1280x781-1-768x469.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-otomatik-kimlik-bildirimi-1280x781-1-800x488.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-otomatik-kimlik-bildirimi-1280x781-1.png",
+      "yeniYol": "/gorsel/urun/sgk-otomatik-kimlik-bildirimi-1280x781-1.png",
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-otomatik-saglik-raporu-onaylama.webm",
+      "yeniYol": "/video/sgk-otomatik-saglik-raporu-onaylama.webm",
+      "kaynakSayfalar": [],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-saglik-raporu-otomatik-onaylama-svg.png",
+      "yeniYol": "/gorsel/urun/sgk-saglik-raporu-otomatik-onaylama-svg.png",
+      "kaynakSayfalar": [
+        "/portfolio-items/ab-otomatik-saglik-raporu-onaylama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tazminat-hesaplama-1000x782-1-200x156.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-tazminat-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tazminat-hesaplama-1000x782-1-400x313.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-tazminat-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tazminat-hesaplama-1000x782-1-600x469.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-tazminat-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tazminat-hesaplama-1000x782-1-800x626.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-tazminat-hesaplama/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tazminat-hesaplama-1000x782-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tazminat-hesaplama-1000x782-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/calisan-tazminat-hesaplama/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-entegrasyon-1000x524-1-200x105.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-entegrasyon-1000x524-1-400x210.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-entegrasyon-1000x524-1-600x314.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-entegrasyon-1000x524-1-800x419.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-entegrasyon-1000x524-1-800x419.jpg",
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-entegrasyon-1000x524-1.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-hesaplama-bilisim-1-300x300-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-bilisim-1-300x300-1.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-hesaplama-hastane-3-300x300-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-hastane-3-300x300-1.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-hesaplama-imalat-sanayi-1-300x300-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-imalat-sanayi-1-300x300-1.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-hesaplama-insaat-1-300x300-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-insaat-1-300x300-1.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-hesaplama-insan-kaynaklari-5-300x300-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-insan-kaynaklari-5-300x300-1.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-hesaplama-kafe-300x300-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-kafe-300x300-1.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-hesaplama-mali-musavir-1-300x300-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-mali-musavir-1-300x300-1.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-hesaplama-ogretim-1-300x300-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-ogretim-1-300x300-1.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-hesaplama-otel-2-300x300-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-otel-2-300x300-1.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-hesaplama-ozel-guvenlik-1-300x300-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-ozel-guvenlik-1-300x300-1.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-hesaplama-perakende-i1-300x300-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-perakende-i1-300x300-1.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-hesaplama-tekstil-300x300-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-hesaplama-tekstil-300x300-1.png",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1-1024x650.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1-1200x762.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1-200x127.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1-300x191.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1-320x202.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1-400x254.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1-600x381.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1-768x488.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1-800x508.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1.png",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-programi-1280x813-1.png",
+      "kaynakSayfalar": [
+        "/sgk-tesvik-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-sektorler-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-sektorler-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-sektorler-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-tesvik-sektorler-800.jpg",
+      "yeniYol": "/gorsel/urun/sgk-tesvik-sektorler-800.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/sektorler/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-vizite-programi-1280x629-1.png",
+      "yeniYol": "/gorsel/urun/sgk-vizite-programi-1280x629-1.png",
+      "kaynakSayfalar": [
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-vizite-programi-1280x669-1-1024x535.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-vizite-programi-1280x669-1-1200x627.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-vizite-programi-1280x669-1-200x105.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-vizite-programi-1280x669-1-300x157.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-vizite-programi-1280x669-1-400x209.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-vizite-programi-1280x669-1-600x314.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-vizite-programi-1280x669-1-768x401.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-vizite-programi-1280x669-1-800x418.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/08/sgk-vizite-programi-1280x669-1.png",
+      "yeniYol": "/gorsel/urun/sgk-vizite-programi-1280x669-1.png",
+      "kaynakSayfalar": [
+        "/sgk-vizite-programi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/12/deneme-suresi-takibi-veis-guvencesi-takibi-800-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/12/deneme-suresi-takibi-veis-guvencesi-takibi-800-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/12/deneme-suresi-takibi-veis-guvencesi-takibi-800-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/12/deneme-suresi-takibi-veis-guvencesi-takibi-800.jpg",
+      "yeniYol": "/gorsel/urun/deneme-suresi-takibi-veis-guvencesi-takibi-800.jpg",
+      "kaynakSayfalar": [
+        "/konu/insan-kaynaklari-araclari/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/12/segika-brosur.pdf",
+      "yeniYol": "/belge/segika-brosur.pdf",
+      "kaynakSayfalar": [],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/12/segika-logo-130x40-1.png",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/kimlik-bildirimi-programi/",
+        "/portfolio-items/ab-otomatik-kimlik-bildirimi/",
+        "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "/konu/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sektorler/",
+        "/program-ozellikleri/sgk-entegrasyonu/",
+        "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "/sgk-tesvik-programi/",
+        "/konu/sgk-vizite-sistemi/",
+        "/portfolio-items/ab-otomatik-saglik-raporu-onaylama/",
+        "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "/sgk-vizite-programi/",
+        "/konu/raporlar/",
+        "/konu/sgk-otomasyon/",
+        "/konu/sgk-yardimci-araclar/",
+        "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "/program-ozellikleri/sgk-hizmet-listesi/",
+        "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "/sgk-araclari-ve-raporlar/",
+        "/kategori/sgk-tesvikleri/",
+        "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "/program-ozellikleri/tanitim-videolari-ve-brosur/",
+        "/konu/insan-kaynaklari-araclari/",
+        "/konu/myk-belge-sorgulama/",
+        "/program-ozellikleri/calisan-maas-hesaplama/",
+        "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "/iskur-bildirimi-programi/",
+        "/konu/iskur-araclari/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "/program-ozellikleri/iskur-isgucu-cizelgesi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/12/sgk-deneme-suresi-takibi-ve-is-guvencesi-takibi-950x643-1-200x135.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/12/sgk-deneme-suresi-takibi-ve-is-guvencesi-takibi-950x643-1-400x271.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/12/sgk-deneme-suresi-takibi-ve-is-guvencesi-takibi-950x643-1-600x406.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/12/sgk-deneme-suresi-takibi-ve-is-guvencesi-takibi-950x643-1-800x541.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2025/12/sgk-deneme-suresi-takibi-ve-is-guvencesi-takibi-950x643-1.jpg",
+      "yeniYol": "/gorsel/urun/sgk-deneme-suresi-takibi-ve-is-guvencesi-takibi-950x643-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-deneme-suresi-ve-is-guvencesi-takibi.webm",
+      "yeniYol": "/video/segika-deneme-suresi-ve-is-guvencesi-takibi.webm",
+      "kaynakSayfalar": [],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-analizi-ve-takibi.webm",
+      "yeniYol": "/video/segika-mesleki-yeterlilik-kurumu-analizi-ve-takibi.webm",
+      "kaynakSayfalar": [],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-1403x848-1-1200x725.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/myk-analizi-ve-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-1403x848-1-200x121.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/myk-analizi-ve-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-1403x848-1-400x242.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/myk-analizi-ve-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-1403x848-1-600x363.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/myk-analizi-ve-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-1403x848-1-800x484.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/myk-analizi-ve-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-1403x848-1.jpg",
+      "yeniYol": "/gorsel/urun/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-1403x848-1.jpg",
+      "kaynakSayfalar": [
+        "/program-ozellikleri/myk-analizi-ve-takibi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-800x800-1-200x200.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/myk-analizi-ve-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-800x800-1-400x400.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/myk-analizi-ve-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-800x800-1-600x600.jpg",
+      "yeniYol": null,
+      "kaynakSayfalar": [
+        "/program-ozellikleri/myk-analizi-ve-takibi/"
+      ],
+      "yayinIslemi": "Canlı wp-content/uploads dosyasını eski adresinde koru; yeni yerel dosyayla eşleştirme yapılmadı."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-800x800-1.jpg",
+      "yeniYol": "/gorsel/urun/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-800x800-1.jpg",
+      "kaynakSayfalar": [
+        "/konu/sgk-otomasyon/",
+        "/konu/myk-belge-sorgulama/",
+        "/program-ozellikleri/myk-analizi-ve-takibi/"
+      ],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-otomatik-iskur-is-gucu-cizelgesi-bildirimi.webm",
+      "yeniYol": "/video/segika-otomatik-iskur-is-gucu-cizelgesi-bildirimi.webm",
+      "kaynakSayfalar": [],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-otomatik-kimlik-bildirimi.webm",
+      "yeniYol": "/video/segika-otomatik-kimlik-bildirimi.webm",
+      "kaynakSayfalar": [],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-sgk-otomasyon-programi.webm",
+      "yeniYol": "/video/segika-sgk-otomasyon-programi.webm",
+      "kaynakSayfalar": [],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-sgk-otomatik-is-kazasi-bildirimi.webm",
+      "yeniYol": "/video/segika-sgk-otomatik-is-kazasi-bildirimi.webm",
+      "kaynakSayfalar": [],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    },
+    {
+      "eskiYol": "/wp-content/uploads/2026/02/segika-sgk-otomatik-saglik-raporu-onaylama.webm",
+      "yeniYol": "/video/segika-sgk-otomatik-saglik-raporu-onaylama.webm",
+      "kaynakSayfalar": [],
+      "yayinIslemi": "Eski adreste dosyayı koru; yeni yol kullanılacaksa birebir HTTP 301 tanımla."
+    }
+  ]
+}

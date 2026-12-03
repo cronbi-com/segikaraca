@@ -1,0 +1,44 @@
+---
+// Kaynak: segika.com/kimlik-bildirimi-programi/, 3 Aralık 2026.
+import { y, gorsel } from '../lib/yol';
+const birimler = [
+  { ad: 'Emniyet Kimlik Bildirimi', dosya: 'sgk-emniyet-kimlik-bildirimi-logo.png', genislik: 143, metin: 'Kentsel alanlardaki işletmelerin işe giren/çıkan personel için Emniyet kimlik bildirim yapma zorunluluğu vardır.' },
+  { ad: 'Jandarma Kimlik Bildirim', alt: 'Jandarma Kimlik Bildirimi', dosya: 'sgk-jandarma-kimlik-bildirimi-logo.png', genislik: 164, metin: 'Kırsal alanlardaki işletmelerin işe giren/çıkan personel için Jandarma kimlik bildirim yapma zorunluluğu vardır.' },
+];
+---
+<section class="bolum" aria-labelledby="kimlik-anlatim-baslik">
+  <div class="kap kimlik-anlatim">
+    <div>
+      <h2 id="kimlik-anlatim-baslik">SGK Verisiyle Otomatik Kimlik Bildirimi</h2>
+      <p>Kuruluşunuzun bulunduğu bölgeye göre, işe giren ve işten çıkan tüm personelin kimlik bildirimi hem Jandarma hem de Emniyet birimlerine zamanında yapılmalıdır. Kimlik bildirimi programı, SGK verilerini çekerek personel hareketlerinizi izler ve kimlik bildirimlerini otomatik olarak gerçekleştirir.</p>
+      <p>İşletmelerin en kritik süreçlerinden biri, işe giren ve işten çıkan personelin kimlik bilgilerinin yasal mercilere zamanında iletilmesidir. Çalışan sayınız arttıkça bu sorumluluk kadar, iş yükü ve hata riski de katlanır. Jandarma ve Emniyet’e yapılması gereken kimlik bildirimini manuel yapmanıza gerek kalmadan, kimlik bildirim yazılımı SGK verileriyle tam entegre çalışarak kimlik bildirim süreçlerinizi baştan sona otomatikleştirir.</p>
+      <a class="dugme dugme--ikincil" href={y('/program-ozellikleri/otomatik-kimlik-bildirimi/')}>Daha fazla bilgi edinin</a>
+    </div>
+    <div>
+      <h3>Kimlik bildirimi programını izleyin</h3>
+      <video controls preload="none" playsinline poster={gorsel('sgk-otomatik-kimlik-bildirimi-1280x781-1.png')} aria-label="Otomatik kimlik bildirimi tanıtım videosu">
+        <source src={y('/video/segika-otomatik-kimlik-bildirimi.webm')} type="video/webm" />
+        <a href={y('/video/segika-otomatik-kimlik-bildirimi.webm')}>Tanıtım videosunu indirin</a>
+      </video>
+    </div>
+  </div>
+  <div class="kap kimlik-birimler">
+    {birimler.map((b) => (
+      <article class="kimlik-birim">
+        <h3>{b.ad}</h3>
+        <img src={gorsel(b.dosya)} alt={b.alt ?? b.ad} width={b.genislik} height="200" loading="lazy" decoding="async" />
+        <p>{b.metin}</p>
+      </article>
+    ))}
+  </div>
+</section>
+<style>
+  .kimlik-anlatim { display: grid; gap: var(--b-6); align-items: start; }
+  .kimlik-anlatim > * { min-width: 0; }
+  .kimlik-anlatim video { display: block; width: 100%; aspect-ratio: 1280 / 781; border-radius: var(--r-control); background: var(--renk-gece); }
+  .kimlik-birimler { display: grid; gap: var(--b-4); margin-top: var(--b-6); }
+  .kimlik-birim { display: grid; gap: var(--b-4); align-content: start; justify-items: center; text-align: center; padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  .kimlik-birim h3, .kimlik-birim p { margin: 0; }
+  .kimlik-birim img { height: 200px; width: auto; max-width: 100%; object-fit: contain; }
+  @media (min-width: 48rem) { .kimlik-anlatim { grid-template-columns: 1fr 1fr; } .kimlik-birimler { grid-template-columns: 1fr 1fr; } }
+</style>
