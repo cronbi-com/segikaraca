@@ -100,6 +100,12 @@ const etiketler = [100, 500, 2000, 10000];
   .fh__ozet { margin: 0; color: var(--renk-soluk); }
   .fh__kart .tik-liste { margin-bottom: var(--b-3); }
   .fh__kart .dugme { margin-top: auto; }
+  @media (min-width: 48rem) {
+    @supports (grid-template-rows: subgrid) {
+      .fh__kart { display: grid; grid-row: span 6; grid-template-rows: subgrid; align-items: start; }
+      .fh__ust { align-self: end; }
+    }
+  }
   [data-tutar] { display: inline-block; transition: opacity var(--sure-kisa) var(--egri), transform var(--sure-kisa) var(--egri); }
   [data-tutar][data-degisiyor] { opacity: 0.25; transform: translateY(4px); }
 </style>

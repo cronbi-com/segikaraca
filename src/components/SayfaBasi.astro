@@ -1,7 +1,7 @@
 ---
 import { y } from '../lib/yol';
-interface Props { baslik: string; giris?: string; yollar?: { ad: string; yol: string }[]; etiket?: string; gece?: boolean }
-const { baslik, giris, yollar = [], etiket, gece = false } = Astro.props;
+interface Props { baslik: string; giris?: string; yollar?: { ad: string; yol: string }[]; etiket?: string; gece?: boolean; gorsel?: { src: string; alt: string; width: number; height: number } }
+const { baslik, giris, yollar = [], etiket, gece = false, gorsel } = Astro.props;
 ---
 <section class:list={['sb', { 'bolum--gece': gece }]}>
   <div class="kap">
@@ -12,14 +12,27 @@ const { baslik, giris, yollar = [], etiket, gece = false } = Astro.props;
         <li aria-current="page">{baslik}</li>
       </ol>
     </nav>
-    {etiket && <p class="ust-etiket">{etiket}</p>}
-    <h1>{baslik}</h1>
-    {giris && <p class="sb__giris">{giris}</p>}
-    <slot />
+    <div class:list={{ 'sb__duzen': gorsel }}>
+      <div>
+        {etiket && <p class="ust-etiket">{etiket}</p>}
+        <h1>{baslik}</h1>
+        {giris && <p class="sb__giris">{giris}</p>}
+        <slot />
+      </div>
+      {gorsel && (
+        <figure class="sb__gorsel">
+          <img {...gorsel} decoding="async" fetchpriority="high" />
+        </figure>
+      )}
+    </div>
   </div>
 </section>
 <style>
   .sb { padding-block: var(--b-5) var(--b-7); background: radial-gradient(90% 90% at 100% 0%, var(--renk-nane) 0%, transparent 55%), var(--renk-zemin); }
+  .sb__duzen { display: grid; gap: var(--b-6); align-items: center; }
+  .sb__gorsel { margin: 0; padding: var(--b-3); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); box-shadow: var(--golge-2); }
+  .sb__gorsel img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r-control); }
+  @media (min-width: 48rem) { .sb__duzen { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); } }
   .sb.bolum--gece { background: var(--renk-gece); }
   .sb h1 { font-size: clamp(2.1rem, 1.4rem + 3.4vw, 4rem); max-width: 52rem; }
   .sb__giris { font-size: var(--boy-buyuk); color: var(--renk-soluk); max-width: 44rem; }

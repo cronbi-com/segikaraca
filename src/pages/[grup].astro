@@ -130,6 +130,12 @@ const otomasyonSayilari = u.kod === 'vizite' ? otomasyonOlcek.slice(0, 4) : u.ko
   }
   .ug-no { font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-turkuaz-koyu); }
   .ug-bag { display: inline-flex; align-items: center; gap: var(--b-1); margin-top: auto; font-weight: 600; color: var(--renk-yesil-koyu); }
+  @media (min-width: 48rem) {
+    @supports (grid-template-rows: subgrid) {
+      .ug-ozellikler:not(.ug-ozellikler--tek) > li { display: grid; grid-template-rows: subgrid; grid-row: span 5; }
+      .ug-ozellikler:not(.ug-ozellikler--tek) > li > a { display: grid; grid-template-rows: subgrid; grid-row: 1 / -1; height: auto; align-items: start; }
+    }
+  }
   /* Teşvik listesi: tek kart içinde eşit satırlar. Kod sütunu sabit genişliktedir. */
   .ug-tesvik { list-style: none; margin: 0 0 var(--b-4); padding: 0; max-width: 52rem; border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); overflow: hidden; }
   .ug-tesvik li + li { border-top: var(--cizgi); }

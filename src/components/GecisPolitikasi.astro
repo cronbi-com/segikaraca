@@ -1,0 +1,51 @@
+---
+import Taban from '../layouts/Taban.astro';
+import SayfaBasi from './SayfaBasi.astro';
+import HukukBaglantilari from './HukukBaglantilari.astro';
+import CanliGovde from './CanliGovde.astro';
+import '../styles/yazi.css';
+
+interface Props { baslik: string; aciklama: string; html: string; etiket?: string; bolumEtiketi?: 'h2' | 'h3' }
+const { baslik, aciklama, html, etiket, bolumEtiketi = 'h2' } = Astro.props;
+const taban = import.meta.env.BASE_URL.replace(/\/$/, '');
+const yol = Astro.url.pathname.slice(taban.length);
+const bolumler: { id: string; baslik: string }[] = [];
+const desen = new RegExp(`<${bolumEtiketi}>([^<]+)</${bolumEtiketi}>`, 'g');
+const govde = html.replace(desen, (eslesme, ad: string) => {
+  if (!/^\s*\d+\./.test(ad)) return eslesme;
+  const id = `politika-bolum-${bolumler.length + 1}`;
+  bolumler.push({ id, baslik: ad });
+  return `<${bolumEtiketi} id="${id}">${ad}</${bolumEtiketi}>`;
+});
+---
+<Taban baslik={baslik} aciklama={aciklama}>
+  <SayfaBasi baslik={baslik} etiket={etiket} yollar={[{ ad: 'Kurallar', yol: '/kategori/kurallar/' }]} />
+  <section class="bolum bolum--sik" aria-label={baslik}>
+    <div class="kap">
+      <HukukBaglantilari yol={yol} />
+      <div class:list={['yazi', 'politika', { 'politika--bolumlu': bolumEtiketi === 'h3' }]}>
+        <slot />
+        <details class="politika__bolumler">
+          <summary>İçindekiler</summary>
+          <nav aria-label="Politika bölümleri">
+            <ol>
+              {bolumler.map(({ id, baslik }) => <li><a href={`#${id}`}>{baslik.replace(/^\d+\.\s*/, '')}</a></li>)}
+            </ol>
+          </nav>
+        </details>
+        <article><CanliGovde html={govde} /></article>
+      </div>
+    </div>
+  </section>
+</Taban>
+<style>
+  .politika { overflow-wrap: anywhere; }
+  .politika--bolumlu { max-width: none; }
+  .politika--bolumlu :global([data-canli-bolum="metin"]), .politika__bolumler { max-width: 46rem; }
+  .politika :global(summary h3) { display: inline; margin: 0; font: inherit; }
+  .politika :global(h3[id]) { scroll-margin-top: 6rem; }
+  .politika :global(details) { margin-block: var(--b-3); padding: var(--b-3); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); }
+  .politika :global(summary) { cursor: pointer; font-weight: 650; }
+  .politika .politika__bolumler { margin-block: var(--b-5); background: var(--renk-nane); }
+  .politika__bolumler ol { margin-block: var(--b-3) 0; }
+</style>

@@ -1,0 +1,95 @@
+---
+import Taban from '../layouts/Taban.astro';
+import SayfaBasi from './SayfaBasi.astro';
+import Ikon from './Ikon.astro';
+import { arsivSunumu } from '../data/arsiv-sunumu';
+import { duyuruYollari, type ArsivKaydi } from '../lib/gecis';
+import { y } from '../lib/yol';
+import '../styles/arsiv.css';
+
+type KayitOgesi = ArsivKaydi['items'][number] & {
+  dateIso?: string;
+  links?: { title: string; href: string }[];
+};
+interface Props {
+  kayit: Omit<ArsivKaydi, 'items'> & {
+    items: KayitOgesi[];
+    etiket?: string;
+    sayfalar?: { ad: string; yol?: string }[];
+  };
+  sayfa?: number;
+}
+const { kayit, sayfa } = Astro.props;
+const { title, items } = kayit;
+const taban = import.meta.env.BASE_URL.replace(/\/$/, '');
+const yol = Astro.url.pathname.slice(taban.length);
+const sunum = arsivSunumu[yol];
+const banner = yol.startsWith('/portfolio_');
+const yazarArsivi = yol === '/author/admin/';
+const duyuruArsivi = sayfa !== undefined;
+const bosMetin = yol === '/kategori/duyurular/' ? 'Bu kategoride henüz duyuru yok.' : 'Bu arşivde henüz yazı yok.';
+const baslik = title;
+const { etiket, sayfalar } = kayit;
+---
+<Taban baslik={baslik} aciklama={sunum?.giris ?? `${title} arşivi.`}>
+  <SayfaBasi baslik={baslik} etiket={etiket} yollar={sayfa && sayfa > 1 ? [{ ad: etiket ?? title, yol: duyuruYollari[0] }] : []} />
+  <section class="bolum arsiv-bolumu" aria-label={`${title} arşivi`}>
+    <div class="kap">
+      {items.length ? (
+        <ul class:list={['arsiv', { 'arsiv--tanitim': banner, 'arsiv--yazar': yazarArsivi, 'arsiv--duyuru': duyuruArsivi }]}>
+          {items.map(({ title, href, date, dateIso, description, image, links }) => (
+            <li>
+              <a class="arsiv__kart" href={y(href)}>
+                {image && (
+                  <div class="arsiv__gorsel">
+                    <img src={y(image.path)} alt={image.alt} width={image.width} height={image.height} loading="lazy" decoding="async" />
+                  </div>
+                )}
+                <div class="arsiv__metin">
+                  <h2>{title}</h2>
+                  {description && <p>{description}</p>}
+                  {duyuruArsivi && <span class="arsiv__devam">Devamını oku</span>}
+                </div>
+                <Ikon ad="ok" />
+              </a>
+              {(date || links?.length) && (
+                <div class="arsiv__konular">
+                  {date && <time datetime={dateIso}>{date}</time>}
+                  {links?.map((link) => <a href={y(link.href)}>{link.title}</a>)}
+                </div>
+              )}
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <div class="arsiv__bos">
+          <Ikon ad="belge" boyut={28} />
+          <p>{bosMetin}</p>
+        </div>
+      )}
+      {sunum?.baglantilar && (
+        <nav class="arsiv__baglantilar" aria-label="İlgili sayfalar">
+          {sunum.baglantilar.map((baglanti) => <a class="dugme dugme--ikincil" href={y(baglanti.yol)}>{baglanti.ad}<Ikon ad="ok" /></a>)}
+        </nav>
+      )}
+      {sayfalar && (
+        <nav class="arsiv__sayfalama" aria-label="Duyuru sayfaları">
+          {sayfalar.map(({ ad, yol }) => {
+            const ariaLabel = /^\d+$/.test(ad) ? `Sayfa ${ad}` : undefined;
+            return yol
+              ? <a class="dugme dugme--ikincil" href={y(yol)} aria-label={ariaLabel} rel={ad === 'Önceki' ? 'prev' : ad === 'Sonraki' ? 'next' : undefined}>{ad}</a>
+              : <span class="dugme dugme--ana" aria-current="page" aria-label={ariaLabel}>{ad}</span>;
+          })}
+        </nav>
+      )}
+    </div>
+  </section>
+</Taban>
+<style>
+  .arsiv__devam { display: inline-block; margin-block-start: var(--b-2); color: var(--renk-yesil-koyu); font-size: var(--boy-kucuk); font-weight: 650; }
+  .arsiv--duyuru .arsiv__kart h2 { font-size: var(--boy-orta); }
+  .arsiv--duyuru time { color: var(--renk-soluk); }
+  .arsiv__bos { display: flex; align-items: center; gap: var(--b-3); padding: var(--b-4); background: var(--renk-nane); border-radius: var(--r-panel); }
+  .arsiv__bos p { margin: 0; }
+  .arsiv__baglantilar, .arsiv__sayfalama { display: flex; flex-wrap: wrap; gap: var(--b-2); margin-block-start: var(--b-6); }
+</style>

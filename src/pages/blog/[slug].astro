@@ -149,7 +149,8 @@ const veri = [
   .tb__ilgili li { position: relative; overflow: hidden; border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); transition: box-shadow var(--sure-orta) var(--egri); }
   .tb__ilgili li:hover { box-shadow: var(--golge-2); }
   .tb__ilgili img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
-  .tb__ilgili div { padding: var(--b-4) var(--b-5) var(--b-5); }
+  .tb__ilgili div { padding: var(--b-4); }
+  @media (min-width: 48rem) { .tb__ilgili div { padding: var(--b-5); } }
   .tb__ilgili-kat { margin: 0 0 var(--b-2); font-size: var(--boy-kucuk); font-weight: 600; color: var(--renk-turkuaz-koyu); }
   .tb__ilgili h3 { margin: 0 0 var(--b-2); font-size: var(--boy-orta); }
   .tb__ilgili h3 a { color: var(--renk-murekkep); text-decoration: none; }

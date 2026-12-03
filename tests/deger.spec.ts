@@ -2,11 +2,16 @@ import { test, expect } from '@playwright/test';
 
 // Değer önerileri. Kaynak: Segika destek ekibiyle toplantı, 1 Aralık 2026.
 
-test('ana sayfa en çok kullanılan üç otomasyonu sırayla gösterir', async ({ page }) => {
+test('ana sayfada canlı afiş başlıkları ve SMS onayı metni bulunur', async ({ page }) => {
   await page.goto('');
-  const liste = page.locator('[data-en-cok] h3');
-  await expect(liste).toHaveText([/Sağlık raporu/, /İŞKUR/, /Kimlik bildirimi/]);
-  await expect(page.locator('[data-en-cok]')).toContainText('SMS kodunu beklemezsiniz');
+  const afisler = page.locator('[data-canli-bolum="afisler"]');
+  await expect(afisler.locator('h2')).toHaveText([
+    /Sağlık Raporu Süreçlerinde Otomatik Konfor/,
+    /Türkiye’nin En Büyük İşlem Hacmi/,
+    /1.7 Milyon Çalışan İşlem Hacmi/,
+    /SGK Verileriyle\s+Otomatik Kimlik Bildirimi/,
+  ]);
+  await expect(afisler).toContainText('SMS onay sürecine gerek kalmadan');
 });
 
 test('sağlık raporu kampanya sayfası tek hedefe gider ve dizine girmez', async ({ page }) => {

@@ -1,0 +1,13 @@
+---
+import GecisArsivi from '../../../components/GecisArsivi.astro';
+import { duyuruYollari, gecisArsivleri } from '../../../lib/gecis';
+
+export function getStaticPaths() {
+  return duyuruYollari.slice(1).map((yol, i) => ({
+    params: { sayfa: String(i + 2) },
+    props: { kayit: gecisArsivleri[yol], sayfa: i + 2 },
+  }));
+}
+const { kayit, sayfa } = Astro.props;
+---
+<GecisArsivi kayit={kayit} sayfa={sayfa} />

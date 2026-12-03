@@ -2,33 +2,76 @@
 import Taban from '../../layouts/Taban.astro';
 import SayfaBasi from '../../components/SayfaBasi.astro';
 import Ikon from '../../components/Ikon.astro';
-import CtaBandi from '../../components/CtaBandi.astro';
-import { rehber } from '../../data/icerik';
+import arsiv from '../../icerik/canli-rehber-arsivi.json';
 import { y } from '../../lib/yol';
+import '../../styles/arsiv.css';
+
+const kategoriYolu = '/kategori/sgk-isveren-rehberi/';
 ---
-<Taban baslik="SGK işveren rehberi" aciklama="İşverenin SGK yükümlülükleri, iş yeri denetimi, itiraz süreleri, idari para cezaları ve kontrol listesi.">
-  <SayfaBasi baslik="SGK işveren rehberi" giris="Bildirim süreleri, denetim ve cezalar tek yerde. Her yazı bir konuyu anlatır." etiket="Rehber" />
-  <section class="bolum bolum--sik">
-    <div class="kap rg">
-      {rehber.map((g) => (
-        <div class="rg__grup">
-          <h2>{g.grup}</h2>
-          <ul>{g.sayfalar.map((s) => <li><a href={y(s.yol)}>{s.ad}<Ikon ad="ok" boyut={18} /></a></li>)}</ul>
-        </div>
-      ))}
-      <div class="rg__grup">
-        <h2>SGK teşvikleri</h2>
-        <ul><li><a href={y('/kategori/sgk-tesvikleri/')}>Yürürlükteki teşvikler<Ikon ad="ok" boyut={18} /></a></li></ul>
+<Taban baslik={arsiv.baslik} aciklama="İş yeri tescili, sigortalı bildirimleri, iş kazası, prim ödeme, denetim ve itiraz konularını SGK işveren rehberiyle inceleyin.">
+  <SayfaBasi baslik={arsiv.baslik}>
+    <form class="rg__arama" role="search" action={y(kategoriYolu)} method="get" data-rehber-arama>
+      <label for="rehber-anahtar-kelime">{arsiv.arama.etiket}</label>
+      <div class="rg__arama-satiri">
+        <input id="rehber-anahtar-kelime" name="s" type="search" placeholder={arsiv.arama.ipucu} autocomplete="off" required />
+        <button class="dugme dugme--ana" type="submit">{arsiv.arama.dugme}</button>
       </div>
+    </form>
+  </SayfaBasi>
+  <section class="bolum arsiv-bolumu" aria-label="SGK İşveren Rehberi">
+    <div class="kap">
+      <p class="rg__sonuc" data-rehber-sonuc role="status" hidden>Aramanıza uygun yazı bulunamadı.</p>
+      <ul class="arsiv" data-rehber-kayitlari>
+        {arsiv.kayitlar.map((sayfa) => (
+          <li>
+            <a class="arsiv__kart" href={y(sayfa.yol)}>
+              <div class="arsiv__metin">
+                <h2>{sayfa.ad}</h2>
+                <p>{sayfa.ozet}</p>
+              </div>
+              <Ikon ad="ok" boyut={18} />
+            </a>
+            <div class="arsiv__konular">
+              <a href={y(kategoriYolu)}>{sayfa.kategori}</a>
+            </div>
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
-  <section class="bolum bolum--sik"><div class="kap"><CtaBandi baslik="Süreleri Segika takip etsin." metin="İş kazası, işgücü çizelgesi ve deneme süresi gibi tarihleri Segika kendiliğinden izler." /></div></section>
 </Taban>
 <style>
-  .rg { display: grid; gap: var(--b-6); }
-  @media (min-width: 64rem) { .rg { grid-template-columns: repeat(2, 1fr); } }
-  .rg h2 { font-size: var(--boy-baslik-3); }
-  .rg ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-2); }
-  .rg a { display: flex; justify-content: space-between; align-items: center; gap: var(--b-3); min-height: 3.5rem; padding: var(--b-3) var(--b-4); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); transition: box-shadow var(--sure-kisa) var(--egri), background-color var(--sure-kisa) var(--egri); }
-  .rg a:hover { box-shadow: var(--golge-2); background: var(--renk-nane); }
+  .rg__arama { display: grid; gap: var(--b-2); max-width: 31rem; margin-top: var(--b-5); }
+  .rg__arama label { font-weight: 650; }
+  .rg__arama-satiri { display: flex; gap: var(--b-2); }
+  .rg__arama input { flex: 1; min-width: 0; min-height: var(--dokunma); padding: var(--b-3); border: var(--cizgi); border-radius: var(--r-control); background: var(--renk-yuzey); color: var(--renk-murekkep); font: inherit; }
+  .rg__arama button { flex: none; }
+  .rg__sonuc { color: var(--renk-soluk); }
 </style>
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-rehber-arama]');
+  const alan = form?.querySelector<HTMLInputElement>('[type="search"]');
+  const sonuc = document.querySelector<HTMLElement>('[data-rehber-sonuc]');
+  const kartlar = document.querySelectorAll<HTMLElement>('[data-rehber-kayitlari] > li');
+  const sade = (deger: string) => deger.toLocaleLowerCase('tr-TR').normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '').replace(/ı/g, 'i');
+  if (form && alan && sonuc) {
+    const suz = () => {
+      const sorgu = sade(alan.value).trim().split(/\s+/).filter(Boolean);
+      let sayi = 0;
+      for (const kart of kartlar) {
+        const icerik = sade(kart.textContent ?? '');
+        kart.hidden = !sorgu.every((kelime) => icerik.includes(kelime));
+        if (!kart.hidden) sayi += 1;
+      }
+      sonuc.hidden = sayi > 0;
+    };
+    form.addEventListener('submit', (olay) => {
+      olay.preventDefault();
+      suz();
+    });
+    alan.addEventListener('input', suz);
+    alan.value = new URLSearchParams(window.location.search).get('s') ?? alan.value;
+    suz();
+  }
+</script>

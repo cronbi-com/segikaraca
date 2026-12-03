@@ -92,12 +92,12 @@ export const karsilastirma: {
   {
     grup: 'SGK otomasyonu',
     satirlar: [
-      { ad: 'SGK yardımcı araçlar', alt: 'Tahakkuk, hizmet listesi, borç, emanet, e-borcu yoktur, müfredat kartı, asgari ücret desteği', var: ['otomasyon', 'tesvikOtomasyon'] },
+      { ad: 'SGK yardımcı araçlar', alt: 'Tahakkuk raporu, hizmet listesi, işe giriş ve çıkış listesi, işyeri borç sorgulama, emanet raporu, e-borcu yoktur yazısı, müfredat kartı, asgari ücret desteği, onaylı ve onaysız belgeler', var: ['otomasyon', 'tesvikOtomasyon'] },
       { ad: 'SGK vizite sistemi', alt: 'Sağlık raporu takibi ve otomatik onay, iş kazası takibi, mahsuplaşma onayı ve raporu', var: ['otomasyon', 'tesvikOtomasyon'] },
       { ad: 'Emniyet ve Jandarma kimlik bildirimi', var: ['otomasyon', 'tesvikOtomasyon'] },
       { ad: 'İŞKUR işgücü çizelgesi ve otomatik bildirimi', var: ['otomasyon', 'tesvikOtomasyon'] },
       { ad: 'MYK belge sorgulama ve işyeri analizi', var: ['otomasyon', 'tesvikOtomasyon'] },
-      { ad: 'İK raporları ve araçları', alt: 'Aktif çalışanlar, turnover, demografi, deneme süresi, maaş ve tazminat hesabı', var: ['otomasyon', 'tesvikOtomasyon'] },
+      { ad: 'İK raporları ve araçları', alt: 'Çalışan analizi, aktif çalışanlar, turnover, demografi, deneme ve iş güvencesi takibi, maaş ve tazminat hesabı', var: ['otomasyon', 'tesvikOtomasyon'] },
     ],
   },
   {

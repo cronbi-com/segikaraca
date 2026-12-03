@@ -31,7 +31,7 @@ export const genelSss = [
   },
   {
     s: 'Fiyat nasıl belirlenir?',
-    c: 'Fiyat paketinize ve çalışan sayınıza göre belirlenir. 500’den fazla çalışan için Segika yazılı teklif verir. <a href="/fiyatlar/">Fiyatları görün</a>.',
+    c: 'Fiyat paketinize ve çalışan sayınıza göre belirlenir. 500’den fazla çalışan için Segika yazılı teklif verir. <a href="/program-ozellikleri/fiyatlandirma/">Fiyatları görün</a>.',
   },
   {
     s: 'Ücretsiz denemeye nasıl başlarım?',

@@ -33,7 +33,7 @@ test('masaüstünde üzerine gelip tıklayınca menü açık kalır', async ({ p
 });
 
 test('fiyat adım düğmesi uçta odağı kaybetmez', async ({ page }) => {
-  await page.goto('fiyatlar/');
+  await page.goto('program-ozellikleri/fiyatlandirma/');
   const azalt = page.locator('[data-azalt]');
   await page.locator('[data-arttir]').click();
   await azalt.focus();
@@ -104,7 +104,7 @@ test('marka elçisi sayfası Reklam etiketini zorunlu tutar', async ({ page }) =
 });
 
 test('fiyat kartının üst satırı virgülle başlamaz', async ({ page }) => {
-  await page.goto('fiyatlar/');
+  await page.goto('program-ozellikleri/fiyatlandirma/');
   for (const satir of await page.locator('.fh__ust').allInnerTexts()) expect(satir.trim()).not.toMatch(/^,/m);
   await expect(page.locator('[data-paket="otomasyon"] .fh__ust')).toContainText('100 çalışana kadar, aylık');
 });
@@ -205,7 +205,7 @@ test('dönen kelime: hareket azaltılınca tam cümle sabit görünür', async (
 });
 
 test('sayı sayacı gerçek değeri ekran okuyucuya verir', async ({ page }) => {
-  await page.goto('');
+  await page.goto('is-ortakligi/');
   await expect(page.locator('.ob__oge dd .sayac__gercek').first()).toHaveText('1,7 milyon+');
   await page.locator('.ob__liste').scrollIntoViewIfNeeded();
   await expect(page.locator('.ob__oge [data-sayac-kopya]').first()).toHaveText('1,7', { timeout: 4000 });
@@ -221,7 +221,7 @@ test('telif yılı güncel yıldır ve çalışma saatleri en alt katmandadır',
 
 test('ardışık iki bölüm aynı zemini almaz', async ({ page }, info) => {
   test.skip(!info.project.name.startsWith('chromium-masaustu'), 'Bir tarayıcıda ölçmek yeter.');
-  for (const s of ['', 'sgk-tesvik-programi/', 'fiyatlar/', 'is-ortakligi/', 'kampanya/tesvik/', 'danismanlik-hizmetleri/', 'hakkimizda/', 'program-ozellikleri/sgk-tesvik-hesaplama/']) {
+  for (const s of ['', 'sgk-tesvik-programi/', 'program-ozellikleri/fiyatlandirma/', 'is-ortakligi/', 'kampanya/tesvik/', 'danismanlik-hizmetleri/', 'hakkimizda/', 'program-ozellikleri/sgk-tesvik-hesaplama/']) {
     await page.goto(s);
     const zeminler = await page.locator('main > section').evaluateAll((es) => es.map((e) => getComputedStyle(e).backgroundColor + getComputedStyle(e).backgroundImage));
     for (let i = 1; i < zeminler.length; i++) expect(zeminler[i], `/${s} ${i}. bölüm`).not.toBe(zeminler[i - 1]);
@@ -231,7 +231,7 @@ test('ardışık iki bölüm aynı zemini almaz', async ({ page }, info) => {
 // Yazı kutusuna sığar ve kenara yapışmaz. Ölçülü boşluk: en az 4 px.
 test('kutulardaki yazı sığar ve kenara yapışmaz', async ({ page }, info) => {
   test.skip(!info.project.name.startsWith('chromium'), 'Chromium’da ölçülür.');
-  for (const s of ['', 'sgk-tesvik-programi/', 'fiyatlar/', 'is-ortakligi/', 'iletisim/']) {
+  for (const s of ['', 'sgk-tesvik-programi/', 'program-ozellikleri/fiyatlandirma/', 'is-ortakligi/', 'iletisim/']) {
     await page.goto(s);
     await page.evaluate(() => document.querySelectorAll('.belir').forEach((e) => e.classList.add('belir--gorundu')));
     const sorunlar = await page.evaluate(() => {
@@ -269,7 +269,7 @@ test('düğmelerin yazı kontrastı normal ve hover hâlinde yeterlidir', async 
     const [a, b] = [L(y), L(z)].sort((m, n) => n - m);
     return (a + 0.05) / (b + 0.05);
   });
-  for (const s of ['', 'is-ortakligi/', 'fiyatlar/', 'kampanya/tesvik/']) {
+  for (const s of ['', 'is-ortakligi/', 'program-ozellikleri/fiyatlandirma/', 'kampanya/tesvik/']) {
     await page.goto(s);
     const sayi = await page.locator('main .dugme, footer .dugme').count();
     for (let i = 0; i < sayi; i++) {
@@ -307,13 +307,8 @@ test('ana menü düzeni: ürünler, çözümler, rehber, fiyatlar, iş ortaklı�
   await expect(dugme).toBeFocused();
 });
 
-test('eski fiyat adresi yeni adrese yönlendirir', async ({ page }) => {
-  await page.goto('program-ozellikleri/fiyatlandirma/');
-  await expect(page).toHaveURL(/\/fiyatlar\/$/);
-});
-
 // Logo yazısı yazı tipine bağlı değildir. Ana yazı tipi değişse de logo aynı kalır.
-test('logo yazı tipinden bağımsızdır ve adı Segika’dır', async ({ page }) => {
+test('logo yazı tipinden bağımsızdır ve adı Segika’dır', async ({ page, baseURL }) => {
   await page.goto('');
   const logo = page.locator('.ust__logo svg[data-logo]');
   await expect(logo).toHaveAttribute('aria-label', 'Segika');
@@ -323,7 +318,7 @@ test('logo yazı tipinden bağımsızdır ve adı Segika’dır', async ({ page 
   await page.addStyleTag({ content: ':root { --yazi-govde: Georgia, serif !important; } * { font-family: Georgia, serif !important; }' });
   const sonra = await logo.locator('.logo__yazi').boundingBox();
   expect(Math.abs(sonra!.width - once!.width)).toBeLessThan(0.5);
-  await expect(page.locator('.ust__logo')).toHaveAttribute('href', /\/segikaraca\/$/);
+  await expect(page.locator('.ust__logo')).toHaveAttribute('href', new URL(baseURL!).pathname);
 });
 
 test('telefonda alt bilgi menü grupları kapalı akordeondur', async ({ page }, info) => {

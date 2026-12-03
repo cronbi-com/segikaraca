@@ -1,0 +1,49 @@
+---
+import { olcek, olcekKaynagi } from '../data/site';
+import { y } from '../lib/yol';
+import Ikon from './Ikon.astro';
+
+const [calisan, sicil, firma, tesvik] = olcek;
+const gostergeler = [
+  { ...tesvik, ad: 'Aylık SGK teşviki', ikon: 'tesvik' },
+  { ...calisan, ad: 'Aylık işlem yapılan çalışan', ikon: 'calisan' },
+  { ...sicil, ad: 'Aylık işlem yapılan sicil', ikon: 'sicil' },
+  { ...firma, ad: 'Aylık işlem yapılan firma', ikon: 'firma' },
+];
+---
+<section class="bolum bolum--gece" id="islem-hacmi" aria-labelledby="islem-hacmi-baslik">
+  <div class="kap hacim">
+    <div class="hacim__giris">
+      <h2 id="islem-hacmi-baslik">Segika’nın aylık<br />işlem hacmi</h2>
+      <p>İş ortaklarımızla birlikte çalışan ve işyeri bazında SGK işlemleri yürütüyor, teşvikleri hesaplıyoruz.</p>
+      <a class="dugme dugme--gece" href={y('/portfolio-items/ab-turkiye-lideri/')}>İşlem hacmini inceleyin<Ikon ad="ok" /></a>
+    </div>
+    <div>
+      <dl class="hacim__liste">
+        {gostergeler.map(({ ad, deger, ikon }) => (
+          <div class="hacim__kart">
+            <img src={y(`/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i-aylik-${ikon}-128.png`)} width="64" height="64" alt="" loading="lazy" decoding="async" />
+            <dt>{ad}</dt>
+            <dd>{deger}</dd>
+          </div>
+        ))}
+      </dl>
+      <p class="kaynak hacim__not">{tesvik.not}</p>
+      <p class="kaynak hacim__not">{olcekKaynagi}</p>
+    </div>
+  </div>
+</section>
+<style>
+  .hacim { display: grid; gap: var(--b-6); }
+  .hacim__giris h2 { font-size: var(--boy-baslik-2); }
+  .hacim__giris p { max-width: 34ch; color: var(--renk-gece-soluk); }
+  .hacim__giris a { margin-top: var(--b-4); }
+  .hacim__liste { display: grid; gap: var(--b-3); margin: 0; }
+  .hacim__kart { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--b-3); align-items: center; padding: var(--b-4); background: var(--renk-gece-2); border-radius: var(--r-panel); }
+  .hacim__kart img { grid-row: 1 / 3; width: 3rem; }
+  .hacim__kart dt { grid-column: 2; grid-row: 2; color: var(--renk-gece-soluk); font-size: var(--boy-govde); }
+  .hacim__kart dd { grid-column: 2; grid-row: 1; margin: 0; color: var(--renk-nane); font-size: var(--boy-buyuk); font-weight: 700; line-height: 1.15; }
+  .hacim__not { margin-block: var(--b-2) 0; }
+  @media (min-width: 40rem) { .hacim__liste { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 64rem) { .hacim { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; } }
+</style>

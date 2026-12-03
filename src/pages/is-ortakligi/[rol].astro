@@ -91,7 +91,7 @@ const digerleri = ortakYollari.filter((x) => x.kod !== o.kod);
   .or-adim { display: grid; gap: var(--b-5); }
   @media (min-width: 64rem) { .or-adim { grid-template-columns: 1fr 1.4fr; } }
   .or-diger { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
-  .or-diger a { display: grid; grid-template-columns: 1fr auto; gap: var(--b-1) var(--b-3); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); transition: box-shadow var(--sure-kisa) var(--egri); }
+  .or-diger a { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto 1fr; height: 100%; gap: var(--b-1) var(--b-3); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); transition: box-shadow var(--sure-kisa) var(--egri); }
   .or-diger a:hover { box-shadow: var(--golge-2); }
   .or-diger span { grid-column: 1; color: var(--renk-soluk); }
   .or-diger :global(.ikon) { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: var(--renk-yesil-koyu); }

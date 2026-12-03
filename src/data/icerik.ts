@@ -113,13 +113,6 @@ export const sektorler = [
   { ad: 'Güvenlik ve temizlik', cizim: 'kalkan', metin: 'İşyeri sayısı ve sirkülasyon yüksektir. Tek panel ve bordro entegrasyonu işi kolaylaştırır.' },
 ] as const;
 
-// Kaynak: https://www.segika.com/duyurular/
-export const duyurular = [
-  { tarih: '5 Şubat 2026 Perşembe', baslik: 'MYK analizi ve takibi yayında', yol: '/program-ozellikleri/myk-analizi-ve-takibi/' },
-  { tarih: '9 Aralık 2025 Salı', baslik: 'Deneme ve iş güvencesi takibi yayında', yol: '/program-ozellikleri/deneme-ve-is-guvencesi-takibi/' },
-  { tarih: '5 Kasım 2025 Çarşamba', baslik: 'Tanıtım videoları ve broşür yayında', yol: '/program-ozellikleri/tanitim-videolari-ve-brosur/' },
-] as const;
-
 export const videolar = [
   { dosya: 'segika-sgk-otomasyon-programi.webm', kapak: 'sgk-otomasyon-programi-tanitim-videosu-740x416-1.jpg', ad: 'SGK otomasyon programı', mb: 16.1 },
   { dosya: 'segika-sgk-otomatik-saglik-raporu-onaylama.webm', kapak: 'sgk-saglik-raporu-otomatik-onaylama-824x639-1.jpg', ad: 'Otomatik sağlık raporu onaylama', mb: 6.2 },

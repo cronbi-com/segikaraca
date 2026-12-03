@@ -1,0 +1,3192 @@
+{
+  "/portfolio_category/banner/": {
+    "title": "Banner",
+    "items": [
+      {
+        "title": "AB Otomatik Kimlik Bildirimi",
+        "href": "/portfolio-items/ab-otomatik-kimlik-bildirimi/",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/kimlik-bildirimi4.svg",
+          "alt": "",
+          "width": 500,
+          "height": 500
+        }
+      },
+      {
+        "title": "AB Türkiye Lideri",
+        "href": "/portfolio-items/ab-turkiye-lideri/",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-lider.svg",
+          "alt": "",
+          "width": 500,
+          "height": 500
+        }
+      },
+      {
+        "title": "AB Otomatik Sağlık Raporu Onaylama",
+        "href": "/portfolio-items/ab-otomatik-saglik-raporu-onaylama/",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-saglik-raporu-otomatik-onaylama-svg.png",
+          "alt": "",
+          "width": 2000,
+          "height": 2000
+        }
+      }
+    ],
+    "sayfalar": []
+  },
+  "/portfolio_skills/anasayfa-banner/": {
+    "title": "Anasayfa Banner",
+    "items": [
+      {
+        "title": "AB Otomatik Kimlik Bildirimi",
+        "href": "/portfolio-items/ab-otomatik-kimlik-bildirimi/",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/kimlik-bildirimi4.svg",
+          "alt": "",
+          "width": 500,
+          "height": 500
+        }
+      },
+      {
+        "title": "AB Türkiye Lideri",
+        "href": "/portfolio-items/ab-turkiye-lideri/",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-lider.svg",
+          "alt": "",
+          "width": 500,
+          "height": 500
+        }
+      },
+      {
+        "title": "AB Otomatik Sağlık Raporu Onaylama",
+        "href": "/portfolio-items/ab-otomatik-saglik-raporu-onaylama/",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-saglik-raporu-otomatik-onaylama-svg.png",
+          "alt": "",
+          "width": 2000,
+          "height": 2000
+        }
+      }
+    ],
+    "sayfalar": []
+  },
+  "/portfolio_skills/banner/": {
+    "title": "Banner",
+    "items": [
+      {
+        "title": "AB Otomatik Kimlik Bildirimi",
+        "href": "/portfolio-items/ab-otomatik-kimlik-bildirimi/",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/kimlik-bildirimi4.svg",
+          "alt": "",
+          "width": 500,
+          "height": 500
+        }
+      },
+      {
+        "title": "AB Türkiye Lideri",
+        "href": "/portfolio-items/ab-turkiye-lideri/",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-lider.svg",
+          "alt": "",
+          "width": 500,
+          "height": 500
+        }
+      },
+      {
+        "title": "AB Otomatik Sağlık Raporu Onaylama",
+        "href": "/portfolio-items/ab-otomatik-saglik-raporu-onaylama/",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-saglik-raporu-otomatik-onaylama-svg.png",
+          "alt": "",
+          "width": 2000,
+          "height": 2000
+        }
+      }
+    ],
+    "sayfalar": []
+  },
+  "/kategori/program-ozellikleri/": {
+    "title": "Program Özellikleri",
+    "items": [
+      {
+        "title": "MYK Analizi ve Takibi",
+        "href": "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "description": "İş Kanunu'ndaki 2 aylık deneme ve 6 aylık iş güvencesi sürelerini otomatik takip edin.",
+        "image": {
+          "path": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-800x800-1.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "MYK Belge Sorgulama",
+            "href": "/konu/myk-belge-sorgulama/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "Deneme ve İş Güvencesi Takibi",
+        "href": "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "description": "İş Kanunu'ndaki 2 aylık deneme ve 6 aylık iş güvencesi sürelerini otomatik takip edin.",
+        "image": {
+          "path": "/wp-content/uploads/2025/12/deneme-suresi-takibi-veis-guvencesi-takibi-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "Tanıtım Videoları ve Broşür",
+        "href": "/program-ozellikleri/tanitim-videolari-ve-brosur/",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Entegrasyonu",
+        "href": "/program-ozellikleri/sgk-entegrasyonu/",
+        "description": "SGK Otomasyon yazılımımız, Luca, Logo, Mikro ve Eta gibi yaygın bordro programlarıyla tam entegrasyon sunarken; web API altyapısı sayesinde tüm diğer yazılımlarınıza da sorunsuz bağlanır.",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-entegrasyon-800.jpg",
+          "alt": "",
+          "width": 694,
+          "height": 694
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          }
+        ]
+      },
+      {
+        "title": "Fiyatlandırma",
+        "href": "/program-ozellikleri/fiyatlandirma/",
+        "description": "Şirketinize nasıl fayda sağlayacağımızı öğrenmek ve uygun planı seçmek için bizimle iletişime geçin.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "Sektörler",
+        "href": "/program-ozellikleri/sektorler/",
+        "description": "Tekstil, inşaat, teknoloji, lojistik, turizm, sağlık, eğitim, gıda, üretim, restoran ve kafe, perakende ve tüm sektörler için SGK teşvik hesaplama programı kolay, hızlı ve güvenilir mükellef bir yazılımdır.",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-tesvik-sektorler-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "İnsan Kaynakları Raporları",
+        "href": "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "description": "İnsan kaynakları raporları sayesinde verileri derlemek yerine strateji geliştirmeye odaklanın.",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-insan-kaynaklari-raporlari-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          }
+        ]
+      },
+      {
+        "title": "Çalışan Maaş Hesaplama",
+        "href": "/program-ozellikleri/calisan-maas-hesaplama/",
+        "description": "Çalışan maaş hesaplama için brüt ya da net tutarı girin ve maaş hesaplamasını anında oluşturun.",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-calisan-maas-hesaplama-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          }
+        ]
+      },
+      {
+        "title": "Çalışan Tazminat Hesaplama",
+        "href": "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "description": "Çalışan tazminat hesaplama ile istediğiniz işyerinin birden fazla çalışan seçerek tazminat hesaplamasını kolaylıkla yapmanızı sağlar.",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-calisan-tazminat-hesaplama-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          }
+        ]
+      },
+      {
+        "title": "Otomatik Kimlik Bildirimi",
+        "href": "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "description": "Otomatik Kimlik Bildirimi; SGK verilerini çekerek çalışan kimlik bildirimlerini Eminiyet ve Jandarma'ya otomatik olarak gerçekleştirir. Manual bildirim süreçlerini ortadan kaldırır ve insan hatasını minimize eder, hata riskini sıfırlar. Personel çabası ve idari yükü büyük ölçüde azaltır.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-otomatik-kimlik-bildirimi-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "İşkur İşgücü Çizelgesi Otomatik Bildirimi",
+        "href": "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "description": "SGK verilerini kullanarak İŞKUR işgücü çizelgesi otomatik bildirimi yapmak, artık dakikalar alıyor ve hatasız gerçekleşiyor. “SGK’dan İŞKUR’a Tek Tuş” avantajıyla manuel yükünüzü hafifletin, yasal uyum ve işgücü yönetiminde yeni bir çağa adım atın.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-otomatik-bildirimi-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İşkur Araçları",
+            "href": "/konu/iskur-araclari/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "İşkur İşgücü Çizelgesi",
+        "href": "/program-ozellikleri/iskur-isgucu-cizelgesi/",
+        "description": "SGK’dan alınan güvenilir verilerle, İŞKUR’un istediği biçimde otomatik işgücü çizelgesi oluşturmak hiç bu kadar kolay olmamıştı.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İşkur Araçları",
+            "href": "/konu/iskur-araclari/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Yardımcı Araçlar ve Raporlar",
+        "href": "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "description": "SGK yardımcı araçlar ve raporlar, borç sorgulamadan teşvik denetimine, asgari ücret desteğinden e-borcu yoktur belgesine kadar birçok işlemi kolaylıkla yapmanızı sağlar. SGK’nın karmaşık yapısına entegre çözümlerimizle yanınızdayız.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-yardimci-araclar-ve-raporlar-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK İşe Giriş Çıkış Listesi",
+        "href": "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "description": "SGK işe giriş çıkış listesi; tüm işyerlerinizin personel hareketlerini tek bir panelden, hızlı ve eksiksiz şekilde raporlayın. Aylık sicil bazlı raporlamadan TC kimlik numarası ile bireysel takibe, PDF ve Excel formatlarında çıktı almaya kadar her şey tek sistemde.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Hizmet Listesi",
+        "href": "/program-ozellikleri/sgk-hizmet-listesi/",
+        "description": "SGK Hizmet Listesi sayesinde yalnızca bir işyeri değil, aynı anda tüm işyerlerinizin hizmet listelerine tek panelden ulaşabilir, toplu olarak rapor alabilir ve ihtiyaç halinde Excel formatında dışa aktarım gerçekleştirebilirsiniz.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Tahakkuk Raporu",
+        "href": "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "description": "SGK Tahakkuk Raporu Modülü, zaman kazandırır, hata riskini azaltır ve iş süreçlerinizi profesyonelce yönetmenizi sağlar. Tüm SGK yükümlülüklerinizi tek sistemden takip edin, işinize odaklanın.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tahakkuk-raporu-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Sağlık Raporu Otomatik Onaylama",
+        "href": "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "description": "SGK sağlık raporlarını manuel olarak onaylamaya gerek kalmadan sağlık raporu otomasyon sistemimiz sayesinde, işletmeler hem zaman kazanıyor hem de insan hatasını minimize ediyor. Üstelik, SMS onay sürecine gerek kalmadan tüm SGK sağlık raporları sistem tarafından otomatik olarak gerçekleştiriliyor.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-saglik-raporu-otomatik-onaylama-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          },
+          {
+            "title": "SGK Vizite Sistemi",
+            "href": "/konu/sgk-vizite-sistemi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK İş Kazası Takibi",
+        "href": "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "description": "Artık iş kazası bildirimleri için ajanda tutmanıza, SGK sistemini manuel olarak takip etmenize gerek yok. Otomatik SGK İş Kazası Takibi ve bilgilendirme altyapımızla, yasal süreçleri zamanında yönetin, işletmenizi güvence altına alın.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-is-kazasi-takibi-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Vizite Sistemi",
+            "href": "/konu/sgk-vizite-sistemi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Sağlık Raporu Takibi",
+        "href": "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "description": "SGK sağlık raporu takip programı ile tüm sicilleriniz için SGK’dan tek tek girip takip ve işlem yapmanıza gerek bırakmadan personellere ait iş görmezlik raporlarını tek panelden almanızı sağlar.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-saglik-raporu-takibi-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Vizite Sistemi",
+            "href": "/konu/sgk-vizite-sistemi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Simülasyonu",
+        "href": "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "description": "Personel ortalamanızdan sgk teşvik kayıplarınız var mı? Yeni personel alımınızda sgk teşvik kazancınız nedir? Ya da personel çıkartırsanız ne kadar sgk teşvik kaybınız var? Tüm bu soruların cevabını SGK teşvik simülasyonu ile alabilirsiniz ve size planlama yapmanıza yardımcı olur.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-simulasyonu-i01-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Potansiyel Teşvik Sorgulama",
+        "href": "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "description": "SGK potansiyel teşvik sorgulama, personel işe almadan önce hangi teşvikten ne tutarda yararlanabileceğini öğrenebilmenizi sağlar. Böylelikle aday değerlendirmenizi SGK teşvik kazancına göre de yapabilirsiniz.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-potansiyel-tesvik-sorgulama-i01-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Raporları",
+        "href": "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "description": "SGK teşvik raporları, verilerinizi zahmetsizce yakalamak ve analiz etmek için işlerinizi kolaylaştırır. Verilere dayalı kararlar almanızı sağlar.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-raporlari-i01-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Hesaplama",
+        "href": "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "description": "SGK Teşvik Hesaplama Programı, sadece birkaç tıkla dakikalar içinde eksiksiz ve hatasız teşvik hesaplaması yapar ve raporlar. Sistem hataları otomatik ortadan kaldırır, her zaman günceldir ve sınırsız sistem desteği sunar.",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i02-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      }
+    ],
+    "sayfalar": []
+  },
+  "/author/admin/": {
+    "title": "admin",
+    "items": [
+      {
+        "title": "MYK Analizi ve Takibi",
+        "href": "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "description": "İş Kanunu'ndaki 2 aylık deneme ve 6 aylık iş güvencesi sürelerini otomatik takip edin.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "MYK Belge Sorgulama",
+            "href": "/konu/myk-belge-sorgulama/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "Deneme ve İş Güvencesi Takibi",
+        "href": "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "description": "İş Kanunu'ndaki 2 aylık deneme ve 6 aylık iş güvencesi sürelerini otomatik takip edin.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "Tanıtım Videoları ve Broşür",
+        "href": "/program-ozellikleri/tanitim-videolari-ve-brosur/",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "Kullanım Koşulları",
+        "href": "/kurallar/kullanim-kosullari/",
+        "description": "SGK Teşvik Çerez Ayarları",
+        "links": [
+          {
+            "title": "Kurallar",
+            "href": "/kategori/kurallar/"
+          }
+        ]
+      },
+      {
+        "title": "Gizlilik Politikası",
+        "href": "/kurallar/gizlilik-politikasi/",
+        "description": "SGK Teşvik Çerez Ayarları",
+        "links": [
+          {
+            "title": "Kurallar",
+            "href": "/kategori/kurallar/"
+          }
+        ]
+      },
+      {
+        "title": "Çerez Ayarları",
+        "href": "/kurallar/cerez-ayarlari/",
+        "description": "SGK Teşvik Çerez Ayarları",
+        "links": [
+          {
+            "title": "Kurallar",
+            "href": "/kategori/kurallar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Entegrasyonu",
+        "href": "/program-ozellikleri/sgk-entegrasyonu/",
+        "description": "SGK Otomasyon yazılımımız, Luca, Logo, Mikro ve Eta gibi yaygın bordro programlarıyla tam entegrasyon sunarken; web API altyapısı sayesinde tüm diğer yazılımlarınıza da sorunsuz bağlanır.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          }
+        ]
+      },
+      {
+        "title": "Fiyatlandırma",
+        "href": "/program-ozellikleri/fiyatlandirma/",
+        "description": "Şirketinize nasıl fayda sağlayacağımızı öğrenmek ve uygun planı seçmek için bizimle iletişime geçin.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "Sektörler",
+        "href": "/program-ozellikleri/sektorler/",
+        "description": "Tekstil, inşaat, teknoloji, lojistik, turizm, sağlık, eğitim, gıda, üretim, restoran ve kafe, perakende ve tüm sektörler için SGK teşvik hesaplama programı kolay, hızlı ve güvenilir mükellef bir yazılımdır.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "5510 SGK Teşvik",
+        "href": "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "description": "Malullük, Yaşlılık ve Ölüm Sigortaları Primleri İşveren Hissesi 5 Puanlık İndirim Teşvik (5510 SGK Teşvik)",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "6322 SGK Teşvik",
+        "href": "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "description": "Yatırım ve İstihdama Bağlı Prim Desteği (16322 – 26322 SGK Teşvik )",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "5746 SGK Teşvik",
+        "href": "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "description": "Araştırma, Geliştirme ve Tasarım Faaliyetlerine İlişkin Sigorta Primi Desteği ( 05746 – 15746 SGK Teşvik )",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "2828 SGK Teşvik",
+        "href": "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "description": "Sosyal Hizmetlerden Yararlanan Çocuklar Teşviki (2828 SGK Teşvik)",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "3294 SGK Teşvik",
+        "href": "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "description": "Sosyal Yardım Alanların İstihdamı Teşviki (3294 SGK Teşvik)",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "14857 SGK Teşvik",
+        "href": "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "description": "Engelli Sigortalı İstihdamına Yönelik Sigorta Primi Teşviki (14857 SGK Teşvik)",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "6111 SGK Teşvik",
+        "href": "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "description": "Genç, Kadın ve Mesleki Belge Sahibi Olanların İstihdamına Yönelik Sigorta Primi Desteği (6111 SGK Teşvik)",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Kontrol Listesi",
+        "href": "/sgk-isveren-rehberi/sgk-kontrol-listesi/",
+        "description": "İdari para cezası ve diğer yaptırımlarla karşılaşmamak için, SGK kontrol listesi ile yapılan her işlemin kontrol etmeniz faydalı olacaktır.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK İdari Para Cezaları",
+        "href": "/sgk-isveren-rehberi/sgk-idari-para-cezalari/",
+        "description": "İşverenler SGK mevzuatına uygun hareket etmedikleri durumda, SGK idari para cezaları ödemek zorunda kalırlar.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "İş Yeri Denetim Sonuçlarına İtiraz",
+        "href": "/sgk-isveren-rehberi/is-yeri-denetim-sonuclarina-itiraz/",
+        "description": "İş yeri denetimlerinde, prim borçlarına ve idari para cezaları gibi gerçekleşen denetim sonuçlarına itiraz etme hakkınız bulunmaktadır.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "İş Yeri Denetim Şekilleri",
+        "href": "/sgk-isveren-rehberi/is-yeri-denetim-sekilleri/",
+        "description": "İşyeri denetimleri, SGK denetim elemanları tarafından fiili denetim yapılması, iş yeri kayıtlarının incelenmesi, soruşturma ve asgari işçilik uygulaması gibi iş yeri denetim şekilleri ile gerçekleşebilir.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "İş Yeri Denetim Nedenleri",
+        "href": "/sgk-isveren-rehberi/is-yeri-denetim-nedenleri/",
+        "description": "İş yeriniz pek çok nedenle denetlenebilir. İş yeri denetim nedenleri kaçak istihdam ya da iş kazası gibi nedenler olabilir.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "İş Yeri Denetimi",
+        "href": "/sgk-isveren-rehberi/is-yeri-denetimi/",
+        "description": "İşverenlerin ve sigortalıların SGK mevzuatına uygun hareket edip etmediklerini belirlemek SGK denetleme memurları iş yeri denetimi yaparlar.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Rehberi",
+        "href": "/sgk-isveren-rehberi/sgk-rehberi/",
+        "description": "SGK teşviklerinden eksik faydalanmamak için ve cezalı duruma düşmemek için işverenlerin dikkat etmesi gereken önemli hususlar var. İşverenler için ve insan kaynakları için SGK rehberi size bu konuda yardımcı olacaktır.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Geçici İş Devri",
+        "href": "/sgk-isveren-rehberi/gecici-is-devri/",
+        "description": "İşveren olarak çalıştırdığınız sigortalıyı, başka bir işverene iş görme edimini yerine getirmek üzere geçici işçi devri yapabilirsiniz.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Alt İşverenle Çalışmak",
+        "href": "/sgk-isveren-rehberi/alt-isverenle-calismak/",
+        "description": "Asıl işveren, alt işverenle çalışmak ile sigortalı personellerin, alt işverende işe girmiş ve bunlarla sözleşme yapmış olsalar dahi, alt işverenle birlikte SGK ile ilgili yükümlülükleri bulunmaktadır.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Sigortalının İşten Ayrılması",
+        "href": "/sgk-isveren-rehberi/sigortalinin-isten-ayrilmasi/",
+        "description": "Sigortalılığı sona eren çalışanı ile ilgili olarak sigortalının işten ayrılması durumunda işten çıkış bildirgesi düzenleyerek SGK’ya verilmesi, işveren yükümlülüklerindendir.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Hastalık ve Geçici İş Göremezlik",
+        "href": "/sgk-isveren-rehberi/hastalik-ve-gecici-is-goremezlik/",
+        "description": "Hastalık ve Geçici İş Göremezlik; sigortalının iş kazası, meslek hastalığı, hastalık ve analık hallerinde SGK tarafından yetkilendirilen hekim veya sağlık kurulu raporlarında belirtilen istirahat süresince geçici olarak çalışamama halidir.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "İş Kazası ve Meslek Hastalığı",
+        "href": "/sgk-isveren-rehberi/is-kazasi-ve-meslek-hastaligi/",
+        "description": "İşveren, iş kazası ve meslek hastalığı için işçinin sağlık durumunun gerektirdiği sağlık hizmetini sağlamakla yükümlüdür.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Sigorta Primleri Ödeme Yükümlülüğü",
+        "href": "/sgk-isveren-rehberi/sigorta-primleri-odeme-yukumlulugu/",
+        "description": "İşverenlerin Sigorta Primleri Ödeme Yükümlülüğü; çalışanların sağlık hizmetlerinden faydalanması ve emeklilik hakkı kazanması için çalışan adına SGK’ya sigorta primleri için ödeme yapar.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Sigortalıyı Bildirme Yükümlülüğü",
+        "href": "/sgk-isveren-rehberi/sigortaliyi-bildirme-yukumlulugu/",
+        "description": "Sosyal güvenlik mevzuatı uyarınca, işverenin sigortalıyı bildirme yükümlülüğü vardır. Kayıt dışı işçi çalıştırdığı tespit edilen işverenlere, verilmesi gereken belgelere göre çeşitli idari para cezaları uygulanır.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "İş Yerini Bildirme Yükümlülüğü",
+        "href": "/sgk-isveren-rehberi/is-yerini-bildirme-yukumlulugu/",
+        "description": "İşverenlerin sosyal güvenlik mevzuatı açısından yükümlülükleri işçi çalıştırmakla başlar. Eğer işçi çalıştırmaya başlamış iseniz sosyal güvenlik mevzuatı açısından artık bir işverensiniz demektir. İş yerini bildirme yükümlülüğü çalışanın işe başladığı gün başlar.",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Personel Bulma ve İşe Alım",
+        "href": "/danismanlik/personel-bulma-ve-ise-alim/",
+        "description": "Personel bulma ve işe alım danışmanlığı hizmetlerimiz; şirketinizin kültürüne, ihtiyaçlarına ve sektörel dinamiklerine uygun, nitelikli insan kaynağına ulaşmanızı sağlar.",
+        "links": [
+          {
+            "title": "Danışmanlık",
+            "href": "/kategori/danismanlik/"
+          }
+        ]
+      },
+      {
+        "title": "İnsan Kaynakları Yönetimi",
+        "href": "/danismanlik/insan-kaynaklari-yonetimi/",
+        "description": "İnsan kaynakları yönetimi ile, kurumunuzun yapısına uygun çözümlerle hem çalışan memnuniyetini hem de verimliliği artırın.",
+        "links": [
+          {
+            "title": "Danışmanlık",
+            "href": "/kategori/danismanlik/"
+          }
+        ]
+      },
+      {
+        "title": "İş ve Sosyal Güvenlik Hukuku Danışmanlığı",
+        "href": "/danismanlik/is-ve-sosyal-guvenlik-hukuku-danismanligi/",
+        "description": "İş ve Sosyal Güvenlik Hukuku danışmanlığı hizmeti, şirketinizin yasal mevzuata tam uyumunu sağlar, riskleri önceden tespit eder ve çözüm odaklı öneriler sunar.",
+        "links": [
+          {
+            "title": "Danışmanlık",
+            "href": "/kategori/danismanlik/"
+          }
+        ]
+      },
+      {
+        "title": "İnsan Kaynakları Raporları",
+        "href": "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "description": "İnsan kaynakları raporları sayesinde verileri derlemek yerine strateji geliştirmeye odaklanın.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          }
+        ]
+      },
+      {
+        "title": "Çalışan Maaş Hesaplama",
+        "href": "/program-ozellikleri/calisan-maas-hesaplama/",
+        "description": "Çalışan maaş hesaplama için brüt ya da net tutarı girin ve maaş hesaplamasını anında oluşturun.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          }
+        ]
+      },
+      {
+        "title": "Çalışan Tazminat Hesaplama",
+        "href": "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "description": "Çalışan tazminat hesaplama ile istediğiniz işyerinin birden fazla çalışan seçerek tazminat hesaplamasını kolaylıkla yapmanızı sağlar.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          }
+        ]
+      },
+      {
+        "title": "Otomatik Kimlik Bildirimi",
+        "href": "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "description": "Otomatik Kimlik Bildirimi; SGK verilerini çekerek çalışan kimlik bildirimlerini Eminiyet ve Jandarma'ya otomatik olarak gerçekleştirir. Manual bildirim süreçlerini ortadan kaldırır ve insan hatasını minimize eder, hata riskini sıfırlar. Personel çabası ve idari yükü büyük ölçüde azaltır.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "İşkur İşgücü Çizelgesi Otomatik Bildirimi",
+        "href": "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "description": "SGK verilerini kullanarak İŞKUR işgücü çizelgesi otomatik bildirimi yapmak, artık dakikalar alıyor ve hatasız gerçekleşiyor. “SGK’dan İŞKUR’a Tek Tuş” avantajıyla manuel yükünüzü hafifletin, yasal uyum ve işgücü yönetiminde yeni bir çağa adım atın.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İşkur Araçları",
+            "href": "/konu/iskur-araclari/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "İşkur İşgücü Çizelgesi",
+        "href": "/program-ozellikleri/iskur-isgucu-cizelgesi/",
+        "description": "SGK’dan alınan güvenilir verilerle, İŞKUR’un istediği biçimde otomatik işgücü çizelgesi oluşturmak hiç bu kadar kolay olmamıştı.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İşkur Araçları",
+            "href": "/konu/iskur-araclari/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Yardımcı Araçlar ve Raporlar",
+        "href": "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "description": "SGK yardımcı araçlar ve raporlar, borç sorgulamadan teşvik denetimine, asgari ücret desteğinden e-borcu yoktur belgesine kadar birçok işlemi kolaylıkla yapmanızı sağlar. SGK’nın karmaşık yapısına entegre çözümlerimizle yanınızdayız.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK İşe Giriş Çıkış Listesi",
+        "href": "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "description": "SGK işe giriş çıkış listesi; tüm işyerlerinizin personel hareketlerini tek bir panelden, hızlı ve eksiksiz şekilde raporlayın. Aylık sicil bazlı raporlamadan TC kimlik numarası ile bireysel takibe, PDF ve Excel formatlarında çıktı almaya kadar her şey tek sistemde.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Hizmet Listesi",
+        "href": "/program-ozellikleri/sgk-hizmet-listesi/",
+        "description": "SGK Hizmet Listesi sayesinde yalnızca bir işyeri değil, aynı anda tüm işyerlerinizin hizmet listelerine tek panelden ulaşabilir, toplu olarak rapor alabilir ve ihtiyaç halinde Excel formatında dışa aktarım gerçekleştirebilirsiniz.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Tahakkuk Raporu",
+        "href": "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "description": "SGK Tahakkuk Raporu Modülü, zaman kazandırır, hata riskini azaltır ve iş süreçlerinizi profesyonelce yönetmenizi sağlar. Tüm SGK yükümlülüklerinizi tek sistemden takip edin, işinize odaklanın.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Sağlık Raporu Otomatik Onaylama",
+        "href": "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "description": "SGK sağlık raporlarını manuel olarak onaylamaya gerek kalmadan sağlık raporu otomasyon sistemimiz sayesinde, işletmeler hem zaman kazanıyor hem de insan hatasını minimize ediyor. Üstelik, SMS onay sürecine gerek kalmadan tüm SGK sağlık raporları sistem tarafından otomatik olarak gerçekleştiriliyor.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          },
+          {
+            "title": "SGK Vizite Sistemi",
+            "href": "/konu/sgk-vizite-sistemi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK İş Kazası Takibi",
+        "href": "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "description": "Artık iş kazası bildirimleri için ajanda tutmanıza, SGK sistemini manuel olarak takip etmenize gerek yok. Otomatik SGK İş Kazası Takibi ve bilgilendirme altyapımızla, yasal süreçleri zamanında yönetin, işletmenizi güvence altına alın.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Vizite Sistemi",
+            "href": "/konu/sgk-vizite-sistemi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Sağlık Raporu Takibi",
+        "href": "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "description": "SGK sağlık raporu takip programı ile tüm sicilleriniz için SGK’dan tek tek girip takip ve işlem yapmanıza gerek bırakmadan personellere ait iş görmezlik raporlarını tek panelden almanızı sağlar.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Vizite Sistemi",
+            "href": "/konu/sgk-vizite-sistemi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Simülasyonu",
+        "href": "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "description": "Personel ortalamanızdan sgk teşvik kayıplarınız var mı? Yeni personel alımınızda sgk teşvik kazancınız nedir? Ya da personel çıkartırsanız ne kadar sgk teşvik kaybınız var? Tüm bu soruların cevabını SGK teşvik simülasyonu ile alabilirsiniz ve size planlama yapmanıza yardımcı olur.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Potansiyel Teşvik Sorgulama",
+        "href": "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "description": "SGK potansiyel teşvik sorgulama, personel işe almadan önce hangi teşvikten ne tutarda yararlanabileceğini öğrenebilmenizi sağlar. Böylelikle aday değerlendirmenizi SGK teşvik kazancına göre de yapabilirsiniz.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Raporları",
+        "href": "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "description": "SGK teşvik raporları, verilerinizi zahmetsizce yakalamak ve analiz etmek için işlerinizi kolaylaştırır. Verilere dayalı kararlar almanızı sağlar.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Hesaplama",
+        "href": "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "description": "SGK Teşvik Hesaplama Programı, sadece birkaç tıkla dakikalar içinde eksiksiz ve hatasız teşvik hesaplaması yapar ve raporlar. Sistem hataları otomatik ortadan kaldırır, her zaman günceldir ve sınırsız sistem desteği sunar.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      }
+    ],
+    "sayfalar": []
+  },
+  "/author/ahmet-seker/": {
+    "title": "ahmet.seker",
+    "items": []
+  },
+  "/duyurular/": {
+    "title": "Duyurular.",
+    "items": [
+      {
+        "title": "MYK Analizi ve Takibi",
+        "href": "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "date": "5 Şubat 2026",
+        "image": {
+          "path": "/wp-content/uploads/2026/02/segika-mesleki-yeterlilik-kurumu-belge-sorgulama-800x800-1.jpg",
+          "alt": "Mesleki Yeterlilik Kurumu Belge Sorgulama",
+          "width": 800,
+          "height": 800
+        },
+        "description": "İş Kanunu'ndaki 2 aylık deneme ve 6 aylık iş güvencesi sürelerini otomatik takip edin.",
+        "dateIso": "2026-02-05",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "Deneme ve İş Güvencesi Takibi",
+        "href": "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "date": "9 Aralık 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/12/deneme-suresi-takibi-veis-guvencesi-takibi-800.jpg",
+          "alt": "Deneme Süresi Takibi ve İş Güvencesi Takibi",
+          "width": 800,
+          "height": 800
+        },
+        "description": "İş Kanunu'ndaki 2 aylık deneme ve 6 aylık iş güvencesi sürelerini otomatik takip edin.",
+        "dateIso": "2025-12-09",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "Tanıtım Videoları ve Broşür",
+        "href": "/program-ozellikleri/tanitim-videolari-ve-brosur/",
+        "date": "5 Kasım 2025",
+        "dateIso": "2025-11-05",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "Kullanım Koşulları",
+        "href": "/kurallar/kullanim-kosullari/",
+        "date": "7 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "SGK Teşvik Çerez Ayarları",
+        "dateIso": "2025-08-07",
+        "links": [
+          {
+            "title": "Kurallar",
+            "href": "/kategori/kurallar/"
+          }
+        ]
+      },
+      {
+        "title": "Gizlilik Politikası",
+        "href": "/kurallar/gizlilik-politikasi/",
+        "date": "7 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "SGK Teşvik Çerez Ayarları",
+        "dateIso": "2025-08-07",
+        "links": [
+          {
+            "title": "Kurallar",
+            "href": "/kategori/kurallar/"
+          }
+        ]
+      },
+      {
+        "title": "Çerez Ayarları",
+        "href": "/kurallar/cerez-ayarlari/",
+        "date": "7 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "SGK Teşvik Çerez Ayarları",
+        "dateIso": "2025-08-07",
+        "links": [
+          {
+            "title": "Kurallar",
+            "href": "/kategori/kurallar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Entegrasyonu",
+        "href": "/program-ozellikleri/sgk-entegrasyonu/",
+        "date": "7 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-entegrasyon-800.jpg",
+          "alt": "SGK Entegrasyon",
+          "width": 694,
+          "height": 694
+        },
+        "description": "SGK Otomasyon yazılımımız, Luca, Logo, Mikro ve Eta gibi yaygın bordro programlarıyla tam entegrasyon sunarken; web API altyapısı sayesinde tüm diğer yazılımlarınıza da sorunsuz bağlanır.",
+        "dateIso": "2025-08-07",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "Fiyatlandırma",
+        "href": "/program-ozellikleri/fiyatlandirma/",
+        "date": "4 Ağustos 2025",
+        "description": "Şirketinize nasıl fayda sağlayacağımızı öğrenmek ve uygun planı seçmek için bizimle iletişime geçin.",
+        "dateIso": "2025-08-04",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "Sektörler",
+        "href": "/program-ozellikleri/sektorler/",
+        "date": "4 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-tesvik-sektorler-800.jpg",
+          "alt": "SGK Teşvik Sektörler",
+          "width": 800,
+          "height": 800
+        },
+        "description": "Tekstil, inşaat, teknoloji, lojistik, turizm, sağlık, eğitim, gıda, üretim, restoran ve kafe, perakende ve tüm sektörler için SGK teşvik hesaplama programı kolay, hızlı ve güvenilir mükellef bir yazılımdır.",
+        "dateIso": "2025-08-04",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "5510 SGK Teşvik",
+        "href": "/sgk-tesvikleri/5510-sgk-tesvik/",
+        "date": "4 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Malullük, Yaşlılık ve Ölüm Sigortaları Primleri İşveren Hissesi 5 Puanlık İndirim Teşvik (5510 SGK Teşvik)",
+        "dateIso": "2025-08-04",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "6322 SGK Teşvik",
+        "href": "/sgk-tesvikleri/6322-sgk-tesvik/",
+        "date": "4 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Yatırım ve İstihdama Bağlı Prim Desteği (16322 – 26322 SGK Teşvik )",
+        "dateIso": "2025-08-04",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "5746 SGK Teşvik",
+        "href": "/sgk-tesvikleri/5746-sgk-tesvik/",
+        "date": "4 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Araştırma, Geliştirme ve Tasarım Faaliyetlerine İlişkin Sigorta Primi Desteği ( 05746 – 15746 SGK Teşvik )",
+        "dateIso": "2025-08-04",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      }
+    ],
+    "etiket": "Duyurular",
+    "sayfalar": [
+      {
+        "ad": "1"
+      },
+      {
+        "ad": "2",
+        "yol": "/duyurular/page/2/"
+      },
+      {
+        "ad": "Sonraki",
+        "yol": "/duyurular/page/2/"
+      }
+    ]
+  },
+  "/duyurular/page/2/": {
+    "title": "Duyurular.",
+    "items": [
+      {
+        "title": "2828 SGK Teşvik",
+        "href": "/sgk-tesvikleri/2828-sgk-tesvik/",
+        "date": "4 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Sosyal Hizmetlerden Yararlanan Çocuklar Teşviki (2828 SGK Teşvik)",
+        "dateIso": "2025-08-04",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "3294 SGK Teşvik",
+        "href": "/sgk-tesvikleri/3294-sgk-tesvik/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Sosyal Yardım Alanların İstihdamı Teşviki (3294 SGK Teşvik)",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "14857 SGK Teşvik",
+        "href": "/sgk-tesvikleri/14857-sgk-tesvik/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Engelli Sigortalı İstihdamına Yönelik Sigorta Primi Teşviki (14857 SGK Teşvik)",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "6111 SGK Teşvik",
+        "href": "/sgk-tesvikleri/6111-sgk-tesvik/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Genç, Kadın ve Mesleki Belge Sahibi Olanların İstihdamına Yönelik Sigorta Primi Desteği (6111 SGK Teşvik)",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK Teşvikleri",
+            "href": "/kategori/sgk-tesvikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Kontrol Listesi",
+        "href": "/sgk-isveren-rehberi/sgk-kontrol-listesi/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "İdari para cezası ve diğer yaptırımlarla karşılaşmamak için, SGK kontrol listesi ile yapılan her işlemin kontrol etmeniz faydalı olacaktır.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK İdari Para Cezaları",
+        "href": "/sgk-isveren-rehberi/sgk-idari-para-cezalari/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "İşverenler SGK mevzuatına uygun hareket etmedikleri durumda, SGK idari para cezaları ödemek zorunda kalırlar.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "İş Yeri Denetim Sonuçlarına İtiraz",
+        "href": "/sgk-isveren-rehberi/is-yeri-denetim-sonuclarina-itiraz/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "İş yeri denetimlerinde, prim borçlarına ve idari para cezaları gibi gerçekleşen denetim sonuçlarına itiraz etme hakkınız bulunmaktadır.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "İş Yeri Denetim Şekilleri",
+        "href": "/sgk-isveren-rehberi/is-yeri-denetim-sekilleri/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "İşyeri denetimleri, SGK denetim elemanları tarafından fiili denetim yapılması, iş yeri kayıtlarının incelenmesi, soruşturma ve asgari işçilik uygulaması gibi iş yeri denetim şekilleri ile gerçekleşebilir.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "İş Yeri Denetim Nedenleri",
+        "href": "/sgk-isveren-rehberi/is-yeri-denetim-nedenleri/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "İş yeriniz pek çok nedenle denetlenebilir. İş yeri denetim nedenleri kaçak istihdam ya da iş kazası gibi nedenler olabilir.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "İş Yeri Denetimi",
+        "href": "/sgk-isveren-rehberi/is-yeri-denetimi/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "İşverenlerin ve sigortalıların SGK mevzuatına uygun hareket edip etmediklerini belirlemek SGK denetleme memurları iş yeri denetimi yaparlar.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Rehberi",
+        "href": "/sgk-isveren-rehberi/sgk-rehberi/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "SGK teşviklerinden eksik faydalanmamak için ve cezalı duruma düşmemek için işverenlerin dikkat etmesi gereken önemli hususlar var. İşverenler için ve insan kaynakları için SGK rehberi size bu konuda yardımcı olacaktır.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Geçici İş Devri",
+        "href": "/sgk-isveren-rehberi/gecici-is-devri/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "İşveren olarak çalıştırdığınız sigortalıyı, başka bir işverene iş görme edimini yerine getirmek üzere geçici işçi devri yapabilirsiniz.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      }
+    ],
+    "etiket": "Duyurular",
+    "sayfalar": [
+      {
+        "ad": "Önceki",
+        "yol": "/duyurular/"
+      },
+      {
+        "ad": "1",
+        "yol": "/duyurular/"
+      },
+      {
+        "ad": "2"
+      },
+      {
+        "ad": "3",
+        "yol": "/duyurular/page/3/"
+      },
+      {
+        "ad": "Sonraki",
+        "yol": "/duyurular/page/3/"
+      }
+    ]
+  },
+  "/duyurular/page/3/": {
+    "title": "Duyurular.",
+    "items": [
+      {
+        "title": "Alt İşverenle Çalışmak",
+        "href": "/sgk-isveren-rehberi/alt-isverenle-calismak/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Asıl işveren, alt işverenle çalışmak ile sigortalı personellerin, alt işverende işe girmiş ve bunlarla sözleşme yapmış olsalar dahi, alt işverenle birlikte SGK ile ilgili yükümlülükleri bulunmaktadır.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Sigortalının İşten Ayrılması",
+        "href": "/sgk-isveren-rehberi/sigortalinin-isten-ayrilmasi/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Sigortalılığı sona eren çalışanı ile ilgili olarak sigortalının işten ayrılması durumunda işten çıkış bildirgesi düzenleyerek SGK’ya verilmesi, işveren yükümlülüklerindendir.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Hastalık ve Geçici İş Göremezlik",
+        "href": "/sgk-isveren-rehberi/hastalik-ve-gecici-is-goremezlik/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Hastalık ve Geçici İş Göremezlik; sigortalının iş kazası, meslek hastalığı, hastalık ve analık hallerinde SGK tarafından yetkilendirilen hekim veya sağlık kurulu raporlarında belirtilen istirahat süresince geçici olarak çalışamama halidir.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "İş Kazası ve Meslek Hastalığı",
+        "href": "/sgk-isveren-rehberi/is-kazasi-ve-meslek-hastaligi/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "İşveren, iş kazası ve meslek hastalığı için işçinin sağlık durumunun gerektirdiği sağlık hizmetini sağlamakla yükümlüdür.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Sigorta Primleri Ödeme Yükümlülüğü",
+        "href": "/sgk-isveren-rehberi/sigorta-primleri-odeme-yukumlulugu/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "İşverenlerin Sigorta Primleri Ödeme Yükümlülüğü; çalışanların sağlık hizmetlerinden faydalanması ve emeklilik hakkı kazanması için çalışan adına SGK’ya sigorta primleri için ödeme yapar.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Sigortalıyı Bildirme Yükümlülüğü",
+        "href": "/sgk-isveren-rehberi/sigortaliyi-bildirme-yukumlulugu/",
+        "date": "3 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Sosyal güvenlik mevzuatı uyarınca, işverenin sigortalıyı bildirme yükümlülüğü vardır. Kayıt dışı işçi çalıştırdığı tespit edilen işverenlere, verilmesi gereken belgelere göre çeşitli idari para cezaları uygulanır.",
+        "dateIso": "2025-08-03",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "İş Yerini Bildirme Yükümlülüğü",
+        "href": "/sgk-isveren-rehberi/is-yerini-bildirme-yukumlulugu/",
+        "date": "2 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-logo-512b.png",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 512,
+          "height": 512
+        },
+        "description": "İşverenlerin sosyal güvenlik mevzuatı açısından yükümlülükleri işçi çalıştırmakla başlar. Eğer işçi çalıştırmaya başlamış iseniz sosyal güvenlik mevzuatı açısından artık bir işverensiniz demektir. İş yerini bildirme yükümlülüğü çalışanın işe başladığı gün başlar.",
+        "dateIso": "2025-08-02",
+        "links": [
+          {
+            "title": "SGK İşveren Rehberi",
+            "href": "/kategori/sgk-isveren-rehberi/"
+          }
+        ]
+      },
+      {
+        "title": "Personel Bulma ve İşe Alım",
+        "href": "/danismanlik/personel-bulma-ve-ise-alim/",
+        "date": "1 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-personel-bulma-ise-alim-800.jpg",
+          "alt": "Personel Bulma ve İşe Alım Hizmetleri",
+          "width": 800,
+          "height": 800
+        },
+        "description": "Personel bulma ve işe alım danışmanlığı hizmetlerimiz; şirketinizin kültürüne, ihtiyaçlarına ve sektörel dinamiklerine uygun, nitelikli insan kaynağına ulaşmanızı sağlar.",
+        "dateIso": "2025-08-01",
+        "links": [
+          {
+            "title": "Danışmanlık",
+            "href": "/kategori/danismanlik/"
+          }
+        ]
+      },
+      {
+        "title": "İnsan Kaynakları Yönetimi",
+        "href": "/danismanlik/insan-kaynaklari-yonetimi/",
+        "date": "1 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-insan-kaynaklari-yonetimi-800.jpg",
+          "alt": "İnsan Kaynakları Yönetimi",
+          "width": 800,
+          "height": 800
+        },
+        "description": "İnsan kaynakları yönetimi ile, kurumunuzun yapısına uygun çözümlerle hem çalışan memnuniyetini hem de verimliliği artırın.",
+        "dateIso": "2025-08-01",
+        "links": [
+          {
+            "title": "Danışmanlık",
+            "href": "/kategori/danismanlik/"
+          }
+        ]
+      },
+      {
+        "title": "İş ve Sosyal Güvenlik Hukuku Danışmanlığı",
+        "href": "/danismanlik/is-ve-sosyal-guvenlik-hukuku-danismanligi/",
+        "date": "1 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-is-ve-sosyal-guvenlik-hukuku-danismanligi-800.jpg",
+          "alt": "İş ve Sosyal Güvenlik Hukuku Danışmanlığı",
+          "width": 800,
+          "height": 800
+        },
+        "description": "İş ve Sosyal Güvenlik Hukuku danışmanlığı hizmeti, şirketinizin yasal mevzuata tam uyumunu sağlar, riskleri önceden tespit eder ve çözüm odaklı öneriler sunar.",
+        "dateIso": "2025-08-01",
+        "links": [
+          {
+            "title": "Danışmanlık",
+            "href": "/kategori/danismanlik/"
+          }
+        ]
+      },
+      {
+        "title": "İnsan Kaynakları Raporları",
+        "href": "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "date": "1 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-insan-kaynaklari-raporlari-800.jpg",
+          "alt": "İnsan Kaynakları Raporları",
+          "width": 800,
+          "height": 800
+        },
+        "description": "İnsan kaynakları raporları sayesinde verileri derlemek yerine strateji geliştirmeye odaklanın.",
+        "dateIso": "2025-08-01",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "Çalışan Maaş Hesaplama",
+        "href": "/program-ozellikleri/calisan-maas-hesaplama/",
+        "date": "1 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-calisan-maas-hesaplama-800.jpg",
+          "alt": "Çalışan Maaş Hesaplama",
+          "width": 800,
+          "height": 800
+        },
+        "description": "Çalışan maaş hesaplama için brüt ya da net tutarı girin ve maaş hesaplamasını anında oluşturun.",
+        "dateIso": "2025-08-01",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      }
+    ],
+    "etiket": "Duyurular",
+    "sayfalar": [
+      {
+        "ad": "Önceki",
+        "yol": "/duyurular/page/2/"
+      },
+      {
+        "ad": "2",
+        "yol": "/duyurular/page/2/"
+      },
+      {
+        "ad": "3"
+      },
+      {
+        "ad": "4",
+        "yol": "/duyurular/page/4/"
+      },
+      {
+        "ad": "Sonraki",
+        "yol": "/duyurular/page/4/"
+      }
+    ]
+  },
+  "/duyurular/page/4/": {
+    "title": "Duyurular.",
+    "items": [
+      {
+        "title": "Çalışan Tazminat Hesaplama",
+        "href": "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "date": "1 Ağustos 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-calisan-tazminat-hesaplama-800.jpg",
+          "alt": "Çalışan Tazminat Hesaplama",
+          "width": 800,
+          "height": 800
+        },
+        "description": "Çalışan tazminat hesaplama ile istediğiniz işyerinin birden fazla çalışan seçerek tazminat hesaplamasını kolaylıkla yapmanızı sağlar.",
+        "dateIso": "2025-08-01",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "Otomatik Kimlik Bildirimi",
+        "href": "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "date": "31 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-otomatik-kimlik-bildirimi-800.jpg",
+          "alt": "Otomatik Kimlik Bildirimi",
+          "width": 800,
+          "height": 800
+        },
+        "description": "Otomatik Kimlik Bildirimi; SGK verilerini çekerek çalışan kimlik bildirimlerini Eminiyet ve Jandarma'ya otomatik olarak gerçekleştirir. Manual bildirim süreçlerini ortadan kaldırır ve insan hatasını minimize eder, hata riskini sıfırlar. Personel çabası ve idari yükü büyük ölçüde azaltır.",
+        "dateIso": "2025-07-31",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "İşkur İşgücü Çizelgesi Otomatik Bildirimi",
+        "href": "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "date": "31 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-otomatik-bildirimi-800.jpg",
+          "alt": "İşkur İşgücü Çizelgesi Otomatik Bildirimi",
+          "width": 800,
+          "height": 800
+        },
+        "description": "SGK verilerini kullanarak İŞKUR işgücü çizelgesi otomatik bildirimi yapmak, artık dakikalar alıyor ve hatasız gerçekleşiyor. “SGK’dan İŞKUR’a Tek Tuş” avantajıyla manuel yükünüzü hafifletin, yasal uyum ve işgücü yönetiminde yeni bir çağa adım atın.",
+        "dateIso": "2025-07-31",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "İşkur İşgücü Çizelgesi",
+        "href": "/program-ozellikleri/iskur-isgucu-cizelgesi/",
+        "date": "31 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-iskur-isgucu-cizelgesi-raporu-800.jpg",
+          "alt": "SGK İşkur İşgücü Çizelgesi",
+          "width": 800,
+          "height": 800
+        },
+        "description": "SGK’dan alınan güvenilir verilerle, İŞKUR’un istediği biçimde otomatik işgücü çizelgesi oluşturmak hiç bu kadar kolay olmamıştı.",
+        "dateIso": "2025-07-31",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Yardımcı Araçlar ve Raporlar",
+        "href": "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "date": "31 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-yardimci-araclar-ve-raporlar-800.jpg",
+          "alt": "SGK Faydalı Araçlar ve Raporlar",
+          "width": 800,
+          "height": 800
+        },
+        "description": "SGK yardımcı araçlar ve raporlar, borç sorgulamadan teşvik denetimine, asgari ücret desteğinden e-borcu yoktur belgesine kadar birçok işlemi kolaylıkla yapmanızı sağlar. SGK’nın karmaşık yapısına entegre çözümlerimizle yanınızdayız.",
+        "dateIso": "2025-07-31",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK İşe Giriş Çıkış Listesi",
+        "href": "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "date": "29 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-ise-giris-cikis-listesi-800.jpg",
+          "alt": "SGK İşe Giriş Çıkış Listesi",
+          "width": 800,
+          "height": 800
+        },
+        "description": "SGK işe giriş çıkış listesi; tüm işyerlerinizin personel hareketlerini tek bir panelden, hızlı ve eksiksiz şekilde raporlayın. Aylık sicil bazlı raporlamadan TC kimlik numarası ile bireysel takibe, PDF ve Excel formatlarında çıktı almaya kadar her şey tek sistemde.",
+        "dateIso": "2025-07-29",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Hizmet Listesi",
+        "href": "/program-ozellikleri/sgk-hizmet-listesi/",
+        "date": "29 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-hizmet-listesi-800.jpg",
+          "alt": "SGK Hizmet Listesi",
+          "width": 800,
+          "height": 800
+        },
+        "description": "SGK Hizmet Listesi sayesinde yalnızca bir işyeri değil, aynı anda tüm işyerlerinizin hizmet listelerine tek panelden ulaşabilir, toplu olarak rapor alabilir ve ihtiyaç halinde Excel formatında dışa aktarım gerçekleştirebilirsiniz.",
+        "dateIso": "2025-07-29",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Tahakkuk Raporu",
+        "href": "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "date": "28 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tahakkuk-raporu-800.jpg",
+          "alt": "SGK Tahakkuk Raporu",
+          "width": 800,
+          "height": 800
+        },
+        "description": "SGK Tahakkuk Raporu Modülü, zaman kazandırır, hata riskini azaltır ve iş süreçlerinizi profesyonelce yönetmenizi sağlar. Tüm SGK yükümlülüklerinizi tek sistemden takip edin, işinize odaklanın.",
+        "dateIso": "2025-07-28",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Sağlık Raporu Otomatik Onaylama",
+        "href": "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "date": "28 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-saglik-raporu-otomatik-onaylama-800.jpg",
+          "alt": "SGK Sağlık Raporu Otomatik Onaylama",
+          "width": 800,
+          "height": 800
+        },
+        "description": "SGK sağlık raporlarını manuel olarak onaylamaya gerek kalmadan sağlık raporu otomasyon sistemimiz sayesinde, işletmeler hem zaman kazanıyor hem de insan hatasını minimize ediyor. Üstelik, SMS onay sürecine gerek kalmadan tüm SGK sağlık raporları sistem tarafından otomatik olarak gerçekleştiriliyor.",
+        "dateIso": "2025-07-28",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK İş Kazası Takibi",
+        "href": "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "date": "24 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-is-kazasi-takibi-800.jpg",
+          "alt": "SGK İş Kazası Takibi",
+          "width": 800,
+          "height": 800
+        },
+        "description": "Artık iş kazası bildirimleri için ajanda tutmanıza, SGK sistemini manuel olarak takip etmenize gerek yok. Otomatik SGK İş Kazası Takibi ve bilgilendirme altyapımızla, yasal süreçleri zamanında yönetin, işletmenizi güvence altına alın.",
+        "dateIso": "2025-07-24",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Sağlık Raporu Takibi",
+        "href": "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "date": "24 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-saglik-raporu-takibi-800.jpg",
+          "alt": "SGK Sağlık Raporu Takibi",
+          "width": 800,
+          "height": 800
+        },
+        "description": "SGK sağlık raporu takip programı ile tüm sicilleriniz için SGK’dan tek tek girip takip ve işlem yapmanıza gerek bırakmadan personellere ait iş görmezlik raporlarını tek panelden almanızı sağlar.",
+        "dateIso": "2025-07-24",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Simülasyonu",
+        "href": "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "date": "24 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-simulasyonu-i01-800.jpg",
+          "alt": "SGK Teşvik Simülasyonu",
+          "width": 800,
+          "height": 800
+        },
+        "description": "Personel ortalamanızdan sgk teşvik kayıplarınız var mı? Yeni personel alımınızda sgk teşvik kazancınız nedir? Ya da personel çıkartırsanız ne kadar sgk teşvik kaybınız var? Tüm bu soruların cevabını SGK teşvik simülasyonu ile alabilirsiniz ve size planlama yapmanıza yardımcı olur.",
+        "dateIso": "2025-07-24",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      }
+    ],
+    "etiket": "Duyurular",
+    "sayfalar": [
+      {
+        "ad": "Önceki",
+        "yol": "/duyurular/page/3/"
+      },
+      {
+        "ad": "3",
+        "yol": "/duyurular/page/3/"
+      },
+      {
+        "ad": "4"
+      },
+      {
+        "ad": "5",
+        "yol": "/duyurular/page/5/"
+      },
+      {
+        "ad": "Sonraki",
+        "yol": "/duyurular/page/5/"
+      }
+    ]
+  },
+  "/duyurular/page/5/": {
+    "title": "Duyurular.",
+    "items": [
+      {
+        "title": "SGK Potansiyel Teşvik Sorgulama",
+        "href": "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "date": "24 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-potansiyel-tesvik-sorgulama-i01-800.jpg",
+          "alt": "SGK Potansiyel Teşvik Sorgulama",
+          "width": 800,
+          "height": 800
+        },
+        "description": "SGK potansiyel teşvik sorgulama, personel işe almadan önce hangi teşvikten ne tutarda yararlanabileceğini öğrenebilmenizi sağlar. Böylelikle aday değerlendirmenizi SGK teşvik kazancına göre de yapabilirsiniz.",
+        "dateIso": "2025-07-24",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Raporları",
+        "href": "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "date": "23 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-raporlari-i01-800.jpg",
+          "alt": "SGK Teşvik Raporları",
+          "width": 800,
+          "height": 800
+        },
+        "description": "SGK teşvik raporları, verilerinizi zahmetsizce yakalamak ve analiz etmek için işlerinizi kolaylaştırır. Verilere dayalı kararlar almanızı sağlar.",
+        "dateIso": "2025-07-23",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Hesaplama",
+        "href": "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "date": "20 Temmuz 2025",
+        "image": {
+          "path": "/wp-content/uploads/2025/07/sgk-tesvik-hesaplama-i02-800.jpg",
+          "alt": "SGK Teşvik Hesaplama Programı",
+          "width": 800,
+          "height": 800
+        },
+        "description": "SGK Teşvik Hesaplama Programı, sadece birkaç tıkla dakikalar içinde eksiksiz ve hatasız teşvik hesaplaması yapar ve raporlar. Sistem hataları otomatik ortadan kaldırır, her zaman günceldir ve sınırsız sistem desteği sunar.",
+        "dateIso": "2025-07-20",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          }
+        ]
+      }
+    ],
+    "etiket": "Duyurular",
+    "sayfalar": [
+      {
+        "ad": "Önceki",
+        "yol": "/duyurular/page/4/"
+      },
+      {
+        "ad": "4",
+        "yol": "/duyurular/page/4/"
+      },
+      {
+        "ad": "5"
+      }
+    ]
+  },
+  "/kategori/duyurular/": {
+    "title": "Duyurular",
+    "items": []
+  },
+  "/kategori/danismanlik/": {
+    "title": "Danışmanlık",
+    "items": [
+      {
+        "title": "Personel Bulma ve İşe Alım",
+        "href": "/danismanlik/personel-bulma-ve-ise-alim/",
+        "description": "Personel bulma ve işe alım danışmanlığı hizmetlerimiz; şirketinizin kültürüne, ihtiyaçlarına ve sektörel dinamiklerine uygun, nitelikli insan kaynağına ulaşmanızı sağlar.",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-personel-bulma-ise-alim-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Danışmanlık",
+            "href": "/kategori/danismanlik/"
+          }
+        ]
+      },
+      {
+        "title": "İnsan Kaynakları Yönetimi",
+        "href": "/danismanlik/insan-kaynaklari-yonetimi/",
+        "description": "İnsan kaynakları yönetimi ile, kurumunuzun yapısına uygun çözümlerle hem çalışan memnuniyetini hem de verimliliği artırın.",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-insan-kaynaklari-yonetimi-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Danışmanlık",
+            "href": "/kategori/danismanlik/"
+          }
+        ]
+      },
+      {
+        "title": "İş ve Sosyal Güvenlik Hukuku Danışmanlığı",
+        "href": "/danismanlik/is-ve-sosyal-guvenlik-hukuku-danismanligi/",
+        "description": "İş ve Sosyal Güvenlik Hukuku danışmanlığı hizmeti, şirketinizin yasal mevzuata tam uyumunu sağlar, riskleri önceden tespit eder ve çözüm odaklı öneriler sunar.",
+        "image": {
+          "path": "/wp-content/uploads/2025/08/sgk-is-ve-sosyal-guvenlik-hukuku-danismanligi-800.jpg",
+          "alt": "",
+          "width": 800,
+          "height": 800
+        },
+        "links": [
+          {
+            "title": "Danışmanlık",
+            "href": "/kategori/danismanlik/"
+          }
+        ]
+      }
+    ],
+    "sayfalar": []
+  },
+  "/kategori/kurallar/": {
+    "title": "Kurallar",
+    "items": [
+      {
+        "title": "Kullanım Koşulları",
+        "href": "/kurallar/kullanim-kosullari/",
+        "description": "SGK Teşvik Çerez Ayarları",
+        "links": [
+          {
+            "title": "Kurallar",
+            "href": "/kategori/kurallar/"
+          }
+        ]
+      },
+      {
+        "title": "Gizlilik Politikası",
+        "href": "/kurallar/gizlilik-politikasi/",
+        "description": "SGK Teşvik Çerez Ayarları",
+        "links": [
+          {
+            "title": "Kurallar",
+            "href": "/kategori/kurallar/"
+          }
+        ]
+      },
+      {
+        "title": "Çerez Ayarları",
+        "href": "/kurallar/cerez-ayarlari/",
+        "description": "SGK Teşvik Çerez Ayarları",
+        "links": [
+          {
+            "title": "Kurallar",
+            "href": "/kategori/kurallar/"
+          }
+        ]
+      }
+    ],
+    "sayfalar": []
+  },
+  "/kategori/uncategorized/": {
+    "title": "Uncategorized",
+    "items": []
+  },
+  "/konu/insan-kaynaklari-araclari/": {
+    "title": "İnsan Kaynakları Araçları",
+    "items": [
+      {
+        "title": "Deneme ve İş Güvencesi Takibi",
+        "href": "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "description": "İş Kanunu'ndaki 2 aylık deneme ve 6 aylık iş güvencesi sürelerini otomatik takip edin.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Entegrasyonu",
+        "href": "/program-ozellikleri/sgk-entegrasyonu/",
+        "description": "SGK Otomasyon yazılımımız, Luca, Logo, Mikro ve Eta gibi yaygın bordro programlarıyla tam entegrasyon sunarken; web API altyapısı sayesinde tüm diğer yazılımlarınıza da sorunsuz bağlanır.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          }
+        ]
+      },
+      {
+        "title": "İnsan Kaynakları Raporları",
+        "href": "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "description": "İnsan kaynakları raporları sayesinde verileri derlemek yerine strateji geliştirmeye odaklanın.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          }
+        ]
+      },
+      {
+        "title": "Çalışan Maaş Hesaplama",
+        "href": "/program-ozellikleri/calisan-maas-hesaplama/",
+        "description": "Çalışan maaş hesaplama için brüt ya da net tutarı girin ve  maaş hesaplamasını anında oluşturun.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          }
+        ]
+      },
+      {
+        "title": "Çalışan Tazminat Hesaplama",
+        "href": "/program-ozellikleri/calisan-tazminat-hesaplama/",
+        "description": "Çalışan tazminat hesaplama ile istediğiniz işyerinin birden fazla çalışan seçerek tazminat hesaplamasını kolaylıkla yapmanızı sağlar.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          }
+        ]
+      }
+    ]
+  },
+  "/konu/iskur-araclari/": {
+    "title": "İşkur Araçları",
+    "items": [
+      {
+        "title": "İşkur İşgücü Çizelgesi Otomatik Bildirimi",
+        "href": "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "description": "SGK verilerini kullanarak İŞKUR işgücü çizelgesi otomatik bildirimi yapmak, artık dakikalar alıyor ve hatasız gerçekleşiyor. “SGK’dan İŞKUR’a Tek Tuş” avantajıyla manuel yükünüzü hafifletin, yasal uyum ve işgücü yönetiminde yeni bir çağa adım atın.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İşkur Araçları",
+            "href": "/konu/iskur-araclari/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "İşkur İşgücü Çizelgesi",
+        "href": "/program-ozellikleri/iskur-isgucu-cizelgesi/",
+        "description": "SGK’dan alınan güvenilir verilerle, İŞKUR’un istediği biçimde otomatik işgücü çizelgesi oluşturmak hiç bu kadar kolay olmamıştı.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İşkur Araçları",
+            "href": "/konu/iskur-araclari/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          }
+        ]
+      }
+    ]
+  },
+  "/konu/myk-belge-sorgulama/": {
+    "title": "MYK Belge Sorgulama",
+    "items": [
+      {
+        "title": "MYK Analizi ve Takibi",
+        "href": "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "description": "İş Kanunu'ndaki 2 aylık deneme ve 6 aylık iş güvencesi sürelerini otomatik takip edin.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "MYK Belge Sorgulama",
+            "href": "/konu/myk-belge-sorgulama/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      }
+    ]
+  },
+  "/konu/raporlar/": {
+    "title": "Raporlar",
+    "items": [
+      {
+        "title": "SGK Entegrasyonu",
+        "href": "/program-ozellikleri/sgk-entegrasyonu/",
+        "description": "SGK Otomasyon yazılımımız, Luca, Logo, Mikro ve Eta gibi yaygın bordro programlarıyla tam entegrasyon sunarken; web API altyapısı sayesinde tüm diğer yazılımlarınıza da sorunsuz bağlanır.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          }
+        ]
+      },
+      {
+        "title": "İnsan Kaynakları Raporları",
+        "href": "/program-ozellikleri/insan-kaynaklari-raporlari/",
+        "description": "İnsan kaynakları raporları sayesinde verileri derlemek yerine strateji geliştirmeye odaklanın.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          }
+        ]
+      },
+      {
+        "title": "İşkur İşgücü Çizelgesi",
+        "href": "/program-ozellikleri/iskur-isgucu-cizelgesi/",
+        "description": "SGK’dan alınan güvenilir verilerle, İŞKUR’un istediği biçimde otomatik işgücü çizelgesi oluşturmak hiç bu kadar kolay olmamıştı.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İşkur Araçları",
+            "href": "/konu/iskur-araclari/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Yardımcı Araçlar ve Raporlar",
+        "href": "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "description": "SGK yardımcı araçlar ve raporlar, borç sorgulamadan teşvik denetimine, asgari ücret desteğinden e-borcu yoktur belgesine kadar birçok işlemi kolaylıkla yapmanızı sağlar. SGK’nın karmaşık yapısına entegre çözümlerimizle yanınızdayız.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK İşe Giriş Çıkış Listesi",
+        "href": "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "description": "SGK  işe giriş çıkış listesi; tüm işyerlerinizin personel hareketlerini tek bir panelden, hızlı ve eksiksiz şekilde raporlayın. Aylık sicil bazlı raporlamadan TC kimlik numarası ile bireysel takibe, PDF ve Excel formatlarında çıktı almaya kadar her şey tek sistemde.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Hizmet Listesi",
+        "href": "/program-ozellikleri/sgk-hizmet-listesi/",
+        "description": "SGK Hizmet Listesi sayesinde yalnızca bir işyeri değil, aynı anda tüm işyerlerinizin hizmet listelerine tek panelden ulaşabilir, toplu olarak rapor alabilir ve ihtiyaç halinde Excel formatında dışa aktarım gerçekleştirebilirsiniz.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Tahakkuk Raporu",
+        "href": "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "description": "SGK Tahakkuk Raporu Modülü, zaman kazandırır, hata riskini azaltır ve iş süreçlerinizi profesyonelce yönetmenizi sağlar. Tüm SGK yükümlülüklerinizi tek sistemden takip edin, işinize odaklanın.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Sağlık Raporu Takibi",
+        "href": "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "description": "SGK sağlık raporu takip programı ile tüm sicilleriniz için SGK’dan tek tek girip takip ve işlem yapmanıza gerek bırakmadan personellere ait iş görmezlik raporlarını tek panelden almanızı sağlar.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Vizite Sistemi",
+            "href": "/konu/sgk-vizite-sistemi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Raporları",
+        "href": "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "description": "SGK teşvik raporları, verilerinizi zahmetsizce yakalamak ve analiz etmek için işlerinizi kolaylaştırır. Verilere dayalı kararlar almanızı sağlar.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      }
+    ]
+  },
+  "/konu/sgk-otomasyon/": {
+    "title": "SGK Otomasyon",
+    "items": [
+      {
+        "title": "MYK Analizi ve Takibi",
+        "href": "/program-ozellikleri/myk-analizi-ve-takibi/",
+        "description": "İş Kanunu'ndaki 2 aylık deneme ve 6 aylık iş güvencesi sürelerini otomatik takip edin.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "MYK Belge Sorgulama",
+            "href": "/konu/myk-belge-sorgulama/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "Deneme ve İş Güvencesi Takibi",
+        "href": "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/",
+        "description": "İş Kanunu'ndaki 2 aylık deneme ve 6 aylık iş güvencesi sürelerini otomatik takip edin.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İnsan Kaynakları Araçları",
+            "href": "/konu/insan-kaynaklari-araclari/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "Otomatik Kimlik Bildirimi",
+        "href": "/program-ozellikleri/otomatik-kimlik-bildirimi/",
+        "description": "Otomatik Kimlik Bildirimi; SGK verilerini çekerek çalışan kimlik bildirimlerini Eminiyet ve Jandarma'ya otomatik olarak gerçekleştirir. Manual bildirim süreçlerini ortadan kaldırır ve insan hatasını minimize eder, hata riskini sıfırlar. Personel çabası ve idari yükü büyük ölçüde azaltır.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "İşkur İşgücü Çizelgesi Otomatik Bildirimi",
+        "href": "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/",
+        "description": "SGK verilerini kullanarak İŞKUR işgücü çizelgesi otomatik bildirimi yapmak, artık dakikalar alıyor ve hatasız gerçekleşiyor. “SGK’dan İŞKUR’a Tek Tuş” avantajıyla manuel yükünüzü hafifletin, yasal uyum ve işgücü yönetiminde yeni bir çağa adım atın.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "İşkur Araçları",
+            "href": "/konu/iskur-araclari/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Sağlık Raporu Otomatik Onaylama",
+        "href": "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "description": "SGK sağlık raporlarını manuel olarak onaylamaya gerek kalmadan sağlık raporu otomasyon sistemimiz sayesinde, işletmeler hem zaman kazanıyor hem de insan hatasını minimize ediyor. Üstelik, SMS onay sürecine gerek kalmadan tüm SGK sağlık raporları sistem tarafından otomatik olarak gerçekleştiriliyor.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          },
+          {
+            "title": "SGK Vizite Sistemi",
+            "href": "/konu/sgk-vizite-sistemi/"
+          }
+        ]
+      }
+    ]
+  },
+  "/konu/sgk-tesvik-hesaplama/": {
+    "title": "SGK Teşvik Hesaplama",
+    "items": [
+      {
+        "title": "Fiyatlandırma",
+        "href": "/program-ozellikleri/fiyatlandirma/",
+        "description": "Şirketinize nasıl fayda sağlayacağımızı öğrenmek ve uygun planı seçmek için bizimle iletişime geçin.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "Sektörler",
+        "href": "/program-ozellikleri/sektorler/",
+        "description": "Tekstil, inşaat, teknoloji, lojistik, turizm, sağlık, eğitim, gıda, üretim, restoran ve kafe, perakende ve tüm sektörler için SGK teşvik hesaplama programı kolay, hızlı ve güvenilir mükellef bir yazılımdır.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Simülasyonu",
+        "href": "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+        "description": "Personel ortalamanızdan sgk teşvik kayıplarınız var mı? Yeni personel alımınızda sgk teşvik kazancınız nedir? Ya da personel çıkartırsanız ne kadar sgk teşvik kaybınız var? Tüm bu soruların cevabını SGK teşvik simülasyonu ile alabilirsiniz ve size planlama yapmanıza yardımcı olur.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Potansiyel Teşvik Sorgulama",
+        "href": "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+        "description": "SGK potansiyel teşvik sorgulama, personel işe almadan önce hangi teşvikten ne tutarda yararlanabileceğini öğrenebilmenizi sağlar. Böylelikle aday değerlendirmenizi SGK teşvik kazancına göre de yapabilirsiniz.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Raporları",
+        "href": "/program-ozellikleri/sgk-tesvik-raporlari/",
+        "description": "SGK teşvik raporları, verilerinizi zahmetsizce yakalamak ve analiz etmek için işlerinizi kolaylaştırır. Verilere dayalı kararlar almanızı sağlar.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Teşvik Hesaplama",
+        "href": "/program-ozellikleri/sgk-tesvik-hesaplama/",
+        "description": "SGK Teşvik Hesaplama Programı, sadece birkaç tıkla dakikalar içinde eksiksiz ve hatasız teşvik hesaplaması yapar ve raporlar. Sistem hataları otomatik ortadan kaldırır, her zaman günceldir ve sınırsız sistem desteği sunar.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Teşvik Hesaplama",
+            "href": "/konu/sgk-tesvik-hesaplama/"
+          }
+        ]
+      }
+    ]
+  },
+  "/konu/sgk-vizite-sistemi/": {
+    "title": "SGK Vizite Sistemi",
+    "items": [
+      {
+        "title": "SGK Sağlık Raporu Otomatik Onaylama",
+        "href": "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/",
+        "description": "SGK sağlık raporlarını manuel olarak onaylamaya gerek kalmadan sağlık raporu otomasyon sistemimiz sayesinde, işletmeler hem zaman kazanıyor hem de insan hatasını minimize ediyor. Üstelik, SMS onay sürecine gerek kalmadan tüm SGK sağlık raporları sistem tarafından otomatik olarak gerçekleştiriliyor.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Otomasyon",
+            "href": "/konu/sgk-otomasyon/"
+          },
+          {
+            "title": "SGK Vizite Sistemi",
+            "href": "/konu/sgk-vizite-sistemi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK İş Kazası Takibi",
+        "href": "/program-ozellikleri/sgk-is-kazasi-takibi/",
+        "description": "Artık iş kazası bildirimleri için ajanda tutmanıza, SGK sistemini manuel olarak takip etmenize gerek yok. Otomatik SGK İş Kazası Takibi ve bilgilendirme altyapımızla, yasal süreçleri zamanında yönetin, işletmenizi güvence altına alın.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "SGK Vizite Sistemi",
+            "href": "/konu/sgk-vizite-sistemi/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Sağlık Raporu Takibi",
+        "href": "/program-ozellikleri/sgk-saglik-raporu-takibi/",
+        "description": "SGK sağlık raporu takip programı ile tüm sicilleriniz için SGK’dan tek tek girip takip ve işlem yapmanıza gerek bırakmadan personellere ait iş görmezlik raporlarını tek panelden almanızı sağlar.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Vizite Sistemi",
+            "href": "/konu/sgk-vizite-sistemi/"
+          }
+        ]
+      }
+    ]
+  },
+  "/konu/sgk-yardimci-araclar/": {
+    "title": "SGK Yardımcı Araçlar",
+    "items": [
+      {
+        "title": "SGK Yardımcı Araçlar ve Raporlar",
+        "href": "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/",
+        "description": "SGK yardımcı araçlar ve raporlar, borç sorgulamadan teşvik denetimine, asgari ücret desteğinden e-borcu yoktur belgesine kadar birçok işlemi kolaylıkla yapmanızı sağlar. SGK’nın karmaşık yapısına entegre çözümlerimizle yanınızdayız.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK İşe Giriş Çıkış Listesi",
+        "href": "/program-ozellikleri/sgk-ise-giris-cikis-listesi/",
+        "description": "SGK  işe giriş çıkış listesi; tüm işyerlerinizin personel hareketlerini tek bir panelden, hızlı ve eksiksiz şekilde raporlayın. Aylık sicil bazlı raporlamadan TC kimlik numarası ile bireysel takibe, PDF ve Excel formatlarında çıktı almaya kadar her şey tek sistemde.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Hizmet Listesi",
+        "href": "/program-ozellikleri/sgk-hizmet-listesi/",
+        "description": "SGK Hizmet Listesi sayesinde yalnızca bir işyeri değil, aynı anda tüm işyerlerinizin hizmet listelerine tek panelden ulaşabilir, toplu olarak rapor alabilir ve ihtiyaç halinde Excel formatında dışa aktarım gerçekleştirebilirsiniz.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      },
+      {
+        "title": "SGK Tahakkuk Raporu",
+        "href": "/program-ozellikleri/sgk-tahakkuk-raporu/",
+        "description": "SGK Tahakkuk Raporu Modülü, zaman kazandırır, hata riskini azaltır ve iş süreçlerinizi profesyonelce yönetmenizi sağlar. Tüm SGK yükümlülüklerinizi tek sistemden takip edin, işinize odaklanın.",
+        "links": [
+          {
+            "title": "Program Özellikleri",
+            "href": "/kategori/program-ozellikleri/"
+          },
+          {
+            "title": "Raporlar",
+            "href": "/konu/raporlar/"
+          },
+          {
+            "title": "SGK Yardımcı Araçlar",
+            "href": "/konu/sgk-yardimci-araclar/"
+          }
+        ]
+      }
+    ]
+  }
+}

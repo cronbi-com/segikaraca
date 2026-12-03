@@ -789,3 +789,49 @@ Kullanıcının eklediği HTML planı korunur. Kullanılan kaynaklar, medya dosy
 proje bağımlılıkları ve aktif geliştirme önbelleği korunur. Bu çalışmada eklenen
 medya dosyalarının tamamının kaynak kod/veride kullanıldığı kontrol edildi.
 URL ve medya haritası kalıcı yayın belgesidir; geçici çıktı değildir.
+
+
+## 28. Ali ve güncel main birleştirmesi (4 Aralık 2026)
+
+Kullanıcının başlattığı `origin/main` (`b601d66`) birleştirmesinde yedi
+çakışmalı dosya birlikte değerlendirildi. Akordeonun 16 px içerik boşluğu ve
+eski bölüm çapaları, hizmet başlıkları diziniyle birleştirildi. Ali'nin tek
+özellik kartı, eşit ürün kartları, sektör görselleri ve konu arşivi düzenleri
+korundu. Bannerların kaynak arşiv başlıkları ve ayrıntı içerikleri birlikte
+korundu. Ahmet'in danışmanlık, rehber, politika, arşiv ve yapılandırılmış veri
+çalışmaları dahil edildi.
+
+İki SEO veri kümesi `src/lib/gecis.ts` içinde birleştirildi; Ali'nin 45
+sayfasındaki doğrulanmış kayıtlar önceliklidir. Ortak sekiz konu adresinin
+iki şablondan üretilmesi engellendi. Gelen SEO/arşiv testleri birleşmiş meta
+verisine ve korunan özel konu şablonlarına uyarlandı. Otomatik birleşen
+`aktarilan.json` karşılaştırmasında Ali kapsamındaki kayıtların değişmediği,
+İŞKUR içerik düzeltmesinin korunduğu görüldü.
+
+Doğrulama sonuçları:
+
+- `npm run verify`: 17 birim testi ve 563 tarayıcı testi başarılı; 241
+  tarayıcı testi kendi çalışma koşulları gereği atlandı.
+- Derlenen 643 HTML sayfasında kırık iç bağlantı yok. Birleşmiş eski adres
+  listesindeki 101 adresin tamamının dosya karşılığı var.
+- Birleşmiş 91 SEO adresi, hem `/segikaraca/` altında hem
+  `SITE_BASE=/`, `SITE_URL=https://www.segika.com` kök derlemesinde gerçek
+  gövdeyle HTTP 200 verdi. Her birinde tek H1, title, açıklama,
+  canonical/og:url ve paylaşım görseli denetlendi; HTML yönlendirmesi yok.
+- Her ortamda 162 farklı medya isteği başarılı oldu (toplam 324).
+  Main ile gelen 51 eski `/wp-content/uploads/` dosyasının önizleme
+  adresleri de HTTP 200 verdi. Bu, haritadaki 339 eski medya adresinin
+  tamamının korunmuş olduğu anlamına gelmez; yayın kontrolü hâlâ gerekli.
+- Kimlik ana/detay sayfaları 1440 ve 320 px genişlikte kontrol edildi:
+  yatay taşma yok, ürün kartlarının yükseklikleri eşit, amblem kartları
+  ortalı ve akordeon iç boşluğu 16 px. Tek özellik kartı masaüstünde
+  iki sütunlu geniş düzenini koruyor.
+
+Bu işlem main'e yayın değildir. Kullanıcının üç Ali commit'i korunur;
+birleştirme commit'ini ve push'u kullanıcı yapar. Kök HTML planı ve kişisel
+Markdown raporu yerel dışlama listesinde tutulur; commit kapsamına alınmaz.
+Bu doğrulamaya ait geçici kök derlemesi, görüntü, günlükler ve test çıktıları
+son kontrolden sonra temizlenir. 4321 portundaki geliştirme sunucusu korunur.
+27. bölümdeki canlı medya, form teslim kanalı, uzman içerik incelemesi ve
+üretim yayın provası işleri devam eder; birleşmiş adreslerin yerel kontrolü
+bu bölümde tamamlanmıştır.

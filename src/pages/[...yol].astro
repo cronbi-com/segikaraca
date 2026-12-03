@@ -7,10 +7,17 @@ import Ikon from '../components/Ikon.astro';
 import CtaBandi from '../components/CtaBandi.astro';
 import BasvuruFormu from '../components/BasvuruFormu.astro';
 import AkordeonMetin from '../components/AkordeonMetin.astro';
+import CanliGovde from '../components/CanliGovde.astro';
+import { canliIcerik, canliYollar } from '../lib/canli-icerik';
+import RehberBaglami from '../components/RehberBaglami.astro';
+import RehberMetni from '../components/RehberMetni.astro';
+import HukukBaglantilari from '../components/HukukBaglantilari.astro';
+import HukukMetni from '../components/HukukMetni.astro';
+import { rehberYaziBilgileri } from '../data/rehber-yazilari';
 import '../styles/yazi.css';
 import aktarilan from '../icerik/aktarilan.json';
 import { urunler, tumOzellikler, type Ozellik } from '../data/urunler';
-import { yururluktekiTesvikler, rehber, danismanlik, hesaplamaYollari, gecmisTesvikler } from '../data/icerik';
+import { yururluktekiTesvikler, danismanlik, hesaplamaYollari, gecmisTesvikler } from '../data/icerik';
 import { uyarilar } from '../data/uyarilar';
 import { uygulama } from '../data/site';
 import { y, gorsel, icBaglantilar } from '../lib/yol';
@@ -41,8 +48,22 @@ const ozellik: Ozellik | undefined = tumOzellikler().find((o) => o.yol === yol);
 const grup = urunler.find((u) => u.ozellikler.some((o) => o.yol === yol) || u.yol === yol);
 const tesvik = yururluktekiTesvikler.find((t) => t.yol === yol);
 const dan = danismanlik.find((d) => d.yol === yol);
+const hukukDanismanligiYolu = '/danismanlik/is-ve-sosyal-guvenlik-hukuku-danismanligi/';
+const rehberBilgisi = rehberYaziBilgileri[yol];
+const canli = canliIcerik[yol];
+const danSimgesi = dan ? y(`/wp-content/uploads/2025/07/${
+  yol === hukukDanismanligiYolu ? 'sgk-tesvik-danismanlik-i-128.png'
+    : yol === '/danismanlik/personel-bulma-ve-ise-alim/' ? 'sgk-tesvik-personel-bulma-128.png'
+    : 'sgk-tesvik-insan-kaynaklari-128.png'
+}`) : undefined;
+const kullanimKosullari = yol === '/kurallar/kullanim-kosullari/';
+const politika = kullanimKosullari || yol === '/kurallar/gizlilik-politikasi/';
 
-const html = icBaglantilar(k.html)
+const canliAnaMetin = canli?.bolumler.filter(({ tur }) => !tur).map(({ html }) => html).join('\n');
+const canliDigerBolumler = canli?.bolumler.filter(({ tur }) => tur).map(({ tur, html }) =>
+  `<section data-canli-bolum="${tur}" id="${tur === 'hacim' ? 'islem-hacmi' : tur === 'destek' ? 'danismanlik-hizmetleri' : 'diger-hizmetler'}">${html}</section>`,
+).join('\n');
+const html = canliAnaMetin ? canliYollar(canliAnaMetin) : icBaglantilar(k.html)
   .replace(/<table>/g, '<div class="tablo-kap"><table>')
   .replace(/<\/table>/g, '</table></div>')
   .replace(/sgk@ex\.comturksab\.com/g, 'sgk@turksab.com');
@@ -52,15 +73,14 @@ const yollar = tur === 'ozellik' && grup ? [{ ad: grup.ad, yol: grup.yol }]
   : tur === 'tesvik' ? [{ ad: 'SGK teşvikleri', yol: '/kategori/sgk-tesvikleri/' }]
   : tur === 'rehber' ? [{ ad: 'SGK işveren rehberi', yol: '/kategori/sgk-isveren-rehberi/' }] : [];
 
-const baslik = ozellik?.ad ?? dan?.ad ?? (tesvik ? `${tesvik.kod}: ${tesvik.ad}` : k.baslik);
-const giris = ozellik?.ozet ?? dan?.ozet;
+const baslik = canli?.baslik || (ozellik?.ad ?? dan?.ad ?? (tesvik ? `${tesvik.kod}: ${tesvik.ad}` : k.baslik));
+const giris = canli ? canli.giris : ozellik?.ozet ?? dan?.ozet ?? rehberBilgisi?.ozet;
 const aciklama = (giris ?? `${k.baslik}. Segika SGK işveren bilgisi.`).slice(0, 155);
 const uyari = uyarilar[yol];
 const urunGorselleri = grup?.kod === 'vizite' || grup?.kod === 'tesvik' || grup?.kod === 'araclar'
   ? k.gorseller
   : k.gorseller.filter((g) => !/-800\.jpg$|i0\d-800/.test(g.dosya)).slice(0, 4);
 const kardesler = (grup?.ozellikler ?? []).filter((o) => o.yol !== yol);
-const rehberKardes = rehber.flatMap((g) => g.sayfalar).filter((s) => s.yol !== yol).slice(0, 6);
 const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/' ? {
   'b-2': 'borc-sorgulama', 'b-3': 'emanet-raporu', 'b-4': 'borcu-yoktur',
   'b-5': 'asgari-ucret-destegi', 'b-6': 'mufredat-karti', 'b-7': 'hatali-tesvik-sorgulama',
@@ -76,6 +96,12 @@ const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/'
           <a class="dugme dugme--ikincil dugme--buyuk" href={y('/iletisim/#form')}>Sizi arayalım</a>
         </div>
       </>
+    )}
+    {dan && (
+      <div class="dugme-sira dan-giris-baglari">
+        <a class="dugme dugme--ana" href="#form">Görüşme isteyin<Ikon ad="ok" /></a>
+        <a class="dugme dugme--ikincil" href="#hizmet-basliklari">Hizmetleri inceleyin</a>
+      </div>
     )}
     {tesvik && <p><span class="rozet rozet--iyi">Segika bu teşviki hesaplar</span></p>}
     {tesvik && uyari && <p class="kaynak">Kaynak içerik aktarımı. Oran, tutar ve tarihler aşağıdaki doğrulama notuyla birlikte değerlendirilmelidir.</p>}
@@ -120,27 +146,38 @@ const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/'
   )}
 
   <section class="bolum" aria-label="Ayrıntılı anlatım">
-    <div class="kap metin-duzen">
+    <div class:list={['kap metin-duzen', { 'metin-duzen--politika': politika, 'metin-duzen--rehber': rehberBilgisi }]}>
+      {!rehberBilgisi && !politika && (
       <aside class="metin-yan">
         {tur !== 'yasal' && (
           <div class="yan-cta">
-            <p><strong>Bu işi Segika yapsın.</strong></p>
-            <p>Hesabınızı açın. Ekibimiz kurulumda yardım eder.</p>
-            <a class="dugme dugme--ana dugme--tam" href={uygulama.kayit}>Ücretsiz deneyin</a>
+            {dan ? (
+              <>
+                <p><strong>İhtiyacınızı konuşalım.</strong></p>
+                <p>Görüşmede kurumunuzun ihtiyacını ve hizmet kapsamını ele alalım.</p>
+                <a class="dugme dugme--gece dugme--tam" href="#form">Danışmanla görüşün</a>
+              </>
+            ) : (
+              <>
+                <p><strong>Bu işi Segika yapsın.</strong></p>
+                <p>Hesabınızı açın. Ekibimiz kurulumda yardım eder.</p>
+                <a class="dugme dugme--ana dugme--tam" href={uygulama.kayit}>Ücretsiz deneyin</a>
+              </>
+            )}
           </div>
         )}
       </aside>
+      )}
       <div>
         {uyari && <div class="uyari" role="note"><p><strong>Doğrulama notu.</strong> {uyari}</p></div>}
-        {dan && (
-          <div class="dan-liste">
-            <h2>Hizmet başlıkları</h2>
-            <ul class="tire-liste">{dan.maddeler.map((m) => <li>{m}</li>)}</ul>
-          </div>
-        )}
-        <article><AkordeonMetin html={html} capalar={capalar} /></article>
-        <p class="kaynak kaynak--alt">Bu metin segika.com sayfasından aktarıldı. Bilgi vermek içindir. Hukuki görüş yerine geçmez.</p>
+        {politika ? (
+          <>
+            <HukukBaglantilari yol={yol} />
+            <HukukMetni html={html} kosullar={kullanimKosullari} />
+          </>
+        ) : rehberBilgisi ? <RehberMetni html={html} kontrolListesi={yol === '/sgk-isveren-rehberi/sgk-kontrol-listesi/'} /> : <article><AkordeonMetin html={html} hizmetSimgesi={danSimgesi} capalar={capalar} /></article>}
       </div>
+      {rehberBilgisi && <aside class="metin-yan metin-yan--rehber"><RehberBaglami bilgi={rehberBilgisi} /></aside>}
     </div>
   </section>
 
@@ -152,13 +189,8 @@ const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/'
       </div>
     </section>
   )}
-  {tur === 'rehber' && (
-    <section class="bolum bolum--sik bolum--beyaz" aria-labelledby="kardes-baslik">
-      <div class="kap">
-        <h2 id="kardes-baslik">Rehberde ayrıca</h2>
-        <ul class="kartlar">{rehberKardes.map((o) => <li><a href={y(o.yol)}><strong>{o.ad}</strong><Ikon ad="ok" /></a></li>)}</ul>
-      </div>
-    </section>
+  {canliDigerBolumler && (
+    <section class="bolum bolum--sik"><div class="kap"><CanliGovde html={canliDigerBolumler} /></div></section>
   )}
 
   {tur === 'danismanlik' ? (
@@ -171,6 +203,8 @@ const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/'
 </Taban>
 
 <style>
+  .dan-giris-baglari { margin-top: var(--b-5); }
+  #form { scroll-margin-top: 6rem; }
   .ozellik-maddeler { margin-block: var(--b-5); max-width: 40rem; }
   .video { width: 100%; max-width: 60rem; border-radius: var(--r-control); box-shadow: var(--golge-3); background: var(--renk-gece); aspect-ratio: 16 / 9; }
   .ekranlar { display: grid; gap: var(--b-4); }
@@ -182,14 +216,17 @@ const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/'
   .metin-duzen { display: grid; gap: var(--b-6); }
   .metin-duzen > * { min-width: 0; }
   @media (min-width: 64rem) { .metin-duzen { grid-template-columns: 16rem 1fr; gap: var(--b-8); } .metin-yan { position: sticky; top: 6rem; align-self: start; } }
+  .metin-duzen--politika { display: block; max-width: 48rem; }
+  @media (min-width: 64rem) {
+    .metin-duzen--rehber > div { grid-column: 2; grid-row: 1; }
+    .metin-yan--rehber { grid-column: 1; grid-row: 1; }
+  }
   .metin-yan { display: grid; gap: var(--b-5); }
   .yan-cta { padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-gece); color: var(--renk-gece-yazi); }
   .yan-cta p { color: var(--renk-gece-soluk); font-size: var(--boy-govde); }
   .yan-cta strong { color: var(--renk-gece-yazi); }
   .uyari { margin-bottom: var(--b-5); padding: var(--b-4) var(--b-5); border-radius: var(--r-panel); background: var(--renk-bekliyor-zemin); color: var(--renk-bekliyor-yazi); max-width: 46rem; }
   .uyari p { margin: 0; }
-  .dan-liste { margin-bottom: var(--b-6); }
-  .kaynak--alt { margin-top: var(--b-6); }
   .kartlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
   .kartlar a { display: grid; grid-template-columns: 1fr auto; gap: var(--b-1) var(--b-3); align-items: start; height: 100%; padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); color: var(--renk-murekkep); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri), box-shadow var(--sure-kisa) var(--egri); }
   .kartlar a:hover { background: var(--renk-yuzey); box-shadow: var(--golge-2); }

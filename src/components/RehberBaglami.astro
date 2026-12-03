@@ -1,0 +1,29 @@
+---
+import { rehber } from '../data/icerik';
+import type { RehberYaziBilgisi } from '../data/rehber-yazilari';
+import { y } from '../lib/yol';
+
+interface Props { bilgi: RehberYaziBilgisi }
+const { bilgi } = Astro.props;
+const sayfalar = rehber.flatMap((grup) => grup.sayfalar);
+const ilgili = bilgi.ilgili.map((slug) => {
+  const yol = `/sgk-isveren-rehberi/${slug}/`;
+  const sayfa = sayfalar.find((aday) => aday.yol === yol);
+  if (!sayfa) throw new Error(`Rehber bağlantısı bulunamadı: ${yol}`);
+  return sayfa;
+});
+---
+<nav class="rehber-baglami" aria-labelledby="ilgili-rehber-baslik">
+  <h2 id="ilgili-rehber-baslik">İlgili konular</h2>
+  <ul>
+    {ilgili.map((sayfa) => <li><a href={y(sayfa.yol)}>{sayfa.ad}</a></li>)}
+  </ul>
+  <a class="tum-rehber" href={y('/kategori/sgk-isveren-rehberi/')}>Tüm rehber konuları</a>
+</nav>
+<style>
+  .rehber-baglami { padding: var(--b-4); border-radius: var(--r-panel); background: var(--renk-nane); }
+  h2 { font-size: var(--boy-orta); }
+  ul { display: grid; gap: var(--b-2); list-style: none; padding: 0; margin: var(--b-3) 0; }
+  a { display: inline-block; color: var(--renk-yesil-koyu); overflow-wrap: anywhere; }
+  .tum-rehber { font-weight: 650; }
+</style>

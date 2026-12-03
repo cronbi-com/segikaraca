@@ -1,4 +1,57 @@
 ---
-import Yonlendir from '../../components/Yonlendir.astro';
+import Taban from '../../layouts/Taban.astro';
+import CanliGovde from '../../components/CanliGovde.astro';
+import { canliIcerik } from '../../lib/canli-icerik';
+import SayfaBasi from '../../components/SayfaBasi.astro';
+import FiyatHesabi from '../../components/FiyatHesabi.astro';
+import Karsilastirma from '../../components/Karsilastirma.astro';
+import Sss from '../../components/Sss.astro';
+import CtaBandi from '../../components/CtaBandi.astro';
+import { y } from '../../lib/yol';
+
+const kaynak = canliIcerik['/program-ozellikleri/fiyatlandirma/'];
+
+const sorular = [
+  { s: 'Fiyat neye göre değişir?', c: 'Fiyat paketinize ve çalışan sayınıza göre değişir. Kaydırıcıyla çalışan sayınızı seçin. Üç paketin fiyatı birlikte görünür.' },
+  { s: '500’den fazla çalışanım var. Ne yapmalıyım?', c: 'Segika 500’den fazla çalışan için yazılı teklif verir. Teklif formunu doldurun ya da bizi arayın.' },
+  { s: 'Fiyatlara KDV dahil mi?', c: 'segika.com fiyat sayfası KDV durumunu yazmıyor. Güncel fiyatı ve KDV durumunu Segika’dan yazılı isteyin.' },
+  { s: 'Hangi paketi seçmeliyim?', c: 'Teşvik hesabı istiyorsanız SGK Teşvik paketini seçin. Bildirimlerin kendiliğinden yapılmasını istiyorsanız SGK Otomasyon paketini seçin. İkisini de istiyorsanız Teşvik ve Otomasyon paketini seçin.' },
+  { s: 'Bordro entegrasyonu hangi pakette var?', c: 'Luca, Mikro, ETA ve özel entegrasyon SGK Teşvik ve Otomasyon paketindedir.' },
+];
 ---
-<Yonlendir hedef="/fiyatlar/" />
+<Taban baslik="Fiyatlar" aciklama="Segika paket fiyatları. Çalışan sayınızı seçin, üç paketin aylık fiyatını görün ve paketleri karşılaştırın.">
+  <SayfaBasi baslik={kaynak.baslik} etiket={kaynak.etiket} giris={kaynak.giris}>
+    <div class="dugme-sira fiyat-baglari">
+      <a class="dugme dugme--ana" href="#fiyat-hesabi">Fiyatı hesaplayın</a>
+      <a class="dugme dugme--ikincil" href={y('/iletisim/#form')}>Teklif isteyin</a>
+    </div>
+  </SayfaBasi>
+  <section class="bolum bolum--sik" id="fiyat-hesabi" aria-labelledby="fiyat-hesabi-baslik">
+    <div class="kap">
+      <div class="bolum-baslik"><h2 id="fiyat-hesabi-baslik">Çalışan sayınıza göre aylık fiyat</h2></div>
+      <FiyatHesabi />
+    </div>
+  </section>
+  <section class="bolum bolum--sik" aria-labelledby="kars-baslik">
+    <div class="kap">
+      <h2 id="kars-baslik">Paketlerde neler var?</h2>
+      <Karsilastirma />
+    </div>
+  </section>
+  <section class="bolum bolum--sik" aria-labelledby="kaynak-fiyat-baslik">
+    <div class="kap">
+      <div class="bolum-baslik">
+        <h2 id="kaynak-fiyat-baslik">Paket içerikleri</h2>
+        <p>Örnek aylık fiyatlar 25 çalışan içindir. <a href="#fiyat-hesabi">Çalışan sayınıza göre fiyatı hesaplayın.</a></p>
+      </div>
+      <CanliGovde html={kaynak.html} id="canli-paket-metni" />
+    </div>
+  </section>
+  <section class="bolum" aria-labelledby="sss-baslik"><div class="kap sss-dar"><h2 id="sss-baslik">Fiyat hakkında sorular</h2><Sss sorular={sorular} ad="fiyat-sss" /></div></section>
+  <section class="bolum bolum--sik"><div class="kap"><CtaBandi /></div></section>
+</Taban>
+<style>
+  .sss-dar { max-width: 52rem; display: grid; gap: var(--b-4); }
+  .fiyat-baglari { margin-top: var(--b-4); }
+  #fiyat-hesabi { scroll-margin-top: 6rem; }
+</style>

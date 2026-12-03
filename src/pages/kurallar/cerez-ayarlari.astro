@@ -1,15 +1,24 @@
 ---
 import Taban from '../../layouts/Taban.astro';
 import SayfaBasi from '../../components/SayfaBasi.astro';
+import HukukBaglantilari from '../../components/HukukBaglantilari.astro';
+import { canliIcerik } from '../../lib/canli-icerik';
+import CanliGovde from '../../components/CanliGovde.astro';
 import '../../styles/yazi.css';
 import { iletisim, uygulama } from '../../data/site';
 import { y } from '../../lib/yol';
+const kaynak = canliIcerik['/kurallar/cerez-ayarlari/'];
 ---
-<Taban baslik="Çerezler" aciklama="Bu web sitesi çerez kullanmaz. Ziyaretinizi izleyen bir ölçüm aracı da yoktur.">
-  <SayfaBasi baslik="Çerezler" giris="Bu web sitesi çerez kullanmaz. Bu yüzden çerez izni de sormaz." etiket="Kurallar" />
+<Taban baslik={kaynak.baslik} aciklama="Segika’nın çerez ayarları.">
+  <SayfaBasi baslik={kaynak.baslik} etiket={kaynak.etiket} />
   <section class="bolum">
     <div class="kap">
-      <article class="yazi">
+      <HukukBaglantilari yol="/kurallar/cerez-ayarlari/" />
+      <p class="eski-cerez-notu"><a href="#bu-sitedeki-uygulama">Bu sitedeki çerez uygulaması</a></p>
+      <CanliGovde html={kaynak.html} />
+      <details class="yazi eski-cerez" id="bu-sitedeki-uygulama" open>
+        <summary>Bu sitedeki çerez uygulaması</summary>
+        <article class="yazi">
         <h2>Bu site ne saklar?</h2>
         <p>Bu site tarayıcınıza çerez yazmaz. Siteye ziyaret ölçüm aracı ya da reklam aracı eklenmedi.</p>
         <p>Site GitHub Pages üzerinde yayınlanır. GitHub, sunucu güvenliği için erişim kaydı tutabilir. Bu kayıtlar GitHub’ın kendi kurallarına bağlıdır.</p>
@@ -20,8 +29,13 @@ import { y } from '../../lib/yol';
         <p>“Üye girişi” ve “Ücretsiz deneyin” düğmeleri <a href={uygulama.giris}>app.segika.com</a> adresini açar. Uygulamanın kuralları <a href={y('/kurallar/gizlilik-politikasi/')}>gizlilik politikasında</a> yazar.</p>
         <h2>Sorunuz varsa</h2>
         <p>Bize <a href={`mailto:${iletisim.eposta}`}>{iletisim.eposta}</a> adresinden yazın.</p>
-      </article>
-      <p class="kaynak">Eski segika.com sitesinin çerez metni WordPress ve ölçüm araçlarını anlatıyordu. Yeni sitede bu araçlar yoktur. Bu yüzden metin yeniden yazıldı.</p>
+        </article>
+      </details>
     </div>
   </section>
 </Taban>
+<style>
+  .eski-cerez-notu { margin-bottom: var(--b-5); }
+  .eski-cerez { scroll-margin-top: 6rem; margin-block-start: var(--b-5); padding: var(--b-4); border-radius: var(--r-panel); background: var(--renk-yuzey); }
+  .eski-cerez summary { cursor: pointer; font-weight: 650; }
+</style>

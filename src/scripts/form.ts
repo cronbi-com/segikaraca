@@ -10,6 +10,7 @@ export type FormVerisi = {
   calisan: string;
   ilgi: string[];
   kaynak: string;
+  not?: string;
 };
 
 export const telefonGecerli = (t: string) => {
@@ -36,6 +37,7 @@ export const mesajMetni = (v: FormVerisi) =>
     v.firma && `Firma: ${v.firma}`,
     `Çalışan sayısı: ${v.calisan}`,
     v.ilgi.length ? `İlgilendiğim konu: ${v.ilgi.join(', ')}` : '',
+    v.not && `Notlar: ${v.not}`,
   ]
     .filter(Boolean)
     .join('\n');
@@ -48,6 +50,7 @@ export const formuBagla = (form: HTMLFormElement) => {
 
   const oku = () => {
     const fd = new FormData(form);
+    const not = String(fd.get('not') ?? '').trim();
     return {
       ad: String(fd.get('ad') ?? ''),
       telefon: String(fd.get('telefon') ?? ''),
@@ -56,6 +59,7 @@ export const formuBagla = (form: HTMLFormElement) => {
       calisan: String(fd.get('calisan') ?? ''),
       ilgi: fd.getAll('ilgi').map((x) => ilgiAdi[String(x)] ?? String(x)),
       kaynak: form.dataset.kaynak ?? '',
+      ...(not && { not }),
       onay: fd.get('onay') === 'on',
     };
   };

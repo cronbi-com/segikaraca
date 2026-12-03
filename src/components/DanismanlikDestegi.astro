@@ -1,0 +1,50 @@
+---
+import { danismanlik } from '../data/icerik';
+import { y } from '../lib/yol';
+import Ikon from './Ikon.astro';
+
+interface Props { yol: string }
+const { yol } = Astro.props;
+const digerHizmetler = danismanlik.filter((hizmet) => hizmet.yol !== yol);
+---
+<section class="bolum" id="danismanlik-hizmetleri" aria-labelledby="danismanlik-destegi-baslik">
+  <div class="kap destek">
+    <img
+      class="destek__gorsel"
+      src={y('/wp-content/uploads/2025/07/sgk-tesvik-danisman-i01-800.jpg')}
+      alt="Ofiste yan yana duran iki danışman" width="800" height="800" loading="lazy" decoding="async"
+    />
+    <div class="destek__icerik">
+      <h2 id="danismanlik-destegi-baslik">İş hukuku, İK ve işe alım desteği</h2>
+      <p>İş hukuku, insan kaynakları yönetimi ve personel seçimi birbirine bağlı süreçler. Kurumunuzun ihtiyacına göre bu hizmetleri birlikte planlayabiliriz.</p>
+      <ul class="destek__liste">
+        {digerHizmetler.map((hizmet) => (
+          <li>
+            <h3><a href={y(hizmet.yol)}>{hizmet.ad}<Ikon ad="ok" boyut={18} /></a></h3>
+            <p>{hizmet.ozet}</p>
+            <details>
+              <summary>{hizmet.maddeler.length} hizmet başlığını görün</summary>
+              <ul class="tire-liste">{hizmet.maddeler.map((madde) => <li>{madde}</li>)}</ul>
+            </details>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+<style>
+  #danismanlik-hizmetleri { scroll-margin-top: 6rem; }
+  .destek { display: grid; gap: var(--b-6); align-items: center; }
+  .destek__gorsel { width: 100%; max-width: 29rem; border-radius: var(--r-panel); }
+  .destek__icerik > p { color: var(--renk-soluk); }
+  .destek__liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-3); }
+  .destek__liste > li { padding: var(--b-4); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  .destek__liste h3 { font-size: var(--boy-orta); }
+  .destek__liste h3 a { display: flex; justify-content: space-between; align-items: center; gap: var(--b-3); }
+  .destek__liste p { margin-bottom: var(--b-2); color: var(--renk-soluk); }
+  .destek__liste summary { color: var(--renk-yesil-koyu); cursor: pointer; }
+  .destek__liste details ul { margin-top: var(--b-3); }
+  @media (min-width: 48rem) {
+    .destek { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: var(--b-7); }
+  }
+</style>

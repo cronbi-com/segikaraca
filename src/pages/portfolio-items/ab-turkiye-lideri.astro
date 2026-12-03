@@ -1,0 +1,46 @@
+---
+import Taban from '../../layouts/Taban.astro';
+import SayfaBasi from '../../components/SayfaBasi.astro';
+import Ikon from '../../components/Ikon.astro';
+import { olcekKaynagi } from '../../data/site';
+import { y } from '../../lib/yol';
+---
+<Taban baslik="AB Türkiye Lideri" aciklama="Segika SGK otomasyon yazılımının Türkiye’deki işlem hacmi.">
+  <SayfaBasi baslik="AB Türkiye Lideri" yollar={[{ ad: 'Banner', yol: '/portfolio_category/banner/' }]} />
+  <section class="bolum bolum--gece" aria-labelledby="hacim-baslik">
+    <div class="kap lider">
+      <div>
+        <h2 id="hacim-baslik">Türkiye’nin <strong>En Büyük</strong> İşlem Hacmi.</h2>
+        <p>Segika SGK otomasyon yazılımı Türkiye’nin en büyük işlem hacmi ile zirvede. SGK teşvik programı, vizite programı, kimlik bildirimi, işkur işgücü çizelgesi, sgk araçları ve sgk raporları ile kullanıcılara benzersiz bir deneyim yaşatıyor.</p>
+        <h2 class="lider__sayi"><strong>1.7 Milyon Çalışan</strong> İşlem Hacmi</h2>
+        <p class="kaynak">{olcekKaynagi}</p>
+        <div class="dugme-sira">
+          <a class="dugme dugme--gece" href={y('/kategori/program-ozellikleri/')}>Program özelliklerini görün<Ikon ad="ok" /></a>
+        </div>
+      </div>
+      <img src={y('/wp-content/uploads/2025/08/sgk-lider.svg')} width="500" height="500" alt="" decoding="async" />
+    </div>
+  </section>
+  <section class="bolum bolum--sik" aria-labelledby="islemler-baslik">
+    <div class="kap lider-islemler">
+      <h2 id="islemler-baslik">Bu hacmi oluşturan başlıca işlemler</h2>
+      <ul class="tire-liste">
+        <li><a href={y('/sgk-tesvik-programi/')}>Çalışan bazında SGK teşvik hesaplama</a></li>
+        <li><a href={y('/sgk-vizite-programi/')}>SGK vizite ve sağlık raporu işlemleri</a></li>
+        <li><a href={y('/kimlik-bildirimi-programi/')}>Emniyet ve Jandarmaya kimlik bildirimi</a></li>
+        <li><a href={y('/iskur-bildirimi-programi/')}>İŞKUR işgücü çizelgesi ve gönderimi</a></li>
+        <li><a href={y('/sgk-araclari-ve-raporlar/')}>SGK yardımcı araçları ve işyeri raporları</a></li>
+      </ul>
+    </div>
+  </section>
+</Taban>
+<style>
+  .lider-islemler h2 { font-size: var(--boy-baslik-3); }
+  .lider { display: grid; gap: var(--b-5); align-items: center; }
+  .lider h2 { font-size: var(--boy-baslik-2); }
+  .lider h2.lider__sayi { display: grid; margin-block: var(--b-5) var(--b-2); font-size: var(--boy-buyuk); }
+  .lider__sayi strong { font-size: var(--boy-baslik-2); color: var(--renk-nane); }
+  .lider .dugme-sira { margin-top: var(--b-5); }
+  .lider img { width: 100%; max-width: 26rem; margin-inline: auto; }
+  @media (min-width: 48rem) { .lider { grid-template-columns: 1.2fr 1fr; } }
+</style>
