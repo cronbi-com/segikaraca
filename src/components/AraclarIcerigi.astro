@@ -1,0 +1,73 @@
+---
+// Kaynak: segika.com/sgk-araclari-ve-raporlar/, 3 Aralık 2026.
+import { y, gorsel } from '../lib/yol';
+const bolumler = [
+  {
+    "baslik": "SGK İşe Giriş ve Çıkış Bildirgeleri Tek Panelde",
+    "metin": "SGK işe giriş çıkış listesi ; tüm işyerlerinizin personel hareketlerini tek bir panelden, hızlı ve eksiksiz şekilde raporlayın. Aylık sicil bazlı raporlamadan TC kimlik numarası ile bireysel takibe, PDF ve Excel formatlarında çıktı almaya kadar her şey tek sistemde.",
+    "dosya": "sgk-ise-giris-cikis-listesi-1000x897-1.jpg",
+    "alt": "SGK İşe Giriş Çıkış Listesi",
+    "yol": "/program-ozellikleri/sgk-ise-giris-cikis-listesi/"
+  },
+  {
+    "baslik": "SGK Hizmet Listeleri Tek Panelde, Tüm İşyerleri Elinizde",
+    "metin": "SGK entegrasyonu sayesinde, SGK hizmet listesi alma süreci artık karmaşık ekranlar ve manuel işlemlerle zaman kaybettirmiyor. Geliştirilmiş SGK yazılımımız, doğrudan entegrasyon yoluyla sistemle anlık iletişim kurarak, tek işyeri veya çoklu işyeri bazında hizmet listelerini saniyeler içinde kullanıcıya sunuyor.",
+    "dosya": "sgk-hizmet-listesi-100x560-1.jpg",
+    "alt": "SGK Hizmet Listesi",
+    "yol": "/program-ozellikleri/sgk-hizmet-listesi/"
+  },
+  {
+    "baslik": "Kolay, Hızlı ve Kapsamlı Toplu Tahakkuk Raporu Alın",
+    "metin": "SGK yazılımı , işyerlerine özel olarak tasarlanan güçlü altyapısıyla tüm SGK tahakkuk raporlarını tek tuşla alabilme imkânı sunar. Tekil ya da birden fazla işyeri için, 5510 sayılı Kanun başta olmak üzere tüm teşvik ve sigorta kodlarına uygun detaylı raporlar saniyeler içinde hazırlanır.",
+    "dosya": "sgk-tesvik-tahakkuk-raporu-1000x616-1.jpg",
+    "alt": "SGK Tahakkuk Raporu",
+    "yol": "/program-ozellikleri/sgk-tahakkuk-raporu/"
+  },
+  {
+    "baslik": "Tüm Borçlar Görünür, Hiçbir Detay Gözden Kaçmaz",
+    "metin": "SGK borç takibini her işyeri için tek tek yapmak yerine, tüm SGK sicil numaralarınızı tek bir panel üzerinden kontrol edebilirsiniz. Anlık SGK işyeri borç sorgulaması ile hem zaman kazanır hem de gecikmeye neden olabilecek riskleri önceden görürsünüz. Sistemdeki borçlu sicilleri anında tespit ederek stratejik aksiyonlar alabilirsiniz.",
+    "dosya": "sgk-borc-raporu-1000x756-1.jpg",
+    "alt": "SGK Borç Sorgulama",
+    "yol": "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/#borc-sorgulama"
+  },
+  {
+    "baslik": "Gizli Kalan Alacaklarınızı Görün, Emanetler Cebinizde Kalmasın",
+    "metin": "Birçok işyeri SGK emanet alacaklarını fark etmiyor ve alacaklar emanette kalıyor. SGK yazılımı , tüm işyerlerinize ait emanet alacaklarını tek ekranda detaylı şekilde raporlayarak, geçmiş dönemden kalan ve sistemde bekleyen iade haklarınızı tespit etmenizi sağlar. Böylece tahsil edilmeyen alacaklar gün yüzüne çıkar.",
+    "dosya": "sgk-emanet-listesi-1000x896-1.jpg",
+    "alt": "SGK Emanet Raporu",
+    "yol": "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/#emanet-raporu"
+  },
+  {
+    "baslik": "Okunabilir, Sade ve Detaylı SGK Geçmişiniz",
+    "metin": "SGK müfredat kartı genellikle karmaşık yapısıyla dikkat çeker. SGK yazılımı sayesinde tüm işyerlerinize ait müfredat kartlarını sade, filtrelenebilir ve analiz edilebilir formatta alabilirsiniz. Sicil geçmişi, ödeme hareketleri ve tahakkuk detaylarına tek panelden erişerek muhasebe süreçlerinizi kolaylaştırabilirsiniz.",
+    "dosya": "sgk-mufredat-karti-1000x669-1.jpg",
+    "alt": "SGK Müfredat Kartı",
+    "yol": "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/#mufredat-karti"
+  }
+];
+---
+<section class="bolum" aria-labelledby="araclar-anlatim-baslik">
+  <div class="kap">
+    <div class="bolum-baslik">
+      <h2 id="araclar-anlatim-baslik">SGK ile Entegre, Veriye Hızlı Erişim ve Tüm Siciller Tek Panelde</h2>
+      <p>SGK yardımcı araçlar ve raporlar, borç sorgulamadan teşvik denetimine, asgari ücret desteğinden e-borcu yoktur belgesine kadar birçok işlemi kolaylıkla yapmanızı sağlar. SGK’nın karmaşık yapısına entegre çözümlerimizle zamandan ve iş gücünden kazanç sağlıyoruz.</p>
+      <a class="dugme dugme--ikincil" href={y('/konu/sgk-yardimci-araclar/')}>Yardımcı araç yazılarını inceleyin</a>
+    </div>
+    <div class="araclar-anlatim">
+      {bolumler.map((b) => <article>
+        <img src={gorsel(b.dosya)} alt={b.alt} loading="lazy" decoding="async" />
+        <h3>{b.baslik}</h3>
+        <p>{b.metin}</p>
+        <a class="dugme dugme--ikincil" href={y(b.yol)}>Daha fazla bilgi edinin</a>
+      </article>)}
+    </div>
+  </div>
+</section>
+<style>
+  .araclar-anlatim { display: grid; gap: var(--b-4); }
+  .araclar-anlatim article { min-width: 0; display: flex; flex-direction: column; align-items: start; gap: var(--b-4); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  .araclar-anlatim img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; border-radius: var(--r-control); }
+  .araclar-anlatim h3, .araclar-anlatim p { margin: 0; }
+  .araclar-anlatim a { margin-top: auto; }
+  @media (min-width: 64rem) { .araclar-anlatim { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>

@@ -1,0 +1,34 @@
+---
+// Kaynak: segika.com/sgk-tesvik-programi/, 3 Aralık 2026.
+import { y, gorsel } from '../lib/yol';
+const bolumler = [
+  { baslik: 'Akıllı Algoritma İle SGK Teşvik Hesaplama', metin: 'SGK teşvik programı, işletmenizin maksimum fayda elde etmesi için en iyi algoritmik hesaplamayı yapar. Teşvik programı SGK teşviklerini hesaplar, hızlı sonuçlar sunar.', dosya: 'sgk-tesvik-hesaplama-programi-1000x491-1-800x393.jpg', alt: 'SGK Teşvik Programı', yol: '/program-ozellikleri/sgk-tesvik-hesaplama/' },
+  { baslik: 'Verileri Analiz Edin ve Verilere Dayalı Kararlar Alın', metin: 'SGK teşvik raporları, verilerinizi zahmetsizce yakalamak ve analiz etmek için işlerinizi kolaylaştırır. Hızlı iç görüler için özel olarak hazırlanmış raporlar, dönemsel ve şirket bazlı raporlar oluşturun ve kontrolü elinize alın.', dosya: 'sgk-tesvik-hesaplama-ozeti-1000x983-1-800x786.jpg', alt: 'SGK Teşvik Hesaplama Özeti', yol: '/program-ozellikleri/sgk-tesvik-raporlari/' },
+  { baslik: 'Bordronuzla Bütünleşin, SGK İşlemleriniz Otomatik Tamam', metin: 'SGK teşvik programı, Luca, Logo, Mikro ve Eta gibi yaygın bordro programlarıyla tam entegrasyon sunarken; web API altyapısı sayesinde tüm diğer yazılımlarınıza da bağlanır. Böylece bordro verileriniz doğrudan SGK teşvik programına akar, ek veri girişi derdi ortadan kalkar.', dosya: 'sgk-tesvik-entegrasyon-1000x524-1-800x419.jpg', alt: 'SGK Teşvik Entegrasyon', yol: '/program-ozellikleri/sgk-entegrasyonu/' },
+];
+---
+<section class="bolum" aria-labelledby="tesvik-anlatim-baslik">
+  <div class="kap">
+    <div class="bolum-baslik">
+      <h2 id="tesvik-anlatim-baslik">SGK Teşvik Programı ile Hesaplayın ve Raporlayın</h2>
+      <p>SGK Teşvik Programı, sadece birkaç tıkla dakikalar içinde teşvik hesaplaması yapar ve raporlar.</p>
+      <a class="dugme dugme--ikincil" href={y('/konu/sgk-tesvik-hesaplama/')}>Teşvik yazılarını inceleyin</a>
+    </div>
+    <div class="tesvik-anlatim">
+      {bolumler.map((b) => <article>
+        <img src={gorsel(b.dosya)} alt={b.alt} loading="lazy" decoding="async" />
+        <h3>{b.baslik}</h3>
+        <p>{b.metin}</p>
+        <a class="dugme dugme--ikincil" href={y(b.yol)}>Daha fazla bilgi edinin</a>
+      </article>)}
+    </div>
+  </div>
+</section>
+<style>
+  .tesvik-anlatim { display: grid; gap: var(--b-4); }
+  .tesvik-anlatim article { min-width: 0; display: flex; flex-direction: column; align-items: start; gap: var(--b-4); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  .tesvik-anlatim img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; border-radius: var(--r-control); }
+  .tesvik-anlatim h3, .tesvik-anlatim p { margin: 0; }
+  .tesvik-anlatim a { margin-top: auto; }
+  @media (min-width: 64rem) { .tesvik-anlatim { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>

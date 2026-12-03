@@ -1,0 +1,32 @@
+---
+// Canlı etiket arşivindeki üç kayıt ve sıraları, 3 Aralık 2026.
+import Taban from '../../layouts/Taban.astro';
+import SayfaBasi from '../../components/SayfaBasi.astro';
+import { sayfaSeo } from '../../data/sayfa-seo';
+import { y } from '../../lib/yol';
+const seo = sayfaSeo['/konu/sgk-vizite-sistemi/'];
+const yazilar = [
+  { baslik: 'SGK Sağlık Raporu Otomatik Onaylama', yol: '/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/', ozet: 'SGK sağlık raporlarını manuel olarak onaylamaya gerek kalmadan sağlık raporu otomasyon sistemimiz sayesinde, işletmeler hem zaman kazanıyor hem de insan hatasını minimize ediyor. Üstelik, SMS onay sürecine gerek kalmadan tüm SGK sağlık raporları sistem tarafından otomatik olarak gerçekleştiriliyor.' },
+  { baslik: 'SGK İş Kazası Takibi', yol: '/program-ozellikleri/sgk-is-kazasi-takibi/', ozet: 'Artık iş kazası bildirimleri için ajanda tutmanıza, SGK sistemini manuel olarak takip etmenize gerek yok. Otomatik SGK İş Kazası Takibi ve bilgilendirme altyapımızla, yasal süreçleri zamanında yönetin, işletmenizi güvence altına alın.' },
+  { baslik: 'SGK Sağlık Raporu Takibi', yol: '/program-ozellikleri/sgk-saglik-raporu-takibi/', ozet: 'SGK sağlık raporu takip programı ile tüm sicilleriniz için SGK’dan tek tek girip takip ve işlem yapmanıza gerek bırakmadan personellere ait iş görmezlik raporlarını tek panelden almanızı sağlar.' },
+];
+---
+<Taban baslik="SGK Vizite Sistemi" aciklama={seo.aciklama} seo={seo}>
+  <SayfaBasi baslik="SGK Vizite Sistemi" giris="Sağlık raporu onayı, rapor takibi ve iş kazası takibi hakkında yazılar." etiket="Konu arşivi" yollar={[{ ad: 'SGK Vizite Programı', yol: '/sgk-vizite-programi/' }]} />
+  <section class="bolum bolum--sik" aria-label="SGK Vizite Sistemi yazıları">
+    <div class="kap">
+      <ul class="vizite-arsiv">
+        {yazilar.map((z) => <li><article><h2><a href={y(z.yol)}>{z.baslik}</a></h2><p>{z.ozet}</p><a class="dugme dugme--ikincil" href={y(z.yol)}>Yazıyı okuyun</a></article></li>)}
+      </ul>
+    </div>
+  </section>
+</Taban>
+<style>
+  .vizite-arsiv { display: grid; grid-auto-rows: 1fr; gap: var(--b-4); margin: 0; padding: 0; list-style: none; }
+  .vizite-arsiv article { height: 100%; display: flex; flex-direction: column; align-items: start; gap: var(--b-4); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  .vizite-arsiv h2 { font-size: var(--boy-baslik-3); margin: 0; }
+  .vizite-arsiv h2 a { color: var(--renk-murekkep); text-decoration: none; }
+  .vizite-arsiv p { margin: 0; }
+  .vizite-arsiv .dugme { margin-top: auto; }
+  @media (min-width: 64rem) { .vizite-arsiv { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>

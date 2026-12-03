@@ -14,6 +14,7 @@ import { yururluktekiTesvikler, rehber, danismanlik, hesaplamaYollari, gecmisTes
 import { uyarilar } from '../data/uyarilar';
 import { uygulama } from '../data/site';
 import { y, gorsel, icBaglantilar } from '../lib/yol';
+import { sayfaSeo } from '../data/sayfa-seo';
 
 type Aktarilan = { baslik: string; html: string; gorseller: { dosya: string; alt: string }[] };
 const kayitlar = aktarilan as Record<string, Aktarilan>;
@@ -55,11 +56,17 @@ const baslik = ozellik?.ad ?? dan?.ad ?? (tesvik ? `${tesvik.kod}: ${tesvik.ad}`
 const giris = ozellik?.ozet ?? dan?.ozet;
 const aciklama = (giris ?? `${k.baslik}. Segika SGK işveren bilgisi.`).slice(0, 155);
 const uyari = uyarilar[yol];
-const urunGorselleri = k.gorseller.filter((g) => !/-800\.jpg$|i0\d-800/.test(g.dosya)).slice(0, 4);
+const urunGorselleri = grup?.kod === 'vizite' || grup?.kod === 'tesvik' || grup?.kod === 'araclar'
+  ? k.gorseller
+  : k.gorseller.filter((g) => !/-800\.jpg$|i0\d-800/.test(g.dosya)).slice(0, 4);
 const kardesler = (grup?.ozellikler ?? []).filter((o) => o.yol !== yol);
 const rehberKardes = rehber.flatMap((g) => g.sayfalar).filter((s) => s.yol !== yol).slice(0, 6);
+const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/' ? {
+  'b-2': 'borc-sorgulama', 'b-3': 'emanet-raporu', 'b-4': 'borcu-yoktur',
+  'b-5': 'asgari-ucret-destegi', 'b-6': 'mufredat-karti', 'b-7': 'hatali-tesvik-sorgulama',
+} : undefined;
 ---
-<Taban baslik={baslik} aciklama={aciklama}>
+<Taban baslik={baslik} aciklama={aciklama} seo={sayfaSeo[yol]}>
   <SayfaBasi baslik={baslik} giris={giris} yollar={yollar} etiket={tur === 'ozellik' ? grup?.ad : tur === 'tesvik' ? 'SGK teşviki' : tur === 'rehber' ? 'SGK işveren rehberi' : tur === 'danismanlik' ? 'Danışmanlık' : 'Kurallar'}>
     {ozellik && (
       <>
@@ -71,6 +78,7 @@ const rehberKardes = rehber.flatMap((g) => g.sayfalar).filter((s) => s.yol !== y
       </>
     )}
     {tesvik && <p><span class="rozet rozet--iyi">Segika bu teşviki hesaplar</span></p>}
+    {tesvik && uyari && <p class="kaynak">Kaynak içerik aktarımı. Oran, tutar ve tarihler aşağıdaki doğrulama notuyla birlikte değerlendirilmelidir.</p>}
   </SayfaBasi>
 
   {ozellik?.video && (
@@ -89,7 +97,7 @@ const rehberKardes = rehber.flatMap((g) => g.sayfalar).filter((s) => s.yol !== y
     <section class="bolum bolum--sik" aria-labelledby="ekran-baslik">
       <div class="kap">
         <h2 id="ekran-baslik" class="ust-etiket">Programdan ekranlar</h2>
-        <div class="ekranlar">
+        <div class:list={['ekranlar', { 'ekranlar--tek': urunGorselleri.length === 1 }]}>
           {urunGorselleri.map((g) => (
             <figure class="ekran belir"><img src={gorsel(g.dosya)} alt={g.alt || `${baslik} ekranı`} loading="lazy" decoding="async" /></figure>
           ))}
@@ -130,7 +138,7 @@ const rehberKardes = rehber.flatMap((g) => g.sayfalar).filter((s) => s.yol !== y
             <ul class="tire-liste">{dan.maddeler.map((m) => <li>{m}</li>)}</ul>
           </div>
         )}
-        <article><AkordeonMetin html={html} /></article>
+        <article><AkordeonMetin html={html} capalar={capalar} /></article>
         <p class="kaynak kaynak--alt">Bu metin segika.com sayfasından aktarıldı. Bilgi vermek içindir. Hukuki görüş yerine geçmez.</p>
       </div>
     </div>
@@ -167,6 +175,8 @@ const rehberKardes = rehber.flatMap((g) => g.sayfalar).filter((s) => s.yol !== y
   .video { width: 100%; max-width: 60rem; border-radius: var(--r-control); box-shadow: var(--golge-3); background: var(--renk-gece); aspect-ratio: 16 / 9; }
   .ekranlar { display: grid; gap: var(--b-4); }
   @media (min-width: 48rem) { .ekranlar { grid-template-columns: repeat(2, 1fr); } }
+  .ekranlar--tek { grid-template-columns: 1fr; max-width: 60rem; margin-inline: auto; }
+  .ekranlar > :last-child:nth-child(odd) { grid-column: 1 / -1; width: 100%; max-width: 60rem; justify-self: center; }
   .ekran { margin: 0; padding: var(--b-3); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); box-shadow: var(--golge-2); }
   .ekran img { width: 100%; border-radius: var(--r-control); }
   .metin-duzen { display: grid; gap: var(--b-6); }

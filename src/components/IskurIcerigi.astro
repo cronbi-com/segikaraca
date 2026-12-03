@@ -1,0 +1,42 @@
+---
+// Kaynak: segika.com/iskur-bildirimi-programi/, 3 Aralık 2026.
+import { y, gorsel } from '../lib/yol';
+---
+<section class="bolum" aria-labelledby="iskur-anlatim-baslik">
+  <div class="kap iskur-giris">
+    <div>
+      <h2 id="iskur-anlatim-baslik">İşgücü Raporları Otomatik Gelsin, İŞKUR Süreçleri Kolaylaşsın</h2>
+      <p>SGK verilerini kullanarak İŞKUR işgücü çizelgesi bildirimi yapmak artık dakikalar alıyor. “SGK’dan İŞKUR’a Tek Tuş” avantajıyla manuel yükünüzü hafifletin.</p>
+      <a class="dugme dugme--ikincil" href={y('/konu/iskur-araclari/')}>İŞKUR yazılarını inceleyin</a>
+    </div>
+    <div>
+      <h3>Otomatik İŞKUR bildirimini izleyin</h3>
+      <video controls preload="none" playsinline poster={gorsel('sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1.jpg')} aria-label="İŞKUR Bildirimi Programı tanıtım videosu">
+        <source src={y('/video/segika-otomatik-iskur-is-gucu-cizelgesi-bildirimi.webm')} type="video/webm" />
+        <a href={y('/video/segika-otomatik-iskur-is-gucu-cizelgesi-bildirimi.webm')}>Tanıtım videosunu indirin</a>
+      </video>
+    </div>
+  </div>
+  <div class="kap iskur-ayrintilar">
+    <article>
+      <h3>İşgücü Çizelgesini Kendiniz Değil, İŞKUR Programı Hazırlasın</h3>
+      <p>İŞKUR’a düzenli olarak gönderilmesi gereken işgücü çizelgeleri artık manuel işlem gerektirmiyor. SGK ile tam entegre çalışan yazılımımız sayesinde işe giriş ve işten çıkış bilgileri otomatik olarak analiz edilerek, İŞKUR’un talep ettiği biçimde işgücü çizelgesi kendiliğinden hazırlanıyor.</p>
+      <a class="dugme dugme--ikincil" href={y('/program-ozellikleri/iskur-isgucu-cizelgesi/')}>Daha fazla bilgi edinin</a>
+    </article>
+    <article>
+      <h3>SGK’dan İŞKUR’a Tek Tuş: İşgücü Raporlarını Bildirin</h3>
+      <p>İŞKUR programı, SGK’nın işe giriş–çıkış servislerinden personel hareketlerini alır ve uygun formatta aylık işgücü çizelgesini üretir. Siz sadece onayı verirsiniz. Tüm işyerleri tek panelden yönetilebilir; her işyeri için ayrı ayrı form doldurmaya gerek kalmadan çizelgeler toplu gönderilir.</p>
+      <a class="dugme dugme--ikincil" href={y('/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/')}>Daha fazla bilgi edinin</a>
+    </article>
+  </div>
+</section>
+<style>
+  .iskur-giris, .iskur-ayrintilar { display: grid; gap: var(--b-5); }
+  .iskur-giris > * { min-width: 0; }
+  .iskur-giris video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--r-control); background: var(--renk-gece); }
+  .iskur-ayrintilar { margin-top: var(--b-6); }
+  .iskur-ayrintilar article { display: flex; flex-direction: column; align-items: start; gap: var(--b-4); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  .iskur-ayrintilar h3, .iskur-ayrintilar p { margin: 0; }
+  .iskur-ayrintilar a { margin-top: auto; }
+  @media (min-width: 48rem) { .iskur-giris, .iskur-ayrintilar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>

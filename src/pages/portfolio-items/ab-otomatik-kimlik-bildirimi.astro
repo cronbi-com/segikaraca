@@ -1,0 +1,28 @@
+---
+// Canlı bannerın adresi, metni, çizimi ve İnceleyin hedefi korunur.
+import Taban from '../../layouts/Taban.astro';
+import SayfaBasi from '../../components/SayfaBasi.astro';
+import { sayfaSeo } from '../../data/sayfa-seo';
+import { y, gorsel } from '../../lib/yol';
+const yol = '/portfolio-items/ab-otomatik-kimlik-bildirimi/';
+---
+<Taban baslik="SGK Verileriyle Otomatik Kimlik Bildirimi" aciklama={sayfaSeo[yol].aciklama} seo={sayfaSeo[yol]}>
+  <SayfaBasi baslik="SGK Verileriyle Otomatik Kimlik Bildirimi" etiket="Kimlik bildirimi" yollar={[{ ad: 'Kimlik Bildirimi Programı', yol: '/kimlik-bildirimi-programi/' }]} />
+  <section class="bolum" aria-labelledby="banner-baslik">
+    <div class="kap kimlik-banner">
+      <div>
+        <h2 id="banner-baslik">Zahmetsiz, Hatasız ve Yasal Uyumlu</h2>
+        <p>Kuruluşunuzun bulunduğu bölgeye göre, işe giren ve işten çıkan tüm personelin kimlik bildirimi hem Jandarma hem de Emniyet birimlerine zamanında yapılmalıdır. Kimlik bildirimi programı, SGK verilerini çekerek personel hareketlerinizi izler ve kimlik bildirimlerini otomatik olarak gerçekleştirir.</p>
+        <a class="dugme dugme--ana dugme--buyuk" href={y('/kimlik-bildirimi-programi/')}>İnceleyin</a>
+      </div>
+      <img src={gorsel('kimlik-bildirimi4.svg')} alt="" width="500" height="500" decoding="async" />
+    </div>
+  </section>
+</Taban>
+<style>
+  .kimlik-banner { display: grid; gap: var(--b-6); align-items: center; }
+  .kimlik-banner > * { min-width: 0; }
+  .kimlik-banner p { max-width: 44rem; margin-bottom: var(--b-5); }
+  .kimlik-banner img { display: block; width: 100%; max-width: 30rem; height: auto; justify-self: center; }
+  @media (min-width: 48rem) { .kimlik-banner { grid-template-columns: 1.3fr 1fr; } }
+</style>

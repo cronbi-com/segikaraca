@@ -5,8 +5,9 @@ import Ikon from '../../components/Ikon.astro';
 import CtaBandi from '../../components/CtaBandi.astro';
 import { videolar } from '../../data/icerik';
 import { y, gorsel } from '../../lib/yol';
+import { sayfaSeo } from '../../data/sayfa-seo';
 ---
-<Taban baslik="Tanıtım videoları ve broşür" aciklama="Segika’nın 7 kısa tanıtım videosu ve PDF tanıtım broşürü.">
+<Taban baslik="Tanıtım videoları ve broşür" aciklama="Segika’nın 7 kısa tanıtım videosu ve PDF tanıtım broşürü." seo={sayfaSeo['/program-ozellikleri/tanitim-videolari-ve-brosur/']}>
   <SayfaBasi baslik="Tanıtım videoları ve broşür" giris="Her video bir işi gösterir. Videoya dokunun ve izleyin. Broşürü PDF olarak indirin." etiket="Segika’yı izleyin" yollar={[{ ad: 'Ürünler', yol: '/kategori/program-ozellikleri/' }]}>
     <a class="dugme dugme--ana dugme--buyuk" href={y('/belge/segika-brosur.pdf')} download><Ikon ad="indir" />Broşürü indirin (PDF)</a>
   </SayfaBasi>
@@ -15,7 +16,7 @@ import { y, gorsel } from '../../lib/yol';
       <ul class="vg">
         {videolar.map((v) => (
           <li class="vg__oge belir">
-            <video controls preload="none" playsinline poster={gorsel('sgk-otomasyon-programi-tanitim-videosu-740x416-1.jpg')}>
+            <video controls preload="none" playsinline poster={gorsel(v.kapak)} aria-label={v.ad}>
               <source src={y(`/video/${v.dosya}`)} type="video/webm" />
             </video>
             <h2>{v.ad}</h2>
@@ -28,7 +29,19 @@ import { y, gorsel } from '../../lib/yol';
   <section class="bolum bolum--sik"><div class="kap"><CtaBandi /></div></section>
 </Taban>
 <style>
-  .vg { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-6) var(--b-5); grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
+  .vg { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-6) var(--b-5); grid-template-columns: minmax(0, 1fr); }
+  .vg__oge { min-width: 0; display: flex; flex-direction: column; }
   .vg video { width: 100%; aspect-ratio: 16 / 9; border-radius: var(--r-control); background: var(--renk-gece); box-shadow: var(--golge-2); }
   .vg h2 { font-size: var(--boy-buyuk); margin: var(--b-3) 0 var(--b-1); }
+  .vg .kaynak { margin-top: auto; padding-top: var(--b-2); }
+  @media (min-width: 48rem) {
+    .vg { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .vg__oge { grid-column: span 2; }
+    .vg__oge:last-child:nth-child(odd) { grid-column: 2 / span 2; }
+  }
+  @media (min-width: 64rem) {
+    .vg { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .vg__oge:last-child:nth-child(odd) { grid-column: span 2; }
+    .vg__oge:last-child:nth-child(3n + 1) { grid-column: 3 / span 2; }
+  }
 </style>

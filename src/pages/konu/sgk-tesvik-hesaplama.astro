@@ -1,0 +1,59 @@
+---
+// Canlı etiket arşivindeki altı kayıt ve sıraları, 3 Aralık 2026.
+import Taban from '../../layouts/Taban.astro';
+import SayfaBasi from '../../components/SayfaBasi.astro';
+import { sayfaSeo } from '../../data/sayfa-seo';
+import { y } from '../../lib/yol';
+const seo = sayfaSeo['/konu/sgk-tesvik-hesaplama/'];
+const yazilar = [
+  {
+    "baslik": "Fiyatlandırma",
+    "yol": "/program-ozellikleri/fiyatlandirma/",
+    "ozet": "Şirketinize nasıl fayda sağlayacağımızı öğrenmek ve uygun planı seçmek için bizimle iletişime geçin."
+  },
+  {
+    "baslik": "Sektörler",
+    "yol": "/program-ozellikleri/sektorler/",
+    "ozet": "Tekstil, inşaat, teknoloji, lojistik, turizm, sağlık, eğitim, gıda, üretim, restoran ve kafe, perakende ve tüm sektörler için SGK teşvik hesaplama programı kolay, hızlı ve güvenilir mükellef bir yazılımdır."
+  },
+  {
+    "baslik": "SGK Teşvik Simülasyonu",
+    "yol": "/program-ozellikleri/sgk-tesvik-simulasyonu/",
+    "ozet": "Personel ortalamanızdan sgk teşvik kayıplarınız var mı? Yeni personel alımınızda sgk teşvik kazancınız nedir? Ya da personel çıkartırsanız ne kadar sgk teşvik kaybınız var? Tüm bu soruların cevabını SGK teşvik simülasyonu ile alabilirsiniz ve size planlama yapmanıza yardımcı olur."
+  },
+  {
+    "baslik": "SGK Potansiyel Teşvik Sorgulama",
+    "yol": "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/",
+    "ozet": "SGK potansiyel teşvik sorgulama, personel işe almadan önce hangi teşvikten ne tutarda yararlanabileceğini öğrenebilmenizi sağlar. Böylelikle aday değerlendirmenizi SGK teşvik kazancına göre de yapabilirsiniz."
+  },
+  {
+    "baslik": "SGK Teşvik Raporları",
+    "yol": "/program-ozellikleri/sgk-tesvik-raporlari/",
+    "ozet": "SGK teşvik raporları, verilerinizi zahmetsizce yakalamak ve analiz etmek için işlerinizi kolaylaştırır. Verilere dayalı kararlar almanızı sağlar."
+  },
+  {
+    "baslik": "SGK Teşvik Hesaplama",
+    "yol": "/program-ozellikleri/sgk-tesvik-hesaplama/",
+    "ozet": "SGK Teşvik Hesaplama Programı, sadece birkaç tıkla dakikalar içinde eksiksiz ve hatasız teşvik hesaplaması yapar ve raporlar. Sistem hataları otomatik ortadan kaldırır, her zaman günceldir ve sınırsız sistem desteği sunar."
+  }
+];
+---
+<Taban baslik="SGK Teşvik Hesaplama" aciklama={seo.aciklama} seo={seo}>
+  <SayfaBasi baslik="SGK Teşvik Hesaplama" giris="Teşvik hesaplama, raporlar, simülasyon, sektörler ve fiyatlandırma hakkında yazılar." etiket="Konu arşivi" yollar={[{ ad: 'SGK Teşvik Programı', yol: '/sgk-tesvik-programi/' }]} />
+  <section class="bolum bolum--sik" aria-label="SGK Teşvik Hesaplama yazıları">
+    <div class="kap">
+      <ul class="tesvik-arsiv">
+        {yazilar.map((z) => <li><article><h2><a href={y(z.yol)}>{z.baslik}</a></h2><p>{z.ozet}</p><a class="dugme dugme--ikincil" href={y(z.yol)}>Yazıyı okuyun</a></article></li>)}
+      </ul>
+    </div>
+  </section>
+</Taban>
+<style>
+  .tesvik-arsiv { display: grid; grid-auto-rows: 1fr; gap: var(--b-4); margin: 0; padding: 0; list-style: none; }
+  .tesvik-arsiv article { height: 100%; display: flex; flex-direction: column; align-items: start; gap: var(--b-4); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  .tesvik-arsiv h2 { font-size: var(--boy-baslik-3); margin: 0; }
+  .tesvik-arsiv h2 a { color: var(--renk-murekkep); text-decoration: none; }
+  .tesvik-arsiv p { margin: 0; }
+  .tesvik-arsiv .dugme { margin-top: auto; }
+  @media (min-width: 64rem) { .tesvik-arsiv { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>

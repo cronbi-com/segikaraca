@@ -8,6 +8,12 @@ export const uyarilar: Record<string, string> = {
   '/sgk-isveren-rehberi/is-yeri-denetim-sekilleri/': 'Denetimi engelleme cezası sayfalar arasında farklı yazar: 5, 10 ve 15 asgari ücret. Segika uzmanı bu farkı doğruluyor.',
   '/sgk-isveren-rehberi/sgk-idari-para-cezalari/': 'Ceza tutarları asgari ücretin katı olarak yazar. Hangi yılın asgari ücretinin esas alındığı yazmaz. Denetimi engelleme cezası başka sayfalarda farklı yazar.',
   '/sgk-isveren-rehberi/is-yerini-bildirme-yukumlulugu/': 'Sicil numarasının ilk hanesi için geçici ve mevsimlik işyerine iki farklı kod yazar: 3 ve 4. Segika uzmanı bu farkı doğruluyor.',
-  '/sgk-tesvikleri/6111-sgk-tesvik/': 'Bu sayfaya göre teşvik 01.03.2011 ile 31.12.2020 arasında işe alınanlar içindir. Teşvik hesaplama sayfası 06111 kodunu yürürlükte sayar. Segika uzmanı güncel durumu doğruluyor.',
-  '/sgk-tesvikleri/5746-sgk-tesvik/': 'Bu sayfaya göre destek 31.12.2023 tarihine kadardır. Teşvik hesaplama sayfası 05746 kodunu yürürlükte sayar. Segika uzmanı güncel durumu doğruluyor.',
+  // Teşvik metinlerinin aktarım kontrolü: 3 Aralık 2026. Mevzuat güncellemesi değildir.
+  '/sgk-tesvikleri/14857-sgk-tesvik/': 'Kaynak tablolardaki prim oranlarının ve SPEK hesaplarının dönemi belirtilmiyor. Güncel oranlar ve yararlanma koşulları doğrulanmalıdır.',
+  '/sgk-tesvikleri/2828-sgk-tesvik/': 'Kaynak tabloda 959,40 TL tutarında, yılı belirtilmeyen bir örnek bulunuyor. Bu örnek güncel tutar olarak kullanılmamalıdır. Oranlar ve yararlanma koşulları ayrıca doğrulanmalıdır.',
+  '/sgk-tesvikleri/3294-sgk-tesvik/': 'Metin eski segika.com içeriğinden aktarılmıştır. Kaynakta yazan yararlanma koşullarının, destek süresinin ve kurum bilgilerinin güncelliği ayrıca doğrulanmalıdır.',
+  '/sgk-tesvikleri/5510-sgk-tesvik/': 'Kaynak metindeki 5 puan ifadesi ve prim tabloları eski içeriğe aittir. Güncel indirim oranı, sektör kapsamı ve yararlanma koşulları ayrıca doğrulanmalıdır.',
+  '/sgk-tesvikleri/6111-sgk-tesvik/': 'Kaynak metin 01.03.2011 ile 31.12.2020 arasında işe alınanları anlatıyor. Kaynağın teşvik hesaplama sayfası ise 06111 kodunu yürürlükte sayıyor. Tarih aralığının ve yararlanma koşullarının güncelliği doğrulanmalıdır.',
+  '/sgk-tesvikleri/5746-sgk-tesvik/': 'Kaynak metinde destek için 31.12.2023 tarihi yazıyor. Kaynağın teşvik hesaplama sayfası ise 05746 kodunu yürürlükte sayıyor. Güncel süre, kapsam ve prim oranları doğrulanmalıdır.',
+  '/sgk-tesvikleri/6322-sgk-tesvik/': 'Kaynak metindeki bölge, yatırım belgesi, prim oranı ve süre bilgileri güncel mevzuat açısından doğrulanmalıdır. Bu aktarım yatırımınızın teşvik kapsamına alındığı anlamına gelmez.',
 };
