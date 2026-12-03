@@ -4,21 +4,21 @@
 // Sunucu bütün bölümleri açık üretir. JavaScript yoksa metin okunur.
 // JavaScript bölümleri kapatır. Kapalı metin hidden="until-found" ile gizlenir.
 // Böylece sayfa içi arama ve arama motoru metni bulur. Eski #b-N adresleri ilgili bölümü açar.
-interface Props { html: string }
-const { html } = Astro.props;
+interface Props { html: string; capalar?: Record<string, string> }
+const { html, capalar = {} } = Astro.props;
 
 const parcalar = html.split(/<h2[^>]*>/);
 const giris = parcalar.shift() ?? '';
 const bolumler = parcalar.map((p, i) => {
   const [baslik, ...govde] = p.split('</h2>');
-  return { id: `b-${i + 1}`, baslik: baslik.replace(/<[^>]+>/g, '').trim(), govde: govde.join('</h2>') };
+  return { id: `b-${i + 1}`, capa: capalar[`b-${i + 1}`], baslik: baslik.replace(/<[^>]+>/g, '').trim(), govde: govde.join('</h2>') };
 });
 ---
 <div class="ak-kap" data-akordeon>
   {giris.trim() && <div class="yazi ak-giris" set:html={giris} />}
   {bolumler.map((b) => (
     <section class="ak" id={b.id}>
-      <h2 class="ak__baslik">
+      <h2 class="ak__baslik" id={b.capa}>
         <button type="button" class="ak__dugme" id={`${b.id}-dugme`} aria-expanded="true" aria-controls={`${b.id}-icerik`}>
           <span>{b.baslik}</span><span class="ak__isaret" aria-hidden="true"></span>
         </button>
@@ -45,8 +45,9 @@ const bolumler = parcalar.map((p, i) => {
   .ak__govde[data-kapaniyor], .ak__govde[hidden] { grid-template-rows: 0fr; }
   .ak__govde[hidden='until-found'] { display: grid; }
   .ak__ic { min-height: 0; overflow: hidden; }
-  .ak__ic > .yazi { padding: 0 var(--b-4) var(--b-4); }
-  .ak__ic > .yazi > :first-child { margin-top: 0; }
+  .ak__ic > .yazi { padding: var(--b-4); }
+  .ak__ic > .yazi > :global(:first-child) { margin-top: 0; }
+  .ak__ic > .yazi > :global(:last-child) { margin-bottom: 0; }
 </style>
 
 <script>
@@ -79,7 +80,9 @@ const bolumler = parcalar.map((p, i) => {
     });
 
     const adrestenAc = (kaydir: boolean) => {
-      const hedef = location.hash ? kok.querySelector<HTMLElement>(`.ak#${CSS.escape(location.hash.slice(1))}`) : null;
+      const kimlik = CSS.escape(location.hash.slice(1));
+      const hedef = location.hash ? (kok.querySelector<HTMLElement>(`.ak#${kimlik}`)
+        ?? kok.querySelector<HTMLElement>(`.ak__baslik#${kimlik}`)?.closest<HTMLElement>('.ak')) : null;
       if (!hedef) return false;
       ac(hedef);
       if (kaydir) requestAnimationFrame(() => hedef.scrollIntoView({ block: 'start' }));

@@ -4,8 +4,10 @@ import UstMenu from '../components/UstMenu.astro';
 import AltBilgi from '../components/AltBilgi.astro';
 import WhatsappDugmesi from '../components/WhatsappDugmesi.astro';
 import { y } from '../lib/yol';
+import type { SayfaSeo } from '../data/sayfa-seo';
 
 interface Props {
+  seo?: SayfaSeo;
   baslik: string;
   aciklama: string;
   dizine?: boolean;
@@ -13,8 +15,10 @@ interface Props {
   ogTur?: 'website' | 'article';
   ogGorsel?: string; // site içi yol, örnek /segikaraca/gorsel/stok/isg-1.jpg
 }
-const { baslik, aciklama, dizine = true, sade = false, ogTur = 'website', ogGorsel } = Astro.props;
-const tamBaslik = baslik.includes('Segika') ? baslik : `${baslik} | Segika`;
+const { baslik, aciklama, dizine = true, sade = false, ogTur = 'website', ogGorsel, seo } = Astro.props;
+const tamBaslik = seo?.baslik ?? (baslik.includes('Segika') ? baslik : `${baslik} | Segika`);
+const metaAciklama = seo?.aciklama ?? aciklama;
+const paylasimGorseli = seo ? y(seo.gorsel) : ogGorsel;
 const kanonik = new URL(Astro.url.pathname, Astro.site);
 ---
 <!doctype html>
@@ -23,14 +27,27 @@ const kanonik = new URL(Astro.url.pathname, Astro.site);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{tamBaslik}</title>
-    <meta name="description" content={aciklama} />
+    <meta name="description" content={metaAciklama} />
     <link rel="canonical" href={kanonik} />
     {!dizine && <meta name="robots" content="noindex" />}
-    <meta property="og:type" content={ogTur} />
-    {ogGorsel && <meta property="og:image" content={new URL(ogGorsel, Astro.site)} />}
+    {dizine && seo && <meta name="robots" content={seo.robots} />}
+    <meta property="og:type" content={seo?.tur ?? ogTur} />
+    {paylasimGorseli && <meta property="og:image" content={new URL(paylasimGorseli, Astro.site)} />}
+    {seo && <>
+      <meta property="og:image:alt" content={seo.gorselAlt} />
+      <meta property="og:image:width" content={String(seo.gorselGenislik)} />
+      <meta property="og:image:height" content={String(seo.gorselYukseklik)} />
+      <meta property="og:image:type" content={seo.gorselTur} />
+      <meta property="og:site_name" content="SGK Otomasyon Yazılımı" />
+      <meta name="twitter:card" content="summary" />
+      <meta name="twitter:title" content={tamBaslik} />
+      <meta name="twitter:description" content={metaAciklama} />
+      <meta name="twitter:image" content={new URL(paylasimGorseli!, Astro.site)} />
+      <meta name="twitter:image:alt" content={seo.gorselAlt} />
+    </>}
     <meta property="og:locale" content="tr_TR" />
     <meta property="og:title" content={tamBaslik} />
-    <meta property="og:description" content={aciklama} />
+    <meta property="og:description" content={metaAciklama} />
     <meta property="og:url" content={kanonik} />
     <meta name="theme-color" content="#10272a" />
     <link rel="icon" href={y('/favicon.svg')} type="image/svg+xml" />
