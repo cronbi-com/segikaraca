@@ -1,0 +1,73 @@
+---
+import Taban from '../layouts/Taban.astro';
+import { y } from '../lib/yol';
+---
+
+<Taban baslik="Site haritası" aciklama="Segika’nın programlarını, hizmetlerini ve bilgi kaynaklarını keşfedin.">
+  <div class="kap harita">
+    <div class="harita-baslik">
+      <h1>Site haritası</h1>
+      <a href={y('/sitemap.xml')}>XML site haritası</a>
+    </div>
+    <div id="harita-bolumleri">
+      <ul>
+        <li><a href={y('/blog/tum-yazilar/')}>Tüm blog yazıları</a></li>
+        <li><a href={y('/wiki/tum-maddeler/')}>Tüm wiki maddeleri</a></li>
+      </ul>
+    </div>
+  </div>
+</Taban>
+
+<style>
+  .harita {
+    padding-block: clamp(2.5rem, 6vw, 5rem);
+  }
+  .harita-baslik {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem 1.5rem;
+    margin-block-end: 1.5rem;
+  }
+  .harita h1 {
+    margin: 0;
+  }
+  .harita a {
+    color: var(--renk-yesil-koyu);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+  #harita-bolumleri :global(nav) {
+    display: flex;
+    gap: 0.5rem 1.5rem;
+    flex-wrap: wrap;
+    padding: 1rem;
+    background: var(--renk-yuzey-2);
+    border-radius: var(--r-panel);
+  }
+  #harita-bolumleri :global(section) {
+    padding-block: 1.75rem;
+    scroll-margin-block-start: 8rem;
+  }
+  #harita-bolumleri :global(h2) {
+    margin-block-end: 0.75rem;
+    font-size: var(--boy-baslik-3);
+  }
+  #harita-bolumleri :global(ul) {
+    columns: 20rem;
+    column-gap: 2rem;
+    margin: 0;
+    padding-inline-start: 1.2rem;
+  }
+  #harita-bolumleri :global(li) {
+    break-inside: avoid;
+    padding-block: 0.25rem;
+  }
+  #harita-bolumleri :global(a) {
+    color: var(--renk-yesil-koyu);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+    overflow-wrap: anywhere;
+  }
+</style>

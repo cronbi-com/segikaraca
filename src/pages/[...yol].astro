@@ -74,7 +74,7 @@ const yollar = tur === 'ozellik' && grup ? [{ ad: grup.ad, yol: grup.yol }]
   : tur === 'tesvik' ? [{ ad: 'SGK teşvikleri', yol: '/kategori/sgk-tesvikleri/' }]
   : tur === 'rehber' ? [{ ad: 'SGK işveren rehberi', yol: '/kategori/sgk-isveren-rehberi/' }] : [];
 
-const baslik = canli?.baslik || (ozellik?.ad ?? dan?.ad ?? (tesvik ? `${tesvik.kod}: ${tesvik.ad}` : k.baslik));
+const baslik = canli?.baslik || ((tur === 'ozellik' || tur === 'tesvik') ? `${k.baslik.replace(/İşkur/g, 'İŞKUR')}.` : k.baslik);
 const giris = canli ? canli.giris : ozellik?.ozet ?? dan?.ozet ?? rehberBilgisi?.ozet;
 const aciklama = (giris ?? `${k.baslik}. Segika SGK işveren bilgisi.`).slice(0, 155);
 const uyari = uyarilar[yol];

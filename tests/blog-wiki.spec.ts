@@ -80,6 +80,43 @@ test('wiki listesi baş harfe göre süzülür', async ({ page }) => {
   for (const k of (await kartlar.all()).slice(0, 10)) await expect(k).toHaveAttribute('data-harf', 'K');
 });
 
+const tasinanWikiMaddeleri = [
+  { eski: 'alt-isveren', rehber: 'alt-isverenle-calismak', terim: 'Alt işveren', ilgili: 'asil-isveren' },
+  { eski: 'is-kazasi', rehber: 'is-kazasi-ve-meslek-hastaligi', terim: 'İş kazası', ilgili: 'gecici-is-goremezlik-odenegi' },
+];
+
+for (const { eski, rehber, terim, ilgili } of tasinanWikiMaddeleri) {
+  test(`eski ${terim} adresi rehbere, wiki bağlantıları tanıma gider`, async ({ page, request, baseURL }) => {
+    const eskiAdres = `wiki/${eski}/`;
+    const yeniAdres = `wiki/${eski}-nedir/`;
+    const rehberAdresi = `sgk-isveren-rehberi/${rehber}/`;
+    const rehberYolu = new URL(rehberAdresi, baseURL).pathname;
+    const yeniYol = new URL(yeniAdres, baseURL).pathname;
+    const site = process.env.SITE_URL ?? 'https://cronbi-com.github.io';
+
+    const yanit = await request.get(eskiAdres);
+    expect(yanit.ok()).toBeTruthy();
+    const html = await yanit.text();
+    expect(html).toContain(`href="${new URL(rehberYolu, site).href}"`);
+    expect(html).toContain('name="robots" content="noindex"');
+    expect(html).toContain(`http-equiv="refresh" content="0; url=${rehberYolu}"`);
+    await page.goto(eskiAdres);
+    await expect(page).toHaveURL(new URL(rehberAdresi, baseURL).href);
+    await expect(page.locator('h1')).toBeVisible();
+
+    for (const liste of ['wiki/tum-maddeler/', 'wiki/kategori/sgk-terimleri/']) {
+      await page.goto(`${liste}?q=${encodeURIComponent(terim)}`);
+      await expect(page.locator(`.lf__kart a[href="${yeniYol}"]`)).toBeVisible();
+      await expect(page.locator(`.lf__kart a[href="${new URL(eskiAdres, baseURL).pathname}"]`)).toHaveCount(0);
+    }
+
+    await page.goto(`wiki/${ilgili}/`);
+    await page.locator(`[aria-labelledby="ilgili-madde"] a[href="${yeniYol}"]`).click();
+    await expect(page.locator('h1')).toHaveText(terim);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', new URL(yeniYol, site).href);
+  });
+}
+
 test('site haritası blog ve wiki sayfalarını içerir', async ({ request }) => {
   const yanit = await request.get('sitemap.xml');
   expect(yanit.ok()).toBeTruthy();

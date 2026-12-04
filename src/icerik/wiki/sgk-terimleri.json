@@ -570,7 +570,7 @@
     "ilgili": [
       "istirahat-raporu",
       "vizite",
-      "is-kazasi",
+      "is-kazasi-nedir",
       "mahsup"
     ],
     "kaynaklar": [
@@ -591,7 +591,7 @@
     ]
   },
   {
-    "slug": "is-kazasi",
+    "slug": "is-kazasi-nedir",
     "terim": "İş kazası",
     "kisa": "İş kazası, çalışanın işyerinde ya da işi nedeniyle başına gelen olaydır. Bu olay çalışanı bedenen ya da ruhen engelli hâle getirir.",
     "bolumler": [
@@ -959,7 +959,7 @@
     ]
   },
   {
-    "slug": "alt-isveren",
+    "slug": "alt-isveren-nedir",
     "terim": "Alt işveren",
     "kisa": "Alt işveren, bir işverenin işyerindeki işin bir bölümünü alan kişidir. Bu işte kendi çalışanlarını çalıştırır.",
     "bolumler": [
@@ -1050,7 +1050,7 @@
       }
     ],
     "ilgili": [
-      "alt-isveren",
+      "alt-isveren-nedir",
       "isveren-vekili"
     ],
     "kaynaklar": [

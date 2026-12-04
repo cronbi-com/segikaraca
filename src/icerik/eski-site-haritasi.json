@@ -1,0 +1,392 @@
+{
+  "/": {
+    "harita": "sitemap-misc",
+    "lastmod": "2026-02-08T08:02:03+00:00",
+    "changefreq": "daily",
+    "priority": "1.0"
+  },
+  "/blog/": {
+    "harita": "page-sitemap",
+    "lastmod": "2025-08-18T07:32:03+00:00",
+    "changefreq": "weekly",
+    "priority": "0.6"
+  },
+  "/cerez-politikasi-ab/": {
+    "harita": "page-sitemap",
+    "lastmod": "2026-01-12T07:40:45+00:00",
+    "changefreq": "weekly",
+    "priority": "0.6"
+  },
+  "/danismanlik-hizmetleri/": {
+    "harita": "page-sitemap",
+    "lastmod": "2025-08-09T20:50:30+00:00",
+    "changefreq": "weekly",
+    "priority": "0.6"
+  },
+  "/danismanlik/insan-kaynaklari-yonetimi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:19:06+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/danismanlik/is-ve-sosyal-guvenlik-hukuku-danismanligi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:18:19+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/danismanlik/personel-bulma-ve-ise-alim/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:19:30+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/duyurular/": {
+    "harita": "page-sitemap",
+    "lastmod": "2025-08-25T05:31:12+00:00",
+    "changefreq": "weekly",
+    "priority": "0.6"
+  },
+  "/gizlilik/": {
+    "harita": "page-sitemap",
+    "lastmod": "2025-08-18T07:55:30+00:00",
+    "changefreq": "weekly",
+    "priority": "0.6"
+  },
+  "/hakkimizda/": {
+    "harita": "page-sitemap",
+    "lastmod": "2025-08-05T21:01:46+00:00",
+    "changefreq": "weekly",
+    "priority": "0.6"
+  },
+  "/iletisim/": {
+    "harita": "page-sitemap",
+    "lastmod": "2026-11-06T07:55:47+00:00",
+    "changefreq": "weekly",
+    "priority": "0.6"
+  },
+  "/iskur-bildirimi-programi/": {
+    "harita": "page-sitemap",
+    "lastmod": "2026-02-07T21:41:03+00:00",
+    "changefreq": "weekly",
+    "priority": "0.6"
+  },
+  "/kimlik-bildirimi-programi/": {
+    "harita": "page-sitemap",
+    "lastmod": "2026-02-07T21:42:06+00:00",
+    "changefreq": "weekly",
+    "priority": "0.6"
+  },
+  "/kurallar/cerez-ayarlari/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-12-31T07:54:26+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/kurallar/gizlilik-politikasi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-12-31T07:52:24+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/kurallar/kullanim-kosullari/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-12-31T07:50:34+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/calisan-maas-hesaplama/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-06T10:21:28+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/calisan-tazminat-hesaplama/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:25:23+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/deneme-ve-is-guvencesi-takibi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2026-02-07T21:45:25+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/fiyatlandirma/": {
+    "harita": "post-sitemap",
+    "lastmod": "2026-02-05T15:30:12+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/insan-kaynaklari-raporlari/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-06T10:19:31+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/iskur-isgucu-cizelgesi-otomatik-bildirimi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:28:16+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/iskur-isgucu-cizelgesi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:28:37+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/myk-analizi-ve-takibi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2026-02-13T16:21:11+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/otomatik-kimlik-bildirimi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:27:11+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sektorler/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-06T10:17:49+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sgk-entegrasyonu/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:22:19+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sgk-hizmet-listesi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:29:48+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sgk-is-kazasi-takibi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-10-13T07:21:08+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sgk-ise-giris-cikis-listesi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:29:25+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sgk-potansiyel-tesvik-sorgulama/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:32:01+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-28T10:28:44+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sgk-saglik-raporu-takibi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:31:18+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sgk-tahakkuk-raporu/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:30:17+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sgk-tesvik-hesaplama/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-07T06:36:05+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sgk-tesvik-raporlari/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-06T11:09:34+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sgk-tesvik-simulasyonu/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:31:40+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-13T15:29:02+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/program-ozellikleri/tanitim-videolari-ve-brosur/": {
+    "harita": "post-sitemap",
+    "lastmod": "2026-02-13T16:25:04+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-araclari-ve-raporlar/": {
+    "harita": "page-sitemap",
+    "lastmod": "2025-08-09T07:32:04+00:00",
+    "changefreq": "weekly",
+    "priority": "0.6"
+  },
+  "/sgk-isveren-rehberi/alt-isverenle-calismak/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T19:15:11+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/gecici-is-devri/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T19:13:19+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/hastalik-ve-gecici-is-goremezlik/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T18:54:42+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/is-kazasi-ve-meslek-hastaligi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T17:52:05+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/is-yeri-denetim-nedenleri/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T19:36:52+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/is-yeri-denetim-sekilleri/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T19:42:53+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/is-yeri-denetim-sonuclarina-itiraz/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T19:49:42+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/is-yeri-denetimi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T19:30:27+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/is-yerini-bildirme-yukumlulugu/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T17:43:33+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/sgk-idari-para-cezalari/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T20:08:26+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/sgk-kontrol-listesi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T20:28:49+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/sgk-rehberi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T19:20:57+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/sigorta-primleri-odeme-yukumlulugu/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T17:44:35+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/sigortalinin-isten-ayrilmasi/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T19:02:17+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-isveren-rehberi/sigortaliyi-bildirme-yukumlulugu/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-03T17:42:45+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-tesvik-programi/": {
+    "harita": "page-sitemap",
+    "lastmod": "2025-08-09T19:28:17+00:00",
+    "changefreq": "weekly",
+    "priority": "0.6"
+  },
+  "/sgk-tesvikleri/14857-sgk-tesvik/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-04T10:50:59+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-tesvikleri/2828-sgk-tesvik/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-04T10:40:08+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-tesvikleri/3294-sgk-tesvik/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-04T10:56:41+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-tesvikleri/5510-sgk-tesvik/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-04T11:27:48+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-tesvikleri/5746-sgk-tesvik/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-04T11:05:07+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-tesvikleri/6111-sgk-tesvik/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-04T10:48:34+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-tesvikleri/6322-sgk-tesvik/": {
+    "harita": "post-sitemap",
+    "lastmod": "2025-08-04T11:15:26+00:00",
+    "changefreq": "monthly",
+    "priority": "0.2"
+  },
+  "/sgk-vizite-programi/": {
+    "harita": "page-sitemap",
+    "lastmod": "2026-02-07T21:43:18+00:00",
+    "changefreq": "weekly",
+    "priority": "0.6"
+  },
+  "/sitemap.html": {
+    "harita": "sitemap-misc",
+    "lastmod": "2026-11-06T07:55:47+00:00",
+    "changefreq": "monthly",
+    "priority": "0.5"
+  }
+}

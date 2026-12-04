@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import seo from '../src/icerik/gecis-seo.json' with { type: 'json' };
-import { gecisSeo } from '../src/lib/gecis';
+import { gecisRobots, gecisSeo } from '../src/lib/gecis';
 import { konuArsivleri } from '../src/data/konu-arsivleri';
 import canli from '../src/icerik/canli-icerik.json' with { type: 'json' };
 import arsivler from '../src/icerik/gecis-arsiv.json' with { type: 'json' };
@@ -19,12 +19,13 @@ const konuYollari = [
   '/konu/sgk-yardimci-araclar/',
 ] as const;
 
-test('Ahmet’in 46 adresi ve ek bağlantı hedefleri gerçek HTML ve tek canonical sunar', async ({ request, page, baseURL }, info) => {
+test('91 ortak adres tek canonical ve doğrulanmış SEO etiketleri sunar', async ({ request, page, baseURL }, info) => {
   test.skip(info.project.name !== 'chromium-masaustu', 'HTTP ve SEO çıktısı tarayıcı projesinden bağımsızdır.');
   const taban = new URL(baseURL!).pathname.replace(/\/$/, '');
   const ahmetYollari = Object.keys(canli);
   expect(ahmetYollari).toHaveLength(46);
-  expect(Object.keys(seo).sort()).toEqual([...ahmetYollari, kimlikBannerYolu, saglikBannerYolu, ...konuYollari].sort());
+  expect(Object.keys(seo)).toHaveLength(91);
+  expect(Object.keys(seo)).toEqual(expect.arrayContaining([...ahmetYollari, kimlikBannerYolu, saglikBannerYolu, ...konuYollari]));
   const gorseller = new Set<string>();
   for (const yol of Object.keys(seo)) {
     const meta = gecisSeo[yol]!;
@@ -52,7 +53,19 @@ test('Ahmet’in 46 adresi ve ek bağlantı hedefleri gerçek HTML ve tek canoni
         twitterTitle: degerler('meta[name="twitter:title"]', 'content'),
         twitterDescription: degerler('meta[name="twitter:description"]', 'content'),
         twitterImage: degerler('meta[name="twitter:image"]', 'content'),
-        schema: [...doc.querySelectorAll('script[type="application/ld+json"]')]
+        ogImageSecure: degerler('meta[property="og:image:secure_url"]', 'content'),
+        ogImageWidth: degerler('meta[property="og:image:width"]', 'content'),
+        ogImageHeight: degerler('meta[property="og:image:height"]', 'content'),
+        ogImageType: degerler('meta[property="og:image:type"]', 'content'),
+        updated: degerler('meta[property="og:updated_time"]', 'content'),
+        modified: degerler('meta[property="article:modified_time"]', 'content'),
+        published: degerler('meta[property="article:published_time"]', 'content'),
+        section: degerler('meta[property="article:section"]', 'content'),
+        tags: degerler('meta[property="article:tag"]', 'content'),
+        author: degerler('meta[name="author"]', 'content'),
+        previous: degerler('head link[rel="prev"]', 'href'),
+        next: degerler('head link[rel="next"]', 'href'),
+        schema: [...doc.querySelectorAll('head script[type="application/ld+json"]')]
           .map((el) => JSON.parse(el.textContent || '{}')),
         refresh: doc.querySelector('meta[http-equiv="refresh"]') !== null,
         h1: [...doc.querySelectorAll('main h1')].map((el) => el.textContent?.trim()),
@@ -70,7 +83,7 @@ test('Ahmet’in 46 adresi ve ek bağlantı hedefleri gerçek HTML ve tek canoni
     if (canliBaslik) expect(baslik.h1[0], yol).toBe(canliBaslik);
     expect(baslik.govde, yol).toBeGreaterThan(40);
     expect(baslik.title, yol).toEqual([meta.title]);
-    expect(baslik.robots, yol).toEqual([meta.robots]);
+    expect(baslik.robots, yol).toEqual([gecisRobots]);
     expect(baslik.canonical, yol).toEqual([siteUrl]);
     expect(baslik.ogUrl, yol).toEqual([siteUrl]);
     expect(baslik.description, yol).toHaveLength(1);
@@ -78,21 +91,64 @@ test('Ahmet’in 46 adresi ve ek bağlantı hedefleri gerçek HTML ve tek canoni
     if (meta.description) expect(baslik.description, yol).toEqual([meta.description]);
     expect(baslik.ogTitle, yol).toEqual([meta.ogTitle || meta.title]);
     expect(baslik.ogType, yol).toEqual([meta.ogType]);
-    expect(baslik.ogDescription, yol).toEqual([meta.ogDescription || baslik.description[0]]);
-    expect(baslik.ogImage, yol).toEqual([new URL(taban + meta.ogImage, site).href]);
-    expect(baslik.twitterCard, yol).toEqual([meta.twitterCard]);
-    expect(baslik.twitterTitle, yol).toEqual(meta.twitterTitle ? [meta.twitterTitle] : []);
-    expect(baslik.twitterDescription, yol).toEqual(meta.twitterDescription ? [meta.twitterDescription] : []);
-    expect(baslik.twitterImage, yol).toEqual(meta.twitterImage ? [new URL(taban + meta.twitterImage, site).href] : []);
-    if ('schema' in meta) expect(baslik.schema, yol).toContainEqual(expect.objectContaining({ '@type': meta.schema, url: siteUrl }));
+    expect(baslik.ogDescription, yol).toEqual([meta.description]);
+    const siteYolu = (yol: string) => new URL(taban + yol, site).href;
+    expect(baslik.ogImage, yol).toEqual([siteYolu(meta.ogImage)]);
+    expect(baslik.ogImageSecure, yol).toEqual(meta.ogImageSecure ? [siteYolu(meta.ogImage)] : []);
+    expect(baslik.ogImageWidth, yol).toEqual([String(meta.ogImageWidth)]);
+    expect(baslik.ogImageHeight, yol).toEqual([String(meta.ogImageHeight)]);
+    expect(baslik.ogImageType, yol).toEqual([meta.ogImageType]);
+    expect(baslik.twitterCard, yol).toEqual(['summary']);
+    expect(baslik.twitterTitle, yol).toEqual([baslik.ogTitle[0]]);
+    expect(baslik.twitterDescription, yol).toEqual([meta.description]);
+    expect(baslik.twitterImage, yol).toEqual([siteYolu(meta.ogImage)]);
+    expect(baslik.updated, yol).toEqual(meta.ogUpdatedTime ? [meta.ogUpdatedTime] : []);
+    expect(baslik.modified, yol).toEqual(meta.articleModifiedTime ? [meta.articleModifiedTime] : []);
+    expect(baslik.published, yol).toEqual(meta.articlePublishedTime ? [meta.articlePublishedTime] : []);
+    expect(baslik.section, yol).toEqual(meta.articleSection ? [meta.articleSection] : []);
+    expect(baslik.tags, yol).toEqual(meta.articleTags ?? []);
+    expect(baslik.author, yol).toEqual(meta.author ? [meta.author] : []);
+    expect(baslik.previous, yol).toEqual(meta.previous ? [siteYolu(meta.previous)] : []);
+    expect(baslik.next, yol).toEqual(meta.next ? [siteYolu(meta.next)] : []);
+    if (meta.schema) {
+      expect(baslik.schema, yol).toHaveLength(1);
+      expect(baslik.schema[0]['@graph'], yol).toEqual(expect.arrayContaining([
+        expect.objectContaining({ '@type': 'Organization', url: siteYolu('/') }),
+        expect.objectContaining({ '@type': 'WebSite', url: siteYolu('/') }),
+        expect.objectContaining({ '@type': meta.schema, url: siteUrl }),
+      ]));
+      if (meta.schemaProfile) {
+        const sayfa = baslik.schema[0]['@graph'].find((oge: { '@type': string }) => oge['@type'] === 'ProfilePage');
+        expect(sayfa.mainEntity, yol).toEqual({ '@type': 'Person', name: meta.schemaProfile, url: siteUrl });
+      }
+    } else {
+      expect(baslik.schema, yol).toHaveLength(0);
+    }
     gorseller.add(meta.ogImage);
-    if (meta.twitterImage) gorseller.add(meta.twitterImage);
   }
   for (const gorsel of gorseller) {
     const yanit = await request.get(taban + gorsel, { maxRedirects: 0 });
     expect(yanit.status(), gorsel).toBe(200);
     expect(yanit.headers()['content-type'], gorsel).toMatch(/^image\//);
   }
+});
+
+test('yeni blog ve wiki sayfaları kendi paylaşım görsellerini, kampanya noindex kararını korur', async ({ page, baseURL }) => {
+  const taban = new URL(baseURL!).pathname.replace(/\/$/, '');
+  for (const yol of ['blog/bordro-fazla-mesai-nasil-hesaplanir/', 'wiki/4a-sigortaliligi/']) {
+    await page.goto(yol);
+    const siteUrl = new URL(`${taban}/${yol}`, site).href;
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', siteUrl);
+    await expect(page.locator('meta[property="og:type"]')).toHaveAttribute('content', 'article');
+    await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute('content', 'summary_large_image');
+    const gorsel = await page.locator('meta[property="og:image"]').getAttribute('content');
+    expect(gorsel?.startsWith(new URL(`${taban}/gorsel/stok/`, site).href)).toBe(true);
+    await expect(page.locator('meta[name="twitter:image"]')).toHaveAttribute('content', gorsel!);
+    await expect(page.locator('meta[name="robots"]')).toHaveCount(0);
+  }
+  await page.goto('kampanya/tesvik/');
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
+  await expect(page.locator('head script[type="application/ld+json"]')).toHaveCount(0);
 });
 
 test('duyuru sayfalaması ve arşiv üyeleri kaynak sırasını korur', async ({ page }) => {
