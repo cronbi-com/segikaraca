@@ -5,9 +5,11 @@ import SiteIkonlari from '../components/SiteIkonlari.astro';
 import AltBilgi from '../components/AltBilgi.astro';
 import WhatsappDugmesi from '../components/WhatsappDugmesi.astro';
 import { y } from '../lib/yol';
+import type { SayfaSeo } from '../data/sayfa-seo';
 import { gecisSeo } from '../lib/gecis';
 
 interface Props {
+  seo?: SayfaSeo;
   baslik: string;
   aciklama: string;
   dizine?: boolean;
@@ -56,6 +58,7 @@ const sema = seo?.schema ? {
     {seo?.twitterTitle && <meta name="twitter:title" content={seo.twitterTitle} />}
     {seo?.twitterDescription && <meta name="twitter:description" content={seo.twitterDescription} />}
     {seo?.twitterImage && <meta name="twitter:image" content={new URL(y(seo.twitterImage), Astro.site)} />}
+    {seo?.twitterImage && seo.ogImageAlt && <meta name="twitter:image:alt" content={seo.ogImageAlt} />}
     {sema && <script is:inline type="application/ld+json" set:html={JSON.stringify(sema).replace(/</g, '\\u003c')} />}
     <meta name="theme-color" content="#10272a" />
     <SiteIkonlari />

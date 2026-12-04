@@ -1,5 +1,7 @@
 import { test, expect } from '@playwright/test';
 import seo from '../src/icerik/gecis-seo.json' with { type: 'json' };
+import { gecisSeo } from '../src/lib/gecis';
+import { konuArsivleri } from '../src/data/konu-arsivleri';
 import canli from '../src/icerik/canli-icerik.json' with { type: 'json' };
 import arsivler from '../src/icerik/gecis-arsiv.json' with { type: 'json' };
 
@@ -24,7 +26,8 @@ test('Ahmet’in 46 adresi ve ek bağlantı hedefleri gerçek HTML ve tek canoni
   expect(ahmetYollari).toHaveLength(46);
   expect(Object.keys(seo).sort()).toEqual([...ahmetYollari, kimlikBannerYolu, saglikBannerYolu, ...konuYollari].sort());
   const gorseller = new Set<string>();
-  for (const [yol, meta] of Object.entries(seo)) {
+  for (const yol of Object.keys(seo)) {
+    const meta = gecisSeo[yol]!;
     const url = taban + yol;
     const siteUrl = new URL(url, site).href;
     const yanit = await request.get(url, { maxRedirects: 0 });
@@ -63,7 +66,7 @@ test('Ahmet’in 46 adresi ve ek bağlantı hedefleri gerçek HTML ve tek canoni
       ? 'AB Otomatik Kimlik Bildirimi'
       : yol === saglikBannerYolu
         ? 'AB Otomatik Sağlık Raporu Onaylama'
-        : canli[yol as keyof typeof canli]?.baslik || arsivler[yol as keyof typeof arsivler]?.title;
+        : canli[yol as keyof typeof canli]?.baslik || konuArsivleri[yol.split('/')[2]]?.baslik || arsivler[yol as keyof typeof arsivler]?.title;
     if (canliBaslik) expect(baslik.h1[0], yol).toBe(canliBaslik);
     expect(baslik.govde, yol).toBeGreaterThan(40);
     expect(baslik.title, yol).toEqual([meta.title]);
@@ -163,7 +166,7 @@ test('program kategorisi ve yazar arşivi konu kartlarını yerelde açar', asyn
     await page.goto('kategori/program-ozellikleri/');
     await page.locator(`main .arsiv__konular a[href="${taban}${yol}"]`).first().click();
     await expect(page).toHaveURL(new URL(yol.slice(1), baseURL).href);
-    await expect(page.locator('main ul.arsiv h2')).toHaveText(arsivler[yol].items.map(({ title }) => title));
+    await expect(page.locator('main ul.konu-arsiv h2, main ul.tesvik-arsiv h2, main ul.vizite-arsiv h2')).toHaveText(arsivler[yol].items.map(({ title }) => title));
   }
 });
 

@@ -3,34 +3,85 @@ import Taban from '../../layouts/Taban.astro';
 import SayfaBasi from '../../components/SayfaBasi.astro';
 import Ikon from '../../components/Ikon.astro';
 import CtaBandi from '../../components/CtaBandi.astro';
-import { yururluktekiTesvikler, gecmisTesvikler } from '../../data/icerik';
+import { gecmisTesvikler } from '../../data/icerik';
 import { uyarilar } from '../../data/uyarilar';
 import { y } from '../../lib/yol';
+import { sayfaSeo } from '../../data/sayfa-seo';
+// Canlı kategori sırası ve açıklamaları; güncellik onayı değildir.
+const tesvikler = [
+  {
+    "kod": "5510",
+    "baslik": "5510 SGK Teşvik",
+    "yol": "/sgk-tesvikleri/5510-sgk-tesvik/",
+    "ozet": "Malullük, Yaşlılık ve Ölüm Sigortaları Primleri İşveren Hissesi 5 Puanlık İndirim Teşvik (5510 SGK Teşvik)"
+  },
+  {
+    "kod": "6322",
+    "baslik": "6322 SGK Teşvik",
+    "yol": "/sgk-tesvikleri/6322-sgk-tesvik/",
+    "ozet": "Yatırım ve İstihdama Bağlı Prim Desteği (16322 – 26322 SGK Teşvik )"
+  },
+  {
+    "kod": "5746",
+    "baslik": "5746 SGK Teşvik",
+    "yol": "/sgk-tesvikleri/5746-sgk-tesvik/",
+    "ozet": "Araştırma, Geliştirme ve Tasarım Faaliyetlerine İlişkin Sigorta Primi Desteği ( 05746 – 15746 SGK Teşvik )"
+  },
+  {
+    "kod": "2828",
+    "baslik": "2828 SGK Teşvik",
+    "yol": "/sgk-tesvikleri/2828-sgk-tesvik/",
+    "ozet": "Sosyal Hizmetlerden Yararlanan Çocuklar Teşviki (2828 SGK Teşvik)"
+  },
+  {
+    "kod": "3294",
+    "baslik": "3294 SGK Teşvik",
+    "yol": "/sgk-tesvikleri/3294-sgk-tesvik/",
+    "ozet": "Sosyal Yardım Alanların İstihdamı Teşviki (3294 SGK Teşvik)"
+  },
+  {
+    "kod": "14857",
+    "baslik": "14857 SGK Teşvik",
+    "yol": "/sgk-tesvikleri/14857-sgk-tesvik/",
+    "ozet": "Engelli Sigortalı İstihdamına Yönelik Sigorta Primi Teşviki (14857 SGK Teşvik)"
+  },
+  {
+    "kod": "6111",
+    "baslik": "6111 SGK Teşvik",
+    "yol": "/sgk-tesvikleri/6111-sgk-tesvik/",
+    "ozet": "Genç, Kadın ve Mesleki Belge Sahibi Olanların İstihdamına Yönelik Sigorta Primi Desteği (6111 SGK Teşvik)"
+  }
+];
 ---
-<Taban baslik="SGK teşvikleri" aciklama="Segika’nın hesapladığı SGK teşvikleri: 5510, 6111, 14857, 5746, 3294, 2828 ve 6322 yatırım belgesi teşviki.">
-  <SayfaBasi baslik="SGK teşvikleri" giris="Segika bu teşvikleri her çalışan için ayrı hesaplar. Bir teşviği seçin ve şartlarını okuyun." etiket="Rehber" yollar={[{ ad: 'SGK işveren rehberi', yol: '/kategori/sgk-isveren-rehberi/' }]} />
+<Taban baslik="SGK teşvikleri" aciklama="SGK teşvikleri hakkında kaynak metinler." seo={sayfaSeo['/kategori/sgk-tesvikleri/']}>
+  <SayfaBasi baslik="SGK teşvikleri" giris="Kaynak sitedeki teşvik açıklamalarını ve yararlanma koşullarını inceleyin. Eski tarih ve oranlar doğrulama notlarıyla işaretlenmiştir." etiket="Rehber" yollar={[{ ad: 'SGK işveren rehberi', yol: '/kategori/sgk-isveren-rehberi/' }]} />
   <section class="bolum bolum--sik">
     <div class="kap">
-      <h2>Yürürlükteki teşvikler</h2>
+      <div class="tesvik-notu" role="note"><p>Bu sayfalar eski segika.com içeriğinden aktarılmıştır. Listede bulunmaları güncel yürürlük veya yararlanma onayı değildir. Oran, tutar ve tarihler ilgili sayfanın doğrulama notuyla birlikte değerlendirilmelidir.</p></div>
+      <h2>Teşvik sayfaları</h2>
       <ul class="tk">
-        {yururluktekiTesvikler.map((t) => (
-          <li><a href={y(t.yol)}><code>{t.kod}</code><strong>{t.ad}</strong>{uyarilar[t.yol] && <span class="rozet rozet--bekliyor">Doğrulanıyor</span>}<Ikon ad="ok" /></a></li>
+        {tesvikler.map((t) => (
+          <li><a href={y(t.yol)}><code>{t.kod}</code><div><strong>{t.baslik}</strong><p>{t.ozet}</p>{uyarilar[t.yol] && <span class="rozet rozet--bekliyor">Güncellik kontrolü</span>}</div><Ikon ad="ok" /></a></li>
         ))}
       </ul>
-      <h2>Geçmiş dönem teşvikleri</h2>
-      <p>Bu teşvikler bugün yürürlükte değildir. Segika geçmiş dönem karşılaştırması ve kayıp tespiti için bunları da hesaplar.</p>
+      <h2>Kaynakta geçmiş dönem olarak listelenen kodlar</h2>
+      <p>Bu kodlar kaynak sitede geçmiş dönem hesaplamaları için listelenir. Güncel uygulama kapsamı ayrıca doğrulanmalıdır.</p>
       <ul class="tk tk--gecmis">{gecmisTesvikler.map((t) => <li><span><code>{t.kod}</code><strong>{t.ad}</strong></span></li>)}</ul>
-      <p class="kaynak">Kaynak: segika.com teşvik hesaplama sayfası. “Doğrulanıyor” işareti sayfalar arasında çelişki olduğunu gösterir.</p>
+      <p class="kaynak">Kaynak: segika.com teşvik kategorisi ve hesaplama sayfası. Güncel mevzuat doğrulaması bu içerik aktarımından ayrıdır.</p>
     </div>
   </section>
   <section class="bolum bolum--sik"><div class="kap"><CtaBandi baslik="Teşvik hesabınızı Segika yapsın." /></div></section>
 </Taban>
 <style>
   .tk { list-style: none; margin: 0 0 var(--b-7); padding: 0; display: grid; gap: var(--b-2); }
-  .tk a, .tk span { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) auto auto; gap: var(--b-3); align-items: center; min-height: 3.5rem; padding: var(--b-3) var(--b-4); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); }
-  .tk--gecmis span { grid-template-columns: 9.5rem minmax(0, 1fr); box-shadow: none; background: var(--renk-yuzey-2); }
+  .tk > li > a, .tk > li > span { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) auto; gap: var(--b-3); align-items: center; min-height: 3.5rem; padding: var(--b-3) var(--b-4); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); color: var(--renk-murekkep); text-decoration: none; box-shadow: var(--golge-1); }
+  .tk--gecmis > li > span { grid-template-columns: 9.5rem minmax(0, 1fr); box-shadow: none; background: var(--renk-yuzey-2); }
   .tk a:hover { box-shadow: var(--golge-2); }
   .tk code { font-family: var(--yazi-es); font-size: var(--boy-kucuk); color: var(--renk-turkuaz-koyu); }
-  .tk strong { font-weight: 500; }
-  @media (max-width: 30rem) { .tk a, .tk span { grid-template-columns: 1fr auto; } .tk code { grid-column: 1 / -1; } }
+  .tk strong { font-weight: 600; }
+  .tk a > div { min-width: 0; }
+  .tk p { margin: var(--b-2) 0; color: var(--renk-soluk); }
+  .tesvik-notu { padding: var(--b-5); margin-bottom: var(--b-5); border-radius: var(--r-panel); background: var(--renk-bekliyor-zemin); color: var(--renk-bekliyor-yazi); }
+  .tesvik-notu p { margin: 0; }
+  @media (max-width: 30rem) { .tk > li > a, .tk > li > span { grid-template-columns: 1fr auto; } .tk code { grid-column: 1 / -1; } }
 </style>

@@ -38,7 +38,7 @@ export const urunler: UrunGrubu[] = [
     slogan: 'Hiçbir çalışanın teşviki kaçmasın.',
     ozet: 'Segika yürürlükteki teşvikleri çalışan bazında hesaplar. Raporları da hazırlar.',
     maddeler: ['Teşvik hesaplama', 'Teşvik raporları', 'Teşvik simülasyonu', 'Potansiyel teşvik sorgulama'],
-    gorsel: 'sgk-tesvik-hesaplama-ozeti-1000x983-1.jpg',
+    gorsel: 'sgk-tesvik-programi-1280x813-1.png',
     paket: 'tesvik',
     panel: {
       baslik: 'Teşvik özeti (örnek veri)',
@@ -157,7 +157,7 @@ export const urunler: UrunGrubu[] = [
           'Firmaya özel kural tanımlanabilir.',
           'İsterseniz raporları tek tek elle onaylarsınız.',
         ],
-        video: 'segika-sgk-otomatik-saglik-raporu-onaylama.webm',
+        video: 'sgk-otomatik-saglik-raporu-onaylama.webm',
       },
       {
         yol: '/program-ozellikleri/sgk-is-kazasi-takibi/',
@@ -170,7 +170,7 @@ export const urunler: UrunGrubu[] = [
           'Segika iş kazasını sizin yerinize onaylamaz. SGK buna izin vermez.',
           'Onayı yetkili kişi kendisi verir. Segika bu onayın unutulmamasını sağlar.',
         ],
-        video: 'segika-sgk-otomatik-is-kazasi-bildirimi.webm',
+        video: 'sgk-is-kazasi-bildirimi.webm',
       },
     ],
   },
@@ -265,7 +265,7 @@ export const urunler: UrunGrubu[] = [
     slogan: 'Bütün siciller tek panelde.',
     ozet: 'Borç, emanet, tahakkuk ve hizmet listesi tek yerden alınır. SGK ekranlarının çoğu Segika’dan açılır.',
     maddeler: ['İşe giriş çıkış listesi', 'Hizmet listesi', 'Tahakkuk raporu', 'Borç ve emanet raporu'],
-    gorsel: 'sgk-ise-giris-cikis-listesi-1000x897-1.jpg',
+    gorsel: 'sgk-ise-giris-cikis-listesi-1280x824-1.png',
     paket: 'otomasyon',
     panel: {
       baslik: 'Sicil durumu (örnek veri)',

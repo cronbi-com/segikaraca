@@ -1,0 +1,34 @@
+---
+import Taban from '../../layouts/Taban.astro';
+import SayfaBasi from '../../components/SayfaBasi.astro';
+import { konuArsivleri, type KonuArsivi } from '../../data/konu-arsivleri';
+import { sayfaSeo } from '../../data/sayfa-seo';
+import { y } from '../../lib/yol';
+export function getStaticPaths() {
+  return Object.entries(konuArsivleri).map(([konu, arsiv]) => ({ params: { konu }, props: { arsiv } }));
+}
+const { arsiv } = Astro.props as { arsiv: KonuArsivi };
+const seo = sayfaSeo[`/konu/${Astro.params.konu}/`];
+---
+<Taban baslik={arsiv.baslik} aciklama={seo.aciklama} seo={seo}>
+  <SayfaBasi baslik={arsiv.baslik} giris={arsiv.giris} etiket="Konu arşivi" yollar={[arsiv.ustYol ?? { ad: 'SGK Araçları ve Raporlar', yol: '/sgk-araclari-ve-raporlar/' }]} />
+  <section class="bolum bolum--sik" aria-label={`${arsiv.baslik} yazıları`}>
+    <div class="kap">
+      <ul class:list={['konu-arsiv', { 'konu-arsiv--dort': arsiv.yazilar.length === 4, 'konu-arsiv--iki': arsiv.yazilar.length === 2, 'konu-arsiv--tek': arsiv.yazilar.length === 1 }]}>
+        {arsiv.yazilar.map((z) => <li><article><h2><a href={y(z.yol)}>{z.baslik}</a></h2><p>{z.ozet}</p><a class="dugme dugme--ikincil" href={y(z.yol)}>Yazıyı okuyun</a></article></li>)}
+      </ul>
+    </div>
+  </section>
+</Taban>
+<style>
+  .konu-arsiv { display: grid; grid-auto-rows: 1fr; gap: var(--b-4); margin: 0; padding: 0; list-style: none; }
+  .konu-arsiv li { min-width: 0; }
+  .konu-arsiv article { height: 100%; display: flex; flex-direction: column; align-items: start; gap: var(--b-4); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
+  .konu-arsiv h2 { font-size: var(--boy-baslik-3); margin: 0; }
+  .konu-arsiv h2 a { color: var(--renk-murekkep); text-decoration: none; }
+  .konu-arsiv p { margin: 0; }
+  .konu-arsiv .dugme { margin-top: auto; }
+  @media (min-width: 48rem) { .konu-arsiv { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 64rem) { .konu-arsiv:not(.konu-arsiv--dort):not(.konu-arsiv--iki):not(.konu-arsiv--tek) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .konu-arsiv--tek { grid-template-columns: minmax(0, 1fr); max-width: 52rem; margin-inline: auto; }
+</style>

@@ -114,11 +114,11 @@ export const sektorler = [
 ] as const;
 
 export const videolar = [
-  { dosya: 'segika-sgk-otomasyon-programi.webm', ad: 'SGK otomasyon programı', mb: 16.1 },
-  { dosya: 'segika-sgk-otomatik-saglik-raporu-onaylama.webm', ad: 'Otomatik sağlık raporu onaylama', mb: 6.2 },
-  { dosya: 'segika-sgk-otomatik-is-kazasi-bildirimi.webm', ad: 'Otomatik iş kazası bildirimi', mb: 3.0 },
-  { dosya: 'segika-otomatik-kimlik-bildirimi.webm', ad: 'Otomatik kimlik bildirimi', mb: 5.2 },
-  { dosya: 'segika-otomatik-iskur-is-gucu-cizelgesi-bildirimi.webm', ad: 'Otomatik İŞKUR işgücü çizelgesi bildirimi', mb: 2.0 },
-  { dosya: 'segika-mesleki-yeterlilik-kurumu-analizi-ve-takibi.webm', ad: 'MYK analizi ve takibi', mb: 5.5 },
-  { dosya: 'segika-deneme-suresi-ve-is-guvencesi-takibi.webm', ad: 'Deneme süresi ve iş güvencesi takibi', mb: 6.6 },
+  { dosya: 'segika-sgk-otomasyon-programi.webm', kapak: 'sgk-otomasyon-programi-tanitim-videosu-740x416-1.jpg', ad: 'SGK otomasyon programı', mb: 16.1 },
+  { dosya: 'segika-sgk-otomatik-saglik-raporu-onaylama.webm', kapak: 'sgk-saglik-raporu-otomatik-onaylama-824x639-1.jpg', ad: 'Otomatik sağlık raporu onaylama', mb: 6.2 },
+  { dosya: 'segika-sgk-otomatik-is-kazasi-bildirimi.webm', kapak: 'sgk-is-kazasi-takibi-917x520-1.jpg', ad: 'Otomatik iş kazası bildirimi', mb: 3.0 },
+  { dosya: 'segika-otomatik-kimlik-bildirimi.webm', kapak: 'sgk-otomatik-kimlik-bildirimi-1000x528-1.jpg', ad: 'Otomatik kimlik bildirimi', mb: 5.2 },
+  { dosya: 'segika-otomatik-iskur-is-gucu-cizelgesi-bildirimi.webm', kapak: 'sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1.jpg', ad: 'Otomatik İŞKUR işgücü çizelgesi bildirimi', mb: 2.0 },
+  { dosya: 'segika-mesleki-yeterlilik-kurumu-analizi-ve-takibi.webm', kapak: 'segika-mesleki-yeterlilik-kurumu-belge-sorgulama-1403x848-1.jpg', ad: 'MYK analizi ve takibi', mb: 5.5 },
+  { dosya: 'segika-deneme-suresi-ve-is-guvencesi-takibi.webm', kapak: 'sgk-deneme-suresi-takibi-ve-is-guvencesi-takibi-950x643-1.jpg', ad: 'Deneme süresi ve iş güvencesi takibi', mb: 6.6 },
 ] as const;
