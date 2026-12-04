@@ -184,7 +184,7 @@ const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/'
             <HukukBaglantilari yol={yol} />
             <HukukMetni html={html} kosullar={kullanimKosullari} />
           </>
-        ) : rehberBilgisi ? <RehberMetni html={html} kontrolListesi={yol === '/sgk-isveren-rehberi/sgk-kontrol-listesi/'} /> : <article><AkordeonMetin html={html} hizmetSimgesi={danSimgesi} capalar={capalar} /></article>}
+        ) : rehberBilgisi ? <RehberMetni html={html} /> : <article><AkordeonMetin html={html} hizmetSimgesi={danSimgesi} capalar={capalar} /></article>}
       </div>
       {rehberBilgisi && <aside class="metin-yan metin-yan--rehber"><RehberBaglami bilgi={rehberBilgisi} /></aside>}
     </div>

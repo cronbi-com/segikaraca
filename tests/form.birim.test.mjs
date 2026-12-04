@@ -21,3 +21,10 @@ test('iletişim formunda yazılan not hazır mesaja eklenir', () => {
   const m = mesajMetni({ ad: 'Ayşe Yılmaz', telefon: '05551427171', eposta: '', firma: '', calisan: '101–500', ilgi: [], kaynak: 'iletisim', not: 'İki sicil için teklif istiyorum.' });
   assert.ok(m.endsWith('Notlar: İki sicil için teklif istiyorum.'));
 });
+
+test('tavsiye formunun yedek mesajı başvuru amacını, kaynak sayfayı ve onayı taşır', () => {
+  const m = mesajMetni({ ad: 'Ayşe Yılmaz', telefon: '05551427171', eposta: '', firma: '', calisan: '101–500', ilgi: [], kaynak: 'ortak-tavsiye', onay: true });
+  assert.ok(m.includes('Arkadaşını getir başvurusu'));
+  assert.ok(m.includes('Kaynak: /is-ortakligi/arkadasini-getir/'));
+  assert.ok(m.includes('Geri arama onayı: Evet'));
+});

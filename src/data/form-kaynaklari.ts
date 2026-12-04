@@ -1,0 +1,15 @@
+export const formKaynaklari = new Map([
+  ['iletisim', { yol: '/iletisim/', amac: 'İletişim talebi' }],
+  ['is-ortakligi', { yol: '/is-ortakligi/', amac: 'İş ortaklığı görüşmesi' }],
+  ['ortak-cozum', { yol: '/is-ortakligi/cozum-ortagi/', amac: 'Çözüm ortaklığı başvurusu' }],
+  ['ortak-tavsiye', { yol: '/is-ortakligi/arkadasini-getir/', amac: 'Arkadaşını getir başvurusu' }],
+  ['ortak-elci', { yol: '/is-ortakligi/marka-elcisi/', amac: 'Marka elçisi başvurusu' }],
+  ['kariyer', { yol: '/kariyer/', amac: 'Kariyer başvurusu' }],
+  ['danismanlik', { yol: '/danismanlik-hizmetleri/', amac: 'Danışmanlık görüşmesi' }],
+  ['danismanlik-is-ve-sosyal-guvenlik-hukuku-danismanligi', { yol: '/danismanlik/is-ve-sosyal-guvenlik-hukuku-danismanligi/', amac: 'İş ve sosyal güvenlik hukuku danışmanlığı' }],
+  ['danismanlik-insan-kaynaklari-yonetimi', { yol: '/danismanlik/insan-kaynaklari-yonetimi/', amac: 'İnsan kaynakları yönetimi danışmanlığı' }],
+  ['danismanlik-personel-bulma-ve-ise-alim', { yol: '/danismanlik/personel-bulma-ve-ise-alim/', amac: 'Personel bulma ve işe alım danışmanlığı' }],
+  ['kampanya-otomasyon', { yol: '/kampanya/otomasyon/', amac: 'SGK otomasyonu görüşmesi' }],
+  ['kampanya-tesvik', { yol: '/kampanya/tesvik/', amac: 'SGK teşvik hesabı görüşmesi' }],
+  ['kampanya-saglik-raporu', { yol: '/kampanya/saglik-raporu/', amac: 'Sağlık raporu otomatik onayı görüşmesi' }],
+]);

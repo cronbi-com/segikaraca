@@ -4,6 +4,7 @@
 import Taban from '../layouts/Taban.astro';
 import Logo from './Logo.astro';
 import Ikon from './Ikon.astro';
+import AltBilgiImzasi from './AltBilgiImzasi.astro';
 import BasvuruFormu from './BasvuruFormu.astro';
 import YoneticiPaneli from './YoneticiPaneli.astro';
 import CizgiSekil from './CizgiSekil.astro';
@@ -81,7 +82,11 @@ const p = Astro.props;
   </section>
 
   <footer slot="alt" class="ks-alt">
-    <div class="kap"><p>© <span data-yil>{new Date().getFullYear()}</span> Segika. <a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik politikası</a>. <a href={y("/")}>segika.com</a></p></div>
+    <div class="kap">
+      <AltBilgiImzasi>
+        <p slot="baglantilar" class="ks-alt__baglar"><a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik politikası</a>. <a href={y('/')}>segika.com</a></p>
+      </AltBilgiImzasi>
+    </div>
   </footer>
 
   <div class="ks-yapisik" data-yapisik>
@@ -111,14 +116,14 @@ const p = Astro.props;
   .ks-son__ic { display: grid; gap: var(--b-4); justify-items: start; }
   .ks-wa { --d-zemin: var(--renk-yuzey); --d-yazi: var(--renk-murekkep); }
   .ks-son__bag { color: var(--renk-nane); min-height: var(--dokunma); display: inline-flex; align-items: center; }
-  .ks-alt { padding: var(--b-5) 0 6rem; font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+  .ks-alt { padding-block: var(--b-5) calc(6rem + env(safe-area-inset-bottom)); font-size: var(--boy-kucuk); color: var(--renk-soluk); }
+  .ks-alt__baglar { margin: 0; }
   .ks-yapisik { position: fixed; left: var(--b-3); right: 5rem; bottom: calc(var(--b-3) + env(safe-area-inset-bottom)); z-index: 35; transform: translateY(0); transition: transform var(--sure-orta) var(--egri), opacity var(--sure-orta) var(--egri), visibility var(--sure-orta) var(--egri); }
   .ks-yapisik[data-gizli] { transform: translateY(150%); opacity: 0; visibility: hidden; }
   @media (min-width: 64rem) { .ks-yapisik { display: none; } }
 </style>
 
 <script>
-  document.querySelectorAll('[data-yil]').forEach((e) => { e.textContent = String(new Date().getFullYear()); });
   // Telefonda alttaki sabit düğme, form görünürken gizlenir.
   const yapisik = document.querySelector<HTMLElement>('[data-yapisik]');
   const form = document.getElementById('form');

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
 import { createServer } from 'node:http';
 import { test } from 'node:test';
+import { formKaynaklari } from '../src/data/form-kaynaklari.ts';
 import { crmFormSunucusu } from '../scripts/crm-formu.mjs';
 
 const origin = 'http://127.0.0.1:8754';
@@ -102,6 +103,7 @@ test('CRM bağlantısı alanları aktarır ve aynı başvuru, eşzamanlı gönde
   assert.equal((await gonder(veri, 'https://diger-sayfa.example')).status, 403);
   assert.equal((await gonder({ ...veri, onay: false })).status, 400);
   assert.equal((await gonder({ ...veri, not: 'x'.repeat(17_000) })).status, 400);
+  assert.equal((await gonder({ ...veri, kaynak: 'ortak-bilinmeyen' })).status, 400);
   assert.equal(crmIstegiSayisi, 0);
 
   for (const yanit of await Promise.all([gonder(veri), gonder(veri)])) {
@@ -127,6 +129,25 @@ test('CRM bağlantısı alanları aktarır ve aynı başvuru, eşzamanlı gönde
   assert.equal(dogrulama.status, 200);
   assert.deepEqual(await dogrulama.json(), { ok: true, basvuruId: belirsizVeri.basvuruId });
   assert.equal(kayitlar.size, 2);
+
+  yazmaYanitiKayip = false;
+  for (const [kaynak, form] of formKaynaklari) {
+    if (kaynak === 'iletisim') continue;
+    const basvuruId = randomUUID();
+    const yanit = await gonder({ ...veri, kaynak, basvuruId, not: undefined });
+    assert.equal(yanit.status, 200, kaynak);
+    assert.deepEqual(await yanit.json(), { ok: true, basvuruId });
+    const ayrintilar = kayitlar.get(basvuruId).custom_segika_form_ayrintilari.split('\n');
+    assert.deepEqual(ayrintilar, [
+      `Kaynak: Segika web sitesi ${form.yol}`,
+      `Başvuru amacı: ${form.amac}`,
+      'Firma: Test Şirketi',
+      'Çalışan sayısı: 101–500',
+      'İlgilenilen konular: Teşvik hesabı, SGK otomasyonu',
+      'Geri arama onayı: Evet',
+    ]);
+  }
+  assert.equal(kayitlar.size, formKaynaklari.size + 1);
 
   crmKapali = true;
   const hata = await gonder({ ...veri, basvuruId: randomUUID() });

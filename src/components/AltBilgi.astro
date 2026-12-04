@@ -1,6 +1,7 @@
 ---
 import Logo from './Logo.astro';
 import Ikon from './Ikon.astro';
+import AltBilgiImzasi from './AltBilgiImzasi.astro';
 import { y } from '../lib/yol';
 import CizgiSekil from './CizgiSekil.astro';
 import { iletisim, sosyal } from '../data/site';
@@ -16,8 +17,6 @@ const altGruplar = [
   { ad: 'Kurumsal', ogeler: [{ ad: 'Fiyatlar', yol: '/program-ozellikleri/fiyatlandirma/' }, { ad: 'İş ortaklığı', yol: '/is-ortakligi/' }, { ad: 'Hakkımızda', yol: '/hakkimizda/' }, { ad: 'Duyurular', yol: '/duyurular/' }, { ad: 'Tanıtım videoları ve broşür', yol: '/program-ozellikleri/tanitim-videolari-ve-brosur/' }, { ad: 'Kariyer', yol: '/kariyer/' }, { ad: 'İletişim', yol: '/iletisim/' }] },
 ];
 const harita = 'https://www.openstreetmap.org/search?query=' + encodeURIComponent('İstoç Ticaret Merkezi Bağcılar İstanbul');
-// Telif yılı derlemede yazılır. Tarayıcı açılışta güncel yılı koyar.
-const yil = new Date().getFullYear();
 // Değer önerisi karoları. Kaynak: src/data/site.ts (ölçek), segika.com teşvik, vizite ve iş kazası sayfaları.
 const degerler = [
   { sayi: '20 bin+', baslik: 'firma için her ay işlem', metin: 'Segika bu işi her ay binlerce firma için yapar.', bag: 'Hakkımızda', yol: '/hakkimizda/', ikon: 'rapor' },
@@ -91,7 +90,7 @@ const degerler = [
     </nav>
   </div>
 
-  <!-- 4. katman: telif -->
+  <!-- 4. katman: çalışma saatleri, yasal bağlantılar ve telif -->
   <div class="kap alt__dip">
     <div class="alt__saat">
       <a class="dugme dugme--gece alt__wa" href={iletisim.whatsapp}><Ikon ad="whatsapp" />WhatsApp ile yazın</a>
@@ -104,7 +103,6 @@ const degerler = [
     <div class="alt__imza">
       <Logo acik />
       <p>SGK teşvik, vizite, kimlik ve İŞKUR işlerini tek panelden yürüten SGK otomasyon yazılımı.</p>
-      <p>© <span data-yil>{yil}</span> Segika. Tüm hakları saklıdır.</p>
     </div>
     <nav aria-label="Yasal metinler">
       <ul class="alt__yasal">
@@ -114,6 +112,7 @@ const degerler = [
       </ul>
     </nav>
     <ul class="alt__sosyal">{sosyal.map((s) => <li><a href={s.href} rel="noopener" aria-label={s.ad}><Ikon ad={s.ad.toLowerCase()} boyut={22} /></a></li>)}</ul>
+    <AltBilgiImzasi ayrac />
   </div>
 </footer>
 
@@ -123,11 +122,12 @@ const degerler = [
   const grupAyarla = () => document.querySelectorAll<HTMLDetailsElement>('[data-alt-menu] details').forEach((d) => { d.open = genisAlt.matches; d.querySelector('summary')!.tabIndex = genisAlt.matches ? -1 : 0; });
   grupAyarla();
   genisAlt.addEventListener('change', grupAyarla);
-  document.querySelectorAll('[data-yil]').forEach((e) => { e.textContent = String(new Date().getFullYear()); });
 </script>
 
 <style>
   .alt { padding-block: var(--b-7) var(--b-5); }
+  /* Sabit WhatsApp düğmesiyle alt satırın çakışabileceği genişliklerde aşağıda boşluk bırak. */
+  @media (max-width: 82rem) { .alt { padding-bottom: calc(var(--b-7) + var(--b-6) + env(safe-area-inset-bottom)); } }
   .alt-ortak { display: grid; gap: var(--b-5); padding-bottom: var(--b-7); }
   .alt-ortak__ust { display: grid; gap: var(--b-4); align-items: end; }
   .alt-ortak__ust h2 { font-size: var(--boy-baslik-2); }

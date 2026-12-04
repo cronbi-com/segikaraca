@@ -1,5 +1,6 @@
 import { createServer } from 'node:http';
 import { isIP } from 'node:net';
+import { formKaynaklari } from '../src/data/form-kaynaklari.ts';
 import { calisanAraliklari, dogrula, ilgiAdi } from '../src/scripts/form.ts';
 
 const yol = '/api/segika/iletisim';
@@ -27,7 +28,7 @@ async function govdeyiOku(istek) {
 }
 
 function formuDogrula(veri) {
-  if (!veri || veri.kaynak !== 'iletisim' || veri.onay !== true ||
+  if (!veri || !formKaynaklari.has(veri.kaynak) || veri.onay !== true ||
       typeof veri.basvuruId !== 'string' || !basvuruDeseni.test(veri.basvuruId) ||
       !Array.isArray(veri.ilgi) || veri.ilgi.length > ilgiAlanlari.length ||
       !veri.ilgi.every((ilgi) => ilgiAlanlari.includes(ilgi))) return;
@@ -41,6 +42,7 @@ function formuDogrula(veri) {
 }
 
 function adayVerisi(veri, kaynak, durum, sahip) {
+  const form = formKaynaklari.get(veri.kaynak);
   const adlar = veri.ad.trim().split(/\s+/);
   const soyad = adlar.length > 1 ? adlar.pop() : undefined;
   const telefon = veri.telefon.replace(/\D/g, '');
@@ -54,7 +56,8 @@ function adayVerisi(veri, kaynak, durum, sahip) {
     lead_owner: sahip,
     [basvuruAlani]: veri.basvuruId,
     [ayrintiAlani]: [
-      'Kaynak: Segika web sitesi /iletisim/',
+      `Kaynak: Segika web sitesi ${form.yol}`,
+      `Başvuru amacı: ${form.amac}`,
       veri.firma.trim() && `Firma: ${veri.firma.trim()}`,
       `Çalışan sayısı: ${veri.calisan}`,
       veri.ilgi.length > 0 && `İlgilenilen konular: ${veri.ilgi.join(', ')}`,

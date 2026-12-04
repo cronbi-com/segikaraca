@@ -2,6 +2,8 @@
 // Doğrulama tarayıcıda yapılır. Hata mesajı alanın altında görünür.
 // Sunucu adresi varsa veri JSON olarak gönderilir. Yoksa WhatsApp ve e-posta seçeneği çıkar.
 
+import { formKaynaklari } from '../data/form-kaynaklari.ts';
+
 export type FormVerisi = {
   ad: string;
   telefon: string;
@@ -28,19 +30,23 @@ export const dogrula = (v: FormVerisi & { onay: boolean }) => {
   return hatalar;
 };
 
-export const mesajMetni = (v: FormVerisi) =>
-  [
-    'Merhaba, Segika hakkında bilgi almak istiyorum.',
+export const mesajMetni = (v: FormVerisi & { onay?: boolean }) => {
+  const form = formKaynaklari.get(v.kaynak);
+  return [
+    form ? `Merhaba, Segika’ya iletmek istediğim talep: ${form.amac}.` : 'Merhaba, Segika hakkında bilgi almak istiyorum.',
+    form && `Kaynak: ${form.yol}`,
     `Ad soyad: ${v.ad}`,
     `Telefon: ${v.telefon}`,
     v.eposta && `E-posta: ${v.eposta}`,
     v.firma && `Firma: ${v.firma}`,
     `Çalışan sayısı: ${v.calisan}`,
     v.ilgi.length ? `İlgilendiğim konu: ${v.ilgi.join(', ')}` : '',
+    v.onay && 'Geri arama onayı: Evet',
     v.not && `Notlar: ${v.not}`,
   ]
     .filter(Boolean)
     .join('\n');
+};
 
 export const calisanAraliklari = ['100’e kadar', '101–500', '501–2.000', '2.000’den fazla'];
 export const ilgiAdi: Record<string, string> = { tesvik: 'Teşvik hesabı', otomasyon: 'SGK otomasyonu', danismanlik: 'Danışmanlık' };
@@ -75,10 +81,10 @@ export const formuBagla = (form: HTMLFormElement) => {
     });
   };
 
-  const yedekSecenek = (v: FormVerisi, giris: string) => {
+  const yedekSecenek = (v: FormVerisi & { onay: boolean }, giris: string) => {
     const metin = mesajMetni(v);
     const wa = `${form.dataset.wa}?text=${encodeURIComponent(metin)}`;
-    const posta = `mailto:${form.dataset.eposta}?subject=${encodeURIComponent('Segika bilgi talebi')}&body=${encodeURIComponent(metin)}`;
+    const posta = `mailto:${form.dataset.eposta}?subject=${encodeURIComponent(formKaynaklari.get(v.kaynak)?.amac ?? 'Segika bilgi talebi')}&body=${encodeURIComponent(metin)}`;
     sonuc.innerHTML = '';
     const p = document.createElement('p');
     p.textContent = giris;
@@ -95,6 +101,7 @@ export const formuBagla = (form: HTMLFormElement) => {
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (dugme.disabled) return;
+    sonuc.textContent = '';
     const v = oku();
     const hatalar = dogrula(v);
     hatalariGoster(hatalar);

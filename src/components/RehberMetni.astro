@@ -1,6 +1,8 @@
 ---
-interface Props { html: string; kontrolListesi?: boolean }
-const { html, kontrolListesi = false } = Astro.props;
+import { kontrolListesiniDuzenle } from '../lib/kontrol-listesi';
+
+interface Props { html: string }
+const { html } = Astro.props;
 
 const bolumler: { id: string; ad: string }[] = [];
 const metin = html.replace(/<h([234])(?: id="([^"]+)")?>([\s\S]*?)<\/h\1>/g, (_, duzey, eskiId, ad) => {
@@ -8,10 +10,7 @@ const metin = html.replace(/<h([234])(?: id="([^"]+)")?>([\s\S]*?)<\/h\1>/g, (_,
   bolumler.push({ id, ad: ad.replace(/<[^>]+>/g, '') });
   return `<h${duzey} id="${id}">${ad}</h${duzey}>`;
 });
-const govde = kontrolListesi ? metin.replace(
-  /<td>\s*<\/td>(?=\s*<\/tr>)/g,
-  '<td><input type="checkbox" aria-label="Bu yükümlülük kontrol edildi" /></td>',
-) : metin;
+const govde = kontrolListesiniDuzenle(metin);
 ---
 {bolumler.length > 0 && (
   <nav class="rehber-icindekiler" aria-labelledby="rehber-icindekiler-baslik">
@@ -32,5 +31,49 @@ const govde = kontrolListesi ? metin.replace(
   .rehber-metni :global(caption) { padding: var(--b-3) var(--b-4); font-weight: 650; text-align: left; }
   .rehber-metni :global(thead) { background: var(--renk-nane); }
   .rehber-metni :global(tbody th) { font-weight: 550; }
-  .rehber-metni :global(input[type='checkbox']) { min-width: var(--dokunma); min-height: var(--dokunma); margin: 0; accent-color: var(--renk-yesil-koyu); cursor: pointer; }
+  .rehber-metni :global([data-kontrol-tablosu]) { min-width: 0; table-layout: fixed; }
+  .rehber-metni :global([data-kontrol-tablosu] :is(th, td)) { padding-inline: var(--b-2); }
+  .rehber-metni :global([data-kontrol-tablosu] :is(th, td):last-child) {
+    width: 4.5rem;
+    text-align: center;
+    padding-inline: var(--b-1);
+  }
+  .rehber-metni :global([data-kontrol-tablosu] thead th:last-child) { white-space: nowrap; }
+  .rehber-metni :global([data-kontrol-tablosu] tbody td:last-child) { padding-block: var(--b-1); vertical-align: middle; }
+  .rehber-metni :global([data-kontrol-tablosu] tbody tr:first-child td) {
+    font-weight: inherit;
+    background: none;
+  }
+  .rehber-metni :global(.kontrol-hedefi) {
+    display: grid;
+    place-items: center;
+    width: var(--dokunma);
+    height: var(--dokunma);
+    margin-inline: auto;
+    cursor: pointer;
+  }
+  .rehber-metni :global(.kontrol-hedefi input) {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: 0;
+    border-radius: var(--r-control);
+    accent-color: var(--renk-yesil-koyu);
+    cursor: inherit;
+  }
+  :global(html[data-klavye]) .rehber-metni :global(.kontrol-hedefi:focus-within) {
+    box-shadow: 0 var(--odak-kalinlik) 0 0 var(--renk-odak);
+  }
+  :global(html[data-klavye]) .rehber-metni :global(.kontrol-hedefi input:focus) {
+    outline: none;
+    box-shadow: none;
+  }
+  @media (forced-colors: active) {
+    :global(html[data-klavye]) .rehber-metni :global(.kontrol-hedefi:focus-within) {
+      outline: 2px solid CanvasText;
+      box-shadow: none;
+    }
+  }
+  @media (max-width: 47.999rem) {
+    .rehber-metni :global([data-kontrol-tablosu]) { font-size: var(--boy-kucuk); }
+  }
 </style>
