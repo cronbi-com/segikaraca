@@ -21,8 +21,10 @@ const adres = (yol) => new URL(taban + yol, site).href;
 const HTML_HARITA = /(<div id="harita-bolumleri"[^>]*>)[\s\S]*?(<\/div>)/;
 const TARIH = /^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2}))?$/;
 function guncellemeTarihi(html) {
-  const meta = html.match(/<meta property="article:modified_time" content="([^"]+)"/)?.[1];
-  if (meta && TARIH.test(meta) && Number.isFinite(Date.parse(meta))) return meta;
+  for (const ozellik of ['article:modified_time', 'og:updated_time']) {
+    const tarih = html.match(new RegExp(`<meta property="${ozellik}" content="([^"]+)"`))?.[1];
+    if (tarih && TARIH.test(tarih) && Number.isFinite(Date.parse(tarih))) return tarih;
+  }
   for (const [, icerik] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     const veri = JSON.parse(icerik);
     const yazi = [veri].flat().find((oge) => oge?.['@type'] === 'Article');

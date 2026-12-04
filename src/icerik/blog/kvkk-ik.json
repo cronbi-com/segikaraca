@@ -1,6 +1,7 @@
 [
   {
     "slug": "ozluk-dosyasinda-hangi-belgeler-olur",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Özlük dosyasında hangi belgeler bulunur?",
     "ozet": "İşveren her çalışan için bir özlük dosyası tutar. Bu yazı dosyada sık bulunan belgeleri ve dikkat edilecek noktaları anlatır.",
     "kitle": ["isveren", "ik"],
@@ -63,6 +64,7 @@
   },
   {
     "slug": "ozluk-dosyasi-ne-kadar-saklanir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Özlük dosyası ne kadar süre saklanır?",
     "ozet": "Özlük dosyasının tek bir saklama süresi yoktur. Bu yazı farklı kanunlardaki süreleri ve saklama planı yapmayı anlatır.",
     "kitle": ["isveren", "ik", "mali-musavir"],
@@ -114,6 +116,7 @@
   },
   {
     "slug": "calisan-aydinlatma-metni",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışan aydınlatma metni nasıl hazırlanır?",
     "ozet": "Çalışanın verisini işlerken onu bilgilendirmeniz gerekir. Bu yazı aydınlatma metninin içeriğini ve verilme adımlarını anlatır.",
     "kitle": ["isveren", "ik"],
@@ -169,6 +172,7 @@
   },
   {
     "slug": "acik-riza-ne-zaman-gerekir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışandan açık rıza ne zaman alınmalıdır?",
     "ozet": "Çalışan verilerinin çoğu açık rıza olmadan işlenebilir. Bu yazı açık rızanın ne zaman gerektiğini ve ne zaman gereksiz olduğunu anlatır.",
     "kitle": ["isveren", "ik"],
@@ -227,6 +231,7 @@
   },
   {
     "slug": "saglik-verisi-ozel-nitelikli-veridir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışanın sağlık verisini nasıl işlemelisiniz?",
     "ozet": "Sağlık verisi özel nitelikli kişisel veridir. Bu yazı sağlık raporlarını ve sağlık bilgilerini hangi kurallarla işleyeceğinizi anlatır.",
     "kitle": ["isveren", "ik"],
@@ -274,6 +279,7 @@
   },
   {
     "slug": "aday-cvleri-ne-yapilmali",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İş başvurusunda gelen CV'leri ne yapmalısınız?",
     "ozet": "Aday CV'leri kişisel veri içerir. Bu yazı CV'leri nasıl alacağınızı, saklayacağınızı ve sileceğinizi anlatır.",
     "kitle": ["isveren", "ik"],
@@ -326,6 +332,7 @@
   },
   {
     "slug": "kamera-ile-izleme-ve-kvkk",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşyerinde kamera ile izleme yaparken nelere dikkat etmelisiniz?",
     "ozet": "Kamera görüntüsü kişisel veridir. Bu yazı işyerinde kamera kullanırken aydınlatma, yer seçimi ve saklama kurallarını anlatır.",
     "kitle": ["isveren", "ik"],
@@ -382,6 +389,7 @@
   },
   {
     "slug": "calisan-e-postasi-ve-kvkk",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışanın kurumsal e-postasını inceleyebilir misiniz?",
     "ozet": "Kurumsal e-posta işverenin aracıdır ama içinde kişisel veri olabilir. Bu yazı e-posta denetiminde dikkat edilecek kuralları anlatır.",
     "kitle": ["isveren", "ik"],
@@ -435,6 +443,7 @@
   },
   {
     "slug": "verbis-kaydi-kimler-icin-zorunlu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "VERBİS kaydı kimler için zorunludur?",
     "ozet": "VERBİS, veri sorumlularının kayıt olduğu sistemdir. Bu yazı kayıt zorunluluğunun mantığını ve istisnaları anlatır.",
     "kitle": ["isveren", "girisimci", "mali-musavir"],
@@ -485,6 +494,7 @@
   },
   {
     "slug": "veri-sorumlusu-kimdir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Veri sorumlusu kimdir, veri işleyenden farkı nedir?",
     "ozet": "KVKK'da her işin bir sorumlusu vardır. Bu yazı veri sorumlusunu, veri işleyeni ve işverenin rolünü örneklerle anlatır.",
     "kitle": ["isveren", "ik", "girisimci"],
@@ -536,6 +546,7 @@
   },
   {
     "slug": "veri-ihlali-olunca-ne-yapilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışan verileri sızarsa ne yapmalısınız?",
     "ozet": "Veri ihlalini öğrenince 72 saat içinde Kurula bildirmeniz gerekir. Bu yazı ihlal anında yapılacakları sırayla anlatır.",
     "kitle": ["isveren", "ik"],
@@ -587,6 +598,7 @@
   },
   {
     "slug": "eski-calisan-verilerini-silmek",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Eski çalışanların verilerini ne zaman silmelisiniz?",
     "ozet": "Çalışan ayrılınca bazı veriler saklanır, bazıları silinir. Bu yazı silme, yok etme ve anonim hale getirme işini anlatır.",
     "kitle": ["isveren", "ik", "mali-musavir"],
@@ -643,6 +655,7 @@
   },
   {
     "slug": "bordro-verisini-mali-musavirle-paylasmak",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Bordro verisini mali müşavirle paylaşırken nelere dikkat etmelisiniz?",
     "ozet": "Bordro için çalışan verisini mali müşavire vermeniz gerekir. Bu yazı paylaşımı güvenli ve KVKK'ya uygun yapmayı anlatır.",
     "kitle": ["isveren", "ik", "mali-musavir"],
@@ -698,6 +711,7 @@
   },
   {
     "slug": "referans-sorgulama-ve-kvkk",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Aday için referans sorgulaması nasıl yapılır?",
     "ozet": "Adayın eski işvereninden bilgi almak kişisel veri işlemektir. Bu yazı referans sorgulamasını KVKK'ya uygun yapmayı anlatır.",
     "kitle": ["isveren", "ik"],
@@ -748,6 +762,7 @@
   },
   {
     "slug": "parmak-izi-ile-giris-cikis",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Parmak izi ile giriş çıkış sistemi KVKK'ya uygun mu?",
     "ozet": "Parmak izi biyometrik veridir ve özel nitelikli sayılır. Bu yazı parmak izi sistemi kurmadan önce düşünmeniz gerekenleri anlatır.",
     "kitle": ["isveren", "ik"],
@@ -801,6 +816,7 @@
   },
   {
     "slug": "calisan-kvkk-basvurusu-30-gun",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışan verileri hakkında bilgi isterse ne yapmalısınız?",
     "ozet": "Çalışan kendi verisi hakkında size başvurabilir. Bu yazı çalışanın haklarını ve 30 günlük cevap süresini anlatır.",
     "kitle": ["isveren", "ik"],
@@ -856,6 +872,7 @@
   },
   {
     "slug": "ozluk-dosyasini-guvenli-saklamak",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Özlük dosyasını nasıl güvenli saklarsınız?",
     "ozet": "KVKK, verileri korumak için teknik ve idari önlem ister. Bu yazı kâğıt ve dijital özlük dosyaları için pratik önlemleri anlatır.",
     "kitle": ["isveren", "ik"],
@@ -912,6 +929,7 @@
   },
   {
     "slug": "ik-icin-kvkk-kontrol-listesi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İK birimi için KVKK kontrol listesi",
     "ozet": "İK, şirketteki en çok kişisel veriyi işleyen birimdir. Bu yazı İK'nın düzenli kontrol etmesi gereken KVKK maddelerini listeler.",
     "kitle": ["ik", "isveren", "mali-musavir"],

@@ -1,6 +1,7 @@
 [
   {
     "slug": "aylik-ik-takvimi-nasil-kurulur",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Aylık İK takvimi nasıl kurulur?",
     "ozet": "Bildirim, bordro ve izin işleri her ay aynı sırayla gelir. Bir aylık takvim bu işleri unutmadan yapmanızı sağlar.",
     "kitle": [
@@ -83,6 +84,7 @@
   },
   {
     "slug": "ik-kontrol-listesi-sablonu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İK kontrol listesi şablonu: işe girişten çıkışa",
     "ozet": "Bir çalışanın işe girişinden çıkışına kadar yapılacak işler bellidir. Bu şablonu kendi işyerinize göre uyarlayabilirsiniz.",
     "kitle": [
@@ -164,6 +166,7 @@
   },
   {
     "slug": "excelden-ik-yazilimina-gecis",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Excel'den İK yazılımına geçiş nasıl planlanır?",
     "ozet": "Excel küçük ekipte iş görür. Çalışan sayısı artınca hata ve sürüm karmaşası başlar. Bu yazı geçişi adım adım anlatır.",
     "kitle": [
@@ -239,6 +242,7 @@
   },
   {
     "slug": "elektronik-ozluk-dosyasi-nasil-tutulur",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Elektronik özlük dosyası nasıl tutulur?",
     "ozet": "Özlük dosyası kâğıt yerine elektronik ortamda da düzenlenebilir. Erişim, imza ve yedek kurallarını baştan koymanız gerekir.",
     "kitle": [
@@ -319,6 +323,7 @@
   },
   {
     "slug": "e-imza-ve-kep-ile-ik-belgeleri",
+    "yayinTarihi": "2026-12-01",
     "baslik": "E-imza ve KEP ile İK belgeleri nasıl gönderilir?",
     "ozet": "Güvenli e-imza elle atılan imzayla aynı sonucu doğurur. KEP ise gönderimi ve teslimi kanıtlar. İkisinin farkı bu yazıda.",
     "kitle": [
@@ -399,6 +404,7 @@
   },
   {
     "slug": "calisan-devir-hizi-nasil-hesaplanir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışan devir hızı nasıl hesaplanır?",
     "ozet": "Devir hızı, bir dönemde ayrılan çalışanların ortalama çalışan sayısına oranıdır. Hesap basittir, yorum dikkat ister.",
     "kitle": [
@@ -468,6 +474,7 @@
   },
   {
     "slug": "ise-alim-maliyeti-nasil-olculur",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşe alım maliyeti nasıl ölçülür?",
     "ozet": "İşe alım maliyeti yalnız ilan ücreti değildir. Görüşme saati, eğitim ve boş kalan pozisyon da maliyete girer.",
     "kitle": [
@@ -548,6 +555,7 @@
   },
   {
     "slug": "yillik-izin-talebi-sureci-nasil-kurulur",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yıllık izin talebi süreci nasıl kurulur?",
     "ozet": "Çalışan izin isteğini yazılı verir. İşveren isteği iş durumuna göre değerlendirir ve kayda geçirir. Süreç bu yazıda.",
     "kitle": [
@@ -619,6 +627,7 @@
   },
   {
     "slug": "vardiya-planlama-kurallari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Vardiya planlarken hangi kurallara uymalısınız?",
     "ozet": "Vardiyalı işte gece süresi, posta değişimi ve dinlenme süresi için kurallar vardır. Bu yazı temel kuralları toplar.",
     "kitle": [
@@ -693,6 +702,7 @@
   },
   {
     "slug": "uzaktan-ekip-yonetimi-kurallari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Uzaktan çalışan ekip nasıl yönetilir, hangi kurallar geçerli?",
     "ozet": "Uzaktan çalışma ilişkisi yazılı kurulur. Sözleşmede iş araçları, iletişim ve veri koruma kuralları yer alır.",
     "kitle": [
@@ -769,6 +779,7 @@
   },
   {
     "slug": "cok-subeli-isyerinde-ik-bilgi-akisi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çok şubeli işyerinde İK bilgisi nasıl akmalı?",
     "ozet": "Şube işe giriş haberini geç verirse SGK süresi kaçar. Tek bir bilgi akışı kuralı bu riski azaltır.",
     "kitle": [
@@ -842,6 +853,7 @@
   },
   {
     "slug": "ik-raporlari-hangi-soruyu-cevaplar",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İK raporları hangi soruyu cevaplamalı?",
     "ozet": "İyi bir İK raporu bir karara yardım eder. Bu yazı sık kullanılan raporları ve cevapladıkları soruları eşleştirir.",
     "kitle": [
@@ -916,6 +928,7 @@
   },
   {
     "slug": "ik-otomasyonu-nerede-ise-yarar",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İK otomasyonu nerede işe yarar, nerede yaramaz?",
     "ozet": "Tekrarlanan ve kuralı belli işler otomasyona uygundur. Yorum ve insan ilişkisi gerektiren işler uygun değildir.",
     "kitle": [
@@ -989,6 +1002,7 @@
   },
   {
     "slug": "ik-verisi-nasil-yedeklenir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İK verisi nasıl yedeklenir?",
     "ozet": "Bordro ve özlük verisi kaybolursa yasal saklama süresi de tehlikeye girer. Düzenli ve korunan yedek bu riski azaltır.",
     "kitle": [
@@ -1065,6 +1079,7 @@
   },
   {
     "slug": "ik-hata-onleme-aliskanliklari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İK'da hatayı önleyen 8 alışkanlık",
     "ozet": "Çoğu İK hatası küçük bir unutkanlıktan doğar. Bu sekiz alışkanlık en sık hataları baştan önler.",
     "kitle": [
@@ -1134,6 +1149,7 @@
   },
   {
     "slug": "ik-kisisel-veri-envanteri-nasil-cikarilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İK için kişisel veri envanteri nasıl çıkarılır?",
     "ozet": "Envanter, hangi kişisel veriyi neden ve ne kadar süre tuttuğunuzu gösterir. Düzen ve KVKK uyumu buradan başlar.",
     "kitle": [
@@ -1211,6 +1227,7 @@
   },
   {
     "slug": "ise-baslama-sureci-kontrol-listesi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yeni çalışanın ilk haftası nasıl planlanır?",
     "ozet": "İlk hafta yasal işler ve uyum birlikte yürür. Bu plan, bildirimden eğitime kadar ilk haftanın işlerini sıralar.",
     "kitle": [
@@ -1291,6 +1308,7 @@
   },
   {
     "slug": "ik-belge-arsivi-nasil-duzenlenir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İK belge arşivi nasıl düzenlenir?",
     "ozet": "Arşiv, belgeyi denetimde 15 gün içinde bulmanızı sağlar. Klasör yapısı ve saklama süreleri baştan belli olmalıdır.",
     "kitle": [

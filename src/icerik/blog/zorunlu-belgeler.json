@@ -1,6 +1,7 @@
 [
   {
     "slug": "isyerinde-asilmasi-gereken-belgeler",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşyerinde hangi belgeler asılmalı ya da görünür olmalı?",
     "ozet": "Çalışma saatleri, tahliye planı ve ticaret unvanı gibi bilgiler çalışanların göreceği yerde olmalı. Bu yazı listeyi ve dayanağını verir.",
     "kitle": [
@@ -75,6 +76,7 @@
   },
   {
     "slug": "vergi-levhasi-isyerinde-bulundurulmali-mi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Vergi levhası işyerinde bulundurulmalı mı?",
     "ozet": "Vergi levhasını her yıl almanız ve işyerinde bulundurmanız gerekir. Şubeler için çıktı alınabilir. Kural ve gerekçe bu yazıda.",
     "kitle": [
@@ -148,6 +150,7 @@
   },
   {
     "slug": "calisma-saatleri-ve-ara-dinlenmesi-cizelgesi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışma saatleri ve ara dinlenmesi çizelgesi nasıl hazırlanır?",
     "ozet": "İşin başlama ve bitiş saatleri ile dinlenme saatleri çalışanlara duyurulur. Ara dinlenmesinin en az süreleri kanunda yazılıdır.",
     "kitle": [
@@ -221,6 +224,7 @@
   },
   {
     "slug": "is-sozlesmesi-yazili-olmak-zorunda-mi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İş sözleşmesi yazılı olmak zorunda mı?",
     "ozet": "Bir yıl ve daha uzun süreli iş sözleşmesi yazılı yapılır. Yazılı sözleşme yoksa işveren iki ay içinde yazılı belge verir.",
     "kitle": [
@@ -288,6 +292,7 @@
   },
   {
     "slug": "ucret-hesap-pusulasi-vermek-zorunlu-mu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ücret hesap pusulası vermek zorunlu mu?",
     "ozet": "İşveren her ücret ödemesinde çalışana bir hesap pusulası verir. Pusulada eklemeler ve kesintiler ayrı ayrı yazılır.",
     "kitle": [
@@ -362,6 +367,7 @@
   },
   {
     "slug": "ise-giris-bildirgesi-kaydi-nasil-kontrol-edilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşe giriş bildirgesi ne zaman verilir, kayıt nasıl kontrol edilir?",
     "ozet": "İşe giriş bildirgesi çalışan işe başlamadan önce SGK'ya verilir. Çalışan da kaydını e-Devlet'ten görebilir.",
     "kitle": [
@@ -431,6 +437,7 @@
   },
   {
     "slug": "isyeri-kayit-ve-belgeleri-kac-yil-saklanir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşyeri kayıt ve belgeleri kaç yıl saklanır?",
     "ozet": "SGK belgeleri 10 yıl, ticari defterler 10 yıl, vergi defterleri 5 yıl saklanır. Sürelerin başlangıcı da önemlidir.",
     "kitle": [
@@ -504,6 +511,7 @@
   },
   {
     "slug": "ticari-defter-acilis-ve-kapanis-onayi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ticari defterlerin açılış ve kapanış onayı ne zaman yapılır?",
     "ozet": "Kâğıt defterlerin açılış onayı yeni dönemden önceki ayın sonuna kadar yapılır. Yevmiye kapanış onayının da bir son günü vardır.",
     "kitle": [
@@ -568,6 +576,7 @@
   },
   {
     "slug": "yillik-izin-kayit-belgesi-nasil-tutulur",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yıllık izin kayıt belgesi nasıl tutulur?",
     "ozet": "İşveren her çalışanın yıllık izin durumunu gösteren bir kayıt tutar. Bu yazı belgede neler olması gerektiğini anlatır.",
     "kitle": [
@@ -644,6 +653,7 @@
   },
   {
     "slug": "fazla-calisma-onayi-nasil-alinir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Fazla çalışma onayı nasıl alınır ve nerede saklanır?",
     "ozet": "Fazla çalışma için çalışanın yazılı onayı gerekir. Onay özlük dosyasında saklanır. Çalışan onayı 30 gün önceden bildirerek geri alabilir.",
     "kitle": [
@@ -722,6 +732,7 @@
   },
   {
     "slug": "puantaj-ve-fazla-calisma-kayitlari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Puantaj kaydı neden tutulur, fazla çalışma nasıl belgelenir?",
     "ozet": "Fazla çalışma yaptıran işveren bu saatleri gösteren bir belge düzenler. Puantaj kaydı bu belgenin temelidir.",
     "kitle": [
@@ -800,6 +811,7 @@
   },
   {
     "slug": "risk-degerlendirmesi-raporu-ne-zaman-yenilenir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Risk değerlendirmesi raporu ne zaman yenilenir?",
     "ozet": "Risk değerlendirmesi tehlike sınıfına göre en geç 2, 4 veya 6 yılda bir yenilenir. Bazı olaylardan sonra daha erken yenilenir.",
     "kitle": [
@@ -876,6 +888,7 @@
   },
   {
     "slug": "acil-durum-plani-ve-tatbikat-zorunlulugu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Acil durum planı nasıl hazırlanır, tatbikat ne sıklıkla yapılır?",
     "ozet": "Acil durum planı tehlike sınıfına göre 2, 4 veya 6 yılda bir yenilenir. Tatbikat genel olarak en geç yılda bir yapılır.",
     "kitle": [
@@ -947,6 +960,7 @@
   },
   {
     "slug": "isg-egitim-belgeleri-nasil-saklanir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İSG eğitim belgeleri nasıl düzenlenir ve saklanır?",
     "ozet": "2 Nisan 2026 tarihli yeni yönetmelik eğitim sürelerini ve belgeleri düzenler. Belgeler çalışanın özlük dosyasında saklanır.",
     "kitle": [
@@ -1017,6 +1031,7 @@
   },
   {
     "slug": "calisanlara-kvkk-aydinlatma-metni-nasil-verilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışanlara KVKK aydınlatma metni nasıl verilir?",
     "ozet": "İşveren çalışanın kişisel verilerini alırken onu bilgilendirir. Metinde beş temel bilgi bulunur. İspat yükü işverendedir.",
     "kitle": [
@@ -1088,6 +1103,7 @@
   },
   {
     "slug": "isyeri-ic-yonetmeligi-ne-zaman-gerekir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşyeri iç yönetmeliği ne zaman gerekir?",
     "ozet": "İç yönetmelik işyerinin kurallarını tek yerde toplar. Sözleşmenin eki sayılırsa değişikliği de kurallara bağlıdır.",
     "kitle": [
@@ -1160,6 +1176,7 @@
   },
   {
     "slug": "isten-ayrilan-isciye-calisma-belgesi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşten ayrılan işçiye çalışma belgesi vermek zorunlu mu?",
     "ozet": "İşveren işten ayrılan işçiye işin türünü ve süresini gösteren bir belge verir. Belge geç ya da yanlış verilirse tazminat istenebilir.",
     "kitle": [
@@ -1235,6 +1252,7 @@
   },
   {
     "slug": "sirket-web-sitesinde-bulunmasi-gereken-bilgiler",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Şirket web sitesinde hangi bilgiler bulunmalı?",
     "ozet": "Denetime tabi sermaye şirketleri 3 ay içinde web sitesi açar. Sitede unvan, sicil numarası ve merkez gibi bilgiler yer alır.",
     "kitle": [

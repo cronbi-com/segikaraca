@@ -1,6 +1,7 @@
 [
   {
     "slug": "istifa-sureci-nasil-isler",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışan istifa ederse işveren ne yapmalı?",
     "ozet": "Çalışan istifa ederse ihbar süresi, son ödemeler ve SGK bildirimi gündeme gelir. Bu yazı işverenin adımlarını sırayla anlatır.",
     "kitle": [
@@ -77,6 +78,7 @@
   },
   {
     "slug": "isten-cikarma-adimlari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşten çıkarma adım adım nasıl yapılır?",
     "ozet": "İşten çıkarma hatalı yapılırsa işe iade ve tazminat davası açılabilir. Bu yazı işverenin izlemesi gereken adımları sıralar.",
     "kitle": [
@@ -139,6 +141,7 @@
   },
   {
     "slug": "kidem-tazminati-sartlari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Kıdem tazminatı hangi durumlarda ödenir?",
     "ozet": "Kıdem tazminatı için en az bir yıl çalışma ve kanunda sayılan bir ayrılış nedeni gerekir. Bu yazı bu şartları anlatır.",
     "kitle": [
@@ -207,6 +210,7 @@
   },
   {
     "slug": "ihbar-suresi-kac-hafta",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İhbar süresi kaç hafta?",
     "ozet": "İhbar süresi çalışanın kıdemine göre 2, 4, 6 ya da 8 haftadır. Bu yazı süreleri ve süreye uyulmazsa ne olacağını anlatır.",
     "kitle": [
@@ -271,6 +275,7 @@
   },
   {
     "slug": "is-guvencesi-kimleri-kapsar",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İş güvencesi kimleri kapsar?",
     "ozet": "İş güvencesi, 30 ve daha fazla çalışanı olan işyerinde en az 6 ay kıdemi olan çalışanı korur. Bu yazı şartları anlatır.",
     "kitle": [
@@ -347,6 +352,7 @@
   },
   {
     "slug": "savunma-alma-nasil-yapilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışandan savunma nasıl alınır?",
     "ozet": "Davranış ya da verim nedeniyle işten çıkarmadan önce çalışanın savunması alınır. Bu yazı savunma almanın adımlarını anlatır.",
     "kitle": [
@@ -411,6 +417,7 @@
   },
   {
     "slug": "fesih-bildirimi-nasil-yazilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Fesih bildirimi nasıl yazılır?",
     "ozet": "Fesih bildirimi yazılı olmalı ve nedeni açık ve kesin anlatmalıdır. Bu yazı bildirimde bulunması gereken bilgileri sıralar.",
     "kitle": [
@@ -482,6 +489,7 @@
   },
   {
     "slug": "isten-ayrilis-bildirgesi-kac-gunde-verilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşten ayrılış bildirgesi kaç günde verilir?",
     "ozet": "Çalışanın sözleşmesi bitince işveren işten ayrılış bildirgesini en geç 10 gün içinde SGK'ya verir. Bu yazı adımları anlatır.",
     "kitle": [
@@ -554,6 +562,7 @@
   },
   {
     "slug": "dogru-cikis-kodu-nasil-secilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Doğru işten çıkış kodu nasıl seçilir?",
     "ozet": "İşten çıkış kodu, ayrılış nedenini SGK'ya bildirir. Yanlış kod çalışanın haklarını etkileyebilir. Bu yazı doğru seçimi anlatır.",
     "kitle": [
@@ -623,6 +632,7 @@
   },
   {
     "slug": "ibraname-gecerli-olmasi-icin-sartlar",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İbraname geçerli olması için hangi şartları taşımalı?",
     "ozet": "İbraname, çalışanın alacağını aldığını gösteren belgedir. Geçerli olması için Borçlar Kanununun 420. maddesindeki şartlar gerekir.",
     "kitle": [
@@ -699,6 +709,7 @@
   },
   {
     "slug": "is-uyusmazliginda-arabuluculuk-zorunlulugu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İş davalarında arabulucuya gitmek zorunlu mu?",
     "ozet": "Çalışan ya da işveren alacak, tazminat veya işe iade davası açmadan önce arabulucuya başvurmak zorundadır. Bu yazı süreci anlatır.",
     "kitle": [
@@ -767,6 +778,7 @@
   },
   {
     "slug": "ise-iade-davasi-surecleri",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşe iade davası nasıl işler, süreler nedir?",
     "ozet": "İşten çıkarılan çalışan bir ay içinde arabulucuya başvurur. Anlaşma olmazsa iki hafta içinde dava açar. Bu yazı süreci anlatır.",
     "kitle": [
@@ -827,6 +839,7 @@
   },
   {
     "slug": "emeklilik-nedeniyle-isten-ayrilis",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Emeklilik nedeniyle ayrılan çalışana kıdem tazminatı ödenir mi?",
     "ozet": "Emekli aylığı almak için ya da yaş dışındaki şartları tamamlayıp ayrılan çalışan kıdem tazminatı alabilir. Bu yazı adımları anlatır.",
     "kitle": [
@@ -896,6 +909,7 @@
   },
   {
     "slug": "askerlik-nedeniyle-isten-ayrilis",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Askere giden çalışanın hakları nelerdir?",
     "ozet": "Zorunlu askerlik nedeniyle ayrılan çalışan, en az bir yıl kıdemi varsa kıdem tazminatı alır. Bu yazı işverenin adımlarını anlatır.",
     "kitle": [
@@ -968,6 +982,7 @@
   },
   {
     "slug": "evlilik-nedeniyle-ayrilan-kadin-calisan",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Evlenen kadın çalışan ayrılırsa kıdem tazminatı alır mı?",
     "ozet": "Kadın çalışan evlendikten sonraki bir yıl içinde kendi isteğiyle ayrılırsa kıdem tazminatı alır. Bu yazı şartları anlatır.",
     "kitle": [
@@ -1033,6 +1048,7 @@
   },
   {
     "slug": "cikista-yillik-izin-ucreti",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşten çıkışta kullanılmayan yıllık izin ücreti ödenir mi?",
     "ozet": "Sözleşme hangi nedenle biterse bitsin, kullanılmayan yıllık izin günlerinin ücreti ödenir. Bu yazı hesabı ve süreleri anlatır.",
     "kitle": [
@@ -1101,6 +1117,7 @@
   },
   {
     "slug": "toplu-isten-cikarma-kurallari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Toplu işten çıkarma nasıl yapılır?",
     "ozet": "Toplu işten çıkarmada işveren en az 30 gün önceden yazılı bildirim yapar. Bu yazı kimin bildirileceğini ve adımları anlatır.",
     "kitle": [
@@ -1166,6 +1183,7 @@
   },
   {
     "slug": "devamsizlik-nedeniyle-fesih",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Devamsızlık yapan çalışanın sözleşmesi feshedilebilir mi?",
     "ozet": "İzinsiz ve haklı nedeni olmadan belli sayıda gün işe gelmeyen çalışanın sözleşmesi bildirimsiz feshedilebilir. Bu yazı şartları anlatır.",
     "kitle": [
@@ -1228,6 +1246,7 @@
   },
   {
     "slug": "calisanin-hakli-nedenle-derhal-feshi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışan hangi durumlarda sözleşmeyi hemen bitirebilir?",
     "ozet": "Kanun, çalışana bazı durumlarda sözleşmeyi bildirim süresi beklemeden bitirme hakkı verir. Bu yazı bu durumları anlatır.",
     "kitle": [
@@ -1292,6 +1311,7 @@
   },
   {
     "slug": "calisma-belgesi-nedir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışma belgesi nedir, nasıl verilir?",
     "ozet": "İşveren işten ayrılan çalışana, yaptığı işi ve çalışma süresini gösteren bir belge verir. Bu yazı belgenin içeriğini anlatır.",
     "kitle": [

@@ -1,10 +1,11 @@
 ---
+import { stokPaylasimGorseli } from '../../data/paylasim-gorselleri';
 import Taban from '../../layouts/Taban.astro';
 import Ikon from '../../components/Ikon.astro';
 import IcerikGovde from '../../components/IcerikGovde.astro';
 import CtaBandi from '../../components/CtaBandi.astro';
 import '../../styles/yazi.css';
-import { blogYazilari, blogKategoriAdi, kitleAdi, stokGorsel, stokBilgisi, gorselDosyasi, ilgiliYazilar, yaziyaUygunMaddeler, guncelleme, type BlogYazisi } from '../../lib/icerik';
+import { blogYazilari, blogKategoriAdi, kitleAdi, stokGorsel, stokBilgisi, gorselDosyasi, ilgiliYazilar, yaziyaUygunMaddeler, tarihMetni, type BlogYazisi } from '../../lib/icerik';
 import { blogKategoriListesi } from '../../lib/kartlar';
 import { y } from '../../lib/yol';
 
@@ -15,14 +16,17 @@ const { yazi } = Astro.props as { yazi: BlogYazisi };
 const katAdi = blogKategoriAdi(yazi.kategori);
 const ilgili = ilgiliYazilar(yazi);
 const terimler = yaziyaUygunMaddeler(yazi);
+const paylasimGorseli = stokPaylasimGorseli(gorselDosyasi(yazi.kategori, yazi.gorselNo));
 const gorselBilgi = stokBilgisi(yazi.kategori, yazi.gorselNo);
 const site = new URL(import.meta.env.BASE_URL, Astro.site);
 const adres = new URL(yazi.yol.slice(1), site).href;
+const sonTarih = yazi.guncellemeTarihi ?? yazi.yayinTarihi;
 const veri = [
   {
     '@context': 'https://schema.org', '@type': 'Article', headline: yazi.baslik, description: yazi.ozet,
-    image: new URL(`gorsel/stok/${gorselDosyasi(yazi.kategori, yazi.gorselNo)}.jpg`, site).href, datePublished: guncelleme.iso, dateModified: guncelleme.iso, inLanguage: 'tr-TR',
-    author: { '@type': 'Organization', name: 'Segika' }, publisher: { '@type': 'Organization', name: 'Segika' }, mainEntityOfPage: adres,
+    image: new URL(paylasimGorseli.yol.slice(1), site).href,
+    datePublished: yazi.yayinTarihi, dateModified: yazi.guncellemeTarihi, inLanguage: 'tr-TR',
+    author: { '@type': 'Organization', name: 'Segika', url: site.href }, publisher: { '@type': 'Organization', name: 'Segika', url: site.href }, mainEntityOfPage: adres,
     articleSection: katAdi, keywords: yazi.etiketler.join(', '), wordCount: yazi.kelime,
   },
   {
@@ -36,7 +40,7 @@ const veri = [
   ...(yazi.sss?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: yazi.sss.map((q) => ({ '@type': 'Question', name: q.s, acceptedAnswer: { '@type': 'Answer', text: q.c } })) }] : []),
 ];
 ---
-<Taban baslik={yazi.baslik} aciklama={yazi.ozet} ogTur="article" ogGorsel={stokGorsel(yazi.kategori, false, yazi.gorselNo)}>
+<Taban baslik={yazi.baslik} aciklama={yazi.ozet} ogTur="article" ogGorsel={paylasimGorseli}>
   <article class="tb">
     <header class="tb__bas">
       <div class="kap">
@@ -51,7 +55,7 @@ const veri = [
         <p class="tb__ozet">{yazi.ozet}</p>
         <ul class="tb__bilgi">
           <li><Ikon ad="saat" boyut={18} />{yazi.dakika} dakikalık okuma</li>
-          <li>Güncelleme: <time datetime={guncelleme.iso}>{guncelleme.metin}</time></li>
+          <li>{yazi.guncellemeTarihi ? 'Güncelleme' : 'Yayın tarihi'}: <time datetime={sonTarih}>{tarihMetni(sonTarih)}</time></li>
           <li>Kimin için: {yazi.kitle.map(kitleAdi).join(', ')}</li>
         </ul>
         <figure class="tb__gorsel">
@@ -73,7 +77,7 @@ const veri = [
         </nav>
       </aside>
       <div class="tb__govde">
-        <IcerikGovde bolumler={yazi.bolumler} sss={yazi.sss} kaynaklar={yazi.kaynaklar} ad={yazi.slug} />
+        <IcerikGovde bolumler={yazi.bolumler} sss={yazi.sss} kaynaklar={yazi.kaynaklar} ad={yazi.slug} gozdenGecirme={sonTarih} />
         <ul class="tb__etiketler" aria-label="Etiketler">
           {yazi.etiketler.map((e) => <li><a href={y(`/blog/tum-yazilar/?q=${encodeURIComponent(e)}`)}>{e}</a></li>)}
         </ul>

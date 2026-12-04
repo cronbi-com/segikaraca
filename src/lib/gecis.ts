@@ -11,7 +11,7 @@ type SeoKaydi = {
   ogImageWidth: number;
   ogImageHeight: number;
   ogImageType: string;
-  ogImageAlt?: string;
+  ogImageAlt: string;
   ogUpdatedTime?: string;
   author?: string;
   articlePublishedTime?: string;
@@ -20,7 +20,7 @@ type SeoKaydi = {
   articleTags?: string[];
   previous?: string;
   next?: string;
-  schema?: 'WebPage' | 'CollectionPage' | 'ProfilePage';
+  schema?: 'WebPage' | 'CollectionPage' | 'ProfilePage' | 'AboutPage' | 'ContactPage';
   schemaProfile?: string;
   schemaPublished?: string;
 };

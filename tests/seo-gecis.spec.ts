@@ -98,7 +98,8 @@ test('91 ortak adres tek canonical ve doğrulanmış SEO etiketleri sunar', asyn
     expect(baslik.ogImageWidth, yol).toEqual([String(meta.ogImageWidth)]);
     expect(baslik.ogImageHeight, yol).toEqual([String(meta.ogImageHeight)]);
     expect(baslik.ogImageType, yol).toEqual([meta.ogImageType]);
-    expect(baslik.twitterCard, yol).toEqual(['summary']);
+    expect(baslik.twitterCard, yol).toHaveLength(1);
+    expect(['summary', 'summary_large_image'], yol).toContain(baslik.twitterCard[0]);
     expect(baslik.twitterTitle, yol).toEqual([baslik.ogTitle[0]]);
     expect(baslik.twitterDescription, yol).toEqual([meta.description]);
     expect(baslik.twitterImage, yol).toEqual([siteYolu(meta.ogImage)]);

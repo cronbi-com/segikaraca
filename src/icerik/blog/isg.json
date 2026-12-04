@@ -1,6 +1,7 @@
 [
   {
     "slug": "risk-degerlendirmesi-kim-yapar",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Risk değerlendirmesini kim yapar, ne zaman yenilenir?",
     "ozet": "Her işveren risk değerlendirmesi yapmak ya da yaptırmak zorundadır. Bu yazı ekibi, adımları ve yenileme sürelerini anlatır.",
     "kitle": [
@@ -76,6 +77,7 @@
   },
   {
     "slug": "tehlike-sinifi-nasil-ogrenilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşyerinizin tehlike sınıfını nasıl öğrenirsiniz?",
     "ozet": "Tehlike sınıfı, İSG yükümlülüklerinizin çoğunu belirler. Bu yazı tehlike sınıfının nereden geldiğini ve nasıl öğrenileceğini anlatır.",
     "kitle": [
@@ -145,6 +147,7 @@
   },
   {
     "slug": "is-guvenligi-uzmani-ve-isyeri-hekimi-zorunlulugu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İş güvenliği uzmanı ve işyeri hekimi zorunlu mu?",
     "ozet": "6331 sayılı Kanun işverenden uzman ve hekim görevlendirmesini ister. Bu yazı kimin görevlendirileceğini ve hizmetin nasıl alınacağını anlatır.",
     "kitle": [
@@ -216,6 +219,7 @@
   },
   {
     "slug": "kucuk-isyerinde-isg-hizmetini-isveren-yurutebilir-mi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Küçük işyerinde İSG hizmetini işveren kendisi yürütebilir mi?",
     "ozet": "50'den az çalışanı olan az tehlikeli işyerlerinde işveren bazı İSG hizmetlerini kendisi yürütebilir. Bu yazı şartları anlatır.",
     "kitle": [
@@ -288,6 +292,7 @@
   },
   {
     "slug": "isg-egitimi-ne-zaman-verilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İSG eğitimi ne zaman ve kaç saat verilir?",
     "ozet": "Çalışan işe başlamadan önce İSG eğitimi alır. Bu yazı 2026 yönetmeliğine göre eğitim türlerini, sürelerini ve tekrar aralıklarını anlatır.",
     "kitle": [
@@ -359,6 +364,7 @@
   },
   {
     "slug": "acil-durum-plani-nasil-hazirlanir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Acil durum planı nasıl hazırlanır?",
     "ozet": "Her işyeri yangın, deprem gibi acil durumlara karşı plan hazırlar. Bu yazı planın içeriğini ve hazırlık adımlarını anlatır.",
     "kitle": [
@@ -430,6 +436,7 @@
   },
   {
     "slug": "yangin-tatbikati-ne-zaman-yapilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yangın tatbikatı ne zaman ve nasıl yapılır?",
     "ozet": "İşyerinde en geç yılda bir kez tatbikat yapılır. Bu yazı tatbikatın amacını, adımlarını ve kaydını anlatır.",
     "kitle": [
@@ -503,6 +510,7 @@
   },
   {
     "slug": "kisisel-koruyucu-donanim-kurallari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Kişisel koruyucu donanımı kim verir, nasıl kullanılır?",
     "ozet": "Baret, eldiven ve gözlük gibi donanımları işveren ücretsiz verir. Bu yazı KKD seçimini, eğitimini ve bakımını anlatır.",
     "kitle": [
@@ -576,6 +584,7 @@
   },
   {
     "slug": "ise-giris-muayenesi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşe giriş muayenesi kimler için zorunludur?",
     "ozet": "Çalışanın işe uygun olup olmadığını sağlık muayenesi gösterir. Bu yazı işe giriş ve periyodik muayeneyi anlatır.",
     "kitle": [
@@ -652,6 +661,7 @@
   },
   {
     "slug": "is-kazasi-olunca-ilk-24-saat",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İş kazası olunca ilk 24 saatte ne yapmalısınız?",
     "ozet": "İş kazasında ilk saatler önemlidir. Bu yazı yaralıya yardımdan kolluk ve SGK bildirimine kadar yapılacakları sırayla anlatır.",
     "kitle": [
@@ -728,6 +738,7 @@
   },
   {
     "slug": "ramak-kala-kaydi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ramak kala olay nedir, neden kayda geçirilmeli?",
     "ozet": "Kimse yaralanmadan atlatılan olaylar büyük kazaların habercisidir. Bu yazı ramak kala olayı ve kaydını anlatır.",
     "kitle": [
@@ -799,6 +810,7 @@
   },
   {
     "slug": "meslek-hastaligi-bildirimi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Meslek hastalığı nedir, nasıl bildirilir?",
     "ozet": "İşin kendisinden kaynaklanan hastalığa meslek hastalığı denir. Bu yazı tanımı ve işverenin bildirim süresini anlatır.",
     "kitle": [
@@ -872,6 +884,7 @@
   },
   {
     "slug": "isg-kurulu-ne-zaman-kurulur",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İSG kurulu hangi işyerlerinde kurulur?",
     "ozet": "50 ve daha fazla çalışanı olan işyerlerinde İSG kurulu zorunludur. Bu yazı kurulun kimlerden oluştuğunu ve ne yaptığını anlatır.",
     "kitle": [
@@ -950,6 +963,7 @@
   },
   {
     "slug": "calisan-temsilcisi-kac-kisi-secilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışan temsilcisi nedir, kaç kişi seçilir?",
     "ozet": "İki ve daha fazla çalışanı olan işyerlerinde çalışan temsilcisi görevlendirilir. Bu yazı sayıyı, seçimi ve görevi anlatır.",
     "kitle": [
@@ -1019,6 +1033,7 @@
   },
   {
     "slug": "ofiste-isg",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ofiste iş sağlığı ve güvenliği için neler yapmalısınız?",
     "ozet": "Ofisler az tehlikeli olsa da İSG kuralları geçerlidir. Bu yazı ofis için pratik bir kontrol listesi verir.",
     "kitle": [
@@ -1092,6 +1107,7 @@
   },
   {
     "slug": "uzaktan-calismada-isg",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Uzaktan çalışan için İSG yükümlülükleriniz nelerdir?",
     "ozet": "Çalışan evden çalışsa da işverenin İSG görevleri sürer. Bu yazı uzaktan çalışmada bilgilendirme, eğitim ve ekipman konularını anlatır.",
     "kitle": [
@@ -1167,6 +1183,7 @@
   },
   {
     "slug": "isg-katip-nedir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İSG-KATİP nedir, işveren ne için kullanır?",
     "ozet": "İSG-KATİP, İSG hizmet sözleşmelerinin kayıt sistemidir. Bu yazı sistemin ne işe yaradığını ve işverenin adımlarını anlatır.",
     "kitle": [
@@ -1239,6 +1256,7 @@
   },
   {
     "slug": "osgb-ile-calismak",
+    "yayinTarihi": "2026-12-01",
     "baslik": "OSGB ile çalışırken nelere dikkat etmelisiniz?",
     "ozet": "OSGB, işyerlerine uzman ve hekim hizmeti veren kuruluştur. Bu yazı OSGB seçimini, sözleşmeyi ve takibi anlatır.",
     "kitle": [

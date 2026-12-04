@@ -16,6 +16,7 @@ export type OrtakYolu = {
   ad: string;
   kisa: string;
   kim: string;
+  seoAciklama: string;
   kimler: string[];
   kazanim: string[];
   gorev: string[];
@@ -28,6 +29,7 @@ export const ortakYollari: OrtakYolu[] = [
   {
     kod: 'cozum',
     yol: '/is-ortakligi/cozum-ortagi/',
+    seoAciklama: 'Bordro, İK veya iş güvenliği hizmeti verenler için Segika çözüm ortaklığının başvuru adımlarını ve müşteri desteği kapsamını inceleyin.',
     ad: 'Çözüm ortağı',
     kisa: 'Mali müşavir, bordro bürosu, OSGB ve İK danışmanı için',
     kim: 'İşverene bordro, İK ya da iş güvenliği hizmeti verirsiniz. Segika’yı müşterinize önerirsiniz. Müşterinin desteğini siz verirsiniz.',
@@ -63,6 +65,7 @@ export const ortakYollari: OrtakYolu[] = [
   {
     kod: 'tavsiye',
     yol: '/is-ortakligi/arkadasini-getir/',
+    seoAciklama: 'Segika kullanan firmalar için tavsiye programı. Segika’yı başka bir firmaya nasıl önerebileceğinizi ve başvuru adımlarını öğrenin.',
     ad: 'Arkadaşını getir',
     kisa: 'Segika’yı kullanan firmalar için',
     kim: 'Firmanız Segika’yı kullanır. Siz Segika’yı başka bir firmadaki İK ya da muhasebe yöneticisine önerirsiniz. Firma yıllık paket alırsa iki taraf da kazanır.',
@@ -95,6 +98,7 @@ export const ortakYollari: OrtakYolu[] = [
   {
     kod: 'elci',
     yol: '/is-ortakligi/marka-elcisi/',
+    seoAciklama: 'Segika’yı sosyal medya, eğitim veya etkinliklerde tanıtmak isteyen içerik üreticileri ve eğitmenler için marka elçiliği başvurusunu inceleyin.',
     ad: 'Marka elçisi',
     kisa: 'İK ve bordro içerik üreticileri ve eğitmenler için',
     kim: 'Segika’yı sosyal medyada, eğitimde veya etkinlikte kendi bağlantınızla tanıtırsınız. Bağlantınızdan gelen müşteri ödeme yaparsa komisyon alırsınız.',

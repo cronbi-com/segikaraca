@@ -1,6 +1,7 @@
 [
   {
     "slug": "yeni-musteri-devralirken-sgk-kontrol-listesi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yeni müşteri devralırken SGK tarafında neleri kontrol etmelisiniz?",
     "ozet": "Başka bir müşavirden gelen müşteride eski hatalar size kalabilir. Bu kontrol listesi ilk ayda bakmanız gerekenleri sıralar.",
     "kitle": [
@@ -73,6 +74,7 @@
   },
   {
     "slug": "cok-musterili-buroda-bildirim-takvimi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Birçok müşterinin bildirim takvimi nasıl yönetilir?",
     "ozet": "Müşteri sayısı arttıkça son günler karışır. Tek bir ana takvim ve müşteri bazında görev listesi bu işi kolaylaştırır.",
     "kitle": [
@@ -140,6 +142,7 @@
   },
   {
     "slug": "musteriden-ay-sonu-istenecek-veriler",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Müşteriden ay sonunda hangi veriler istenmeli?",
     "ozet": "Doğru bordro ve bildirim için müşteriden düzenli veri almanız gerekir. Bu liste her ay sormanız gerekenleri toplar.",
     "kitle": [
@@ -213,6 +216,7 @@
   },
   {
     "slug": "ise-giris-ve-cikis-bilgisini-zamaninda-almak",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Müşteriden işe giriş ve çıkış bilgisini zamanında nasıl alırsınız?",
     "ozet": "İşe giriş bildirgesi işe başlamadan önce verilir. Müşteri haberi geç verirse süre kaçar. Bu yazı basit bir akış önerir.",
     "kitle": [
@@ -280,6 +284,7 @@
   },
   {
     "slug": "istirahat-raporu-bildirimini-musteriyle-yonetmek",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İstirahat raporu bildirimini müşteriyle nasıl yönetirsiniz?",
     "ozet": "İşveren raporlu çalışanın çalışıp çalışmadığını SGK'ya elektronik ortamda bildirir. Bildirim süresi aylık bildirim süresine bağlıdır.",
     "kitle": [
@@ -345,6 +350,7 @@
   },
   {
     "slug": "sgk-sistem-sifresi-ve-yetki-yonetimi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "SGK sistem şifresini ve yetkileri büroda nasıl yönetirsiniz?",
     "ozet": "Müşterinin SGK şifresi büroda birden çok kişinin elinden geçebilir. Bu yazı şifreyi ve yetkiyi güvenli tutmanın yolunu anlatır.",
     "kitle": [
@@ -411,6 +417,7 @@
   },
   {
     "slug": "muhsgk-hazirlik-adimlari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Muhtasar ve prim hizmet beyannamesine nasıl hazırlanırsınız?",
     "ozet": "MUHSGK genel olarak izleyen ayın 26'sına kadar verilir. Son güne bırakmamak için bu hazırlık adımlarını izleyin.",
     "kitle": [
@@ -480,6 +487,7 @@
   },
   {
     "slug": "musterinin-sgk-prim-borcunu-kontrol-etmek",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Müşterinin SGK prim borcunu neden her ay kontrol etmelisiniz?",
     "ozet": "Ödenmemiş prim gecikme zammına yol açar. Teşvik ve bazı ödenekler de borçsuzluğa bağlı olabilir. Aylık kontrol bu riski azaltır.",
     "kitle": [
@@ -548,6 +556,7 @@
   },
   {
     "slug": "tesvik-kontrolunu-aylik-rutine-eklemek",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Teşvik kontrolünü aylık rutine nasıl eklersiniz?",
     "ozet": "Teşvik şartları değişebilir ve çalışana göre farklıdır. Her ay kısa bir kontrol, kaçan teşviki ve yanlış kullanımı önler.",
     "kitle": [
@@ -621,6 +630,7 @@
   },
   {
     "slug": "mali-musavir-burosunda-is-bolumu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Mali müşavir bürosunda SGK işleri nasıl bölüşülür?",
     "ozet": "Bir kişi her şeyi bilirse o kişi yokken iş durur. Net bir iş bölümü ve yedek kişi bu riski azaltır.",
     "kitle": [
@@ -689,6 +699,7 @@
   },
   {
     "slug": "musteriye-hatirlatma-mesaji-ornekleri",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Müşteriye hatırlatma mesajı nasıl yazılır? Örneklerle",
     "ozet": "Kısa ve net bir hatırlatma, müşterinin veriyi zamanında göndermesini sağlar. Bu yazıda kopyalayabileceğiniz örnekler var.",
     "kitle": [
@@ -758,6 +769,7 @@
   },
   {
     "slug": "mali-musavir-musteri-verisi-ve-kvkk",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Mali müşavir müşteri verisini KVKK açısından nasıl korur?",
     "ozet": "Büroda çalışanların kimlik, ücret ve sağlık bilgileri bulunur. KVKK bu verilerin güvenliği için önlem ister.",
     "kitle": [
@@ -825,6 +837,7 @@
   },
   {
     "slug": "is-kazasi-bildiriminde-mali-musavirin-rolu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İş kazası bildiriminde mali müşavirin rolü nedir?",
     "ozet": "İş kazası SGK'ya en geç 3 iş günü içinde bildirilir. Müşavir bu süreyi müşteriyle birlikte yakalamalıdır.",
     "kitle": [
@@ -898,6 +911,7 @@
   },
   {
     "slug": "mali-musavir-yil-sonu-kontrol-listesi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Mali müşavir için yıl sonu SGK ve iş hukuku kontrol listesi",
     "ozet": "Yıl sonunda defter onayı, fazla çalışma sınırı ve izin kayıtları gibi işler birikir. Bu liste aralık ayında bakılacakları toplar.",
     "kitle": [
@@ -968,6 +982,7 @@
   },
   {
     "slug": "sgk-denetiminde-hazir-olunmasi-gereken-belgeler",
+    "yayinTarihi": "2026-12-01",
     "baslik": "SGK denetiminde hangi belgeler hazır olmalı?",
     "ozet": "SGK denetim memuru istediğinde işveren belgeleri 15 gün içinde gösterir. Bu liste hazır tutmanız gerekenleri sayar.",
     "kitle": [
@@ -1041,6 +1056,7 @@
   },
   {
     "slug": "isten-cikista-musteriden-istenecek-bilgiler",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşten çıkışta müşteriden hangi bilgileri istemelisiniz?",
     "ozet": "Çıkış bildirgesi 10 gün içinde verilir. Doğru bildirim için çıkış tarihi ve nedeni başta olmak üzere birkaç bilgi gerekir.",
     "kitle": [
@@ -1115,6 +1131,7 @@
   },
   {
     "slug": "musterinin-isg-surelerini-takip-etmek",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Müşterinin İSG sürelerini takip etmek müşavirin işi mi?",
     "ozet": "İSG yükümlülüğü işverendedir. Ama risk değerlendirmesi ve eğitim süreleri müşavirin takviminde de durabilir.",
     "kitle": [
@@ -1184,6 +1201,7 @@
   },
   {
     "slug": "musteri-ozluk-dosyasi-eksiklerini-bulmak",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Müşterinin özlük dosyalarındaki eksikleri nasıl bulursunuz?",
     "ozet": "Özlük dosyası denetimde ve anlaşmazlıkta ilk bakılan yerdir. Bu kontrol listesi en sık eksik kalan belgeleri sayar.",
     "kitle": [

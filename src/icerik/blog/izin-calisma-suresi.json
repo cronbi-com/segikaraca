@@ -1,6 +1,7 @@
 [
   {
     "slug": "yillik-izin-suresi-kac-gun",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yıllık izin süresi kaç gün?",
     "ozet": "Yıllık izin süresi çalışanın kıdemine ve yaşına göre değişir. Bu yazı 14, 20 ve 26 günlük süreleri ve özel durumları anlatır.",
     "kitle": [
@@ -68,6 +69,7 @@
   },
   {
     "slug": "yillik-izin-bolunebilir-mi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yıllık izin bölünebilir mi?",
     "ozet": "Yıllık izni işveren tek başına bölemez. Taraflar anlaşırsa izin parçalara ayrılabilir. Bir parça en az 10 gün olmalıdır.",
     "kitle": [
@@ -139,6 +141,7 @@
   },
   {
     "slug": "yillik-izin-ucreti-ne-zaman-odenir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yıllık izin ücreti ne zaman ve nasıl ödenir?",
     "ozet": "İşveren yıllık izin ücretini izin başlamadan önce öder. Bu yazı ödeme zamanını ve hesapta dikkat edilecek noktaları anlatır.",
     "kitle": [
@@ -207,6 +210,7 @@
   },
   {
     "slug": "dogum-izni-kac-hafta",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Doğum izni kaç hafta? Güncel süreler",
     "ozet": "Kadın çalışanın doğum izni doğumdan önce 8, doğumdan sonra 16 hafta olmak üzere toplam 24 haftadır. Bu yazı ayrıntıları anlatır.",
     "kitle": [
@@ -273,6 +277,7 @@
   },
   {
     "slug": "babalik-izni-kac-gun",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Babalık izni kaç gün?",
     "ozet": "Eşi doğum yapan çalışana 10 gün ücretli izin verilir. Bu süre 1 Mayıs 2026 tarihinde 5 günden 10 güne çıktı.",
     "kitle": [
@@ -340,6 +345,7 @@
   },
   {
     "slug": "evlilik-izni-kac-gun",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Evlilik izni kaç gün ve nasıl verilir?",
     "ozet": "Evlenen çalışana 3 gün ücretli izin verilir. Evlat edinen çalışan da aynı izni alır. Bu yazı izni nasıl vereceğinizi anlatır.",
     "kitle": [
@@ -415,6 +421,7 @@
   },
   {
     "slug": "olum-izni-kac-gun",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ölüm izni kaç gün? Hangi yakınlar için verilir?",
     "ozet": "Çalışanın anne, baba, eş, kardeş ya da çocuğu ölürse 3 gün ücretli izin verilir. Bu yazı kapsamı ve uygulamayı anlatır.",
     "kitle": [
@@ -494,6 +501,7 @@
   },
   {
     "slug": "sut-izni-nedir-nasil-kullanilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Süt izni nedir, nasıl kullanılır?",
     "ozet": "Bir yaşından küçük çocuğu olan kadın çalışana günde toplam bir buçuk saat süt izni verilir. Saatleri çalışan kendisi seçer.",
     "kitle": [
@@ -572,6 +580,7 @@
   },
   {
     "slug": "dogum-sonrasi-yarim-calisma-izni",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Doğumdan sonra yarım çalışma izni nasıl verilir?",
     "ozet": "Doğum izni bitince çalışan haftalık sürenin yarısı kadar ücretsiz izin isteyebilir. Süre doğum sırasına göre 60, 120 ya da 180 gündür.",
     "kitle": [
@@ -645,6 +654,7 @@
   },
   {
     "slug": "ucretsiz-izin-hangi-durumlarda-verilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ücretsiz izin hangi durumlarda verilir?",
     "ozet": "Kanun bazı durumlarda ücretsiz izni zorunlu tutar. Diğer durumlarda ücretsiz izin anlaşmayla verilir. Bu yazı farkı anlatır.",
     "kitle": [
@@ -709,6 +719,7 @@
   },
   {
     "slug": "hastalik-izni-ve-rapor-isveren-ne-yapmali",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışan rapor alırsa işveren ne yapmalı?",
     "ozet": "Çalışan hastalık raporu alırsa ödeneği şartlarla SGK öder. İşveren çalışmadığını SGK'ya bildirir. Bu yazı adımları anlatır.",
     "kitle": [
@@ -785,6 +796,7 @@
   },
   {
     "slug": "haftalik-45-saat-kurali",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Haftalık 45 saat kuralı nasıl uygulanır?",
     "ozet": "Haftalık çalışma süresi en çok 45 saattir. Bu süre günlere farklı dağıtılabilir. Bu yazı denkleştirme kuralını da anlatır.",
     "kitle": [
@@ -852,6 +864,7 @@
   },
   {
     "slug": "fazla-calisma-siniri-ve-onayi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Fazla çalışma sınırı nedir, onay nasıl alınır?",
     "ozet": "Fazla çalışma yılda en çok 270 saattir. Fazla çalışma için çalışanın onayı gerekir. Bu yazı sınırları ve onayı anlatır.",
     "kitle": [
@@ -919,6 +932,7 @@
   },
   {
     "slug": "gece-calismasi-kurallari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Gece çalışmasında hangi kurallar geçerli?",
     "ozet": "Gece çalışması 7,5 saati geçemez. Bu yazı gecenin tanımını, istisnaları ve vardiya değişimindeki dinlenme kuralını anlatır.",
     "kitle": [
@@ -985,6 +999,7 @@
   },
   {
     "slug": "ara-dinlenmesi-ne-kadar",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ara dinlenmesi ne kadar olmalı?",
     "ozet": "Ara dinlenmesi günlük çalışma süresine göre 15 dakika, yarım saat ya da 1 saattir. Bu süre çalışma süresinden sayılmaz.",
     "kitle": [
@@ -1052,6 +1067,7 @@
   },
   {
     "slug": "telafi-calismasi-nedir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Telafi çalışması nedir, nasıl yapılır?",
     "ozet": "İş durduğunda ya da çalışana izin verildiğinde çalışılmayan süre sonra telafi edilebilir. Telafi günde en çok 3 saattir.",
     "kitle": [
@@ -1127,6 +1143,7 @@
   },
   {
     "slug": "resmi-tatilde-calisma-ucreti",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Resmî tatilde çalışan işçiye ne ödenir?",
     "ozet": "Resmî tatilde çalışılıp çalışılmayacağı sözleşmeyle belirlenir. Sözleşmede hüküm yoksa çalışanın onayı gerekir.",
     "kitle": [
@@ -1199,6 +1216,7 @@
   },
   {
     "slug": "hafta-tatili-hakki",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Hafta tatili hakkı nasıl kazanılır?",
     "ozet": "Çalışana 7 günlük dönem içinde en az 24 saat kesintisiz dinlenme verilir. Bu yazı hafta tatili hakkının şartlarını anlatır.",
     "kitle": [
@@ -1271,6 +1289,7 @@
   },
   {
     "slug": "izin-defteri-nasil-tutulur",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İzin defteri nasıl tutulur?",
     "ozet": "İşveren her çalışanın yıllık iznini gösteren izin kayıt belgesi tutmak zorundadır. Bu yazı kayıtta neler olması gerektiğini anlatır.",
     "kitle": [
@@ -1346,6 +1365,7 @@
   },
   {
     "slug": "engelli-cocuk-icin-ucretli-izin",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Engelli ya da süreğen hasta çocuğu olan çalışana kaç gün izin verilir?",
     "ozet": "Çocuğu en az yüzde yetmiş engelli ya da süreğen hasta olan çalışana yılda 10 güne kadar ücretli izin verilir.",
     "kitle": [

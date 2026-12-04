@@ -1,6 +1,7 @@
 [
   {
     "slug": "isten-ayrilis-bildirgesi-suresi-sgk",
+    "yayinTarihi": "2026-12-01",
     "baslik": "SGK'ya işten ayrılış bildirimi kaç gün içinde yapılır?",
     "ozet": "Çalışanın sözleşmesi bitince işveren bunu en geç 10 gün içinde SGK'ya bildirir. Bu yazı süreyi ve adımları anlatır.",
     "kitle": [
@@ -71,6 +72,7 @@
   },
   {
     "slug": "is-kazasi-bildirimi-3-is-gunu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İş kazası SGK'ya kaç gün içinde bildirilir?",
     "ozet": "İşveren iş kazasını kolluğa hemen, SGK'ya en geç kazadan sonraki 3 iş günü içinde bildirir. Bu yazı adımları anlatır.",
     "kitle": [
@@ -135,6 +137,7 @@
   },
   {
     "slug": "sgk-meslek-hastaligi-bildirimi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Meslek hastalığı nasıl ve ne zaman bildirilir?",
     "ozet": "İşveren meslek hastalığını öğrendiği günden başlayarak 3 iş günü içinde SGK'ya bildirir. Bu yazı süreci anlatır.",
     "kitle": [
@@ -195,6 +198,7 @@
   },
   {
     "slug": "saglik-raporu-onayi-nasil-yapilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışanın sağlık raporu SGK'da nasıl onaylanır?",
     "ozet": "Raporlu çalışanın ödeneği için işveren çalışmadığına dair bildirimi SGK'nın vizite uygulamasından yapar. Bu yazı adımları anlatır.",
     "kitle": [
@@ -268,6 +272,7 @@
   },
   {
     "slug": "muhtasar-ve-prim-hizmet-beyannamesi-nedir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Muhtasar ve prim hizmet beyannamesi nedir?",
     "ozet": "Muhtasar ve prim hizmet beyannamesi, vergi kesintilerini ve SGK prim bilgilerini tek bildirimde toplar. Bu yazı temel kuralları anlatır.",
     "kitle": [
@@ -343,6 +348,7 @@
   },
   {
     "slug": "aylik-prim-ve-hizmet-belgesi-duzeltme",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Aylık prim ve hizmet bildirimindeki hata nasıl düzeltilir?",
     "ozet": "Aylık bildirimde gün sayısı ya da kazanç yanlış olabilir. Bu yazı hatayı fark edince izlemeniz gereken adımları anlatır.",
     "kitle": [
@@ -410,6 +416,7 @@
   },
   {
     "slug": "sgk-gec-bildirim-sonuclari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "SGK bildirimini geç yaparsanız ne olur?",
     "ozet": "SGK bildirimlerini süresinde yapmamak idari para cezası ve ek masraf doğurabilir. Bu yazı hangi bildirimin hangi sonucu doğurduğunu anlatır.",
     "kitle": [
@@ -474,6 +481,7 @@
   },
   {
     "slug": "isyeri-adres-degisikligi-sgk-bildirimi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşyeri adresi değişirse SGK'ya ne zaman bildirilir?",
     "ozet": "İşyeri başka bir ile taşınırsa işyeri bildirgesi 10 gün içinde verilir. Aynı il içindeki taşınmada yazıyla bildirmek yeterlidir.",
     "kitle": [
@@ -533,6 +541,7 @@
   },
   {
     "slug": "isyeri-kapanisi-bildirimi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşyeri kapanınca hangi bildirimler yapılır?",
     "ozet": "İşyerini kalıcı olarak kapatan işveren bazı bildirimleri önceden, bazılarını kapanıştan sonra yapar. Bu yazı sırayı anlatır.",
     "kitle": [
@@ -598,6 +607,7 @@
   },
   {
     "slug": "kimlik-bildirimi-emniyet-jandarma",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışanın kimlik bildirimi emniyete ya da jandarmaya nasıl yapılır?",
     "ozet": "Kimlik Bildirme Kanunu, işyerlerinin çalışanlarını kolluğa bildirmesini ister. Bu yazı süreleri ve adımları anlatır.",
     "kitle": [
@@ -668,6 +678,7 @@
   },
   {
     "slug": "iskur-aylik-isgucu-cizelgesi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İŞKUR aylık işgücü çizelgesini kim, ne zaman verir?",
     "ozet": "Aynı ilde en az 10 işçi çalıştıran özel sektör işvereni her ay işgücü çizelgesi verir. Süre takip eden ayın sonudur.",
     "kitle": [
@@ -743,6 +754,7 @@
   },
   {
     "slug": "iskur-acik-is-bildirimi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İŞKUR'a açık iş bildirimi nasıl yapılır?",
     "ozet": "İşveren boş pozisyonunu İŞKUR'a bildirerek aday bulabilir. Bu yazı kaydı ve işgücü istemi oluşturmayı anlatır.",
     "kitle": [
@@ -814,6 +826,7 @@
   },
   {
     "slug": "sgk-isyeri-borc-sorgulama",
+    "yayinTarihi": "2026-12-01",
     "baslik": "SGK işyeri borcu nasıl sorgulanır?",
     "ozet": "İşveren SGK'ya olan borcunu e-Devlet'ten ya da SGK İşveren Sistemi'nden sorgulayabilir. Bu yazı adımları anlatır.",
     "kitle": [
@@ -892,6 +905,7 @@
   },
   {
     "slug": "e-bildirge-sifresi-nasil-alinir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "e-Bildirge şifresi nasıl alınır?",
     "ozet": "e-Bildirge şifresi, SGK bildirimlerini internetten yapmak için gerekir. Bu yazı şifrenin e-Devlet üzerinden nasıl alındığını anlatır.",
     "kitle": [
@@ -963,6 +977,7 @@
   },
   {
     "slug": "isyeri-bildirgesi-ne-zaman-verilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşyeri bildirgesi ne zaman verilir?",
     "ozet": "İşveren işyeri bildirgesini en geç ilk çalışanı başlattığı gün SGK'ya verir. Şirket kuruluşunda bu bildirim kendiliğinden yapılabilir.",
     "kitle": [
@@ -1024,6 +1039,7 @@
   },
   {
     "slug": "eksik-gun-bildirimi-ve-belgeleri",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Eksik gün nasıl bildirilir, hangi belgeler saklanır?",
     "ozet": "Çalışan ay içinde bazı günler çalışmadıysa işveren eksik gün nedenini aylık bildirimde gösterir. Bu yazı belgeleri anlatır.",
     "kitle": [
@@ -1096,6 +1112,7 @@
   },
   {
     "slug": "sgk-kayitlarini-saklama-suresi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "SGK için işyeri kayıtları kaç yıl saklanır?",
     "ozet": "İşveren işyeri defter, kayıt ve belgelerini 10 yıl saklar. SGK isterse 15 gün içinde gösterir. Bu yazı ayrıntıları anlatır.",
     "kitle": [
@@ -1165,6 +1182,7 @@
   },
   {
     "slug": "ilk-kez-isci-alan-isyeri-bildirim-suresi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İlk kez işçi alan işyerinde işe giriş bildirimi için ek süre var mı?",
     "ozet": "SGK'ya ilk kez işyeri bildirgesi veren işyerinde ilk bir ay içinde başlayan çalışanlar o ayın sonuna kadar bildirilebilir.",
     "kitle": [

@@ -1,6 +1,7 @@
 [
   {
     "slug": "ise-alim-ise-giris-evraklari-listesi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşe giriş için hangi evraklar istenir?",
     "ozet": "Yeni çalışandan hangi belgeleri alacağınızı bu listeyle kontrol edin. Liste işin türüne göre değişebilir.",
     "kitle": [
@@ -73,6 +74,7 @@
   },
   {
     "slug": "ise-alim-ise-giris-bildirgesi-ne-zaman-verilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşe giriş bildirgesi ne zaman verilir?",
     "ozet": "Sigortalı işe giriş bildirgesi kural olarak çalışan işe başlamadan önce verilir. Bu yazı istisnaları da anlatır.",
     "kitle": [
@@ -139,6 +141,7 @@
   },
   {
     "slug": "ise-alim-is-sozlesmesinde-olmasi-gerekenler",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İş sözleşmesinde neler yazmalı?",
     "ozet": "İyi bir iş sözleşmesi ileride çıkacak anlaşmazlıkları azaltır. Bu yazı sözleşmede bulunması gereken bilgileri listeler.",
     "kitle": [
@@ -204,6 +207,7 @@
   },
   {
     "slug": "ise-alim-deneme-suresi-nasil-yazilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Deneme süresi sözleşmeye nasıl yazılır?",
     "ozet": "Deneme süresi en çok iki ay olabilir. Bu yazı deneme süresini doğru yazmanın ve uygulamanın yolunu anlatır.",
     "kitle": [
@@ -264,6 +268,7 @@
   },
   {
     "slug": "ise-alim-yabanci-calisan-calisma-izni",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yabancı çalışan için çalışma izni nasıl alınır?",
     "ozet": "Yabancıyı çalışma izni olmadan çalıştıramazsınız. Bu yazı başvurunun nereye ve nasıl yapılacağını anlatır.",
     "kitle": [
@@ -331,6 +336,7 @@
   },
   {
     "slug": "ise-alim-stajyer-ve-cirak-calistirma",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Stajyer ve çırak çalıştırırken nelere dikkat etmelisiniz?",
     "ozet": "Stajyer ve çırak çalıştırmak mesleki eğitim kurallarına bağlıdır. Bu yazı sözleşme, ücret ve sigorta tarafını anlatır.",
     "kitle": [
@@ -395,6 +401,7 @@
   },
   {
     "slug": "ise-alim-emekli-calistirma-sgdp",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Emekli çalışan nasıl işe alınır? SGDP nedir?",
     "ozet": "Emekli birini işe alınca sosyal güvenlik destek primi ödersiniz. Bu yazı SGDP'yi ve işe giriş adımlarını anlatır.",
     "kitle": [
@@ -460,6 +467,7 @@
   },
   {
     "slug": "ise-alim-part-time-calisan",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Part-time çalışan nasıl işe alınır?",
     "ozet": "Part-time çalışan, tam süreli çalışandan daha az saat çalışır. Bu yazı sözleşme, ücret ve SGK bildirimini anlatır.",
     "kitle": [
@@ -519,6 +527,7 @@
   },
   {
     "slug": "ise-alim-engelli-calisan-yukumlulugu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Engelli çalıştırma yükümlülüğü kimleri kapsar?",
     "ozet": "Elli ya da daha fazla işçi çalıştıran özel sektör işyerleri engelli çalıştırır. Bu yazı kuralı ve adımları anlatır.",
     "kitle": [
@@ -584,6 +593,7 @@
   },
   {
     "slug": "ise-alim-eski-hukumlu-yukumlulugu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Özel sektörde eski hükümlü çalıştırma zorunluluğu var mı?",
     "ozet": "Eski hükümlü çalıştırma zorunluluğu bugün yalnız kamu işyerleri için geçerlidir. Bu yazı kuralın güncel hâlini anlatır.",
     "kitle": [
@@ -642,6 +652,7 @@
   },
   {
     "slug": "ise-alim-ise-giris-saglik-muayenesi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşe giriş sağlık muayenesi zorunlu mu?",
     "ozet": "İşveren her çalışanın işe girişte sağlık muayenesini yaptırır. Bu yazı raporu kimin vereceğini ve masrafı anlatır.",
     "kitle": [
@@ -712,6 +723,7 @@
   },
   {
     "slug": "ise-alim-is-ilaninda-ayrimcilik-yasagi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İş ilanında neleri yazamazsınız?",
     "ozet": "İş ilanında ayrımcılık yapmak yasaktır. Bu yazı ilan yazarken kaçınılacak ifadeleri ve doğru örnekleri verir.",
     "kitle": [
@@ -783,6 +795,7 @@
   },
   {
     "slug": "ise-alim-oryantasyon-kontrol-listesi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yeni çalışanın ilk haftası için oryantasyon kontrol listesi",
     "ozet": "İyi bir oryantasyon yeni çalışanın işe hızlı uyum sağlamasına yardım eder. Bu yazı ilk hafta için kontrol listesi verir.",
     "kitle": [
@@ -852,6 +865,7 @@
   },
   {
     "slug": "ise-alim-referans-kontrolu-kvkk",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Referans kontrolünü KVKK'ya uygun nasıl yaparsınız?",
     "ozet": "Aday hakkında eski işverenden bilgi alırken kişisel verileri korumanız gerekir. Bu yazı güvenli bir yol önerir.",
     "kitle": [
@@ -924,6 +938,7 @@
   },
   {
     "slug": "ise-alim-uzaktan-calisan-alma",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Uzaktan çalışan işe alırken neleri yazılı yapmalısınız?",
     "ozet": "Uzaktan çalışma yazılı sözleşmeyle kurulur. Bu yazı sözleşmeye yazılacakları ve SGK tarafını anlatır.",
     "kitle": [
@@ -987,6 +1002,7 @@
   },
   {
     "slug": "ise-alim-belirli-sureli-is-sozlesmesi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Belirli süreli iş sözleşmesi ne zaman yapılır?",
     "ozet": "Belirli süreli sözleşme yalnız objektif bir nedenle yapılabilir. Bu yazı ne zaman yapılacağını ve riskleri anlatır.",
     "kitle": [
@@ -1050,6 +1066,7 @@
   },
   {
     "slug": "ise-alim-cagri-uzerine-calisma",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çağrı üzerine çalışma nedir ve nasıl kurulur?",
     "ozet": "Çağrı üzerine çalışmada çalışan ihtiyaç olunca işe çağrılır. Bu yazı kanunun koyduğu kuralları anlatır.",
     "kitle": [
@@ -1112,6 +1129,7 @@
   },
   {
     "slug": "ise-alim-is-gorusmesinde-sorulmamasi-gerekenler",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İş görüşmesinde hangi soruları sormamalısınız?",
     "ozet": "Bazı sorular ayrımcılık ve kişisel veri sorunu doğurur. Bu yazı sorulmaması gereken soruları ve yerine ne sorulacağını anlatır.",
     "kitle": [

@@ -1,6 +1,7 @@
 [
   {
     "slug": "sgk-tesviki-nedir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "SGK teşviki nedir, işverene ne kazandırır?",
     "ozet": "SGK teşviki, işverenin ödediği primin bir kısmını devletin üstlenmesidir. Bu yazı teşvikin mantığını ve nereden takip edileceğini anlatır.",
     "kitle": [
@@ -72,6 +73,7 @@
   },
   {
     "slug": "tesvikten-yararlanmanin-genel-sartlari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Teşvikten yararlanmak için hangi genel şartlar aranır?",
     "ozet": "Çoğu SGK teşviki aynı temel şartları arar. Borç, belgenin süresinde verilmesi ve primin ödenmesi bunların başındadır.",
     "kitle": [
@@ -141,6 +143,7 @@
   },
   {
     "slug": "bes-puanlik-prim-indirimi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "5 puanlık prim indirimi nedir, bugün kaç puan uygulanır?",
     "ozet": "Halk arasında 5 puanlık teşvik denen indirim kanunda değişti. Bu yazı indirimin bugünkü mantığını ve şartlarını anlatır.",
     "kitle": [
@@ -206,6 +209,7 @@
   },
   {
     "slug": "genc-ve-kadin-istihdami-tesviki-mantigi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Genç ve kadın istihdamı teşvikleri nasıl çalışır?",
     "ozet": "Genç ve kadın çalışan alana verilen teşvikler genellikle ek istihdam şartı arar. Bu yazı bu teşviklerin ortak mantığını anlatır.",
     "kitle": [
@@ -283,6 +287,7 @@
   },
   {
     "slug": "engelli-istihdami-tesviki",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Engelli çalışan alırsanız hangi destekten yararlanırsınız?",
     "ozet": "Engelli çalışan için işveren hissesi primin tamamını Hazine öder. Bu yazı engelli çalıştırma zorunluluğunu ve desteği anlatır.",
     "kitle": [
@@ -349,6 +354,7 @@
   },
   {
     "slug": "iskur-isbasi-egitim-programi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İŞKUR işbaşı eğitim programı işverene ne sağlar?",
     "ozet": "İşbaşı eğitim programı, işsiz bir kişinin işyerinizde çalışarak öğrenmesini sağlar. Bu yazı programın işleyişini ve yükümlülükleri anlatır.",
     "kitle": [
@@ -426,6 +432,7 @@
   },
   {
     "slug": "iskur-mesleki-egitim-kursu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İŞKUR mesleki eğitim kursu ile nasıl eleman yetiştirirsiniz?",
     "ozet": "Aradığınız nitelikte eleman bulamıyorsanız İŞKUR ile kurs açabilirsiniz. Bu yazı istihdam garantili kursun mantığını anlatır.",
     "kitle": [
@@ -501,6 +508,7 @@
   },
   {
     "slug": "kosgeb-destekleri-nereden-ogrenilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "KOSGEB desteklerini nereden ve nasıl öğrenirsiniz?",
     "ozet": "KOSGEB küçük ve orta ölçekli işletmelere destek verir. Bu yazı güncel destekleri nereden öğreneceğinizi adım adım anlatır.",
     "kitle": [
@@ -567,6 +575,7 @@
   },
   {
     "slug": "yatirim-tesvik-belgesi-ve-sgk",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yatırım teşvik belgesi SGK primlerini nasıl etkiler?",
     "ozet": "Yatırım teşvik belgesi bazı durumlarda sigorta primi desteği sağlar. Bu yazı belge ile SGK arasındaki bağı anlatır.",
     "kitle": [
@@ -643,6 +652,7 @@
   },
   {
     "slug": "hatali-tesvik-kullaniminin-sonucu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Teşviki hatalı kullanırsanız ne olur?",
     "ozet": "Şartı sağlamadan teşvik kullanırsanız SGK teşviki geri ister. Bu yazı sonuçları ve hatayı nasıl düzelteceğinizi anlatır.",
     "kitle": [
@@ -714,6 +724,7 @@
   },
   {
     "slug": "geriye-donuk-tesvik-almak",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Kullanmadığınız teşviki geriye dönük alabilir misiniz?",
     "ozet": "Geçmiş aylarda unuttuğunuz bir teşviki bazen sonradan kullanabilirsiniz. Bu yazı genel mantığı ve dikkat edilecek noktaları anlatır.",
     "kitle": [
@@ -780,6 +791,7 @@
   },
   {
     "slug": "tesvikler-cakisirsa-hangisi-secilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Bir çalışan birden fazla teşvike uyuyorsa hangisini seçmelisiniz?",
     "ozet": "Aynı çalışan birkaç teşvike uyabilir. Bu yazı teşviklerin çakışmasını ve seçim yaparken neye bakacağınızı anlatır.",
     "kitle": [
@@ -857,6 +869,7 @@
   },
   {
     "slug": "myk-belgesi-ve-tesvik",
+    "yayinTarihi": "2026-12-01",
     "baslik": "MYK belgesi nedir, hangi işlerde zorunludur?",
     "ozet": "Bazı tehlikeli işlerde çalışanın MYK belgesi olmalıdır. Bu yazı belgeyi, zorunluluğu ve sınav ücreti desteğini anlatır.",
     "kitle": [
@@ -927,6 +940,7 @@
   },
   {
     "slug": "kisa-calisma-odenegi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Kısa çalışma ödeneği nedir, işveren nasıl başvurur?",
     "ozet": "Kriz ya da zorlayıcı bir nedenle işler azalırsa kısa çalışma yapabilirsiniz. Bu yazı şartları ve başvuru adımlarını anlatır.",
     "kitle": [
@@ -995,6 +1009,7 @@
   },
   {
     "slug": "ucret-garanti-fonu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ücret Garanti Fonu nedir, çalışana ne zaman ödeme yapar?",
     "ozet": "İşveren ödeme güçlüğüne düşerse çalışanın ödenmeyen ücretinin bir kısmı fondan ödenir. Bu yazı şartları ve işleyişi anlatır.",
     "kitle": [
@@ -1067,6 +1082,7 @@
   },
   {
     "slug": "ar-ge-personeli-destegi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ar-Ge personeli için hangi SGK desteği vardır?",
     "ozet": "Ar-Ge merkezlerinde ve desteklenen projelerde çalışan personel için prim desteği vardır. Bu yazı desteğin mantığını anlatır.",
     "kitle": [
@@ -1135,6 +1151,7 @@
   },
   {
     "slug": "hangi-tesvikten-yararlanabileceginizi-ogrenmek",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Hangi teşvikten yararlanabileceğinizi nasıl öğrenirsiniz?",
     "ozet": "SGK'nın sorgulama ekranları ve resmî duyurular teşvik hakkınızı görmenize yardım eder. Bu yazı adım adım yolu anlatır.",
     "kitle": [
@@ -1212,6 +1229,7 @@
   },
   {
     "slug": "mali-musavir-aylik-tesvik-kontrolu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Mali müşavir teşvik kontrolünü her ay nasıl yapar?",
     "ozet": "Teşvik hataları çoğu zaman aylık kontrol yapılmadığı için olur. Bu yazı mali müşavirler için kısa bir aylık kontrol listesi verir.",
     "kitle": [

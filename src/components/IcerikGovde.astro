@@ -4,9 +4,9 @@
 import Sss from './Sss.astro';
 import Ikon from './Ikon.astro';
 import type { Bolum, Kaynak } from '../lib/icerik';
-import { guncelleme } from '../lib/icerik';
-interface Props { bolumler: Bolum[]; sss?: { s: string; c: string }[]; kaynaklar: Kaynak[]; ad: string }
-const { bolumler, sss = [], kaynaklar, ad } = Astro.props;
+import { tarihMetni, wikiGozdenGecirmeTarihi } from '../lib/icerik';
+interface Props { bolumler: Bolum[]; sss?: { s: string; c: string }[]; kaynaklar: Kaynak[]; ad: string; gozdenGecirme?: string }
+const { bolumler, sss = [], kaynaklar, ad, gozdenGecirme = wikiGozdenGecirmeTarihi } = Astro.props;
 ---
 <div class="yazi ig">
   {bolumler.map((b, i) => (
@@ -31,7 +31,7 @@ const { bolumler, sss = [], kaynaklar, ad } = Astro.props;
     </ul>
   </section>
 
-  <p class="kaynak">Son gözden geçirme <time datetime={guncelleme.iso}>{guncelleme.metin}</time>.</p>
+  <p class="kaynak">Son gözden geçirme <time datetime={gozdenGecirme}>{tarihMetni(gozdenGecirme)}</time>.</p>
 </div>
 <style>
   .ig__kaynak ul { list-style: none; padding: 0; }

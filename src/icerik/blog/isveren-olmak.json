@@ -1,6 +1,7 @@
 [
   {
     "slug": "isveren-sirket-nasil-kurulur",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Şirket nasıl kurulur? Adım adım kuruluş rehberi",
     "ozet": "Limited ya da anonim şirketi MERSİS üzerinden kurarsınız. Bu yazı kuruluş adımlarını sırayla anlatır.",
     "kitle": [
@@ -77,6 +78,7 @@
   },
   {
     "slug": "isveren-sahis-sirketi-mi-limited-mi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Şahıs şirketi mi, limited şirket mi kurmalıyım?",
     "ozet": "Şahıs şirketi ile limited şirket arasında sorumluluk, kuruluş ve vergi farkı vardır. Bu yazı farkları sade biçimde anlatır.",
     "kitle": [
@@ -142,6 +144,7 @@
   },
   {
     "slug": "isveren-ilk-calisandan-once-yapilacaklar",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İlk çalışanı almadan önce neler yapmalısınız?",
     "ozet": "İlk çalışanınızı işe başlatmadan önce SGK, sözleşme ve iş güvenliği işlerini tamamlayın. Bu yazı kontrol listesi verir.",
     "kitle": [
@@ -216,6 +219,7 @@
   },
   {
     "slug": "isveren-isyeri-tescili-nasil-yapilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşyeri tescili nasıl yapılır?",
     "ozet": "İlk çalışanı almadan önce işyerinin SGK'da tescilli olması gerekir. Bu yazı tescilin yolunu ve süresini anlatır.",
     "kitle": [
@@ -286,6 +290,7 @@
   },
   {
     "slug": "isveren-isyeri-acma-ruhsati",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşyeri açma ve çalışma ruhsatı nasıl alınır?",
     "ozet": "İşyerinizi açmadan önce belediyeden ruhsat almanız gerekir. Bu yazı ruhsatın türlerini ve başvuru adımlarını anlatır.",
     "kitle": [
@@ -355,6 +360,7 @@
   },
   {
     "slug": "isveren-vergi-levhasi-nasil-alinir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Vergi levhası nasıl alınır?",
     "ozet": "Vergi levhasını internet üzerinden alırsınız. Bu yazı levhayı nereden indireceğinizi ve nerede tutacağınızı anlatır.",
     "kitle": [
@@ -431,6 +437,7 @@
   },
   {
     "slug": "isveren-kep-adresi-neden-gerekir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "KEP adresi nedir ve şirketinize neden gerekir?",
     "ozet": "KEP, hukuken geçerli e-posta adresidir. Bu yazı KEP adresinin ne işe yaradığını ve nasıl alındığını anlatır.",
     "kitle": [
@@ -499,6 +506,7 @@
   },
   {
     "slug": "isveren-e-tebligat-adresi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "e-Tebligat adresi nedir? Şirketler için zorunlu mu?",
     "ozet": "Limited ve anonim şirketler resmî yazıları elektronik tebligatla alır. Bu yazı e-Tebligat adresini ve takibini anlatır.",
     "kitle": [
@@ -571,6 +579,7 @@
   },
   {
     "slug": "isveren-sube-acmak",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Şube açmak için hangi kurumlara bildirim yapılır?",
     "ozet": "Yeni şube açarken ticaret sicili, vergi dairesi, belediye ve SGK işlemleri gerekir. Bu yazı sırayı anlatır.",
     "kitle": [
@@ -640,6 +649,7 @@
   },
   {
     "slug": "isveren-adres-degisikligi-bildirimi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşyeri adresi değişince kime, ne zaman bildirirsiniz?",
     "ozet": "Adres değişince ticaret sicili, vergi dairesi ve SGK'ya bildirim gerekir. Bu yazı süreleri ve sırayı anlatır.",
     "kitle": [
@@ -705,6 +715,7 @@
   },
   {
     "slug": "isveren-ev-ofiste-sirket",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Evinizi şirket adresi olarak kullanabilir misiniz?",
     "ozet": "Birçok girişimci şirketini ev adresiyle kurar. Bu yazı ev ofisin dikkat edilecek yönlerini anlatır.",
     "kitle": [
@@ -765,6 +776,7 @@
   },
   {
     "slug": "isveren-limited-sirkete-ortak-almak",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Limited şirkete yeni ortak nasıl alınır?",
     "ozet": "Limited şirkete ortak almak için pay devri ya da sermaye artırımı yapılır. Bu yazı pay devrinin adımlarını anlatır.",
     "kitle": [
@@ -834,6 +846,7 @@
   },
   {
     "slug": "isveren-sirket-kapatma-adimlari",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Şirket nasıl kapatılır? Tasfiye adımları",
     "ozet": "Limited şirketi kapatmak için tasfiye yapılır. Bu yazı tasfiyenin temel adımlarını ve SGK tarafını anlatır.",
     "kitle": [
@@ -904,6 +917,7 @@
   },
   {
     "slug": "isveren-mali-musavir-secmek",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Mali müşavir seçerken nelere bakmalısınız?",
     "ozet": "Doğru mali müşavir vergi ve SGK hatalarını önler. Bu yazı seçim için sorulacak soruları listeler.",
     "kitle": [
@@ -968,6 +982,7 @@
   },
   {
     "slug": "isveren-ilk-ayin-takvimi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşveren olarak ilk ayınızda neleri, ne zaman yaparsınız?",
     "ozet": "İlk çalışanla birlikte aylık bir takvim başlar. Bu yazı ilk ayın temel işlerini sırayla gösterir.",
     "kitle": [
@@ -1048,6 +1063,7 @@
   },
   {
     "slug": "isveren-hangi-belgeleri-saklamali",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşveren hangi belgeleri, kaç yıl saklamalı?",
     "ozet": "SGK denetiminde işyeri kayıtlarını göstermeniz gerekir. Bu yazı saklama süresini ve belge listesini verir.",
     "kitle": [
@@ -1114,6 +1130,7 @@
   },
   {
     "slug": "isveren-is-sagligi-guvenligi-ilk-adimlar",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yeni işveren iş sağlığı ve güvenliği için ne yapmalı?",
     "ozet": "Tek çalışanınız olsa da iş sağlığı ve güvenliği kuralları geçerlidir. Bu yazı ilk adımları sırayla anlatır.",
     "kitle": [
@@ -1182,6 +1199,7 @@
   },
   {
     "slug": "isveren-isyeri-devri-sgk-bildirimi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "İşyerini devralırsanız SGK'ya ne zaman bildirirsiniz?",
     "ozet": "İşyeri devri ya da miras yoluyla geçişte SGK'ya işyeri bildirgesi verilir. Bu yazı süreleri anlatır.",
     "kitle": [

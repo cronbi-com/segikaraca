@@ -1,9 +1,10 @@
 ---
+import { stokPaylasimGorseli } from '../../data/paylasim-gorselleri';
 import Taban from '../../layouts/Taban.astro';
 import IcerikGovde from '../../components/IcerikGovde.astro';
 import CtaBandi from '../../components/CtaBandi.astro';
 import '../../styles/yazi.css';
-import { wikiMaddeleri, wikiKategoriAdi, stokGorsel, blogYazilari, ilgiliMaddeler, type WikiMaddesi } from '../../lib/icerik';
+import { wikiMaddeleri, wikiKategoriAdi, gorselDosyasi, stokGorsel, blogYazilari, ilgiliMaddeler, type WikiMaddesi } from '../../lib/icerik';
 import { wikiKategoriListesi } from '../../lib/kartlar';
 import { y } from '../../lib/yol';
 
@@ -39,7 +40,7 @@ const veri = [
   },
 ];
 ---
-<Taban baslik={madde.kod ? madde.terim : `${madde.terim} nedir?`} aciklama={madde.kisa} ogTur="article" ogGorsel={stokGorsel(madde.kategori)}>
+<Taban baslik={madde.kod ? madde.terim : `${madde.terim} nedir?`} aciklama={madde.kisa} ogTur="article" ogGorsel={stokPaylasimGorseli(gorselDosyasi(madde.kategori))}>
   <article class="wm">
     <header class="wm__bas">
       <div class="kap">

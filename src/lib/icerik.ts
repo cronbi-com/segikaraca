@@ -9,14 +9,18 @@ export { blogKategorileri, wikiKategorileri, kitleler };
 export type Bolum = { baslik: string; paragraflar?: string[]; maddeler?: string[]; sirali?: boolean };
 export type Kaynak = { ad: string; url: string };
 type Ortak = { slug: string; bolumler: Bolum[]; sss?: { s: string; c: string }[]; kaynaklar: Kaynak[] };
-export type BlogHam = Ortak & { baslik: string; ozet: string; kitle: string[]; etiketler: string[] };
+export type BlogHam = Ortak & {
+  baslik: string; ozet: string; kitle: string[]; etiketler: string[];
+  yayinTarihi: string; guncellemeTarihi?: string;
+};
 export type WikiHam = Ortak & { terim: string; kod?: string; kisa: string; ilgili?: string[] };
 
 export type BlogYazisi = BlogHam & { kategori: string; kelime: number; dakika: number; yol: string; gorselNo: number };
 export type WikiMaddesi = WikiHam & { kategori: string; kelime: number; harf: string; yol: string };
 
-// İçeriğin son gözden geçirildiği gün. Toplu güncellemede bu tarih değişir.
-export const guncelleme = { iso: '2026-12-01', metin: '1 Aralık 2026 Salı' };
+export const wikiGozdenGecirmeTarihi = '2026-12-01';
+const tarihBicimi = new Intl.DateTimeFormat('tr-TR', { dateStyle: 'full', timeZone: 'UTC' });
+export const tarihMetni = (iso: string) => tarihBicimi.format(new Date(iso));
 
 const sayKelime = (s: string) => (s.match(/[\p{L}\p{N}’']+/gu) || []).length;
 const govde = (m: Ortak & { kisa?: string }) =>

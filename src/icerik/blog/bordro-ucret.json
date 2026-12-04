@@ -1,6 +1,7 @@
 [
   {
     "slug": "bordro-nasil-okunur",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Bordro nasıl okunur? Satır satır anlatım",
     "ozet": "Bordroda brüt ücret, kesintiler ve net ücret yer alır. Bu yazı bordrodaki her bölümün ne anlama geldiğini anlatır.",
     "kitle": ["isveren", "ik"],
@@ -56,6 +57,7 @@
   },
   {
     "slug": "bordro-brutten-nete-mantigi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Brüt ücretten net ücrete nasıl gidilir?",
     "ozet": "Net ücret, brüt ücretten SGK ve vergi kesintileri düşülerek bulunur. Bu yazı hesabın sırasını sade biçimde anlatır.",
     "kitle": ["isveren", "ik", "girisimci"],
@@ -107,6 +109,7 @@
   },
   {
     "slug": "bordro-ucret-ne-zaman-odenmeli",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ücret ne zaman ödenmeli?",
     "ozet": "Ücret en geç ayda bir ödenir. Bu yazı ödeme gününü, sözleşmeye yazmayı ve gecikmenin sonuçlarını anlatır.",
     "kitle": ["isveren", "ik"],
@@ -149,6 +152,7 @@
   },
   {
     "slug": "bordro-ucreti-bankadan-odeme-zorunlulugu",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ücreti bankadan ödemek zorunlu mu?",
     "ozet": "Belli koşulları taşıyan işverenler ücreti banka hesabına öder. Bu yazı kuralın dayanağını ve doğru ödeme adımlarını anlatır.",
     "kitle": ["isveren", "ik", "mali-musavir"],
@@ -198,6 +202,7 @@
   },
   {
     "slug": "bordro-fazla-mesai-nasil-hesaplanir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Fazla mesai nasıl hesaplanır?",
     "ozet": "Haftalık 45 saati aşan çalışma fazla çalışmadır. Bu yazı fazla mesainin sınırlarını ve hesap adımlarını anlatır.",
     "kitle": ["isveren", "ik", "mali-musavir"],
@@ -249,6 +254,7 @@
   },
   {
     "slug": "bordro-hafta-tatili-ve-genel-tatil-ucreti",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Hafta tatili ve genel tatil ücreti nasıl ödenir?",
     "ozet": "Çalışan haftada en az 24 saat dinlenir. Genel tatilde çalışırsa ek ücret alır. Bu yazı iki kuralı ayrı ayrı anlatır.",
     "kitle": ["isveren", "ik"],
@@ -296,6 +302,7 @@
   },
   {
     "slug": "bordro-prim-ve-ikramiye",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Prim ve ikramiye bordroya nasıl girer?",
     "ozet": "Prim ve ikramiye ücrettir ve bordroda gösterilir. Bu yazı bu ödemelerin bordroya nasıl yazılacağını anlatır.",
     "kitle": ["isveren", "ik", "mali-musavir"],
@@ -343,6 +350,7 @@
   },
   {
     "slug": "bordro-yemek-ve-yol-yardimi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Yemek ve yol yardımı bordroda nasıl gösterilir?",
     "ozet": "Yemek ve yol yardımında vergi istisnası belli koşullara bağlıdır. Bu yazı koşulları ve dikkat edilecekleri anlatır.",
     "kitle": ["isveren", "ik", "mali-musavir"],
@@ -389,6 +397,7 @@
   },
   {
     "slug": "bordro-avans-verme",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışana avans verirken nelere dikkat etmelisiniz?",
     "ozet": "Avans, ücretin bir kısmının önceden ödenmesidir. Bu yazı avansın nasıl kaydedileceğini ve bordrodan düşüleceğini anlatır.",
     "kitle": ["isveren", "ik"],
@@ -438,6 +447,7 @@
   },
   {
     "slug": "bordro-ucret-pusulasi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ücret hesap pusulası nedir, nasıl verilir?",
     "ozet": "İşveren her ödemede çalışana ücret hesap pusulası verir. Bu yazı pusulada yazması gerekenleri listeler.",
     "kitle": ["isveren", "ik"],
@@ -485,6 +495,7 @@
   },
   {
     "slug": "bordro-puantaj-nasil-tutulur",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Puantaj nasıl tutulur?",
     "ozet": "Puantaj, çalışanın hangi gün ve kaç saat çalıştığını gösteren kayıttır. Bu yazı doğru puantaj tutmanın adımlarını anlatır.",
     "kitle": ["ik", "isveren"],
@@ -539,6 +550,7 @@
   },
   {
     "slug": "bordro-hatalari-ve-duzeltme",
+    "yayinTarihi": "2026-12-01",
     "baslik": "En sık bordro hataları nelerdir, nasıl önlenir?",
     "ozet": "Küçük bir bordro hatası ceza ve çalışan şikâyeti doğurabilir. Bu yazı sık hataları ve önleme yollarını listeler.",
     "kitle": ["ik", "mali-musavir", "isveren"],
@@ -589,6 +601,7 @@
   },
   {
     "slug": "bordro-eksik-gun-nasil-bildirilir",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Eksik gün nasıl bildirilir?",
     "ozet": "Çalışan ay içinde bazı günler çalışmazsa eksik gün bildirilir. Bu yazı nedenin nasıl seçileceğini ve belgelerin saklanmasını anlatır.",
     "kitle": ["ik", "mali-musavir"],
@@ -641,6 +654,7 @@
   },
   {
     "slug": "bordro-ay-ortasinda-giris-cikis",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ay ortasında işe giren ya da ayrılan çalışanın ücreti nasıl hesaplanır?",
     "ozet": "Ay ortasında giriş ve çıkışta ücret çalışılan güne göre hesaplanır. Bu yazı gün sayısını ve dikkat edilecekleri anlatır.",
     "kitle": ["ik", "mali-musavir"],
@@ -692,6 +706,7 @@
   },
   {
     "slug": "bordro-kumulatif-vergi-matrahi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Kümülatif vergi matrahı nedir, neden net ücreti düşürür?",
     "ozet": "Kümülatif matrah yıl içinde biriken vergi matrahıdır. Bu yazı matrahın neden net ücreti etkilediğini anlatır.",
     "kitle": ["ik", "isveren", "mali-musavir"],
@@ -741,6 +756,7 @@
   },
   {
     "slug": "bordro-asgari-ucret-vergi-istisnasi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Asgari ücret vergi istisnası bordroda nasıl uygulanır?",
     "ozet": "Asgari ücrete isabet eden kısım gelir vergisi ve damga vergisinden istisnadır. Bu yazı uygulamanın mantığını anlatır.",
     "kitle": ["ik", "mali-musavir", "isveren"],
@@ -792,6 +808,7 @@
   },
   {
     "slug": "bordro-ucret-gec-odenirse",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Ücret geç ödenirse ne olur?",
     "ozet": "Ücret 20 gün içinde ödenmezse çalışan işi bırakabilir. Bu yazı gecikmenin sonuçlarını ve işverenin yapacaklarını anlatır.",
     "kitle": ["isveren", "ik"],
@@ -839,6 +856,7 @@
   },
   {
     "slug": "bordro-ucret-kesme-cezasi",
+    "yayinTarihi": "2026-12-01",
     "baslik": "Çalışanın ücretinden ceza kesintisi yapılabilir mi?",
     "ozet": "Ücret kesme cezası yalnız sözleşmede yazılı nedenlerle verilebilir. Bu yazı kanunun sınırlarını ve adımları anlatır.",
     "kitle": ["isveren", "ik"],

@@ -10,6 +10,12 @@ import { blogKategorileri, wikiKategorileri, kitleler as kitleAdlari, ayrilmisSl
 export { blogKategorileri, wikiKategorileri };
 export const kitleler = Object.keys(kitleAdlari);
 
+function gecerliTarih(deger) {
+  if (typeof deger !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(deger)) return false;
+  const tarih = new Date(deger);
+  return Number.isFinite(tarih.getTime()) && tarih.toISOString().slice(0, 10) === deger;
+}
+
 const kok = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const sayKelime = (s) => (s.match(/[\p{L}\p{N}’']+/gu) || []).length;
 const govdeMetni = (m) => [
@@ -48,6 +54,10 @@ export function denetle(dosyalar) {
       basliklar.set(anahtar, ad);
       if (!baslik || baslik.length > 90) hatalar.push(`${ad}: ${tur === 'wiki' ? 'terim' : 'baslik'} zorunlu ve en çok 90 karakter`);
       if (tur === 'blog') {
+        if (!gecerliTarih(m.yayinTarihi)) hatalar.push(`${ad}: geçerli bir yayın tarihi gerekli`);
+        if (m.guncellemeTarihi !== undefined && (!gecerliTarih(m.guncellemeTarihi) || m.guncellemeTarihi < m.yayinTarihi)) {
+          hatalar.push(`${ad}: güncelleme tarihi geçerli olmalı ve yayından önce olamaz`);
+        }
         if (!m.ozet || m.ozet.length > 170) hatalar.push(`${ad}: ozet zorunlu ve en çok 170 karakter`);
         if (!Array.isArray(m.kitle) || !m.kitle.length || m.kitle.some((k) => !kitleler.includes(k))) hatalar.push(`${ad}: kitle ${kitleler.join(', ')} değerlerinden seçilmeli`);
         if (!Array.isArray(m.etiketler) || m.etiketler.length < 2) hatalar.push(`${ad}: en az 2 etiket gerekli`);

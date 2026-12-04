@@ -15,7 +15,7 @@ export function getStaticPaths() {
 const { o } = Astro.props as { o: OrtakYolu };
 const digerleri = ortakYollari.filter((x) => x.kod !== o.kod);
 ---
-<Taban baslik={`${o.ad} | İş ortaklığı`} aciklama={`Segika iş ortaklığı: ${o.ad}. ${o.kim}`.slice(0, 155)}>
+<Taban baslik={`${o.ad} | İş ortaklığı`} aciklama={o.seoAciklama}>
   <SayfaBasi baslik={o.ad} giris={o.kim} etiket={o.kisa} yollar={[{ ad: 'İş ortaklığı', yol: '/is-ortakligi/' }]}>
     <a class="dugme dugme--ana dugme--buyuk" href="#form">Görüşme isteyin<Ikon ad="ok" /></a>
   </SayfaBasi>
