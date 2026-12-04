@@ -1,6 +1,7 @@
 ---
 // Eski adresten yeni adrese yönlendirme. GitHub Pages sunucu yönlendirmesi yapmaz.
 import { y } from '../lib/yol';
+import SiteIkonlari from './SiteIkonlari.astro';
 interface Props { hedef: string }
 const hedef = y(Astro.props.hedef);
 ---
@@ -9,6 +10,7 @@ const hedef = y(Astro.props.hedef);
   <head>
     <meta charset="utf-8" />
     <title>Sayfa taşındı | Segika</title>
+    <SiteIkonlari />
     <meta name="robots" content="noindex" />
     <link rel="canonical" href={new URL(hedef, Astro.site)} />
     <meta http-equiv="refresh" content={`0; url=${hedef}`} />

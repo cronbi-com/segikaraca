@@ -1,6 +1,7 @@
 ---
 import '../styles/temel.css';
 import UstMenu from '../components/UstMenu.astro';
+import SiteIkonlari from '../components/SiteIkonlari.astro';
 import AltBilgi from '../components/AltBilgi.astro';
 import WhatsappDugmesi from '../components/WhatsappDugmesi.astro';
 import { y } from '../lib/yol';
@@ -57,7 +58,7 @@ const sema = seo?.schema ? {
     {seo?.twitterImage && <meta name="twitter:image" content={new URL(y(seo.twitterImage), Astro.site)} />}
     {sema && <script is:inline type="application/ld+json" set:html={JSON.stringify(sema).replace(/</g, '\\u003c')} />}
     <meta name="theme-color" content="#10272a" />
-    <link rel="icon" href={y('/favicon.svg')} type="image/svg+xml" />
+    <SiteIkonlari />
     <link rel="sitemap" type="application/xml" href={y("/sitemap.xml")} />
     <script is:inline>
       document.documentElement.setAttribute('data-js', '');

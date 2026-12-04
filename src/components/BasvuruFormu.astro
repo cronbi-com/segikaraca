@@ -1,19 +1,15 @@
 ---
 // Başvuru ve teklif formu.
-// Form veriyi formAdresi'ne JSON olarak gönderir. Adres src/data/site.ts dosyasındadır.
-// Adres boşsa veri hiçbir yere gitmez. Form WhatsApp ve e-posta seçeneği sunar.
 import Ikon from './Ikon.astro';
-import { formAdresi, iletisim } from '../data/site';
+import { iletisim } from '../data/site';
 import { y } from '../lib/yol';
+import { calisanAraliklari, ilgiAdi } from '../scripts/form';
 interface Props { baslik?: string; aciklama?: string; kaynak: string; urun?: 'tesvik' | 'otomasyon' | 'genel'; notAlani?: boolean }
 const { baslik = 'Birlikte başlayalım.', aciklama = 'Bilgilerinizi bırakın. Segika ekibi sizi arar.', kaynak, urun = 'genel', notAlani = false } = Astro.props;
-const calisan = ['100’e kadar', '101–500', '501–2.000', '2.000’den fazla'];
-const ilgi = [
-  { kod: 'tesvik', ad: 'Teşvik hesabı' },
-  { kod: 'otomasyon', ad: 'SGK otomasyonu' },
-  { kod: 'danismanlik', ad: 'Danışmanlık' },
-];
+const ilgi = Object.entries(ilgiAdi);
 const id = `form-${kaynak}`;
+const crmFormu = kaynak === 'iletisim';
+const formAdresi = crmFormu ? import.meta.env.PUBLIC_SEGIKA_CRM_FORM_URL ?? '' : '';
 ---
 <form class="bf kenar-canli" id={id} data-form data-adres={formAdresi} data-wa={iletisim.whatsapp} data-eposta={iletisim.eposta} data-kaynak={kaynak} novalidate>
   <h2 class="bf__baslik">{baslik}</h2>
@@ -21,30 +17,30 @@ const id = `form-${kaynak}`;
 
   <div class="bf__alan">
     <label for={`${id}-ad`}>Adınız ve soyadınız</label>
-    <input id={`${id}-ad`} name="ad" type="text" autocomplete="name" required aria-describedby={`${id}-ad-hata`} />
+    <input id={`${id}-ad`} name="ad" type="text" autocomplete="name" maxlength={crmFormu ? 120 : undefined} required aria-describedby={`${id}-ad-hata`} />
     <p class="bf__hata" id={`${id}-ad-hata`} data-hata-icin="ad"></p>
   </div>
   <div class="bf__iki">
     <div class="bf__alan">
       <label for={`${id}-tel`}>Telefon numaranız</label>
-      <input id={`${id}-tel`} name="telefon" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required aria-describedby={`${id}-tel-hata`} />
+      <input id={`${id}-tel`} name="telefon" type="tel" inputmode="tel" autocomplete="tel" maxlength={crmFormu ? 40 : undefined} placeholder="05xx xxx xx xx" required aria-describedby={`${id}-tel-hata`} />
       <p class="bf__hata" id={`${id}-tel-hata`} data-hata-icin="telefon"></p>
     </div>
     <div class="bf__alan">
       <label for={`${id}-eposta`}>İş e-posta adresiniz</label>
-      <input id={`${id}-eposta`} name="eposta" type="email" autocomplete="email" placeholder="adiniz@firma.com" aria-describedby={`${id}-eposta-hata`} />
+      <input id={`${id}-eposta`} name="eposta" type="email" autocomplete="email" maxlength={crmFormu ? 140 : undefined} placeholder="adiniz@firma.com" aria-describedby={`${id}-eposta-hata`} />
       <p class="bf__hata" id={`${id}-eposta-hata`} data-hata-icin="eposta"></p>
     </div>
   </div>
   <div class="bf__alan">
     <label for={`${id}-firma`}>Firma adı</label>
-    <input id={`${id}-firma`} name="firma" type="text" autocomplete="organization" />
+    <input id={`${id}-firma`} name="firma" type="text" autocomplete="organization" maxlength={crmFormu ? 140 : undefined} />
   </div>
 
   <fieldset class="bf__secim">
     <legend>Çalışan sayısı</legend>
     <div class="bf__cipler">
-      {calisan.map((c, i) => (
+      {calisanAraliklari.map((c, i) => (
         <label class="bf__cip"><input type="radio" name="calisan" value={c} checked={i === 0} /><span>{c}</span></label>
       ))}
     </div>
@@ -53,8 +49,8 @@ const id = `form-${kaynak}`;
   <fieldset class="bf__secim">
     <legend>İlgilendiğiniz konu</legend>
     <div class="bf__cipler">
-      {ilgi.map((g) => (
-        <label class="bf__cip"><input type="checkbox" name="ilgi" value={g.kod} checked={g.kod === urun} /><span>{g.ad}</span></label>
+      {ilgi.map(([kod, ad]) => (
+        <label class="bf__cip"><input type="checkbox" name="ilgi" value={kod} checked={kod === urun} /><span>{ad}</span></label>
       ))}
     </div>
   </fieldset>
@@ -62,7 +58,7 @@ const id = `form-${kaynak}`;
   {notAlani && (
     <div class="bf__alan">
       <label for={`${id}-not`}>Notlarınız (isteğe bağlı)</label>
-      <textarea id={`${id}-not`} name="not" rows={3}></textarea>
+      <textarea id={`${id}-not`} name="not" rows={3} maxlength={crmFormu ? 1500 : undefined}></textarea>
     </div>
   )}
 

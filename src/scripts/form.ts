@@ -42,11 +42,14 @@ export const mesajMetni = (v: FormVerisi) =>
     .filter(Boolean)
     .join('\n');
 
-const ilgiAdi: Record<string, string> = { tesvik: 'Teşvik hesabı', otomasyon: 'SGK otomasyonu', danismanlik: 'Danışmanlık' };
+export const calisanAraliklari = ['100’e kadar', '101–500', '501–2.000', '2.000’den fazla'];
+export const ilgiAdi: Record<string, string> = { tesvik: 'Teşvik hesabı', otomasyon: 'SGK otomasyonu', danismanlik: 'Danışmanlık' };
 
 export const formuBagla = (form: HTMLFormElement) => {
   const sonuc = form.querySelector<HTMLElement>('[data-sonuc]')!;
   const adres = form.dataset.adres ?? '';
+  const dugme = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+  let basvuru: { icerik: string; id: string } | undefined;
 
   const oku = () => {
     const fd = new FormData(form);
@@ -91,6 +94,7 @@ export const formuBagla = (form: HTMLFormElement) => {
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
+    if (dugme.disabled) return;
     const v = oku();
     const hatalar = dogrula(v);
     hatalariGoster(hatalar);
@@ -99,21 +103,29 @@ export const formuBagla = (form: HTMLFormElement) => {
       form.querySelector<HTMLInputElement>(`[name="${ilk}"]`)?.focus();
       return;
     }
-    const { onay: _onay, ...veri } = v;
     if (!adres) {
-      yedekSecenek(veri, 'Form şu an veriyi kendisi göndermiyor. Hazır mesajı WhatsApp veya e-postayla gönderin.');
+      yedekSecenek(v, 'Form şu an veriyi kendisi göndermiyor. Hazır mesajı WhatsApp veya e-postayla gönderin.');
       return;
     }
-    const dugme = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
     dugme.disabled = true;
     sonuc.textContent = 'Gönderiliyor.';
     try {
-      const yanit = await fetch(adres, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(veri) });
+      const icerik = JSON.stringify(v);
+      if (basvuru?.icerik !== icerik) basvuru = { icerik, id: crypto.randomUUID() };
+      const yanit = await fetch(adres, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...v, basvuruId: basvuru.id }),
+        signal: AbortSignal.timeout(20_000),
+      });
       if (!yanit.ok) throw new Error(String(yanit.status));
-      form.reset();
-      sonuc.textContent = 'Bilgileriniz ulaştı. Segika ekibi sizi arayacak.';
+      const kayit = await yanit.json();
+      if (kayit?.ok !== true || kayit.basvuruId !== basvuru.id) throw new Error('Geçersiz başvuru yanıtı');
+      if (JSON.stringify(oku()) === icerik) form.reset();
+      basvuru = undefined;
+      sonuc.textContent = `Bilgileriniz ulaştı. Segika ekibi sizi arayacak. Başvuru kodunuz ${kayit.basvuruId}.`;
     } catch {
-      yedekSecenek(veri, 'Bilgileriniz gönderilemedi. Hazır mesajı WhatsApp veya e-postayla gönderin.');
+      yedekSecenek(v, 'Başvurunuzu doğrulayamadık. Tekrar deneyin veya hazır mesajı WhatsApp ya da e-postayla gönderin.');
     } finally {
       dugme.disabled = false;
     }

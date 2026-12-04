@@ -14,8 +14,9 @@ const { once = '', kelimeler, sonra = '', tam } = Astro.props;
 
 <style>
   .dk__gorsel { display: none; }
-  .dk__yuva { display: inline-grid; vertical-align: bottom; white-space: nowrap; overflow: hidden; padding-block: 0.06em; margin-block: -0.06em; }
-  .dk__kelime { grid-area: 1 / 1; opacity: 0; transform: translateY(-70%); transition: opacity var(--sure-uzun) var(--egri), transform var(--sure-uzun) var(--egri); }
+  .dk__yuva { display: inline-grid; vertical-align: bottom; white-space: nowrap; overflow: hidden; --dk-ust-pay: 0.14em; --dk-alt-pay: 0.20em; margin-block: calc(-1 * var(--dk-ust-pay)) calc(-1 * var(--dk-alt-pay)); }
+  /* Dönüş maskesi, Ğ ve Ç gibi işaretler ile g ve y alt uzantılarına pay bırakır. */
+  .dk__kelime { grid-area: 1 / 1; padding-block: var(--dk-ust-pay) var(--dk-alt-pay); opacity: 0; transform: translateY(-70%); transition: opacity var(--sure-uzun) var(--egri), transform var(--sure-uzun) var(--egri); }
   .dk__kelime--etkin { opacity: 1; transform: translateY(0); }
   .dk__kelime--giden { opacity: 0; transform: translateY(70%); }
 

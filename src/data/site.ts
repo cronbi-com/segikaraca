@@ -28,10 +28,6 @@ export const uygulama = {
   giris: 'https://app.segika.com/login',
 } as const;
 
-// Formların gönderileceği sunucu adresi. Sunucu hazır olunca buraya yazılır.
-// Boş kalırsa form veriyi göndermez. Bunun yerine WhatsApp ve e-posta seçeneği sunar.
-export const formAdresi = '';
-
 // Kaynak: segika.com istatistik blokları ve Segika tanıtım broşürü.
 // Broşüre göre sayılar Temmuz 2025 verileridir. Sayılar Segika'nın kendi beyanıdır.
 export const olcekKaynagi = 'Segika tanıtım broşürü, Temmuz 2025 verileri. Sayılar Segika’nın kendi beyanıdır.';

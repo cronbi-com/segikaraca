@@ -1,0 +1,113 @@
+import assert from 'node:assert/strict';
+import { randomUUID } from 'node:crypto';
+import { createServer } from 'node:http';
+import { test } from 'node:test';
+import { crmFormSunucusu } from '../scripts/crm-formu.mjs';
+
+const origin = 'http://127.0.0.1:8754';
+const ornek = {
+  ad: 'Segika Entegrasyon TEST',
+  telefon: '+90 500 000 00 00',
+  eposta: 'segika-test@example.com',
+  firma: 'Test Şirketi',
+  calisan: '101–500',
+  ilgi: ['Teşvik hesabı', 'SGK otomasyonu'],
+  kaynak: 'iletisim',
+  not: 'Yalnızca entegrasyon testi.',
+  onay: true,
+};
+
+async function baslat(t, sunucu) {
+  await new Promise((resolve) => sunucu.listen(0, '127.0.0.1', resolve));
+  t.after(() => new Promise((resolve) => sunucu.close(resolve)));
+  return `http://127.0.0.1:${sunucu.address().port}`;
+}
+
+test('CRM bağlantısı alanları aktarır ve aynı başvuru, eşzamanlı gönderimde bile bir kez kaydolur', async (t) => {
+  const kayitlar = new Map();
+  const hatalar = [];
+  let crmKapali = false;
+  let yazmaYanitiKayip = false;
+  let crmIstegiSayisi = 0;
+  const crmAdres = await baslat(t, createServer(async (req, res) => {
+    crmIstegiSayisi++;
+    assert.equal(req.headers.authorization, 'token mock-key:mock-secret');
+    const url = new URL(req.url, 'http://localhost');
+    assert.equal(url.pathname, '/api/resource/CRM%20Lead');
+    res.setHeader('Content-Type', 'application/json');
+    if (crmKapali) {
+      res.writeHead(503);
+      return res.end(JSON.stringify({ exception: 'Yayımlanmamalı' }));
+    }
+    if (req.method === 'GET') {
+      const [[alan, islem, id]] = JSON.parse(url.searchParams.get('filters'));
+      assert.deepEqual([alan, islem], ['custom_segika_basvuru_id', '=']);
+      const kayit = kayitlar.get(id);
+      const alanlar = JSON.parse(url.searchParams.get('fields'));
+      assert.deepEqual(alanlar, ['name', 'custom_segika_form_ayrintilari']);
+      return res.end(JSON.stringify({ data: kayit ? [Object.fromEntries(alanlar.map((alan) => [alan, kayit[alan]]))] : [] }));
+    }
+    let govde = '';
+    for await (const parca of req) govde += parca;
+    const kayit = JSON.parse(govde);
+    const id = kayit.custom_segika_basvuru_id;
+    if (kayitlar.has(id)) {
+      res.writeHead(409);
+      return res.end('{}');
+    }
+    kayitlar.set(id, { ...kayit, name: 'CRM-LEAD-TEST-00001' });
+    if (yazmaYanitiKayip) {
+      res.writeHead(502);
+      return res.end('{}');
+    }
+    res.end(JSON.stringify({ data: kayitlar.get(id) }));
+  }));
+  const formAdresi = await baslat(t, crmFormSunucusu({
+    crmAdres, anahtar: 'mock-key', sir: 'mock-secret', izinliKokenler: [origin],
+    kaynak: 'Segika Web Sitesi', durum: 'New', sahip: 'test-owner@example.com',
+    hataBildir: (mesaj) => hatalar.push(mesaj),
+  })) + '/api/segika/iletisim';
+  const gonder = (veri, koken = origin) => fetch(formAdresi, {
+    method: 'POST',
+    headers: { Origin: koken, 'Content-Type': 'application/json' },
+    body: JSON.stringify(veri),
+  });
+  const veri = { ...ornek, basvuruId: randomUUID() };
+  const onucus = await fetch(formAdresi, { method: 'OPTIONS', headers: { Origin: origin } });
+  assert.equal(onucus.status, 204);
+  assert.equal(onucus.headers.get('access-control-allow-origin'), origin);
+  assert.equal((await gonder(veri, 'https://diger-sayfa.example')).status, 403);
+  assert.equal((await gonder({ ...veri, onay: false })).status, 400);
+  assert.equal((await gonder({ ...veri, not: 'x'.repeat(17_000) })).status, 400);
+  assert.equal(crmIstegiSayisi, 0);
+
+  for (const yanit of await Promise.all([gonder(veri), gonder(veri)])) {
+    assert.equal(yanit.status, 200);
+    assert.deepEqual(await yanit.json(), { ok: true, basvuruId: veri.basvuruId });
+  }
+  assert.equal(kayitlar.size, 1);
+  const aday = kayitlar.get(veri.basvuruId);
+  assert.equal(aday.first_name, 'Segika Entegrasyon');
+  assert.equal(aday.last_name, 'TEST');
+  assert.equal(aday.mobile_no, '+905000000000');
+  assert.equal(aday.email, 'segika-test@example.com');
+  assert.equal(aday.source, 'Segika Web Sitesi');
+  assert.equal(aday.status, 'New');
+  assert.equal(aday.lead_owner, 'test-owner@example.com');
+  assert.match(aday.custom_segika_form_ayrintilari, /Firma: Test Şirketi\nÇalışan sayısı: 101–500/);
+  assert.match(aday.custom_segika_form_ayrintilari, /İlgilenilen konular: Teşvik hesabı, SGK otomasyonu/);
+  assert.match(aday.custom_segika_form_ayrintilari, /Not: Yalnızca entegrasyon testi.\nGeri arama onayı: Evet/);
+
+  yazmaYanitiKayip = true;
+  const belirsizVeri = { ...veri, basvuruId: randomUUID() };
+  const dogrulama = await gonder(belirsizVeri);
+  assert.equal(dogrulama.status, 200);
+  assert.deepEqual(await dogrulama.json(), { ok: true, basvuruId: belirsizVeri.basvuruId });
+  assert.equal(kayitlar.size, 2);
+
+  crmKapali = true;
+  const hata = await gonder({ ...veri, basvuruId: randomUUID() });
+  assert.equal(hata.status, 502);
+  assert.deepEqual(await hata.json(), { ok: false });
+  assert.deepEqual(hatalar, ['CRM HTTP 503']);
+});

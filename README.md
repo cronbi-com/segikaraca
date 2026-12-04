@@ -65,7 +65,29 @@ Bu kuralları `scripts/ui-kapisi.mjs` denetler. Kural bozulursa denetim başarı
 
 ## Form
 
-Formun gönderileceği sunucu adresi `src/data/site.ts` içindeki `formAdresi` değeridir. Adres boşsa form veriyi göndermez. Bunun yerine hazır WhatsApp ve e-posta mesajı sunar. Sunucu hazır olunca adres bu değere yazılır. Form veriyi JSON olarak POST eder.
+`/iletisim/` formu, derlemede `PUBLIC_SEGIKA_CRM_FORM_URL` verilirse MOGEM CRM'e bir aracı servis üzerinden gönderilir. Adres boşsa veya gönderim doğrulanamazsa WhatsApp ve e-posta seçenekleri çıkar.
+
+MOGEM'de `CRM Lead` üzerinde iki özel alan gerekir.
+
+| Alan adı | Tür | Ayar |
+| --- | --- | --- |
+| `custom_segika_basvuru_id` | Data | Benzersiz. Aynı başvurunun ikinci kez kaydedilmesini önler. |
+| `custom_segika_form_ayrintilari` | Long Text | Firma, çalışan aralığı, konu, not ve geri arama onayı. |
+
+Servis kullanıcısına `CRM Lead` oluşturma ve oluşturduğu kayıtları okuma izni verilir. Anahtarı ve sırrı repo dışında, yalnız kullanıcıya açık bir ortam dosyasında `SEGIKA_CRM_API_KEY` ve `SEGIKA_CRM_API_SECRET` olarak saklayın. Kaynağın varsayılan değeri MOGEM'deki `Segika Web Sitesi` kaydıdır. `SEGIKA_CRM_LEAD_SOURCE` ve `SEGIKA_CRM_LEAD_STATUS` verilirse MOGEM'deki kayıt adlarıyla eşleşmelidir. Durum ayarı boşsa CRM kendi başlangıç durumunu seçer.
+
+MOGEM'in sahiplik süzgeciyle çalışan servis hesabını `SEGIKA_CRM_LEAD_OWNER` olarak ayarlayın. Bu ayar, servisin kendi oluşturduğu kaydı başvuru kodundan doğrulamasını sağlar.
+
+Yerel test için servisi ve siteyi ayrı terminallerde çalıştırın.
+
+```bash
+node --env-file="$HOME/.config/segika/crm.env" scripts/crm-formu.mjs
+PUBLIC_SEGIKA_CRM_FORM_URL=http://127.0.0.1:8784/api/segika/iletisim npm run build
+```
+
+Servis varsayılan olarak `127.0.0.1:8784` üzerinde `http://127.0.0.1:8754` kökenine izin verir ve `https://mogem.cronbi.com` adresine bağlanır. Başka bir yerel site kullanıyorsanız `SEGIKA_FORM_ORIGINS` değerini o sitenin kökenine ayarlayın. Formun gösterdiği başvuru kodunu CRM Adaylar kaydındaki Segika Başvuru ID alanıyla karşılaştırın.
+
+Yayında, aracı servisi bir HTTPS ters vekil arkasında çalıştırın ve `SEGIKA_FORM_ORIGINS` değerine sitenin gerçek kökenini girin. Statik derlemeye yalnız herkese açık form adresini verin. Yayına geçmeden önce ters vekilde istemci başına istek sınırlamasını ve canlı CRM ile bir uçtan uca denemeyi doğrulayın.
 
 ## segika.com alan adına geçiş
 
