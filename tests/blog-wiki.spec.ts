@@ -121,6 +121,7 @@ test('kategori kutusunda klavye odağı alt çizgiyle görünür, halka yoktur',
   await page.keyboard.press('Tab');
   const kutu = page.locator('input[name="kategori"]').first();
   await kutu.focus();
+  await expect(kutu).toBeFocused();
   const stil = await page.locator('.lf__kutu').first().evaluate((e) => {
     const s = getComputedStyle(e);
     return { golge: s.boxShadow, cizgi: s.outlineStyle };

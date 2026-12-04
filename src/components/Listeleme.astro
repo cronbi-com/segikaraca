@@ -238,7 +238,10 @@ const kartVerisi = JSON.stringify(kartlar).replace(/</g, '\\u003c');
     // Masaüstünde panel açık başlar. Telefonda kapalı başlar.
     // Kullanıcı paneli kendisi açıp kapattıysa genişlik değişince panele dokunulmaz.
     let elle = false;
+    // İlk açılışta form hemen klavye odağı alabilsin.
+    panel.classList.add('lf__panel--aninda');
     panel.open = masaustu.matches;
+    requestAnimationFrame(() => requestAnimationFrame(() => panel.classList.remove('lf__panel--aninda')));
     panel.querySelector('summary')!.addEventListener('click', () => { elle = true; });
     masaustu.addEventListener('change', () => { if (!elle && !panel.contains(document.activeElement)) panel.open = masaustu.matches; });
     // Arama Türkçe harf olmadan da çalışsın diye metin ve sorgu aynı biçime katlanır.
