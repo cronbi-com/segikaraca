@@ -4,6 +4,7 @@ import CanliGovde from '../../components/CanliGovde.astro';
 import { canliIcerik } from '../../lib/canli-icerik';
 import SayfaBasi from '../../components/SayfaBasi.astro';
 import FiyatHesabi from '../../components/FiyatHesabi.astro';
+import fiyatStili from '../../styles/fiyat-hesabi.css?inline';
 import Karsilastirma from '../../components/Karsilastirma.astro';
 import Sss from '../../components/Sss.astro';
 import CtaBandi from '../../components/CtaBandi.astro';
@@ -20,6 +21,7 @@ const sorular = [
 ];
 ---
 <Taban baslik="Fiyatlar" aciklama="Segika paket fiyatları. Çalışan sayınızı seçin, üç paketin aylık fiyatını görün ve paketleri karşılaştırın.">
+  <style is:inline slot="baslik-stilleri" set:html={fiyatStili}></style>
   <SayfaBasi baslik={kaynak.baslik} etiket={kaynak.etiket} giris={kaynak.giris}>
     <div class="dugme-sira fiyat-baglari">
       <a class="dugme dugme--ana" href="#fiyat-hesabi">Fiyatı hesaplayın</a>

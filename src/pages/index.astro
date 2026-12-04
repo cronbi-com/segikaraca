@@ -10,6 +10,7 @@ import ModulMatrisi from '../components/ModulMatrisi.astro';
 import SektorAkordeonu from '../components/SektorAkordeonu.astro';
 import LogoSeridi from '../components/LogoSeridi.astro';
 import FiyatHesabi from '../components/FiyatHesabi.astro';
+import fiyatStili from '../styles/fiyat-hesabi.css?inline';
 import Sss from '../components/Sss.astro';
 import CtaBandi from '../components/CtaBandi.astro';
 import DonenKelime from '../components/DonenKelime.astro';
@@ -24,6 +25,7 @@ const vizite = urunler.find((u) => u.kod === 'vizite')!;
 const kaynak = canliIcerik['/'];
 ---
 <Taban baslik="Segika | SGK teşvik ve otomasyon yazılımı" aciklama="Segika SGK teşvik hesabını yapar. Sağlık raporu, kimlik ve İŞKUR bildirimlerini kendiliğinden yürütür.">
+  <style is:inline slot="baslik-stilleri" set:html={fiyatStili}></style>
   <section class="kh">
     <div class="kh__cizim kh__cizim--1" aria-hidden="true"><CizgiSekil tur="cicek" boyut={220} /></div>
     <div class="kh__cizim kh__cizim--2" aria-hidden="true"><CizgiSekil tur="kare" boyut={140} /></div>

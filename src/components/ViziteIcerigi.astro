@@ -1,6 +1,7 @@
 ---
 // Kaynak: segika.com/sgk-vizite-programi/, 3 Aralık 2026.
 import { y, gorsel } from '../lib/yol';
+import UrunGorseli from './UrunGorseli.astro';
 const bolumler = [
   { baslik: 'SMS Onayı Yok, Hızlı ve Hatasız Süreç Yönetimi', metin: 'SGK sağlık raporlarını manuel olarak onaylamak artık geçmişte kaldı. Yeni nesil sağlık raporu otomasyon sistemimiz sayesinde, işletmeler hem zaman kazanıyor hem de insan hatasını minimize ediyor. Üstelik, SMS onay sürecine gerek kalmadan tüm işlemler sistem tarafından otomatik olarak gerçekleştiriliyor.', gorsel: 'sgk-saglik-raporu-otomatik-onaylama-824x639-1.jpg', alt: 'SGK Sağlık Raporu Otomatik Onaylama', yol: '/program-ozellikleri/sgk-saglik-raporu-otomatik-onaylama/' },
   { baslik: 'Tüm SGK Sağlık Raporları Tek Panelde', metin: 'SGK Sağlık Raporu Takip Programı, tüm sicilleriniz için tek panel üzerinden, onaylı ve onaysız tüm sağlık raporlarını hızlıca tarar, listeler ve erişime açar. Filtreleme ve arama özellikleri sayesinde, yüzlerce sicil arasında dakikalar içinde ihtiyacınız olan veriye ulaşırsınız.', gorsel: 'sgk-onayli-saglik-raporu-800.jpg', alt: 'SGK Onaylı Sağlık Raporu', yol: '/program-ozellikleri/sgk-saglik-raporu-takibi/' },
@@ -25,7 +26,7 @@ const bolumler = [
   <div class="kap vizite-bolumler">
     {bolumler.map((b) => (
       <article class="vizite-kart">
-        <img src={gorsel(b.gorsel)} alt={b.alt} loading="lazy" decoding="async" />
+        <UrunGorseli dosya={b.gorsel} alt={b.alt} />
         <h3>{b.baslik}</h3>
         <p>{b.metin}</p>
         <a class="dugme dugme--ikincil" href={y(b.yol)}>Daha fazla bilgi edinin</a>

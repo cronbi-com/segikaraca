@@ -1,7 +1,7 @@
 ---
 // Blog ve wiki listeleme sayfası. E-ticaret listesi gibi çalışır.
 // Solda süzgeç paneli vardır: arama, kategori, okur ve sıralama. Telefonda panel açılır kapanır.
-// JavaScript yoksa bütün kartlar görünür. Kategori bağlantıları yine çalışır.
+// JavaScript yoksa ilk kartlar ve diğer içeriklerin bağlantıları görünür.
 // Süzgeç seçimi adres satırına yazılır. Böylece süzülmüş liste paylaşılabilir.
 import { y } from '../lib/yol';
 
@@ -18,10 +18,13 @@ interface Props {
 const { tur, kartlar, kategoriler, seciliKategori, kitleler = [], harfler = [], tumYol } = Astro.props;
 const kimlik = `lf-${tur}`;
 const aramaEtiketi = tur === 'blog' ? 'Yazılarda arayın' : 'Maddelerde arayın';
-// Arama Türkçe harf olmadan da çalışsın diye metin ve sorgu aynı biçime katlanır.
-const katla = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ı/g, 'i').replace(/ö/g, 'o').replace(/ş/g, 's').replace(/ü/g, 'u');
+const sayfaBoyu = 24;
+const ilkKartlar = kartlar.slice(0, sayfaBoyu);
+const digerKartlar = kartlar.slice(sayfaBoyu);
+const kartSablonu: Kart = { yol: '', baslik: '', ozet: '', kategori: '', kategoriAdi: '' };
+const kartVerisi = JSON.stringify(kartlar).replace(/</g, '\\u003c');
 ---
-<div class="lf" data-listeleme data-tur={tur} data-sayfa-boyu="24">
+<div class="lf" data-listeleme data-tur={tur} data-sayfa-boyu={sayfaBoyu} data-kart-sayisi={kartlar.length}>
   <details class="lf__panel" data-lf-panel>
     <summary class="lf__panel-baslik">
       <span>Süzgeç ve arama</span>
@@ -93,31 +96,39 @@ const katla = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/ç/g, 'c').re
 
   <div class="lf__sonuc">
     <h2 class="lf__durum" data-lf-durum tabindex="-1" aria-live="polite">{kartlar.length} {tur === 'blog' ? 'yazı' : 'madde'}</h2>
-    <ul class:list={['lf__kartlar', `lf__kartlar--${tur}`]} data-lf-kartlar>
-      {kartlar.map((k, i) => (
+    {[ilkKartlar, [kartSablonu]].map((kartDizisi, dizi) => {
+      const sablon = dizi === 1;
+      const ogeler = kartDizisi.map((k) => (
         <li
           class="lf__kart"
           data-kategori={k.kategori}
-          data-kitle={(k.kitle ?? []).join(' ')}
           data-harf={k.harf ?? ''}
-          data-dakika={k.dakika ?? 0}
-          data-sira={i}
-          data-ad={k.baslik.toLocaleLowerCase('tr-TR')}
-          data-metin={katla([k.baslik, k.ozet, k.kod ?? '', ...(k.etiketler ?? [])].join(' '))}
         >
-          {k.gorsel && <img class="lf__gorsel" src={k.gorsel} alt="" width="640" height="360" loading="lazy" decoding="async" />}
+          {(k.gorsel || sablon) && <img class="lf__gorsel" src={k.gorsel} alt="" width="640" height="360" loading="lazy" decoding="async" />}
           <div class="lf__kart-govde">
             <p class="lf__kart-ust">
-              {k.kod && <span class="lf__kod">{k.kod}</span>}
+              {(k.kod || sablon) && <span class="lf__kod">{k.kod}</span>}
               <span>{k.kategoriAdi}</span>
             </p>
-            <h3 class="lf__kart-baslik"><a href={y(k.yol)}>{k.baslik}</a></h3>
+            <h3 class="lf__kart-baslik"><a href={sablon ? undefined : y(k.yol)}>{k.baslik}</a></h3>
             <p class="lf__kart-ozet">{k.ozet}</p>
-            {k.dakika ? <p class="lf__kart-alt">{k.dakika} dakikalık okuma</p> : null}
+            {(k.dakika || sablon) && <p class="lf__kart-alt">{k.dakika ? `${k.dakika} dakikalık okuma` : ''}</p>}
           </div>
         </li>
-      ))}
-    </ul>
+      ));
+      return sablon
+        ? <template data-lf-sablon>{ogeler}</template>
+        : <ul class:list={['lf__kartlar', `lf__kartlar--${tur}`]} data-lf-kartlar>{ogeler}</ul>;
+    })}
+    <script is:inline type="application/json" data-lf-kart-verisi set:html={kartVerisi}></script>
+    {digerKartlar.length > 0 && (
+      <noscript>
+        <div class="lf__diger">
+          <h3>{tur === 'blog' ? 'Diğer yazılar' : 'Diğer maddeler'}</h3>
+          <ul>{digerKartlar.map((k) => <li><a href={y(k.yol)}>{k.baslik}</a></li>)}</ul>
+        </div>
+      </noscript>
+    )}
     <p class="lf__bos" data-lf-bos hidden>Bu süzgeçle sonuç çıkmadı. Süzgeçleri temizleyin ya da başka bir kelimeyle arayın.</p>
     <div class="lf__daha">
       <button class="dugme dugme--ana" type="button" data-lf-daha hidden>Daha fazla gösterin</button>
@@ -181,7 +192,6 @@ const katla = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/ç/g, 'c').re
   @media (min-width: 90rem) { .lf__kartlar--wiki { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .lf__kart { position: relative; display: flex; flex-direction: column; overflow: hidden; border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); transition: box-shadow var(--sure-orta) var(--egri), transform var(--sure-orta) var(--egri); }
   .lf__kart:hover { box-shadow: var(--golge-2); transform: translateY(-2px); }
-  .lf__kart[hidden] { display: none; }
   .lf__gorsel { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--renk-yuzey-2); }
   .lf__kart-govde { display: flex; flex-direction: column; gap: var(--b-2); padding: var(--b-4); flex: 1; overflow-wrap: anywhere; }
   @media (min-width: 48rem) { .lf__kart-govde { padding: var(--b-5); } }
@@ -196,24 +206,34 @@ const katla = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/ç/g, 'c').re
   .lf__bos { padding: var(--b-6); border-radius: var(--r-panel); background: var(--renk-yuzey); text-align: center; color: var(--renk-soluk); }
   .lf__daha { display: flex; justify-content: center; margin-top: var(--b-6); }
   .lf__daha .dugme[hidden] { display: none; }
+  .lf__diger { margin-block-start: var(--b-6); }
 </style>
 
 <script>
+  import type { Kart } from '../lib/kartlar';
+  import { y } from '../lib/yol';
+
   type Durum = { q: string; kategori: string[]; kitle: string[]; harf: string; sira: string };
+  type Kayit = { kart: Kart; sira: number; ad: string; metin: string };
   const masaustu = window.matchMedia('(min-width: 64rem)');
+  const alfabetik = new Intl.Collator('tr');
 
   document.querySelectorAll<HTMLElement>('[data-listeleme]').forEach((kok) => {
     const form = kok.querySelector<HTMLFormElement>('[data-lf-form]')!;
     const panel = kok.querySelector<HTMLDetailsElement>('[data-lf-panel]')!;
     const liste = kok.querySelector<HTMLUListElement>('[data-lf-kartlar]')!;
-    const kartlar = [...liste.querySelectorAll<HTMLLIElement>('.lf__kart')];
+    const ilkKartlar = Array.from(liste.querySelectorAll<HTMLLIElement>('.lf__kart'));
+    const kartSablonu = kok.querySelector<HTMLTemplateElement>('[data-lf-sablon]')!;
     const durumYazi = kok.querySelector<HTMLElement>('[data-lf-durum]')!;
     const bos = kok.querySelector<HTMLElement>('[data-lf-bos]')!;
     const daha = kok.querySelector<HTMLButtonElement>('[data-lf-daha]')!;
     const secimSayisi = kok.querySelector<HTMLElement>('[data-lf-secim-sayisi]')!;
-    const boy = Number(kok.dataset.sayfaBoyu) || 24;
+    const boy = Number(kok.dataset.sayfaBoyu);
+    const kartSayisi = Number(kok.dataset.kartSayisi);
     const birim = kok.dataset.tur === 'blog' ? 'yazı' : 'madde';
     let gorunen = boy;
+    let kayitlar: Kayit[] | undefined;
+    const kartOgeleri = new Map(ilkKartlar.map((kart, sira) => [sira, kart]));
 
     // Masaüstünde panel açık başlar. Telefonda kapalı başlar.
     // Kullanıcı paneli kendisi açıp kapattıysa genişlik değişince panele dokunulmaz.
@@ -221,8 +241,44 @@ const katla = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/ç/g, 'c').re
     panel.open = masaustu.matches;
     panel.querySelector('summary')!.addEventListener('click', () => { elle = true; });
     masaustu.addEventListener('change', () => { if (!elle && !panel.contains(document.activeElement)) panel.open = masaustu.matches; });
+    // Arama Türkçe harf olmadan da çalışsın diye metin ve sorgu aynı biçime katlanır.
     const katla = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ı/g, 'i').replace(/ö/g, 'o').replace(/ş/g, 's').replace(/ü/g, 'u');
     const secimYazi = kok.querySelector<HTMLElement>('[data-lf-secim-yazi]')!;
+
+    const kayitlariOku = () => {
+      const veri = kok.querySelector('[data-lf-kart-verisi]')!;
+      return kayitlar ??= (JSON.parse(veri.textContent!) as Kart[]).map((kart, sira) => ({
+        kart,
+        sira,
+        ad: kart.baslik.toLocaleLowerCase('tr-TR'),
+        metin: katla([kart.baslik, kart.ozet, kart.kod ?? '', ...(kart.etiketler ?? [])].join(' ')),
+      }));
+    };
+
+    const kartOgesiniAl = ({ kart, sira }: Kayit) => {
+      const kayitli = kartOgeleri.get(sira);
+      if (kayitli) return kayitli;
+
+      const oge = document.importNode(kartSablonu.content, true).querySelector<HTMLLIElement>('.lf__kart')!;
+      oge.dataset.kategori = kart.kategori;
+      oge.dataset.harf = kart.harf ?? '';
+      const gorsel = oge.querySelector<HTMLImageElement>('.lf__gorsel')!;
+      if (kart.gorsel) gorsel.src = kart.gorsel;
+      else gorsel.remove();
+      const kod = oge.querySelector('.lf__kod')!;
+      if (kart.kod) kod.textContent = kart.kod;
+      else kod.remove();
+      oge.querySelector('.lf__kart-ust span:last-child')!.textContent = kart.kategoriAdi;
+      const baglanti = oge.querySelector<HTMLAnchorElement>('.lf__kart-baslik a')!;
+      baglanti.href = y(kart.yol);
+      baglanti.textContent = kart.baslik;
+      oge.querySelector('.lf__kart-ozet')!.textContent = kart.ozet;
+      const okuma = oge.querySelector('.lf__kart-alt')!;
+      if (kart.dakika) okuma.textContent = `${kart.dakika} dakikalık okuma`;
+      else okuma.remove();
+      kartOgeleri.set(sira, oge);
+      return oge;
+    };
 
     const oku = (): Durum => {
       const v = new FormData(form);
@@ -262,25 +318,29 @@ const katla = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/ç/g, 'c').re
       const d = oku();
       if (sayfayiSifirla) gorunen = boy;
       const kelimeler = katla(d.q).split(/\s+/).filter(Boolean);
-      const uyan = kartlar.filter((k) =>
-        kelimeler.every((w) => k.dataset.metin!.includes(w)) &&
-        (!d.kategori.length || d.kategori.includes(k.dataset.kategori!)) &&
-        (!d.kitle.length || d.kitle.some((x) => k.dataset.kitle!.split(' ').includes(x))) &&
-        (!d.harf || k.dataset.harf === d.harf));
-      const sirali = [...uyan].sort((a, b) => {
-        if (d.sira === 'az') return a.dataset.ad!.localeCompare(b.dataset.ad!, 'tr');
-        if (d.sira === 'kisa') return Number(a.dataset.dakika) - Number(b.dataset.dakika) || Number(a.dataset.sira) - Number(b.dataset.sira);
-        return Number(a.dataset.sira) - Number(b.dataset.sira);
-      });
-      kartlar.forEach((k) => { k.hidden = true; });
-      sirali.forEach((k, i) => { liste.appendChild(k); k.hidden = i >= gorunen; });
-      const kalan = Math.max(0, sirali.length - gorunen);
+      const secim = d.kategori.length + d.kitle.length + (d.harf ? 1 : 0) + (d.q ? 1 : 0);
+      let toplam = kartSayisi;
+      let gorunurKartlar = ilkKartlar;
+      if (secim || d.sira !== 'oneri' || gorunen > boy) {
+        const uyan = kayitlariOku().filter(({ kart, metin }) =>
+          kelimeler.every((w) => metin.includes(w)) &&
+          (!d.kategori.length || d.kategori.includes(kart.kategori)) &&
+          (!d.kitle.length || d.kitle.some((x) => kart.kitle?.includes(x))) &&
+          (!d.harf || kart.harf === d.harf));
+        if (d.sira === 'az') uyan.sort((a, b) => alfabetik.compare(a.ad, b.ad));
+        if (d.sira === 'kisa') uyan.sort((a, b) => (a.kart.dakika ?? 0) - (b.kart.dakika ?? 0));
+        toplam = uyan.length;
+        gorunurKartlar = uyan.slice(0, gorunen).map(kartOgesiniAl);
+      }
+      // İlk 24 kart yerinde kalır. Daha fazla seçilince yalnızca yeni kartlar eklenir.
+      const mevcut = Array.from(liste.children);
+      if (mevcut.some((kart, i) => kart !== gorunurKartlar[i])) liste.replaceChildren(...gorunurKartlar);
+      else if (mevcut.length < gorunurKartlar.length) liste.append(...gorunurKartlar.slice(mevcut.length));
+      const kalan = Math.max(0, toplam - gorunen);
       daha.hidden = kalan === 0;
       daha.textContent = `Daha fazla gösterin (${kalan} ${birim} daha)`;
-      bos.hidden = sirali.length > 0;
-      const gosterilen = Math.min(gorunen, sirali.length);
-      durumYazi.textContent = gosterilen < sirali.length ? `${sirali.length} ${birim}, ${gosterilen} tanesi gösteriliyor` : `${sirali.length} ${birim}`;
-      const secim = d.kategori.length + d.kitle.length + (d.harf ? 1 : 0) + (d.q ? 1 : 0);
+      bos.hidden = toplam > 0;
+      durumYazi.textContent = kalan ? `${toplam} ${birim}, ${gorunurKartlar.length} tanesi gösteriliyor` : `${toplam} ${birim}`;
       secimSayisi.hidden = secim === 0;
       secimSayisi.textContent = String(secim);
       secimYazi.textContent = secim ? `, ${secim} süzgeç seçili` : '';
@@ -319,8 +379,7 @@ const katla = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/ç/g, 'c').re
       gorunen += boy;
       uygula(false);
       // Odak yeni gelen ilk kartın bağlantısına geçer. Klavye kullanıcısı yerini kaybetmez.
-      const gorunur = [...liste.querySelectorAll<HTMLLIElement>('.lf__kart:not([hidden])')];
-      gorunur[ilkYeni]?.querySelector<HTMLAnchorElement>('a')?.focus();
+      liste.children[ilkYeni]?.querySelector<HTMLAnchorElement>('a')?.focus();
     });
 
     adrestenOku();

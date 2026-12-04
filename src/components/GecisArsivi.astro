@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import Taban from '../layouts/Taban.astro';
 import SayfaBasi from './SayfaBasi.astro';
 import Ikon from './Ikon.astro';
@@ -30,6 +32,7 @@ const duyuruArsivi = sayfa !== undefined;
 const bosMetin = yol === '/kategori/duyurular/' ? 'Bu kategoride henüz duyuru yok.' : 'Bu arşivde henüz yazı yok.';
 const baslik = title;
 const { etiket, sayfalar } = kayit;
+const arsivGorselleri = import.meta.glob<{ default: ImageMetadata }>('../../public/wp-content/uploads/**/*.{jpg,jpeg,png,webp}');
 ---
 <Taban baslik={baslik} aciklama={sunum?.giris ?? `${title} arşivi.`}>
   <SayfaBasi baslik={baslik} etiket={etiket} yollar={sayfa && sayfa > 1 ? [{ ad: etiket ?? title, yol: duyuruYollari[0] }] : []} />
@@ -37,12 +40,20 @@ const { etiket, sayfalar } = kayit;
     <div class="kap">
       {items.length ? (
         <ul class:list={['arsiv', { 'arsiv--tanitim': banner, 'arsiv--yazar': yazarArsivi, 'arsiv--duyuru': duyuruArsivi }]}>
-          {items.map(({ title, href, date, dateIso, description, image, links }) => (
-            <li>
+          {items.map(({ title, href, date, dateIso, description, image, links }) => {
+            const kaynak = image && arsivGorselleri[`../../public${image.path}`];
+            return <li>
               <a class="arsiv__kart" href={y(href)}>
                 {image && (
                   <div class="arsiv__gorsel">
-                    <img src={y(image.path)} alt={image.alt} width={image.width} height={image.height} loading="lazy" decoding="async" />
+                    {kaynak ? (
+                      <Image src={kaynak()} alt={image.alt} format="webp"
+                        width={banner ? 176 : 80}
+                        widths={banner ? [176, 352] : [80, 112, 168, 240]}
+                        sizes={banner ? '11rem' : '(min-width: 64rem) 5rem, 3.5rem'} />
+                    ) : (
+                      <img src={y(image.path)} alt={image.alt} width={image.width} height={image.height} loading="lazy" decoding="async" />
+                    )}
                   </div>
                 )}
                 <div class="arsiv__metin">
@@ -58,8 +69,8 @@ const { etiket, sayfalar } = kayit;
                   {links?.map((link) => <a href={y(link.href)}>{link.title}</a>)}
                 </div>
               )}
-            </li>
-          ))}
+            </li>;
+          })}
         </ul>
       ) : (
         <div class="arsiv__bos">

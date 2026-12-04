@@ -63,6 +63,7 @@ const sema = seo?.schema ? {
     <meta name="theme-color" content="#10272a" />
     <SiteIkonlari />
     <link rel="sitemap" type="application/xml" href={y("/sitemap.xml")} />
+    <slot name="baslik-stilleri" />
     <script is:inline>
       document.documentElement.setAttribute('data-js', '');
       // Betik yüklenmezse gizli içerik 2,5 saniye sonra görünür olur.

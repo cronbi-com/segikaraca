@@ -1,11 +1,33 @@
 ---
+import { getImage } from 'astro:assets';
+import tesvikEkrani from '../../public/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1.png';
+import videoKapagi from '../../public/wp-content/uploads/2025/11/sgk-otomasyon-programi-tanitim-videosu-740x416-1.jpg';
 import '../styles/yazi.css';
 import { canliYollar } from '../lib/canli-icerik';
+import { y } from '../lib/yol';
 
 interface Props { html: string; id?: string }
 const { html, id } = Astro.props;
+const alternatifler = [
+  { yol: '/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1.png', kaynak: tesvikEkrani },
+  { yol: '/wp-content/uploads/2025/11/sgk-otomasyon-programi-tanitim-videosu-740x416-1.jpg', kaynak: videoKapagi },
+];
+let govde = canliYollar(html);
+for (const { yol, kaynak } of alternatifler) {
+  const nitelik = `src="${y(yol)}"`;
+  if (!govde.includes(nitelik)) continue;
+
+  const gorsel = await getImage({ src: kaynak, format: 'webp', quality: 85, width: 400, widths: [400, 740, 1152] });
+  const ustSinir = Math.min(kaynak.width, 1152);
+  const boyutlar = `(min-width: ${ustSinir + 64}px) ${ustSinir}px, (min-width: 48rem) calc(100vw - 64px), calc(100vw - 32px)`;
+  const htmlUrl = (url: string) => url.replaceAll('&', '&amp;');
+  govde = govde.replace(
+    nitelik,
+    `src="${htmlUrl(gorsel.src)}" srcset="${htmlUrl(gorsel.srcSet.attribute)}" sizes="${boyutlar}"`,
+  );
+}
 ---
-<div class="yazi canli-govde" data-canli-govde id={id} set:html={canliYollar(html)} />
+<div class="yazi canli-govde" data-canli-govde id={id} set:html={govde} />
 
 <style>
   .canli-govde { max-width: none; min-width: 0; overflow-wrap: anywhere; }

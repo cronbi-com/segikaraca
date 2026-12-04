@@ -1,8 +1,10 @@
 ---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import Taban from '../../../layouts/Taban.astro';
 import SayfaBasi from '../../../components/SayfaBasi.astro';
 import Listeleme from '../../../components/Listeleme.astro';
-import { blogYazilari, blogKategorileri, stokGorsel } from '../../../lib/icerik';
+import { blogYazilari, blogKategorileri, gorselDosyasi } from '../../../lib/icerik';
 import { blogKarti, blogKategoriListesi, kitleListesi } from '../../../lib/kartlar';
 
 export function getStaticPaths() {
@@ -11,10 +13,14 @@ export function getStaticPaths() {
 const kat = Astro.params.kat!;
 const bilgi = (blogKategorileri as Record<string, { ad: string; aciklama: string }>)[kat];
 const yazilar = blogYazilari.filter((b) => b.kategori === kat);
+const kategoriGorselleri = import.meta.glob<{ default: ImageMetadata }>('../../../../public/gorsel/stok/*-1.jpg');
+const kapak = kategoriGorselleri[`../../../../public/gorsel/stok/${gorselDosyasi(kat)}.jpg`];
 ---
 <Taban baslik={`${bilgi.ad}: blog yazıları`} aciklama={`${bilgi.aciklama} ${yazilar.length} yazı.`}>
   <SayfaBasi baslik={bilgi.ad} etiket="Blog kategorisi" yollar={[{ ad: 'Blog', yol: '/blog/' }]} giris={bilgi.aciklama}>
-    <img class="kat-gorsel" src={stokGorsel(kat)} alt="" width="1200" height="675" />
+    <Image class="kat-gorsel" src={kapak()} alt="" format="webp"
+      width={420} widths={[420, 704, 960, 1200]} sizes="(max-width: 46rem) calc(100vw - 32px), 44rem"
+      loading="eager" fetchpriority="high" />
   </SayfaBasi>
   <section class="bolum bolum--ince">
     <div class="kap">

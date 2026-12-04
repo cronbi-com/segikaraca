@@ -20,18 +20,16 @@ const { once = '', kelimeler, sonra = '', tam } = Astro.props;
   .dk__kelime--etkin { opacity: 1; transform: translateY(0); }
   .dk__kelime--giden { opacity: 0; transform: translateY(70%); }
 
-  /* JavaScript çalışıyor ve hareket serbestse görsel cümle açılır. Tam cümle ekran okuyucuya kalır. */
+  /* Görsel cümle ilk çizimden önce yerini alır. Tam cümle ekran okuyucuya kalır. */
   @media (prefers-reduced-motion: no-preference) {
-    :global(html[data-donen]) .dk__gorsel { display: inline; }
-    :global(html[data-donen]) .dk__tam { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    :global(html[data-js]) .dk__gorsel { display: inline; }
+    :global(html[data-js]) .dk__tam { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
   }
 </style>
 
 <script>
   const azalt = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const kok = document.documentElement;
   const hepsi = [...document.querySelectorAll<HTMLElement>('[data-donen-kelime]')];
-  if (hepsi.length) kok.setAttribute('data-donen', '');
   hepsi.forEach((dk) => {
     const kelimeler = [...dk.querySelectorAll<HTMLElement>('.dk__kelime')];
     let i = 0;

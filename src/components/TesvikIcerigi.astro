@@ -1,6 +1,7 @@
 ---
 // Kaynak: segika.com/sgk-tesvik-programi/, 3 Aralık 2026.
-import { y, gorsel } from '../lib/yol';
+import { y } from '../lib/yol';
+import UrunGorseli from './UrunGorseli.astro';
 const bolumler = [
   { baslik: 'Akıllı Algoritma İle SGK Teşvik Hesaplama', metin: 'SGK teşvik programı, işletmenizin maksimum fayda elde etmesi için en iyi algoritmik hesaplamayı yapar. Teşvik programı SGK teşviklerini hesaplar, hızlı sonuçlar sunar.', dosya: 'sgk-tesvik-hesaplama-programi-1000x491-1-800x393.jpg', alt: 'SGK Teşvik Programı', yol: '/program-ozellikleri/sgk-tesvik-hesaplama/' },
   { baslik: 'Verileri Analiz Edin ve Verilere Dayalı Kararlar Alın', metin: 'SGK teşvik raporları, verilerinizi zahmetsizce yakalamak ve analiz etmek için işlerinizi kolaylaştırır. Hızlı iç görüler için özel olarak hazırlanmış raporlar, dönemsel ve şirket bazlı raporlar oluşturun ve kontrolü elinize alın.', dosya: 'sgk-tesvik-hesaplama-ozeti-1000x983-1-800x786.jpg', alt: 'SGK Teşvik Hesaplama Özeti', yol: '/program-ozellikleri/sgk-tesvik-raporlari/' },
@@ -16,7 +17,7 @@ const bolumler = [
     </div>
     <div class="tesvik-anlatim">
       {bolumler.map((b) => <article>
-        <img src={gorsel(b.dosya)} alt={b.alt} loading="lazy" decoding="async" />
+        <UrunGorseli dosya={b.dosya} alt={b.alt} />
         <h3>{b.baslik}</h3>
         <p>{b.metin}</p>
         <a class="dugme dugme--ikincil" href={y(b.yol)}>Daha fazla bilgi edinin</a>

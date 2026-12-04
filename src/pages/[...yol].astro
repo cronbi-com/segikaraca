@@ -8,6 +8,7 @@ import CtaBandi from '../components/CtaBandi.astro';
 import BasvuruFormu from '../components/BasvuruFormu.astro';
 import AkordeonMetin from '../components/AkordeonMetin.astro';
 import CanliGovde from '../components/CanliGovde.astro';
+import UrunGorseli from '../components/UrunGorseli.astro';
 import { canliIcerik, canliYollar } from '../lib/canli-icerik';
 import RehberBaglami from '../components/RehberBaglami.astro';
 import RehberMetni from '../components/RehberMetni.astro';
@@ -124,9 +125,17 @@ const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/'
       <div class="kap">
         <h2 id="ekran-baslik" class="ust-etiket">Programdan ekranlar</h2>
         <div class:list={['ekranlar', { 'ekranlar--tek': urunGorselleri.length === 1 }]}>
-          {urunGorselleri.map((g) => (
-            <figure class="ekran belir"><img src={gorsel(g.dosya)} alt={g.alt || `${baslik} ekranı`} loading="lazy" decoding="async" /></figure>
-          ))}
+          {urunGorselleri.map((g, i) => {
+            const alt = g.alt || `${baslik} ekranı`;
+            const oncelikli = yol === '/program-ozellikleri/sgk-ise-giris-cikis-listesi/' && i === 0;
+            const tekSatir = i === urunGorselleri.length - 1 && i % 2 === 0;
+            const boyutlar = tekSatir
+              ? '(min-width: 64rem) 58.5rem, (min-width: 48rem) calc(100vw - 88px), calc(100vw - 56px)'
+              : '(min-width: 76rem) 34rem, (min-width: 48rem) calc(50vw - 64px), calc(100vw - 56px)';
+            return <figure class="ekran belir">
+              <UrunGorseli dosya={g.dosya} alt={alt} boyutlar={boyutlar} oncelikli={oncelikli} />
+            </figure>;
+          })}
         </div>
       </div>
     </section>

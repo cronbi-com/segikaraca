@@ -28,6 +28,19 @@ const { baslik, giris, yollar = [], etiket, gece = false, gorsel } = Astro.props
   </div>
 </section>
 <style>
+  /* Roboto gelene kadar sayfa yolu ve giriş metni için yerel Arial'in ölçülerini yakınlaştırır. */
+  @font-face {
+    font-family: 'Roboto Yedek';
+    src: local('Arial'), local('Liberation Sans');
+    size-adjust: 97.5%;
+    ascent-override: 95.15%;
+    descent-override: 25.04%;
+    line-gap-override: 0%;
+  }
+  .sb__yol, .sb__giris {
+    --yazi-govde: var(--yazi-roboto), 'Roboto Yedek', var(--yazi-sistem);
+    font-family: var(--yazi-govde);
+  }
   .sb { padding-block: var(--b-5) var(--b-7); background: radial-gradient(90% 90% at 100% 0%, var(--renk-nane) 0%, transparent 55%), var(--renk-zemin); }
   .sb__duzen { display: grid; gap: var(--b-6); align-items: center; }
   .sb__gorsel { margin: 0; padding: var(--b-3); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); box-shadow: var(--golge-2); }

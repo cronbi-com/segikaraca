@@ -8,11 +8,12 @@ import OlcekBandi from '../components/OlcekBandi.astro';
 import CtaBandi from '../components/CtaBandi.astro';
 import Sss from '../components/Sss.astro';
 import LogoSeridi from '../components/LogoSeridi.astro';
+import UrunGorseli from '../components/UrunGorseli.astro';
 import { urunler, type UrunGrubu } from '../data/urunler';
 import { olcek, otomasyonOlcek, olcekKaynagi, uygulama } from '../data/site';
 import { yururluktekiTesvikler } from '../data/icerik';
 import { genelSss } from '../data/sss';
-import { y, gorsel } from '../lib/yol';
+import { y } from '../lib/yol';
 import { sayfaSeo } from '../data/sayfa-seo';
 import KimlikBildirimIcerigi from '../components/KimlikBildirimIcerigi.astro';
 import ViziteIcerigi from '../components/ViziteIcerigi.astro';
@@ -41,7 +42,8 @@ const otomasyonSayilari = u.kod === 'vizite' ? otomasyonOlcek.slice(0, 4) : u.ko
     <div class="kap ug-ust">
       <div class="kenar-canli ug-panel"><YoneticiPaneli baslik={u.panel.baslik} satirlar={u.panel.satirlar} etkin={menuAdi[u.kod]} /></div>
       <figure class="ug-ekran belir">
-        <img src={gorsel(u.gorsel)} alt={`${u.ad} ekranından bir görünüm`} loading="lazy" decoding="async" />
+        <UrunGorseli dosya={u.gorsel} alt={`${u.ad} ekranından bir görünüm`}
+          boyutlar="(min-width: 76rem) 33.75rem, (min-width: 64rem) calc(50vw - 68px), (min-width: 48rem) calc(100vw - 88px), calc(100vw - 56px)" />
         <figcaption class="kaynak">Programdan gerçek ekran görüntüsü.</figcaption>
       </figure>
     </div>
