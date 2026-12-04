@@ -87,7 +87,7 @@ PUBLIC_SEGIKA_CRM_FORM_URL=http://127.0.0.1:8784/api/segika/iletisim npm run bui
 
 Servis varsayılan olarak `127.0.0.1:8784` üzerinde `http://127.0.0.1:8754` kökenine izin verir ve `https://mogem.cronbi.com` adresine bağlanır. Başka bir yerel site kullanıyorsanız `SEGIKA_FORM_ORIGINS` değerini o sitenin kökenine ayarlayın. Formun gösterdiği başvuru kodunu CRM Adaylar kaydındaki Segika Başvuru ID alanıyla karşılaştırın.
 
-Yayında, aracı servisi bir HTTPS ters vekil arkasında çalıştırın ve `SEGIKA_FORM_ORIGINS` değerine sitenin gerçek kökenini girin. Statik derlemeye yalnız herkese açık form adresini verin. Yayına geçmeden önce ters vekilde istemci başına istek sınırlamasını ve canlı CRM ile bir uçtan uca denemeyi doğrulayın.
+Aracı servis aynı sunucudaki OpenLiteSpeed ters vekilinin arkasında çalışıyorsa `SEGIKA_FORM_LOCAL_PROXY=1` ile istemci başına istek sınırını etkinleştirin. `SEGIKA_FORM_ORIGINS` değerine sitenin gerçek kökenini girin. GitHub Pages derlemesine herkese açık HTTPS form adresini `SEGIKA_CRM_FORM_URL` depo değişkeniyle verin.
 
 ## segika.com alan adına geçiş
 

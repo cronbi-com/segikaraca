@@ -1,4 +1,5 @@
 import { createServer } from 'node:http';
+import { isIP } from 'node:net';
 import { calisanAraliklari, dogrula, ilgiAdi } from '../src/scripts/form.ts';
 
 const yol = '/api/segika/iletisim';
@@ -68,7 +69,7 @@ function yanit(y, durum, veri) {
   y.end(JSON.stringify(veri));
 }
 
-export function crmFormSunucusu({ crmAdres, anahtar, sir, izinliKokenler, kaynak, durum, sahip, hataBildir = console.error }) {
+export function crmFormSunucusu({ crmAdres, anahtar, sir, izinliKokenler, kaynak, durum, sahip, yerelVekil = false, hataBildir = console.error }) {
   const crm = new URL(crmYolu, crmAdres);
   const originler = new Set(izinliKokenler.map((adres) => new URL(adres).origin));
   if (!anahtar || !sir || !originler.size ||
@@ -122,11 +123,16 @@ export function crmFormSunucusu({ crmAdres, anahtar, sir, izinliKokenler, kaynak
   let istekSayisi = 0;
   let pencereSonu = 0;
   let calisanIstekler = 0;
+  const istemciIstekleri = new Map();
   return createServer({ requestTimeout: 15_000 }, async (istek, cevap) => {
     if (istek.url !== yol) return yanit(cevap, 404, { ok: false });
-    const origin = istek.headers.origin;
+    const vekilden = yerelVekil && istek.socket.remoteAddress === '127.0.0.1';
+    const kokenBasligi = istek.headers.origin ?? '';
+    // Ters vekil aynı Origin değerini iki kez iletebiliyor.
+    const kokenler = vekilden ? new Set(kokenBasligi.split(',').map((koken) => koken.trim())) : new Set([kokenBasligi]);
+    const [origin] = kokenler;
     cevap.setHeader('Vary', 'Origin');
-    if (!originler.has(origin)) return yanit(cevap, 403, { ok: false });
+    if (kokenler.size !== 1 || !originler.has(origin)) return yanit(cevap, 403, { ok: false });
     cevap.setHeader('Access-Control-Allow-Origin', origin);
     if (istek.method === 'OPTIONS') {
       cevap.writeHead(204, { 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Allow-Headers': 'Content-Type' });
@@ -139,8 +145,20 @@ export function crmFormSunucusu({ crmAdres, anahtar, sir, izinliKokenler, kaynak
     if (Date.now() >= pencereSonu) {
       pencereSonu = Date.now() + 60_000;
       istekSayisi = 0;
+      istemciIstekleri.clear();
     }
-    if (++istekSayisi > 30 || calisanIstekler >= 6) return yanit(cevap, 429, { ok: false });
+    if (istekSayisi >= 30 || calisanIstekler >= 6) return yanit(cevap, 429, { ok: false });
+    if (yerelVekil) {
+      // OpenLiteSpeed, doğrudan bağlanan istemcinin IP'sini listenin sonuna ekler.
+      const adres = istek.headers['x-forwarded-for']?.split(',').at(-1)?.trim() ?? '';
+      if (!vekilden || !isIP(adres)) {
+        return yanit(cevap, 403, { ok: false });
+      }
+      const sayi = istemciIstekleri.get(adres) ?? 0;
+      if (sayi >= 5) return yanit(cevap, 429, { ok: false });
+      istemciIstekleri.set(adres, sayi + 1);
+    }
+    istekSayisi++;
 
     calisanIstekler++;
     try {
@@ -169,6 +187,7 @@ if (import.meta.main) {
     kaynak: process.env.SEGIKA_CRM_LEAD_SOURCE ?? 'Segika Web Sitesi',
     durum: process.env.SEGIKA_CRM_LEAD_STATUS || undefined,
     sahip: process.env.SEGIKA_CRM_LEAD_OWNER || undefined,
+    yerelVekil: process.env.SEGIKA_FORM_LOCAL_PROXY === '1',
   });
   sunucu.listen(port, '127.0.0.1', () => console.log(`Segika CRM formu http://127.0.0.1:${port}${yol}`));
 }

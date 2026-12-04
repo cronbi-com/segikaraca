@@ -29,6 +29,8 @@ jobs:
       - name: Birim testleri
         run: npm run birim
       - name: Üretim derlemesi
+        env:
+          PUBLIC_SEGIKA_CRM_FORM_URL: ${{ vars.SEGIKA_CRM_FORM_URL }}
         run: npm run build
       - name: Bağlantı ve eski adres denetimi
         run: npm run baglanti

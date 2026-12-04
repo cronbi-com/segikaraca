@@ -17,6 +17,29 @@ const ornek = {
   onay: true,
 };
 
+test('yerel ters vekil modunda istek sayısı istemci IP’sine göre sınırlanır', async (t) => {
+  const adres = await baslat(t, crmFormSunucusu({
+    crmAdres: 'http://127.0.0.1:1', anahtar: 'mock-key', sir: 'mock-secret', izinliKokenler: [origin],
+    kaynak: 'Segika Web Sitesi', yerelVekil: true,
+  }));
+  const onucus = (koken) => fetch(adres + '/api/segika/iletisim', { method: 'OPTIONS', headers: { Origin: koken } });
+  const ayniKoken = await onucus(`${origin}, ${origin}`);
+  assert.equal(ayniKoken.status, 204);
+  assert.equal(ayniKoken.headers.get('access-control-allow-origin'), origin);
+  assert.equal((await onucus(`${origin}, https://diger-sayfa.example`)).status, 403);
+  const gonder = async (ip) => {
+    const headers = { Origin: origin, 'Content-Type': 'application/json' };
+    if (ip) headers['X-Forwarded-For'] = ip;
+    const yanit = await fetch(adres + '/api/segika/iletisim', { method: 'POST', headers, body: '{}' });
+    await yanit.body.cancel();
+    return yanit.status;
+  };
+  assert.equal(await gonder(), 403);
+  for (let i = 0; i < 5; i++) assert.equal(await gonder('192.0.2.5'), 400);
+  assert.equal(await gonder('198.51.100.1, 192.0.2.5'), 429);
+  assert.equal(await gonder('192.0.2.6'), 400);
+});
+
 async function baslat(t, sunucu) {
   await new Promise((resolve) => sunucu.listen(0, '127.0.0.1', resolve));
   t.after(() => new Promise((resolve) => sunucu.close(resolve)));

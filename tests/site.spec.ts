@@ -90,6 +90,8 @@ test('karşılaştırma tablosu fiyat kartlarının altında durur', async ({ pa
 test('form hataları gösterir, sunucu yoksa WhatsApp seçeneği sunar', async ({ page }) => {
   await page.goto('iletisim/');
   const form = page.locator('#form-iletisim');
+  const adres = await form.getAttribute('data-adres');
+  if (adres) await page.route(new URL(adres, page.url()).href, (route) => route.abort());
   await form.locator('button[type="submit"]').click();
   await expect(form.locator('[data-hata-icin="ad"]')).toHaveText('Adınızı ve soyadınızı yazın.');
   await expect(form.locator('[name="ad"]')).toBeFocused();
