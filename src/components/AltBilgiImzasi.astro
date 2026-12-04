@@ -20,6 +20,18 @@ const yil = new Date().getFullYear();
   </p>
 </div>
 
+<svg width="0" height="0" class="alt-imza__filtre" aria-hidden="true">
+  <defs>
+    <filter id="alt-imza-logo-acik" color-interpolation-filters="sRGB">
+      <!-- PNG'deki siyahı aç, #fe0000 çizgiyi ve alfa kanalını koru. -->
+      <feColorMatrix values="0 0 0 0 .996078
+                            -1 0 0 0 .996078
+                            -1 0 0 0 .996078
+                             0 0 0 1 0" />
+    </filter>
+  </defs>
+</svg>
+
 <script>
   document.querySelectorAll('[data-yil]').forEach((e) => { e.textContent = String(new Date().getFullYear()); });
 </script>
@@ -28,7 +40,9 @@ const yil = new Date().getFullYear();
   .alt-imza { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b-2) var(--b-5); width: 100%; }
   .alt-imza--ayrac { padding-top: var(--b-4); border-top: 1px solid var(--renk-cizgi-gece); }
   .alt-imza p { margin: 0; }
-  .alt-imza .alt-imza__cozum { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b-1); margin-inline-start: auto; }
-  .alt-imza__turksab { display: inline-flex; align-items: center; min-height: var(--dokunma); padding-inline: var(--b-2); border-radius: var(--r-control); background: var(--renk-yuzey); }
-  .alt-imza__turksab img { display: block; width: 7rem; height: auto; }
+  .alt-imza .alt-imza__cozum { display: flex; flex-wrap: wrap; align-items: center; column-gap: 0.25em; margin-inline-start: auto; font-size: var(--boy-kucuk); }
+  .alt-imza__turksab { display: inline-flex; align-items: center; min-height: var(--dokunma); border-radius: var(--r-control); }
+  .alt-imza__turksab img { display: block; width: auto; height: 0.72em; height: 1cap; }
+  .alt-imza__filtre { position: absolute; }
+  :global(.bolum--gece) .alt-imza__turksab img { filter: url('#alt-imza-logo-acik'); }
 </style>
