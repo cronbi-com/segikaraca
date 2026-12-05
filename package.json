@@ -7,20 +7,22 @@
   "license": "MIT",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/site-haritasi.mjs",
+    "build": "astro build && node scripts/eski-medya.mjs && node scripts/site-haritasi.mjs && node scripts/guvenlik-denetimi.mjs --hazirla",
     "preview": "astro preview",
     "check": "astro check && node scripts/ui-kapisi.mjs && node scripts/icerik-denetimi.mjs",
     "test": "playwright test",
-    "verify": "npm run check && npm run birim && npm run build && npm run baglanti && playwright test",
+    "verify": "npm run check && npm run birim && npm run build && npm run baglanti && npm run guvenlik && npm run audit && playwright test",
     "birim": "node --experimental-strip-types --test tests/*.birim.test.mjs",
-    "baglanti": "node scripts/baglanti-denetimi.mjs"
+    "baglanti": "node scripts/baglanti-denetimi.mjs && node scripts/eski-medya.mjs --kontrol",
+    "guvenlik": "node scripts/guvenlik-denetimi.mjs",
+    "audit": "npm audit --audit-level=low"
   },
   "engines": {
-    "node": ">=22.22.0"
+    "node": ">=22.23.4"
   },
   "dependencies": {
     "@fontsource-variable/roboto": "5.3.0",
-    "astro": "7.4.0"
+    "astro": "7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.10",

@@ -128,6 +128,10 @@ export function crmFormSunucusu({ crmAdres, anahtar, sir, izinliKokenler, kaynak
   let calisanIstekler = 0;
   const istemciIstekleri = new Map();
   return createServer({ requestTimeout: 15_000 }, async (istek, cevap) => {
+    cevap.setHeader('X-Content-Type-Options', 'nosniff');
+    cevap.setHeader('Referrer-Policy', 'no-referrer');
+    cevap.setHeader('Content-Security-Policy', "default-src 'none'; frame-ancestors 'none'; base-uri 'none'");
+    cevap.setHeader('X-Frame-Options', 'DENY');
     if (istek.url !== yol) return yanit(cevap, 404, { ok: false });
     const vekilden = yerelVekil && istek.socket.remoteAddress === '127.0.0.1';
     const kokenBasligi = istek.headers.origin ?? '';
