@@ -39,9 +39,10 @@ test('fiyat adım düğmesi uçta odağı kaybetmez', async ({ page }) => {
   await azalt.focus();
   await page.keyboard.press('Enter');
   await page.keyboard.press('Enter');
+  await page.keyboard.press('Enter');
   await expect(azalt).toHaveAttribute('aria-disabled', 'true');
   await expect(azalt).toBeFocused();
-  await expect(page.locator('[data-calisan-yazi]')).toHaveText('100');
+  await expect(page.locator('[data-calisan-yazi]')).toHaveText('50');
 });
 
 test('telefonda sekme düğmeleri aria-selected taşımaz', async ({ page }, info) => {

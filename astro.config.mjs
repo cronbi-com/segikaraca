@@ -11,4 +11,15 @@ export default defineConfig({
   base: BASE,
   trailingSlash: 'always',
   build: { format: 'directory' },
+  security: {
+    csp: {
+      directives: [
+        "default-src 'self'", "base-uri 'none'", "object-src 'none'",
+        "frame-src 'none'", "form-action 'self'", "img-src 'self' data:",
+        "media-src 'self'", "font-src 'self'",
+      ],
+      // Fiyat rayı ve görünürlük stilleri CSS değişkenlerini inline günceller.
+      styleDirective: { resources: ["'self'", "'unsafe-inline'"] },
+    },
+  },
 });

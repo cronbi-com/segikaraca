@@ -1,29 +1,30 @@
 // Fiyatlar. Kaynak: https://www.segika.com/fiyatlar/
 // Sayfanın kendi fiyat betiği 1 Aralık 2026 Salı günü okundu.
-// Betikte 7 basamak vardır. Kullanıcı kararıyla sitede yalnız 100 ve üstü basamaklar tutulur.
+// 50 çalışan fiyatları kaynak betikten 5 Aralık 2026'da yeniden doğrulandı.
+// Kullanıcı kararı: alt sınır 50, açılış 100 çalışan.
 // 500 üstü için Segika teklif verir.
 // Fiyatlar aylıktır. Kaynakta KDV durumu yazmıyor.
 
 export type PaketKodu = 'otomasyon' | 'tesvik' | 'tesvikOtomasyon';
 
-export const fiyatBasamaklari = [100, 200, 300, 400, 500] as const;
+export const fiyatBasamaklari = [50, 100, 200, 300, 400, 500] as const;
 
 export const fiyatlar: Record<PaketKodu, number[]> = {
-  tesvik: [4800, 7300, 9600, 10750, 11850],
-  otomasyon: [4150, 6250, 8200, 9200, 10150],
-  tesvikOtomasyon: [6850, 10400, 13650, 15300, 16900],
+  tesvik: [3000, 4800, 7300, 9600, 10750, 11850],
+  otomasyon: [2550, 4150, 6250, 8200, 9200, 10150],
+  tesvikOtomasyon: [4250, 6850, 10400, 13650, 15300, 16900],
 };
 
 // Kaydırıcının durakları. Aralar büyüdükçe genişler (uzun kuyruk).
-// Kullanıcı kararıyla kaydırıcı 100 çalışandan başlar (1 Aralık 2026 Salı).
-// Sitede 100 çalışandan az çalışanlı hiçbir veri ve örnek yoktur.
+// Açılış değeri alt sınırdan bağımsızdır; sayfa 100 çalışanla açılır.
 // 500 üstündeki duraklarda fiyat yazmaz. Segika teklif verir.
 export const kaydiriciDuraklari = [
-  100, 200, 300, 400, 500, 750, 1000, 1500, 2000, 3000, 5000, 7500, 10000,
+  50, 100, 200, 300, 400, 500, 750, 1000, 1500, 2000, 3000, 5000, 7500, 10000,
 ] as const;
 
 // Sayfada gösterilen ilk basamak: 100 çalışan.
-export const ilkBasamak = fiyatBasamaklari.indexOf(100);
+export const ilkCalisanSayisi = 100;
+export const ilkBasamak = fiyatBasamaklari.indexOf(ilkCalisanSayisi);
 
 export const fiyatBul = (paket: PaketKodu, calisan: number): number | null => {
   const i = fiyatBasamaklari.findIndex((b) => calisan <= b);

@@ -155,3 +155,33 @@ test('CRM bağlantısı alanları aktarır ve aynı başvuru, eşzamanlı gönde
   assert.deepEqual(await hata.json(), { ok: false });
   assert.deepEqual(hatalar, ['CRM HTTP 503']);
 });
+
+test('bozuk ve sınır dışı istekler CRM’e ulaşmadan reddedilir; yanıt güvenlik başlıkları korunur', async (t) => {
+  const adres = await baslat(t, crmFormSunucusu({
+    crmAdres: 'http://127.0.0.1:1', anahtar: 'mock-key', sir: 'mock-secret', izinliKokenler: [origin],
+    kaynak: 'Segika Web Sitesi', hataBildir: () => assert.fail('Geçersiz veri CRM’e ulaşmamalı'),
+  })) + '/api/segika/iletisim';
+  const veri = { ...ornek, basvuruId: randomUUID() };
+  const gonder = (body, type = 'application/json', koken = origin) => fetch(adres, {
+    method: 'POST', headers: { Origin: koken, 'Content-Type': type }, body,
+  });
+  for (const body of ['{', 'null', '[]', JSON.stringify({ ...veri, onay: 'true' }),
+    JSON.stringify({ ...veri, ad: 'a'.repeat(121) }), JSON.stringify({ ...veri, ilgi: ['Yabancı konu'] }),
+    JSON.stringify({ ...veri, basvuruId: '../gecersiz' }), JSON.stringify({ ...veri, not: 'x'.repeat(20_000) })]) {
+    const yanit = await gonder(body);
+    assert.equal(yanit.status, 400);
+    assert.equal(yanit.headers.get('x-content-type-options'), 'nosniff');
+    assert.equal(yanit.headers.get('cache-control'), 'no-store');
+    assert.equal(yanit.headers.get('x-frame-options'), 'DENY');
+    assert.equal(yanit.headers.get('referrer-policy'), 'no-referrer');
+    assert.match(yanit.headers.get('content-security-policy'), /frame-ancestors 'none'/);
+    assert.deepEqual(await yanit.json(), { ok: false });
+  }
+  const tur = await gonder(JSON.stringify(veri), 'text/plain');
+  assert.equal(tur.status, 415);
+  await tur.body.cancel();
+  const koken = await gonder(JSON.stringify(veri), 'application/json', origin + ', https://diger.example');
+  assert.equal(koken.status, 403);
+  assert.equal(koken.headers.get('access-control-allow-origin'), null);
+  await koken.body.cancel();
+});

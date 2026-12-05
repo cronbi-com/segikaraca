@@ -835,3 +835,23 @@ son kontrolden sonra temizlenir. 4321 portundaki geliştirme sunucusu korunur.
 27. bölümdeki canlı medya, form teslim kanalı, uzman içerik incelemesi ve
 üretim yayın provası işleri devam eder; birleşmiş adreslerin yerel kontrolü
 bu bölümde tamamlanmıştır.
+
+## 29. 50 çalışan, eski medya ve güvenlik çalışması (5 Aralık 2026)
+
+Kullanıcının yeni kararı: fiyat hesaplayıcısı 100 kişiyle açılır ve 50 kişiye
+indirilebilir. Önceki 100 alt sınırı kararı bu alan için değişmiştir. Eski
+fiyat sayfasındaki 50 basamağı doğrulandı: otomasyon 2.550, teşvik 3.000,
+birlikte 4.250 TL/ay. 100 fiyatları ve 500 üstü teklif akışı korunur.
+
+Medya envanteri 91 kaynak sayfanın HTML/srcset/inline CSS taramasıyla
+386 yola genişletildi. 268 küçük/asıl dosya (8.244.373 bayt) korunur;
+64 yol mevcut dosyadan derlemede hazırlanır. Eski medya SHA-256/baytları
+ile doğrulanır. Yeni yollar değil, eski yollar HTTP 200 ile aynı dosyayı
+sunar. Başlangıçtaki 298 canlı 404 ölçümü tarihsel kanıttır; yeni kod henüz
+yayımlanmadığından canlıda düzelmiş olduğu iddia edilmez.
+
+Astro 7.4.14 güvenlik güncellemesi, hash temelli CSP, yayın güvenlik kapısı,
+form servisi yanıt başlıkları, yerel kötü girdi testleri, bağımlılık denetimi
+ve SHA ile sabitlenmiş GitHub Actions adımları eklendi. Uygulama ayrıntıları,
+sınırlar ve son doğrulama sonuçları `docs/guvenlik-ve-teslim.md` içindedir.
+CRM köken/bağlantı ayarları ve alan adı değişikliği bu tur uygulanmaz.

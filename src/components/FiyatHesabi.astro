@@ -1,15 +1,15 @@
 ---
 // Fiyat kaydırıcısı ve paket kartları.
-// Kaydırıcı 100'den 10.000 çalışana kadar gider. Aralar büyüdükçe genişler.
+// Kaydırıcı 50'den 10.000 çalışana kadar gider; sayfa 100 çalışanla açılır.
 // 500 çalışana kadar segika.com fiyatı yazar. Üstünde Segika teklif verir.
 import Ikon from './Ikon.astro';
-import { paketler, fiyatlar, fiyatBasamaklari, kaydiriciDuraklari, fiyatBul, tl } from '../data/fiyat';
+import { paketler, fiyatlar, fiyatBasamaklari, kaydiriciDuraklari, ilkCalisanSayisi, fiyatBul, tl } from '../data/fiyat';
 import { uygulama } from '../data/site';
 import { y } from '../lib/yol';
-const baslangic = 0; // 100 çalışan, kaydırıcının en küçük değeri
+const baslangic = kaydiriciDuraklari.indexOf(ilkCalisanSayisi);
 const ilkCalisan = kaydiriciDuraklari[baslangic];
 const veri = JSON.stringify({ duraklar: kaydiriciDuraklari, basamaklar: fiyatBasamaklari, fiyatlar });
-const etiketler = [100, 500, 2000, 10000];
+const etiketler = [50, 500, 2000, 10000];
 ---
 <div class="fh" data-fiyat={veri} data-kayit={uygulama.kayit} data-teklif={y('/iletisim/#form')}>
   <div class="fh__secici">

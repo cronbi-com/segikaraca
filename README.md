@@ -13,7 +13,7 @@ Site şu adreste yayındadır: https://cronbi-com.github.io/segikaraca/
 
 ## Çalıştırma
 
-Node 22.22 veya üstü gerekir.
+Node 22.23.4 veya üstü gerekir.
 
 ```bash
 npm ci
@@ -38,9 +38,10 @@ Bu komut sırayla şunları yapar:
 1. `astro check` tip denetimini yapar.
 2. `scripts/ui-kapisi.mjs` arayüz kurallarını denetler.
 3. `npm run birim` birim testlerini çalıştırır.
-4. `npm run build` siteyi derler.
-5. `npm run baglanti` kırık bağlantıları ve eski segika.com adreslerini denetler.
-6. `playwright test` tarayıcı testlerini Chromium ve WebKit’te çalıştırır.
+4. `npm run build` siteyi derler, eski medya yollarını hazırlar ve CSP politikasını betiklerden önce yerleştirir.
+5. `npm run baglanti` kırık bağlantıları, eski segika.com adreslerini ve medya SHA-256 değerlerini denetler.
+6. `npm run guvenlik` kaynak ve yayın çıktısını; `npm run audit` bilinen bağımlılık açıklarını denetler.
+7. `playwright test` işlev ve güvenlik senaryolarını Chromium ve WebKit’te çalıştırır.
 
 Firefox testi kullanıcı kararıyla çalıştırılmaz.
 
@@ -91,13 +92,31 @@ Aracı servis aynı sunucudaki OpenLiteSpeed ters vekilinin arkasında çalış�
 
 ## segika.com alan adına geçiş
 
-Site bugün `cronbi-com.github.io/segika` adresindedir. segika.com bu siteye bağlanınca iki iş yapılır.
+Site bugün `cronbi-com.github.io/segikaraca/` adresindedir. segika.com bu siteye bağlanırken alan adı, medya arşivi ve form servisi birlikte değerlendirilir.
 
-1. GitHub iş akışında `SITE_URL=https://www.segika.com` ve `SITE_BASE=/` değerleri verilir.
+1. GitHub depo değişkenlerinde `SITE_URL=https://www.segika.com` ve `SITE_BASE=/` verilir. İş akışı bu değerleri derleme, bağlantı kontrolü ve tarayıcı testlerinde birlikte kullanır.
 2. DNS kaydı GitHub Pages’a yönlendirilir.
 
-Sitedeki yollar eski segika.com yollarıyla aynıdır. Bu yüzden eski bağlantılar çalışmaya devam eder.
+İçerik adresleri ve doğrulanmış eski medya yolları korunur. DNS değişikliğinden önce özel alan adı/HTTPS, CRM API yönlendirmesi, üretim köken izinleri ve gerçek form kabulü ayrıca doğrulanır. Yayın güvenliği ayrıntıları `docs/guvenlik-ve-teslim.md` dosyasındadır.
 
 ## Lisans
 
 Kod MIT lisanslıdır. Yazılı içerik CC BY 4.0 lisanslıdır. Ayrıntılar `LICENSE` ve `LICENSE-ICERIK.md` dosyalarındadır.
+
+
+## Fiyat ve eski medya koruması
+
+Fiyat hesaplayıcısı 100 çalışanla açılır, alt sınırı 50'dir. Ana sayfa ve fiyat
+sayfası aynı veriyi kullanır. Sabit karşılaştırma tablosu 100 çalışanı gösterir.
+
+`src/icerik/eski-medya.json`, 91 kaynak sayfa taraması ile önceki medya haritasının
+birleşiminden gelen 386 yolu içerir. Dosya içeriği SHA-256 ve bayt sayısıyla
+kayıtlıdır. Kaynakta aynı dosyayı çoğaltmak yerine 64 eski yol için çıktı
+`node scripts/eski-medya.mjs` ile derlemede hazırlanır. Diğer dosyalar
+`public/wp-content/uploads/` altında eski konumlarıyla korunur. WordPress gerekmez.
+
+Yeni medya dosyası eklendiğinde kaynağı ve özeti doğrulanmalı; kayıt otomatik
+olarak farklı dosyaya çevrilmemelidir. `node scripts/eski-medya.mjs --kontrol`
+üretim çıktısındaki eski yolları değiştirmeden denetler. Uyumluluk kopyaları
+`astro dev` çıktısı yerine `npm run build` ve `npm run preview` ile kontrol edilir.
+Bu harita, eski sunucunun tamamının veya tüm dış bağlantıların envanteri değildir.
