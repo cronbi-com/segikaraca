@@ -70,8 +70,12 @@ test('fiyat kaydırıcısı fiyatları değiştirir', async ({ page }) => {
   const kart = page.locator('[data-paket="tesvik"] [data-tutar]');
   await expect(kart).toHaveText('4.800 TL');
   await expect(page.locator('[data-kaydirici]')).toHaveAttribute('aria-valuetext', '100 çalışan');
+  await expect(page.locator('[data-azalt]')).toHaveAttribute('aria-disabled', 'false');
+  await page.locator('[data-azalt]').click();
+  await expect(page.locator('[data-calisan-yazi]')).toHaveText('50');
+  await expect(kart).toHaveText('3.000 TL');
   await expect(page.locator('[data-azalt]')).toHaveAttribute('aria-disabled', 'true');
-  await page.locator('[data-azalt]').click({ force: true });
+  await page.locator('[data-arttir]').click();
   await expect(page.locator('[data-calisan-yazi]')).toHaveText('100');
   for (let i = 0; i < 5; i++) await page.locator('[data-arttir]').click();
   await expect(page.locator('[data-calisan-yazi]')).toHaveText('750');
@@ -86,6 +90,29 @@ test('karşılaştırma tablosu fiyat kartlarının altında durur', async ({ pa
   const tablo = await page.locator('.kt').boundingBox();
   expect(tablo!.y).toBeGreaterThan(kartlar!.y + kartlar!.height);
 });
+
+for (const yol of ['', 'program-ozellikleri/fiyatlandirma/']) {
+  test(`${yol || 'ana sayfa'} fiyatı 100 ile açılır, 50'ye iner ve yeniden açılışta sıfırlanır`, async ({ page }) => {
+    await page.goto(yol);
+    const secici = page.locator('[data-kaydirici]');
+    const fiyatlar = page.locator('[data-paket] [data-tutar]');
+    await expect(page.locator('[data-calisan-yazi]')).toHaveText('100');
+    await expect(fiyatlar).toHaveText(['4.150 TL', '4.800 TL', '6.850 TL']);
+    await secici.focus();
+    await secici.press('ArrowLeft');
+    await expect(secici).toHaveAttribute('aria-valuetext', '50 çalışan');
+    await expect(fiyatlar).toHaveText(['2.550 TL', '3.000 TL', '4.250 TL']);
+    await expect(page.locator('[data-azalt]')).toHaveAttribute('aria-disabled', 'true');
+    await secici.press('ArrowLeft');
+    await expect(page.locator('[data-calisan-yazi]')).toHaveText('50');
+    await page.locator('[data-arttir]').click();
+    await expect(fiyatlar).toHaveText(['4.150 TL', '4.800 TL', '6.850 TL']);
+    if (yol) await expect(page.locator('.kt__fiyat')).toHaveText(['4.150 TL', '4.800 TL', '6.850 TL']);
+    await page.locator('[data-azalt]').click();
+    await page.reload();
+    await expect(secici).toHaveAttribute('aria-valuetext', '100 çalışan');
+  });
+}
 
 test('form hataları gösterir, sunucu yoksa WhatsApp seçeneği sunar', async ({ page }) => {
   await page.goto('iletisim/');
