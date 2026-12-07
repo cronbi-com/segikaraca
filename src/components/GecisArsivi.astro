@@ -26,7 +26,7 @@ const { title, items } = kayit;
 const taban = import.meta.env.BASE_URL.replace(/\/$/, '');
 const yol = Astro.url.pathname.slice(taban.length);
 const sunum = arsivSunumu[yol];
-const banner = yol.startsWith('/portfolio_');
+const banner = yol === '/portfolio-items/' || yol.startsWith('/portfolio_');
 const yazarArsivi = yol === '/author/admin/';
 const duyuruArsivi = sayfa !== undefined;
 const bosMetin = yol === '/kategori/duyurular/' ? 'Bu kategoride henüz duyuru yok.' : 'Bu arşivde henüz yazı yok.';
@@ -35,7 +35,7 @@ const { etiket, sayfalar } = kayit;
 const arsivGorselleri = import.meta.glob<{ default: ImageMetadata }>('../../public/wp-content/uploads/**/*.{jpg,jpeg,png,webp}');
 ---
 <Taban baslik={baslik} aciklama={sunum?.giris ?? `${title} arşivi.`}>
-  <SayfaBasi baslik={baslik} etiket={etiket} yollar={sayfa && sayfa > 1 ? [{ ad: etiket ?? title, yol: duyuruYollari[0] }] : []} />
+  <SayfaBasi baslik={baslik} giris={yol === '/portfolio-items/' ? sunum?.giris : undefined} etiket={etiket} yollar={sayfa && sayfa > 1 ? [{ ad: etiket ?? title, yol: duyuruYollari[0] }] : []} />
   <section class="bolum arsiv-bolumu" aria-label={`${title} arşivi`}>
     <div class="kap">
       {items.length ? (

@@ -2,7 +2,11 @@
 
 Bu depo Segika’nın web sitesidir. Segika, SGK teşvik hesabını ve SGK bildirimlerini otomatik yapan bir programdır.
 
-Site şu adreste yayındadır: https://cronbi-com.github.io/segikaraca/
+Canlı site: https://www.segika.com/
+
+Yerel geliştirme varsayılan olarak `/segikaraca/` tabanını kullanır. Üretim
+yayınında depo değişkenleriyle `SITE_URL=https://www.segika.com`, `SITE_BASE=/`
+verilir.
 
 ## Site neyle yapıldı
 
@@ -120,3 +124,27 @@ olarak farklı dosyaya çevrilmemelidir. `node scripts/eski-medya.mjs --kontrol`
 üretim çıktısındaki eski yolları değiştirmeden denetler. Uyumluluk kopyaları
 `astro dev` çıktısı yerine `npm run build` ve `npm run preview` ile kontrol edilir.
 Bu harita, eski sunucunun tamamının veya tüm dış bağlantıların envanteri değildir.
+
+
+## Eski sayfa adresleri ve bağlantı denetimi
+
+`/portfolio-items/` eski Portfolio listeleme sayfasıdır; üç tanıtımın
+mevcut kart tasarımıyla kendi adresinde sunulur. Banner kategori/beceri
+arşivlerinden “Tüm tanıtımlar” bağlantısıyla erişilir.
+
+`docs/eski-adresler.txt` doğrulanmış eski sayfa yollarını benzersiz tutar.
+Bu liste, eski WordPress'in tüm URL dökümü değildir. Yeni bulunan gerçek
+eski sayfalar bu listeye ve ilgili SEO/tarayıcı testine eklenmelidir. Sadece
+klasör adından türetilmiş adresler, eski sayfa kanıtı olmadan eklenmez.
+
+Bağlantı kapısı HTML'yi `parse5` ile ayrıştırır. Göreli bağlantıları, sorgu
+parametrelerini, kodlanmış karakterleri ve kendi alan adına ait tam URL'leri
+çözer. `segika.com` ve `www.segika.com` eski bağlantıları yerel önizlemede
+aynı site yoluna eşlenir; gerçek harici alan adları bu dosya denetiminden
+ayrı tutulur. `href`, `src` ve `poster` hedefleri kontrol edilir. Dizin
+bulunması yeterli değildir: sayfa için `index.html` karşılığı gerekir.
+
+Site haritası ve bağlantı testlerinin yeşil olması yalnız kayıtlı/keşfedilen
+adreslerin doğrulandığını gösterir. Geçmişte bağlantısı kalmamış adresler
+için Search Console 404 kayıtları, erişim kayıtları veya eski WordPress URL
+dökümüyle envanter ayrıca tamamlanmalıdır.

@@ -1,37 +1,84 @@
-// Derlenen sitedeki iç bağlantıları ve eski segika.com adreslerini denetler.
-// Kırık bağlantı ya da eksik eski adres varsa çıkış kodu 1 olur.
+// Üretilen HTML'yi ayrıştırır; yerel ve kendi alan adına ait tam URL'leri denetler.
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
-import { join } from 'node:path';
+import { resolve, relative, sep } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { parse } from 'parse5';
 
-const DIST = 'dist';
-const TABAN = process.env.SITE_BASE ?? '/segikaraca';
-const dosyalar = [];
-const gez = (d) => readdirSync(d).forEach((f) => { const p = join(d, f); statSync(p).isDirectory() ? gez(p) : p.endsWith('.html') && dosyalar.push(p); });
-gez(DIST);
-
-const var_ = (yol) => {
-  const temiz = decodeURIComponent(yol.split('#')[0].split('?')[0]);
-  if (!temiz.startsWith(TABAN === '/' ? '/' : `${TABAN}/`) && temiz !== TABAN) return false;
-  const ic = TABAN === '/' ? temiz : temiz.slice(TABAN.length);
-  const p = join(DIST, ic);
-  return existsSync(p) && (statSync(p).isFile() || existsSync(join(p, 'index.html')));
-};
-
-const kirik = [];
-for (const f of dosyalar) {
-  const html = readFileSync(f, 'utf8');
-  for (const m of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
-    const h = m[1];
-    if (/^(https?:|mailto:|tel:|data:|#)/.test(h)) continue;
-    if (!var_(h)) kirik.push(`${f}: ${h}`);
+export function baglantilariDenetle({ dist = 'dist', taban = '/segikaraca', site = 'https://cronbi-com.github.io', eskiAdresler = [] } = {}) {
+  const kok = resolve(dist);
+  const temel = taban.replace(/\/$/, '');
+  const origin = new URL(site).origin;
+  const sayfalar = [];
+  const kirik = [];
+  const yerelYol = (pathname) => {
+    try {
+      const yol = decodeURIComponent(pathname);
+      if (/[\\\x00-\x1f]/.test(yol)) return;
+      if (temel && yol !== temel && !yol.startsWith(`${temel}/`)) return;
+      const ic = temel ? yol.slice(temel.length) : yol;
+      const hedef = resolve(kok, `.${ic || '/'}`);
+      const goreli = relative(kok, hedef);
+      if (goreli === '..' || goreli.startsWith(`..${sep}`)) return;
+      return hedef;
+    } catch { /* Geçersiz yüzde kodlaması kabul edilmez. */ }
+  };
+  const varMi = (pathname) => {
+    const hedef = yerelYol(pathname);
+    return Boolean(hedef && existsSync(hedef) && (statSync(hedef).isFile() || existsSync(resolve(hedef, 'index.html'))));
+  };
+  const gez = (klasor) => {
+    for (const oge of readdirSync(klasor, { withFileTypes: true })) {
+      const dosya = resolve(klasor, oge.name);
+      if (oge.isDirectory()) gez(dosya);
+      else if (oge.name.endsWith('.html')) sayfalar.push(dosya);
+    }
+  };
+  gez(kok);
+  for (const dosya of sayfalar) {
+    const goreli = relative(kok, dosya).split(sep).join('/').replace(/(^|\/)index\.html$/, '$1');
+    const sayfaUrl = new URL(`${temel}/${goreli}`, origin);
+    const denetle = (deger) => {
+      if (!deger || deger.startsWith('#')) return;
+      try {
+        const adres = new URL(deger, sayfaUrl);
+        if (!['http:', 'https:'].includes(adres.protocol)) return;
+        let pathname = adres.pathname;
+        const segika = !adres.port && ['segika.com', 'www.segika.com'].includes(adres.hostname);
+        if (adres.origin !== origin) {
+          if (!segika) return;
+          // Eski tam segika.com bağlantısı önizlemede aynı site yoluna eşlenir.
+          pathname = temel + pathname;
+        }
+        if (!varMi(pathname)) kirik.push({ dosya: relative(kok, dosya), adres: deger });
+      } catch {
+        kirik.push({ dosya: relative(kok, dosya), adres: deger });
+      }
+    };
+    const tara = (dugum) => {
+      for (const nitelik of dugum.attrs ?? []) {
+        if (['href', 'src', 'poster'].includes(nitelik.name)) denetle(nitelik.value);
+      }
+      for (const cocuk of dugum.childNodes ?? []) tara(cocuk);
+      if (dugum.content) tara(dugum.content); // template içeriği de bağlantı taşıyabilir.
+    };
+    tara(parse(readFileSync(dosya, 'utf8')));
   }
+  const eski = [...new Set(eskiAdresler.map((a) => a.trim()).filter((a) => a && !a.startsWith('#')))];
+  const eksik = eski.filter((yol) => !varMi(temel + yol));
+  return { sayfaSayisi: sayfalar.length, kirik, eskiSayisi: eski.length, eksik };
 }
-const eski = readFileSync('docs/eski-adresler.txt', 'utf8').split('\n').filter(Boolean);
-const eksik = eski.filter((a) => !var_(`${TABAN === '/' ? '' : TABAN}${a}`));
 
-console.log(`${dosyalar.length} sayfa denetlendi.`);
-console.log(`Kırık iç bağlantı: ${kirik.length}`);
-kirik.slice(0, 40).forEach((k) => console.log('  ' + k));
-console.log(`Eski segika.com adresi: ${eski.length}, karşılığı olmayan: ${eksik.length}`);
-eksik.forEach((e) => console.log('  ' + e));
-if (kirik.length || eksik.length) process.exit(1);
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  const sonuc = baglantilariDenetle({
+    dist: process.argv[2] ?? 'dist',
+    taban: process.env.SITE_BASE ?? '/segikaraca',
+    site: process.env.SITE_URL ?? 'https://cronbi-com.github.io',
+    eskiAdresler: readFileSync(new URL('../docs/eski-adresler.txt', import.meta.url), 'utf8').split('\n'),
+  });
+  console.log(`${sonuc.sayfaSayisi} sayfa denetlendi.`);
+  console.log(`Kırık iç bağlantı: ${sonuc.kirik.length}`);
+  sonuc.kirik.slice(0, 40).forEach(({ dosya, adres }) => console.log(`  ${dosya}: ${adres}`));
+  console.log(`Eski segika.com adresi (benzersiz): ${sonuc.eskiSayisi}, karşılığı olmayan: ${sonuc.eksik.length}`);
+  sonuc.eksik.forEach((e) => console.log('  ' + e));
+  if (sonuc.kirik.length || sonuc.eksik.length) process.exitCode = 1;
+}

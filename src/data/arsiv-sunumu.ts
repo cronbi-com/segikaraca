@@ -5,11 +5,13 @@ const tumDuyurular = { ad: 'Tüm duyurular', yol: '/duyurular/' };
 const blog = { ad: 'Blog', yol: '/blog/' };
 const yazarArsivi = { ad: 'Segika yazı arşivi', yol: '/author/admin/' };
 const bannerGirisi = 'Segika’nın tanıtım arşivinde otomatik kimlik bildirimi, SGK sağlık raporu onayı ve işlem hacmiyle ilgili yayınları inceleyin.';
+const tumTanitimlar = [{ ad: 'Tüm tanıtımlar', yol: '/portfolio-items/' }];
 
 export const arsivSunumu: Record<string, ArsivSunumu | undefined> = {
-  '/portfolio_category/banner/': { giris: bannerGirisi },
-  '/portfolio_skills/anasayfa-banner/': { giris: bannerGirisi },
-  '/portfolio_skills/banner/': { giris: bannerGirisi },
+  '/portfolio-items/': { giris: bannerGirisi },
+  '/portfolio_category/banner/': { giris: bannerGirisi, baglantilar: tumTanitimlar },
+  '/portfolio_skills/anasayfa-banner/': { giris: bannerGirisi, baglantilar: tumTanitimlar },
+  '/portfolio_skills/banner/': { giris: bannerGirisi, baglantilar: tumTanitimlar },
   '/kategori/program-ozellikleri/': {
     giris: 'SGK teşvik hesaplama, sağlık raporu takibi, kimlik bildirimi ve İK araçları hakkında Segika’nın program özelliklerini inceleyin.',
     baglantilar: [{ ad: 'Paketler ve fiyatlar', yol: '/program-ozellikleri/fiyatlandirma/' }],

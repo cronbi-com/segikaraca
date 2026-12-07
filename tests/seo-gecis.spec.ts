@@ -19,13 +19,13 @@ const konuYollari = [
   '/konu/sgk-yardimci-araclar/',
 ] as const;
 
-test('91 ortak adres tek canonical ve doğrulanmış SEO etiketleri sunar', async ({ request, page, baseURL }, info) => {
+test('92 ortak adres tek canonical ve doğrulanmış SEO etiketleri sunar', async ({ request, page, baseURL }, info) => {
   test.skip(info.project.name !== 'chromium-masaustu', 'HTTP ve SEO çıktısı tarayıcı projesinden bağımsızdır.');
   const taban = new URL(baseURL!).pathname.replace(/\/$/, '');
   const ahmetYollari = Object.keys(canli);
   expect(ahmetYollari).toHaveLength(46);
-  expect(Object.keys(seo)).toHaveLength(91);
-  expect(Object.keys(seo)).toEqual(expect.arrayContaining([...ahmetYollari, kimlikBannerYolu, saglikBannerYolu, ...konuYollari]));
+  expect(Object.keys(seo)).toHaveLength(92);
+  expect(Object.keys(seo)).toEqual(expect.arrayContaining([...ahmetYollari, '/portfolio-items/', kimlikBannerYolu, saglikBannerYolu, ...konuYollari]));
   const gorseller = new Set<string>();
   for (const yol of Object.keys(seo)) {
     const meta = gecisSeo[yol]!;
@@ -186,8 +186,8 @@ test('Türkiye Lideri canlı görselle açılır ve arşivden kendi adresine ba�
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(await page.evaluate(() => innerWidth));
 });
 
-test('kimlik bildirimi bannerı üç arşivden yerel özgün detayı açar', async ({ page, baseURL }) => {
-  for (const arsiv of ['portfolio_skills/banner/', 'portfolio_category/banner/', 'portfolio_skills/anasayfa-banner/']) {
+test('kimlik bildirimi bannerı dört arşivden yerel özgün detayı açar', async ({ page, baseURL }) => {
+  for (const arsiv of ['portfolio-items/', 'portfolio_skills/banner/', 'portfolio_category/banner/', 'portfolio_skills/anasayfa-banner/']) {
     await page.goto(arsiv);
     await page.getByRole('link', { name: 'AB Otomatik Kimlik Bildirimi', exact: true }).click();
     await expect(page).toHaveURL(new URL(kimlikBannerYolu.slice(1), baseURL).href);
@@ -200,8 +200,8 @@ test('kimlik bildirimi bannerı üç arşivden yerel özgün detayı açar', asy
   await expect(page).toHaveURL(new URL('kimlik-bildirimi-programi/', baseURL).href);
 });
 
-test('sağlık raporu bannerı üç arşivde yerel detayı açar', async ({ page, baseURL }) => {
-  for (const arsiv of ['portfolio_skills/banner/', 'portfolio_category/banner/', 'portfolio_skills/anasayfa-banner/']) {
+test('sağlık raporu bannerı dört arşivde yerel detayı açar', async ({ page, baseURL }) => {
+  for (const arsiv of ['portfolio-items/', 'portfolio_skills/banner/', 'portfolio_category/banner/', 'portfolio_skills/anasayfa-banner/']) {
     await page.goto(arsiv);
     await page.getByRole('link', { name: 'AB Otomatik Sağlık Raporu Onaylama', exact: true }).click();
     await expect(page).toHaveURL(new URL(saglikBannerYolu.slice(1), baseURL).href);
@@ -322,4 +322,26 @@ test('çerez ve gizlilik sayfaları kaynak politika metinlerini gösterir', asyn
   await expect(page.getByRole('link', { name: '_ga', exact: true })).toBeVisible();
   await page.goto('gizlilik/');
   await expect(page.getByRole('heading', { name: '8. Veri Sahibinin Hakları' })).toBeVisible();
+});
+
+
+test('Portfolio kökü üç tanıtımı gösterir ve arşivlerden erişilir', async ({ page, request, baseURL }) => {
+  const yanit = await page.goto('portfolio-items/');
+  expect(yanit?.status()).toBe(200);
+  await expect(page.getByRole('heading', { name: 'Portfolio', level: 1 })).toBeVisible();
+  await expect(page.locator('meta[http-equiv="refresh"]')).toHaveCount(0);
+  const kartlar = page.locator('main .arsiv--tanitim > li');
+  const ogeler = arsivler['/portfolio_category/banner/'].items;
+  await expect(kartlar).toHaveCount(3);
+  await expect(kartlar.locator('h2')).toHaveText(ogeler.map((o) => o.title));
+  const taban = new URL(baseURL!).pathname.replace(/\/$/, '');
+  for (const [i, oge] of ogeler.entries()) {
+    await expect(kartlar.nth(i).locator('a')).toHaveAttribute('href', taban + oge.href);
+    expect((await request.get(taban + oge.href)).status()).toBe(200);
+    await expect.poll(() => kartlar.nth(i).locator('img').evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(await page.evaluate(() => innerWidth));
+  await page.goto('portfolio_category/banner/');
+  await page.getByRole('link', { name: 'Tüm tanıtımlar' }).click();
+  await expect(page).toHaveURL(/\/portfolio-items\/$/);
 });
