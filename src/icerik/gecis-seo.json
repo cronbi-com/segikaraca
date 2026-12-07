@@ -1196,5 +1196,16 @@
     "ogImageType": "image/png",
     "ogImageAlt": "Segika Vizite’de sağlık raporlarının listelendiği ekran",
     "ogUpdatedTime": "2026-02-07T18:43:18-03:00"
+  },
+  "/portfolio-items/": {
+    "title": "Portfolio Archive SGK Otomasyon Yazılımı",
+    "description": "Segika’nın tanıtım arşivinde otomatik kimlik bildirimi, SGK sağlık raporu onayı ve işlem hacmiyle ilgili yayınları inceleyin.",
+    "ogType": "website",
+    "ogImage": "/wp-content/uploads/2025/12/cropped-segika-logo-512b.png",
+    "ogImageWidth": 512,
+    "ogImageHeight": 512,
+    "ogImageType": "image/png",
+    "ogImageAlt": "Segika logosu",
+    "schema": "CollectionPage"
   }
 }

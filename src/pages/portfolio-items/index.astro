@@ -1,0 +1,11 @@
+---
+import GecisArsivi from '../../components/GecisArsivi.astro';
+import { gecisArsivleri } from '../../lib/gecis';
+
+// Eski Portfolio kökü, aynı üç tanıtımı kendi adresinde listeler.
+const kayit = {
+  title: 'Portfolio',
+  items: gecisArsivleri['/portfolio_category/banner/'].items,
+};
+---
+<GecisArsivi kayit={kayit} />
