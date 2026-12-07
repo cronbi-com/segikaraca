@@ -855,3 +855,39 @@ form servisi yanıt başlıkları, yerel kötü girdi testleri, bağımlılık d
 ve SHA ile sabitlenmiş GitHub Actions adımları eklendi. Uygulama ayrıntıları,
 sınırlar ve son doğrulama sonuçları `docs/guvenlik-ve-teslim.md` içindedir.
 CRM köken/bağlantı ayarları ve alan adı değişikliği bu tur uygulanmaz.
+
+
+## 30. Portfolio arşiv kökü ve URL denetimi düzeltmesi (7 Aralık 2026)
+
+Canlı HTTP taramasında /portfolio-items/ 404 verdi. Arama motorunun eski
+Portfolio arşiv kaydı üç mevcut tanıtımı listeliyordu; detaylar taşınmış,
+arşiv kökü önceki listede bulunmamıştı. Yeni index sayfası ortak GecisArsivi
+bileşenini ve banner arşivinin aynı veri/görsellerini kullanır. SEO başlığı
+eski kayıttaki “Portfolio Archive SGK Otomasyon Yazılımı” olarak korunur;
+açıklama, canonical, paylaşım etiketleri ve CollectionPage şeması eklenir.
+Banner arşivlerine köke erişim bağlantısı kondu. Yeni medya indirilmedi.
+
+Eski URL listesi tekilleştirildi: önceki 101 satır 91 benzersiz yoldu;
+Portfolio köküyle 92 oldu. Önceki 101 sayısı benzersiz adres sayısı değildi.
+Bağlantı kapısı parse5 HTML ayrıştırıcısıyla kendi alan adına ait mutlak
+URL'leri, www/apex adreslerini, göreli yolları ve HTML kaçışlarını denetler.
+Eksik arşiv kökü, mutlak kırık link, taban yolundan çıkış ve sahte harici
+host için birim testleri eklendi.
+
+Son npm run verify: 36 birim testi ve 667 tarayıcı testi geçti; 257 test
+kapsam koşulları gereği atlandı. Tip kontrolü: 0 hata/uyarı/ipucu. Derleme:
+650 HTML, 637 canonical adres. Bağlantı kapısı: 0 kırık, 92 benzersiz eski
+sayfada 0 eksik. Medya kapısı 386 dosyayı doğruladı. Güvenlik kapısı ve
+npm audit bulgu üretmedi. Üretim kökü provasında yeni arşiv HTTP 200,
+canonical/og:url doğru; 92 eski sayfa HTTP 200 ve sitemap'te yeni yol var.
+Mobil 320 px ve masaüstü görünümü ayrıca kontrol edildi.
+
+Yeni düzeltmeler yereldedir; bu kayıt canlı yayının değiştiği anlamına
+gelmez. Kullanıcı önce yerel sayfayı inceleyecek; commit/push/yayın onun
+onayından sonra. Eski WordPress tam URL dökümü ve Search Console kayıtları
+depoda/bağlı araçlarda yok; bunların tamamının incelendiği iddia edilmez.
+Ek döküm gelirse yeni adresler ayrıca doğrulanır.
+
+Kaynak: https://www.segika.com/portfolio-items/ (7 Aralık'ta doğrudan 404;
+eski arama kaydında arşiv içeriği mevcut). Çalışan detaylar ve banner
+arşivi: src/icerik/gecis-arsiv.json.
