@@ -1,6 +1,7 @@
 ---
 // Aktarılan sayfalar ve özellik sayfaları.
 // Yollar eski segika.com yollarıyla aynıdır. Böylece eski bağlantılar çalışır.
+import DizustuVideo from '../components/DizustuVideo.astro';
 import Taban from '../layouts/Taban.astro';
 import SayfaBasi from '../components/SayfaBasi.astro';
 import Ikon from '../components/Ikon.astro';
@@ -49,21 +50,15 @@ const ozellik: Ozellik | undefined = tumOzellikler().find((o) => o.yol === yol);
 const grup = urunler.find((u) => u.ozellikler.some((o) => o.yol === yol) || u.yol === yol);
 const tesvik = yururluktekiTesvikler.find((t) => t.yol === yol);
 const dan = danismanlik.find((d) => d.yol === yol);
-const hukukDanismanligiYolu = '/danismanlik/is-ve-sosyal-guvenlik-hukuku-danismanligi/';
 const rehberBilgisi = rehberYaziBilgileri[yol];
 const canli = canliIcerik[yol];
-const danSimgesi = dan ? y(`/wp-content/uploads/2025/07/${
-  yol === hukukDanismanligiYolu ? 'sgk-tesvik-danismanlik-i-128.png'
-    : yol === '/danismanlik/personel-bulma-ve-ise-alim/' ? 'sgk-tesvik-personel-bulma-128.png'
-    : 'sgk-tesvik-insan-kaynaklari-128.png'
-}`) : undefined;
 const kullanimKosullari = yol === '/kurallar/kullanim-kosullari/';
 const politika = kullanimKosullari || yol === '/kurallar/gizlilik-politikasi/';
 
 const canliAnaMetin = canli?.bolumler.filter(({ tur }) => !tur).map(({ html }) => html).join('\n');
-const canliDigerBolumler = canli?.bolumler.filter(({ tur }) => tur).map(({ tur, html }) =>
-  `<section data-canli-bolum="${tur}" id="${tur === 'hacim' ? 'islem-hacmi' : tur === 'destek' ? 'danismanlik-hizmetleri' : 'diger-hizmetler'}">${html}</section>`,
-).join('\n');
+const canliDigerBolumler = canli?.bolumler.filter(({ tur }) => tur).map((bolum) => ({
+  ...bolum, id: bolum.tur === 'hacim' ? 'islem-hacmi' : bolum.tur === 'destek' ? 'danismanlik-hizmetleri' : 'diger-hizmetler',
+})) ?? [];
 const html = canliAnaMetin ? canliYollar(canliAnaMetin) : icBaglantilar(k.html)
   .replace(/<table>/g, '<div class="tablo-kap"><table>')
   .replace(/<\/table>/g, '</table></div>')
@@ -112,10 +107,11 @@ const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/'
     <section class="bolum bolum--sik bolum--beyaz" aria-labelledby="video-baslik">
       <div class="kap">
         <h2 id="video-baslik" class="ust-etiket">Tanıtım videosu</h2>
-        <video class="video" controls preload="none" playsinline poster={gorsel(urunGorselleri[0]?.dosya ?? 'sgk-otomasyon-programi-tanitim-videosu-740x416-1.jpg')}>
-          <source src={y(`/video/${ozellik.video}`)} type="video/webm" />
-          <a href={y(`/video/${ozellik.video}`)}>Videoyu indirin</a>
-        </video>
+        <DizustuVideo
+          kaynak={y(`/video/${ozellik.video}`)}
+          kapak={gorsel(urunGorselleri[0]?.dosya ?? 'sgk-otomasyon-programi-tanitim-videosu-740x416-1.jpg')}
+          ad={`${ozellik.ad} tanıtım videosu`}
+        />
       </div>
     </section>
   )}
@@ -184,7 +180,7 @@ const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/'
             <HukukBaglantilari yol={yol} />
             <HukukMetni html={html} kosullar={kullanimKosullari} />
           </>
-        ) : rehberBilgisi ? <RehberMetni html={html} /> : <article><AkordeonMetin html={html} hizmetSimgesi={danSimgesi} capalar={capalar} /></article>}
+        ) : rehberBilgisi ? <RehberMetni html={html} /> : <article><AkordeonMetin html={html} hizmetDizini={Boolean(dan)} capalar={capalar} /></article>}
       </div>
       {rehberBilgisi && <aside class="metin-yan metin-yan--rehber"><RehberBaglami bilgi={rehberBilgisi} /></aside>}
     </div>
@@ -198,8 +194,8 @@ const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/'
       </div>
     </section>
   )}
-  {canliDigerBolumler && (
-    <section class="bolum bolum--sik"><div class="kap"><CanliGovde html={canliDigerBolumler} /></div></section>
+  {canliDigerBolumler.length > 0 && (
+    <section class="bolum bolum--sik"><div class="kap"><CanliGovde bolumler={canliDigerBolumler} /></div></section>
   )}
 
   {tur === 'danismanlik' ? (
@@ -215,13 +211,11 @@ const capalar = yol === '/program-ozellikleri/sgk-yardimci-araclar-ve-raporlar/'
   .dan-giris-baglari { margin-top: var(--b-5); }
   #form { scroll-margin-top: 6rem; }
   .ozellik-maddeler { margin-block: var(--b-5); max-width: 40rem; }
-  .video { width: 100%; max-width: 60rem; border-radius: var(--r-control); box-shadow: var(--golge-3); background: var(--renk-gece); aspect-ratio: 16 / 9; }
   .ekranlar { display: grid; gap: var(--b-4); }
   @media (min-width: 48rem) { .ekranlar { grid-template-columns: repeat(2, 1fr); } }
   .ekranlar--tek { grid-template-columns: 1fr; max-width: 60rem; margin-inline: auto; }
   .ekranlar > :last-child:nth-child(odd) { grid-column: 1 / -1; width: 100%; max-width: 60rem; justify-self: center; }
-  .ekran { margin: 0; padding: var(--b-3); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); box-shadow: var(--golge-2); }
-  .ekran img { width: 100%; border-radius: var(--r-control); }
+  .ekran { margin: 0; min-width: 0; }
   .metin-duzen { display: grid; gap: var(--b-6); }
   .metin-duzen > * { min-width: 0; }
   @media (min-width: 64rem) { .metin-duzen { grid-template-columns: 16rem 1fr; gap: var(--b-8); } .metin-yan { position: sticky; top: 6rem; align-self: start; } }

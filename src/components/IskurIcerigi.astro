@@ -1,5 +1,6 @@
 ---
 // Kaynak: segika.com/iskur-bildirimi-programi/, 3 Aralık 2026.
+import DizustuVideo from './DizustuVideo.astro';
 import { y, gorsel } from '../lib/yol';
 ---
 <section class="bolum" aria-labelledby="iskur-anlatim-baslik">
@@ -11,10 +12,7 @@ import { y, gorsel } from '../lib/yol';
     </div>
     <div>
       <h3>Otomatik İŞKUR bildirimini izleyin</h3>
-      <video controls preload="none" playsinline poster={gorsel('sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1.jpg')} aria-label="İŞKUR Bildirimi Programı tanıtım videosu">
-        <source src={y('/video/segika-otomatik-iskur-is-gucu-cizelgesi-bildirimi.webm')} type="video/webm" />
-        <a href={y('/video/segika-otomatik-iskur-is-gucu-cizelgesi-bildirimi.webm')}>Tanıtım videosunu indirin</a>
-      </video>
+      <DizustuVideo kompakt kaynak={y('/video/segika-otomatik-iskur-is-gucu-cizelgesi-bildirimi.webm')} kapak={gorsel('sgk-iskur-isgucu-cizelgesi-raporu-1000x815-1.jpg')} ad="İŞKUR Bildirimi Programı tanıtım videosu" />
     </div>
   </div>
   <div class="kap iskur-ayrintilar">
@@ -33,7 +31,6 @@ import { y, gorsel } from '../lib/yol';
 <style>
   .iskur-giris, .iskur-ayrintilar { display: grid; gap: var(--b-5); }
   .iskur-giris > * { min-width: 0; }
-  .iskur-giris video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--r-control); background: var(--renk-gece); }
   .iskur-ayrintilar { margin-top: var(--b-6); }
   .iskur-ayrintilar article { display: flex; flex-direction: column; align-items: start; gap: var(--b-4); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
   .iskur-ayrintilar h3, .iskur-ayrintilar p { margin: 0; }

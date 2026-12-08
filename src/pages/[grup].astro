@@ -113,8 +113,7 @@ const otomasyonSayilari = u.kod === 'vizite' ? otomasyonOlcek.slice(0, 4) : u.ko
   .ug-ust { display: grid; gap: var(--b-5); align-items: center; }
   .ug-panel { border-radius: var(--r-shell); }
   @media (min-width: 64rem) { .ug-ust { grid-template-columns: 1fr 1fr; } }
-  .ug-ekran { margin: 0; padding: var(--b-3); border-radius: var(--r-surface-lg); background: var(--renk-yuzey); box-shadow: var(--golge-2); }
-  .ug-ekran img { width: 100%; border-radius: var(--r-control); }
+  .ug-ekran { margin: 0; min-width: 0; }
   .ug-ekran figcaption { margin-top: var(--b-2); }
   .ug-ozellikler { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
   .ug-ozellikler > li > a { display: flex; flex-direction: column; gap: var(--b-3); height: 100%; padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); color: var(--renk-murekkep); text-decoration: none; transition: background-color var(--sure-orta) var(--egri), box-shadow var(--sure-orta) var(--egri), transform var(--sure-orta) var(--egri); }

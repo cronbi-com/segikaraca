@@ -1,7 +1,7 @@
 ---
 import { olcek, olcekKaynagi } from '../data/site';
-interface Props { gece?: boolean }
-const { gece = false } = Astro.props;
+interface Props { gece?: boolean; kaynakGoster?: boolean }
+const { gece = false, kaynakGoster = true } = Astro.props;
 // Sayının sayısal kısmı sayaçla yükselir. Örnek: "1,7 milyon+" → 1,7 ve " milyon+".
 const parcala = (d: string) => { const m = d.match(/^([\d.,]+)(.*)$/); return m ? { sayi: Number(m[1].replace(/\./g, '').replace(',', '.')), ondalik: m[1].includes(','), ek: m[2] } : null; };
 ---
@@ -17,7 +17,7 @@ const parcala = (d: string) => { const m = d.match(/^([\d.,]+)(.*)$/); return m 
       </div>
     ))}
   </dl>
-  <p class="kaynak">Kaynak: {olcekKaynagi}</p>
+  {kaynakGoster && <p class="kaynak">Kaynak: {olcekKaynagi}</p>}
 </div>
 
 <style>

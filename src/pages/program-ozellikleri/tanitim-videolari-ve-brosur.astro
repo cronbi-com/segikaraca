@@ -1,4 +1,5 @@
 ---
+import DizustuVideo from '../../components/DizustuVideo.astro';
 import Taban from '../../layouts/Taban.astro';
 import SayfaBasi from '../../components/SayfaBasi.astro';
 import Ikon from '../../components/Ikon.astro';
@@ -16,9 +17,7 @@ import { sayfaSeo } from '../../data/sayfa-seo';
       <ul class="vg">
         {videolar.map((v) => (
           <li class="vg__oge belir">
-            <video controls preload="none" playsinline poster={gorsel(v.kapak)} aria-label={v.ad}>
-              <source src={y(`/video/${v.dosya}`)} type="video/webm" />
-            </video>
+            <DizustuVideo kompakt kaynak={y(`/video/${v.dosya}`)} kapak={gorsel(v.kapak)} ad={v.ad} />
             <h2>{v.ad}</h2>
             <p class="kaynak">WebM video, {v.mb.toLocaleString('tr-TR')} MB. <a href={y(`/video/${v.dosya}`)}>Ayrı sekmede açın</a>.</p>
           </li>
@@ -31,7 +30,6 @@ import { sayfaSeo } from '../../data/sayfa-seo';
 <style>
   .vg { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-6) var(--b-5); grid-template-columns: minmax(0, 1fr); }
   .vg__oge { min-width: 0; display: flex; flex-direction: column; }
-  .vg video { width: 100%; aspect-ratio: 16 / 9; border-radius: var(--r-control); background: var(--renk-gece); box-shadow: var(--golge-2); }
   .vg h2 { font-size: var(--boy-buyuk); margin: var(--b-3) 0 var(--b-1); }
   .vg .kaynak { margin-top: auto; padding-top: var(--b-2); }
   @media (min-width: 48rem) {

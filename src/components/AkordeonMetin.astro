@@ -1,11 +1,13 @@
 ---
+import Ikon from './Ikon.astro';
+
 // Uzun metni bölüm bölüm akordeona çevirir. WAI-ARIA APG akordeon desenini izler.
 // Başlık bir button'dur ve aria-expanded taşır. Enter ve Space bölümü açar.
 // Sunucu bütün bölümleri açık üretir. JavaScript yoksa metin okunur.
 // Kapalı bölümler hidden="until-found" ile gizlenir.
 // Böylece sayfa içi arama ve arama motoru metni bulur. Eski #b-N adresleri ilgili bölümü açar.
-interface Props { html: string; capalar?: Record<string, string>; hizmetSimgesi?: string }
-const { html, capalar = {}, hizmetSimgesi } = Astro.props;
+interface Props { html: string; capalar?: Record<string, string>; hizmetDizini?: boolean }
+const { html, capalar = {}, hizmetDizini = false } = Astro.props;
 
 const parcalar = html.split(/<h2[^>]*>/);
 const giris = parcalar.shift() ?? '';
@@ -14,15 +16,17 @@ const bolumler = parcalar.map((p, i) => {
   return { id: `b-${i + 1}`, capa: capalar[`b-${i + 1}`], baslik: baslik.replace(/<[^>]+>/g, '').trim(), govde: govde.join('</h2>') };
 });
 ---
-<div class="ak-kap" data-akordeon data-hizmet-metni={hizmetSimgesi ? '' : undefined}>
-  {hizmetSimgesi && (
+<div class="ak-kap" data-akordeon data-hizmet-metni={hizmetDizini ? '' : undefined}>
+  {hizmetDizini && (
     <nav class="ak-dizin" id="hizmet-basliklari" aria-labelledby="hizmet-dizin-baslik">
       <div class="ak-dizin__baslik">
-        <img src={hizmetSimgesi} width="64" height="64" alt="" loading="lazy" decoding="async" />
+        <span class="ak-dizin__simge"><Ikon ad="belge" boyut={20} /></span>
         <h2 id="hizmet-dizin-baslik">Hizmet başlıkları</h2>
       </div>
       <ul>
-        {bolumler.slice(2).map((b) => <li><a href={`#${b.id}`}>{b.baslik}</a></li>)}
+        {bolumler.slice(2).map(({ id, baslik }) => (
+          <li><a href={`#${id}`}><span>{baslik.replace(/ Danışmanlığı$/i, '')}</span><Ikon ad="asagi" boyut={16} /></a></li>
+        ))}
       </ul>
     </nav>
   )}
@@ -46,9 +50,13 @@ const bolumler = parcalar.map((p, i) => {
   .ak-dizin { padding: var(--b-4); margin-bottom: var(--b-3); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); scroll-margin-top: 6rem; }
   .ak-dizin__baslik { display: flex; gap: var(--b-3); align-items: center; }
   .ak-dizin__baslik h2 { font-size: var(--boy-baslik-3); margin: 0; }
-  .ak-dizin ul { padding-inline-start: var(--b-5); margin: var(--b-3) 0 0; }
-  .ak-dizin li { margin-bottom: var(--b-2); break-inside: avoid; }
-  @media (min-width: 48rem) { .ak-dizin ul { columns: 2; column-gap: var(--b-6); } }
+  .ak-dizin__simge { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; flex-shrink: 0; border-radius: var(--r-control); background: var(--renk-nane); color: var(--renk-yesil-koyu); }
+  .ak-dizin ul { display: grid; gap: var(--b-2); list-style: none; padding: 0; margin: var(--b-4) 0 0; }
+  .ak-dizin li { min-width: 0; }
+  .ak-dizin a { display: flex; align-items: center; justify-content: space-between; gap: var(--b-2); height: 100%; min-height: var(--dokunma); padding: var(--b-2) var(--b-3); border-radius: var(--r-control); background: var(--renk-yuzey-2); color: var(--renk-murekkep); text-decoration: none; font-weight: 500; line-height: 1.35; }
+  .ak-dizin a:hover, .ak-dizin a:focus-visible { background: var(--renk-nane); color: var(--renk-yesil-koyu); }
+  .ak-dizin a :global(.ikon) { flex-shrink: 0; color: var(--renk-yesil-koyu); }
+  @media (min-width: 48rem) { .ak-dizin ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   .ak-giris { margin-bottom: var(--b-4); }
   .ak { background: var(--renk-yuzey); border-radius: var(--r-surface-lg); /* işaret 5 + boşluk 12 */ box-shadow: var(--golge-1); scroll-margin-top: 6rem; }
   .ak__baslik { margin: 0; font-size: var(--boy-orta); }
@@ -112,6 +120,12 @@ const bolumler = parcalar.map((p, i) => {
       bolumler.forEach((b) => kapat(b, true));
       if (!adrestenAc(true)) ac(bolumler[0]);
     }
+    kok.querySelectorAll<HTMLAnchorElement>('.ak-dizin a').forEach((baglanti) => {
+      baglanti.addEventListener('click', (olay) => {
+        if (olay.metaKey || olay.ctrlKey || olay.shiftKey || olay.altKey) return;
+        if (baglanti.hash === location.hash) adrestenAc(true);
+      });
+    });
     window.addEventListener('hashchange', () => adrestenAc(true));
   });
 </script>

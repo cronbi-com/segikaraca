@@ -1,68 +1,43 @@
 ---
-import { getImage } from 'astro:assets';
-import tesvikEkrani from '../../public/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1.png';
-import videoKapagi from '../../public/wp-content/uploads/2025/11/sgk-otomasyon-programi-tanitim-videosu-740x416-1.jpg';
 import '../styles/yazi.css';
-import { canliYollar } from '../lib/canli-icerik';
-import { y } from '../lib/yol';
+import IslemHacmi from './IslemHacmi.astro';
+import DanismanlikKartlari from './DanismanlikKartlari.astro';
+import { canliYollar, type Bolum } from '../lib/canli-icerik';
 
-interface Props { html: string; id?: string }
-const { html, id } = Astro.props;
-const alternatifler = [
-  { yol: '/wp-content/uploads/2025/08/sgk-tesvik-programi-1280x813-1.png', kaynak: tesvikEkrani },
-  { yol: '/wp-content/uploads/2025/11/sgk-otomasyon-programi-tanitim-videosu-740x416-1.jpg', kaynak: videoKapagi },
-];
-let govde = canliYollar(html);
-for (const { yol, kaynak } of alternatifler) {
-  const nitelik = `src="${y(yol)}"`;
-  if (!govde.includes(nitelik)) continue;
+interface Props { bolumler: Bolum[]; id?: string }
+const { bolumler, id } = Astro.props;
 
-  const gorsel = await getImage({ src: kaynak, format: 'webp', quality: 85, width: 400, widths: [400, 740, 1152] });
-  const ustSinir = Math.min(kaynak.width, 1152);
-  const boyutlar = `(min-width: ${ustSinir + 64}px) ${ustSinir}px, (min-width: 48rem) calc(100vw - 64px), calc(100vw - 32px)`;
-  const htmlUrl = (url: string) => url.replaceAll('&', '&amp;');
-  govde = govde.replace(
-    nitelik,
-    `src="${htmlUrl(gorsel.src)}" srcset="${htmlUrl(gorsel.srcSet.attribute)}" sizes="${boyutlar}"`,
-  );
-}
 ---
-<div class="yazi canli-govde" data-canli-govde id={id} set:html={govde} />
+<div class="canli-govde" data-canli-govde id={id}>
+  {bolumler.map(({ tur, html, id: bolumId }) => tur === 'hizmetler' ? (
+    <section data-canli-bolum="hizmetler" id={bolumId} aria-labelledby="danisman-baslik">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">Danışmanlık</p>
+        <h2 id="danisman-baslik">Ceza gelmeden <span class="gecis-yazi">uzmanla</span> konuşun.</h2>
+        <p>İş hukuku, insan kaynakları ve işe alımda kurumunuza özel destek verilir.</p>
+      </div>
+      <DanismanlikKartlari />
+    </section>
+  ) : tur === 'hacim' ? (
+    <IslemHacmi id={bolumId} />
+  ) : (
+    <section class="yazi" data-canli-bolum={tur || 'metin'} id={bolumId} set:html={canliYollar(html)} />
+  ))}
+</div>
 
 <style>
+  .canli-govde > .yazi { max-width: none; }
   .canli-govde { max-width: none; min-width: 0; overflow-wrap: anywhere; }
   .canli-govde :global([data-canli-bolum]) { margin-block: 0 var(--b-7); }
   .canli-govde :global([data-canli-bolum]:last-child) { margin-bottom: 0; }
   .canli-govde :global(h2:first-child), .canli-govde :global(h3:first-child), .canli-govde :global(h4:first-child) { margin-top: 0; }
   .canli-govde :global(img) { height: auto; max-width: 100%; border-radius: var(--r-control); }
-  .canli-govde :global(.canli-sutunlar), .canli-govde :global(.canli-kutular),
-  .canli-govde :global([data-canli-bolum='afisler']) { display: grid; gap: var(--b-4); }
-  .canli-govde :global(.canli-afis) {
-    padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey);
-    box-shadow: var(--golge-1);
-  }
-  .canli-govde :global(.canli-afis p) { margin-bottom: var(--b-3); }
-  .canli-govde :global(.canli-afis h2 + h2) { margin-top: var(--b-4); }
-  .canli-govde :global(.canli-sutun), .canli-govde :global(.canli-kutu) { min-width: 0; }
-  .canli-govde :global(.canli-kutu) { padding: var(--b-4); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
-  .canli-govde :global(.canli-kutu h2) { margin-block: var(--b-2); font-size: var(--boy-buyuk); }
-  .canli-govde :global(.canli-kutu img) { width: 3.5rem; }
-  .canli-govde :global([data-canli-bolum='hacim']) { padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-gece); color: var(--renk-yuzey); }
-  .canli-govde :global([data-canli-bolum='hacim'] p), .canli-govde :global([data-canli-bolum='hacim'] b) { color: inherit; }
-  .canli-govde :global([data-canli-bolum='hacim'] .canli-kutu) { background: var(--renk-gece-2); }
-  .canli-govde :global([data-canli-bolum='hacim'] .canli-kutu h2) { color: var(--renk-nane); font-size: var(--boy-baslik-3); }
-  .canli-govde :global([data-canli-bolum='hacim'] .canli-kutu p) { margin: 0; }
-  .canli-govde :global([data-canli-bolum='hizmetler'] .canli-sutun:not(:first-child)), .canli-govde :global([data-canli-bolum='paketler'] .canli-sutun) {
+  .canli-govde :global(.canli-sutunlar) { display: grid; gap: var(--b-4); }
+  .canli-govde :global(.canli-sutun) { min-width: 0; }
+  .canli-govde :global([data-canli-bolum='paketler'] .canli-sutun) {
     padding: var(--b-4); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1);
   }
-  .canli-govde :global([data-canli-bolum='hizmetler'] .canli-sutun:not(:first-child)) {
-    display: grid; align-content: start; justify-items: start; gap: var(--b-3);
-  }
-  .canli-govde :global([data-canli-bolum='hizmetler'] .canli-sutun > :is(h3, h4, p)) { margin: 0; }
-  .canli-govde :global([data-canli-bolum='hizmetler'] .canli-sutun > img) { width: 4rem; }
   .canli-govde :global([data-canli-bolum='destek'] img) { width: 100%; }
-  .canli-govde :global([data-canli-bolum='urunler'] a > img) { display: block; margin-bottom: var(--b-3); }
-  .canli-govde :global([data-canli-bolum='urunler'] h2 img) { width: 4rem; }
   .canli-govde :global([data-canli-bolum='paketler'] h3) { margin: var(--b-2) 0; font-size: var(--boy-baslik-3); }
   .canli-govde :global([data-canli-bolum='paketler'] h5) { margin-block: var(--b-4) var(--b-2); }
   .canli-govde :global([data-canli-bolum='paketler'] li p) { margin: 0; }
@@ -71,26 +46,8 @@ for (const { yol, kaynak } of alternatifler) {
     .canli-govde :global([data-canli-bolum='destek'] > .canli-sutunlar) {
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); align-items: center;
     }
-    .canli-govde :global([data-canli-bolum='hacim'] .canli-kutular),
-    .canli-govde :global([data-canli-bolum='hizmetler'] > .canli-sutunlar:not(:has(> :nth-child(4)))) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .canli-govde :global([data-canli-bolum='hizmetler'] > .canli-sutunlar > .canli-sutun:first-child),
     .canli-govde :global([data-canli-bolum='paketler'] > .canli-sutunlar > .canli-sutun:first-child) { grid-column: 1 / -1; }
-    .canli-govde :global([data-canli-bolum='afisler']),
     .canli-govde :global([data-canli-bolum='paketler'] > .canli-sutunlar) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .canli-govde :global([data-canli-bolum='tanitim'] > .canli-sutunlar) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
-  }
-  @media (min-width: 64rem) {
-    .canli-govde :global([data-canli-bolum='hacim'] > .canli-sutunlar) {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); align-items: center;
-    }
-    .canli-govde :global([data-canli-bolum='hizmetler'] > .canli-sutunlar:has(> :nth-child(4))) {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-    @supports (grid-template-rows: subgrid) {
-      .canli-govde :global([data-canli-bolum='hizmetler'] .canli-sutun:not(:first-child)) {
-        grid-template-rows: subgrid; grid-row: span 3;
-      }
-      .canli-govde :global([data-canli-bolum='hizmetler'] .canli-sutun:not(:first-child):has(> a)) { grid-row: span 4; }
-    }
   }
 </style>

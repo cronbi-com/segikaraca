@@ -6,11 +6,11 @@ import { urunler } from '../data/urunler';
 import { uygulama } from '../data/site';
 
 // Menü düzeni (1 Aralık 2026 Salı): Ürünler yalnız programlardır. İçerik ve hizmetler Çözümler altındadır.
-// İş ortaklığı üst düzeyde ve öne çıkar. Adlar alt bilgi ve sayfa başlıklarıyla aynıdır.
+// İş ortaklığı üst düzeyde yer alır. Adlar alt bilgi ve sayfa başlıklarıyla aynıdır.
 import { danismanlik } from '../data/icerik';
 import { ortakYollari } from '../data/ortaklik';
 type Oge = { ad: string; alt: string; yol: string };
-type Menu = { ad: string; yol?: string; one?: boolean; kolonlar?: { baslik: string; ogeler: Oge[] }[] };
+type Menu = { ad: string; yol?: string; kolonlar?: { baslik: string; ogeler: Oge[] }[] };
 const menuler: Menu[] = [
   {
     ad: 'Ürünler',
@@ -58,7 +58,6 @@ const menuler: Menu[] = [
   { ad: 'Fiyatlar', yol: '/program-ozellikleri/fiyatlandirma/' },
   {
     ad: 'İş ortaklığı',
-    one: true,
     kolonlar: [
       { baslik: 'Size uyan yolu seçin', ogeler: [{ ad: 'İş ortaklığı programı', alt: 'Müşteriniz teşvik soruyor. Cevap sizde olsun.', yol: '/is-ortakligi/' }, ...ortakYollari.map((o) => ({ ad: o.ad, alt: o.kisa + '.', yol: o.yol }))] },
     ],
@@ -98,7 +97,7 @@ const simdi = Astro.url.pathname;
               <a class="ust__bag" href={y(m.yol)} aria-current={simdi === y(m.yol) ? 'page' : undefined}>{m.ad}</a>
             ) : (
               <>
-                <button class:list={['ust__bag', { 'ust__bag--one': m.one }]} type="button" aria-expanded="false" aria-controls={`menu-${i}`} data-menu-dugme>
+                <button class="ust__bag" data-gecerli={m.kolonlar?.some(({ ogeler }) => ogeler.some(({ yol }) => simdi === y(yol))) || undefined} type="button" aria-expanded="false" aria-controls={`menu-${i}`} data-menu-dugme>
                   {m.ad}<Ikon ad="asagi" boyut={16} />
                 </button>
                 <div class="ust__panel" id={`menu-${i}`} data-menu-panel>
@@ -158,9 +157,7 @@ const simdi = Astro.url.pathname;
   .ust__bag :global(.ikon) { transition: transform var(--sure-orta) var(--egri); }
   .ust__bag[aria-expanded='true'] :global(.ikon) { transform: rotate(180deg); }
   .ust__bag[aria-current='page'] { color: var(--renk-yesil-koyu); }
-  /* İş ortaklığı öne çıkar: nane zemin ve koyu yeşil yazı. */
-  .ust__bag--one { background: var(--renk-nane); color: var(--renk-yesil-koyu); font-weight: 600; border-radius: var(--r-control); }
-  .ust__bag--one:hover { background: var(--renk-iyi-zemin); }
+  .ust__bag[data-gecerli] { background: var(--renk-nane); color: var(--renk-yesil-koyu); }
 
   .ust__kolon-baslik { font-family: var(--yazi-es); font-size: var(--boy-kucuk); letter-spacing: 0.08em; text-transform: uppercase; color: var(--renk-soluk); margin-bottom: var(--b-2); }
   .ust__kolon ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-1); }

@@ -4,6 +4,6 @@ import { canliIcerik } from '../lib/canli-icerik';
 import { y } from '../lib/yol';
 const kaynak = canliIcerik['/gizlilik/'];
 ---
-<GecisPolitikasi baslik={kaynak.baslik} etiket={kaynak.etiket} bolumEtiketi="h3" aciklama="Segika kişisel verilerin işlenmesi ve veri sahibi hakları hakkında bilgilendirme." html={kaynak.html}>
+<GecisPolitikasi baslik={kaynak.baslik} etiket={kaynak.etiket} bolumEtiketi="h3" aciklama="Segika kişisel verilerin işlenmesi ve veri sahibi hakları hakkında bilgilendirme." bolumler={kaynak.bolumler}>
   <p>Segika’nın <a href={y('/kurallar/gizlilik-politikasi/')}>Gizlilik Politikası</a> sayfasına da bakabilirsiniz.</p>
 </GecisPolitikasi>

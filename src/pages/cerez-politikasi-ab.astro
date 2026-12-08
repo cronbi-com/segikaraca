@@ -4,4 +4,4 @@ import politikalar from '../icerik/gecis-politika.json';
 import { canliIcerik } from '../lib/canli-icerik';
 const kaynak = canliIcerik['/cerez-politikasi-ab/'];
 ---
-<GecisPolitikasi baslik={kaynak.baslik} etiket={kaynak.etiket} aciklama="Avrupa Ekonomik Alanı ve İsviçre için Segika çerez politikası." html={politikalar['/cerez-politikasi-ab/']} />
+<GecisPolitikasi baslik={kaynak.baslik} etiket={kaynak.etiket} aciklama="Avrupa Ekonomik Alanı ve İsviçre için Segika çerez politikası." bolumler={[{ tur: '', html: politikalar['/cerez-politikasi-ab/'] }]} />

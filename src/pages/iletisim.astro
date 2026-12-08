@@ -19,7 +19,7 @@ const harita = 'https://www.openstreetmap.org/search?query=' + encodeURIComponen
   <section class="bolum bolum--sik">
     <div class="kap il">
       <div class="il__bilgi">
-        <CanliGovde html={kaynak.html} />
+        <CanliGovde bolumler={kaynak.bolumler} />
         <p><a href={harita} rel="noopener">Haritada açın</a></p>
         <p class="il__etiket">Çalışma saatleri</p>
         <p>{iletisim.saatler.join(', ')}</p>

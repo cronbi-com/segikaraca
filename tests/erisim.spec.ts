@@ -306,6 +306,13 @@ test('ana menü düzeni: ürünler, çözümler, rehber, fiyatlar, iş ortaklı�
   await page.keyboard.press('Escape');
   await expect(dugme).toHaveAttribute('aria-expanded', 'false');
   await expect(dugme).toBeFocused();
+  const ortaklik = page.getByRole('button', { name: 'İş ortaklığı', exact: true });
+  await ortaklik.hover();
+  await expect(ortaklik).toHaveAttribute('aria-expanded', 'true');
+  await expect(ortaklik).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
+  await page.goto('is-ortakligi/');
+  await expect(ortaklik).toHaveAttribute('data-gecerli', 'true');
+  await expect(page.locator('#menu-4 a[aria-current="page"]')).toHaveText(/İş ortaklığı programı/);
 });
 
 // Logo yazısı yazı tipine bağlı değildir. Ana yazı tipi değişse de logo aynı kalır.

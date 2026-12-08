@@ -1,0 +1,48 @@
+---
+interface Props { kompakt?: boolean }
+const { kompakt = false } = Astro.props;
+---
+<figure class:list={['dizustu', { 'dizustu--kompakt': kompakt }]}>
+  <div class="dizustu-ekran"><div class="dizustu-panel"><slot /></div></div>
+  <div class="dizustu-taban" aria-hidden="true"></div>
+</figure>
+
+<style>
+  .dizustu { width: min(100%, 40rem); margin: 0 auto; }
+  .dizustu--kompakt { width: min(100%, 34rem); }
+  .dizustu-ekran {
+    position: relative;
+    width: 92%;
+    margin-inline: auto;
+    padding: var(--b-3) var(--b-2) var(--b-2);
+    border-radius: var(--r-surface) var(--r-surface) 0 0;
+    background: var(--renk-gece);
+  }
+  .dizustu-ekran::before {
+    content: '';
+    position: absolute;
+    top: var(--b-1);
+    left: 50%;
+    translate: -50% 0;
+    width: var(--b-1);
+    height: var(--b-1);
+    border-radius: var(--r-tam);
+    background: var(--renk-gece-soluk);
+  }
+  .dizustu-panel { display: grid; align-items: center; aspect-ratio: 16 / 10; border-radius: var(--r-control) var(--r-control) 0 0; overflow: hidden; background: var(--renk-gece); }
+  .dizustu-panel > :global(*) { min-width: 0; }
+  .dizustu-taban {
+    position: relative;
+    height: var(--b-2);
+    background: linear-gradient(var(--renk-yuzey-2), var(--renk-gece-soluk) 32%, var(--renk-soluk));
+    border-radius: 0 0 var(--r-panel) var(--r-panel);
+    box-shadow: var(--golge-1);
+  }
+  .dizustu-taban::before {
+    content: '';
+    position: absolute;
+    inset: 0 40% 45%;
+    background: var(--renk-soluk);
+    border-radius: 0 0 var(--r-control) var(--r-control);
+  }
+</style>

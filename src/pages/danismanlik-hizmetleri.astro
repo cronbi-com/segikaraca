@@ -11,7 +11,7 @@ const kaynak = canliIcerik['/danismanlik-hizmetleri/'];
   <SayfaBasi baslik={kaynak.baslik} etiket={kaynak.etiket} giris={kaynak.giris}>
     <a class="dugme dugme--ana dugme--buyuk dh-gorusme" href="#form">Görüşme isteyin</a>
   </SayfaBasi>
-  <section class="bolum bolum--sik"><div class="kap"><CanliGovde html={kaynak.html} /></div></section>
+  <section class="bolum bolum--sik"><div class="kap"><CanliGovde bolumler={kaynak.bolumler} /></div></section>
   <section class="bolum bolum--sik" id="form">
     <div class="kap form-dar">
       <BasvuruFormu kaynak="danismanlik" baslik="Görüşme talebinizi bırakın." aciklama="Bilgilerinizi bırakın. Danışmanlık ekibi sizi arar." />

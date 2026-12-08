@@ -25,5 +25,18 @@ for (const [sayfa, icerik] of sayfalar) {
     await expect(dugme).toHaveAttribute('aria-expanded', 'true');
     await expect(govde).not.toHaveAttribute('hidden', 'until-found');
     await expect(paragraf).toBeVisible();
+
+    const ilkHizmet = page.getByRole('navigation', { name: 'Hizmet başlıkları' }).getByRole('link').first();
+    const hedef = page.locator('#b-3-dugme');
+    await hedef.click();
+    await expect(hedef).toHaveAttribute('aria-expanded', 'false');
+    await expect(ilkHizmet).toHaveAttribute('href', '#b-3');
+    await ilkHizmet.click();
+    await expect(page).toHaveURL(/#b-3$/);
+    await expect(hedef).toHaveAttribute('aria-expanded', 'true');
+    await hedef.click();
+    await expect(hedef).toHaveAttribute('aria-expanded', 'false');
+    await ilkHizmet.click();
+    await expect(hedef).toHaveAttribute('aria-expanded', 'true');
   });
 }

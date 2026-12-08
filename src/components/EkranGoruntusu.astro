@@ -1,0 +1,74 @@
+---
+import DizustuCerceve from './DizustuCerceve.astro';
+import Ikon from './Ikon.astro';
+
+interface Props { kaynak: string; alt: string }
+const { kaynak, alt } = Astro.props;
+---
+<div class="ekran-goruntusu" data-ekran-goruntusu>
+  <DizustuCerceve>
+    <a class="ekrani-ac" href={kaynak} aria-label={`${alt} — büyüt`}>
+      <slot />
+      <span class="ekran-buyut" aria-hidden="true"><Ikon ad="genislet" boyut={20} /></span>
+    </a>
+  </DizustuCerceve>
+  <dialog class="ekran-pencere" aria-label={alt}>
+    <header class="ekran-araclar">
+      <a href={kaynak} target="_blank" rel="noopener">Tam boyutu aç <Ikon ad="ok-cikis" /></a>
+      <form method="dialog"><button type="submit" aria-label="Ekran görüntüsünü kapat" autofocus><Ikon ad="kapat" /></button></form>
+    </header>
+    <img alt={alt} decoding="async" />
+  </dialog>
+</div>
+
+<script>
+  for (const kapsayici of document.querySelectorAll('[data-ekran-goruntusu]')) {
+    const ac = kapsayici.querySelector<HTMLAnchorElement>('.ekrani-ac');
+    const pencere = kapsayici.querySelector('dialog');
+    const gorsel = pencere?.querySelector('img');
+    if (!ac || !pencere?.showModal || !gorsel) continue;
+
+    ac.setAttribute('aria-haspopup', 'dialog');
+    ac.addEventListener('click', (olay) => {
+      if (olay.metaKey || olay.ctrlKey || olay.shiftKey || olay.altKey) return;
+      olay.preventDefault();
+      if (!gorsel.hasAttribute('src')) gorsel.src = ac.href;
+      pencere.showModal();
+    });
+
+    pencere.addEventListener('click', (olay) => {
+      if (olay.target === pencere) pencere.close();
+    });
+    pencere.addEventListener('close', () => ac.focus({ preventScroll: true }));
+  }
+</script>
+
+<style>
+  .ekran-goruntusu { width: 100%; min-width: 0; }
+  .ekrani-ac { position: relative; display: block; cursor: zoom-in; aspect-ratio: 16 / 10; background: var(--renk-yuzey-2); border-radius: var(--r-control) var(--r-control) 0 0; overflow: hidden; }
+  .ekrani-ac :global(img) { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .ekran-buyut { position: absolute; inset: auto var(--b-2) var(--b-2) auto; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: var(--r-control); background: var(--renk-gece); color: var(--renk-yuzey); }
+  .ekrani-ac:is(:hover, :focus-visible) .ekran-buyut { background: var(--renk-yesil-koyu); }
+  .ekrani-ac:focus-visible { box-shadow: 0 3px var(--renk-nane); }
+  .ekran-pencere { width: min(calc(100% - var(--b-6)), 85rem); max-height: calc(100dvh - var(--b-6)); max-width: none; padding: var(--b-4); margin: auto; border: 0; border-radius: var(--r-panel); background: var(--renk-yuzey); color: var(--renk-murekkep); }
+  .ekran-pencere::backdrop { background: color-mix(in srgb, var(--renk-gece) 82%, transparent); }
+  .ekran-pencere img { display: block; width: auto; max-width: 100%; height: auto; max-height: 78dvh; margin-inline: auto; border-radius: var(--r-control); }
+  .ekran-araclar { display: flex; align-items: center; justify-content: flex-end; gap: var(--b-3); margin-bottom: var(--b-2); }
+  .ekran-araclar form { margin: 0; }
+  .ekran-araclar a, .ekran-araclar button { display: inline-flex; align-items: center; gap: var(--b-1); min-height: var(--dokunma); }
+  .ekran-araclar button { justify-content: center; min-width: var(--dokunma); padding: 0; border: 0; border-radius: var(--r-control); color: var(--renk-murekkep); background: var(--renk-yuzey-2); cursor: pointer; }
+  :global(body:has(.ekran-pencere[open])) { overflow: hidden; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .ekrani-ac { transition: transform var(--sure-kisa) var(--egri); }
+    .ekrani-ac:active { transform: scale(0.97); }
+    .ekran-pencere { opacity: 0; transform: scale(0.97); transition: opacity var(--sure-kisa) var(--egri), transform var(--sure-kisa) var(--egri), display var(--sure-kisa) allow-discrete, overlay var(--sure-kisa) allow-discrete; }
+    .ekran-pencere[open] { opacity: 1; transform: scale(1); }
+    .ekran-pencere::backdrop { opacity: 0; transition: opacity var(--sure-kisa) var(--egri), display var(--sure-kisa) allow-discrete, overlay var(--sure-kisa) allow-discrete; }
+    .ekran-pencere[open]::backdrop { opacity: 1; }
+    @starting-style {
+      .ekran-pencere[open] { opacity: 0; transform: scale(0.97); }
+      .ekran-pencere[open]::backdrop { opacity: 0; }
+    }
+  }
+</style>

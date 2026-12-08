@@ -243,13 +243,14 @@ test('rehberin araması ve çerez politikasındaki ana sayfa bağlantıları ön
 
 test('ana sayfada danışmanlık kartlarının bağlantıları hizmet metninin altında kalır', async ({ page }) => {
   await page.goto('./');
-  const kartlar = page.locator("[data-canli-bolum='hizmetler'] .canli-sutun:has(> a)");
+  const kartlar = page.locator("[data-canli-bolum='hizmetler'] .dk__kart");
   await expect(kartlar).toHaveCount(3);
   await page.evaluate(() => document.fonts.ready);
   for (const kart of await kartlar.all()) {
-    const baglanti = kart.getByRole('link', { name: 'Detayları İnceleyin' });
+    const baglanti = kart.locator('.dk__bag');
     await expect(baglanti).toBeVisible();
-    const metinKutusu = (await kart.locator('p').boundingBox())!;
+    await expect(kart.locator('li')).toHaveCount(4);
+    const metinKutusu = (await kart.locator('ul').boundingBox())!;
     const baglantiKutusu = (await baglanti.boundingBox())!;
     const kartKutusu = (await kart.boundingBox())!;
     expect(baglantiKutusu.y).toBeGreaterThan(metinKutusu.y + metinKutusu.height);

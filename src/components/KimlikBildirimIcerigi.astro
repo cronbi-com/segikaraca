@@ -1,5 +1,6 @@
 ---
 // Kaynak: segika.com/kimlik-bildirimi-programi/, 3 Aralık 2026.
+import DizustuVideo from './DizustuVideo.astro';
 import { y, gorsel } from '../lib/yol';
 const birimler = [
   { ad: 'Emniyet Kimlik Bildirimi', dosya: 'sgk-emniyet-kimlik-bildirimi-logo.png', genislik: 143, metin: 'Kentsel alanlardaki işletmelerin işe giren/çıkan personel için Emniyet kimlik bildirim yapma zorunluluğu vardır.' },
@@ -16,10 +17,7 @@ const birimler = [
     </div>
     <div>
       <h3>Kimlik bildirimi programını izleyin</h3>
-      <video controls preload="none" playsinline poster={gorsel('sgk-otomatik-kimlik-bildirimi-1280x781-1.png')} aria-label="Otomatik kimlik bildirimi tanıtım videosu">
-        <source src={y('/video/segika-otomatik-kimlik-bildirimi.webm')} type="video/webm" />
-        <a href={y('/video/segika-otomatik-kimlik-bildirimi.webm')}>Tanıtım videosunu indirin</a>
-      </video>
+      <DizustuVideo kompakt kaynak={y('/video/segika-otomatik-kimlik-bildirimi.webm')} kapak={gorsel('sgk-otomatik-kimlik-bildirimi-1280x781-1.png')} ad="Otomatik kimlik bildirimi tanıtım videosu" />
     </div>
   </div>
   <div class="kap kimlik-birimler">
@@ -35,7 +33,6 @@ const birimler = [
 <style>
   .kimlik-anlatim { display: grid; gap: var(--b-6); align-items: start; }
   .kimlik-anlatim > * { min-width: 0; }
-  .kimlik-anlatim video { display: block; width: 100%; aspect-ratio: 1280 / 781; border-radius: var(--r-control); background: var(--renk-gece); }
   .kimlik-birimler { display: grid; gap: var(--b-4); margin-top: var(--b-6); }
   .kimlik-birim { display: grid; gap: var(--b-4); align-content: start; justify-items: center; text-align: center; padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
   .kimlik-birim h3, .kimlik-birim p { margin: 0; }

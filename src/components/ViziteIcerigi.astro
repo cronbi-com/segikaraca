@@ -1,5 +1,6 @@
 ---
 // Kaynak: segika.com/sgk-vizite-programi/, 3 Aralık 2026.
+import DizustuVideo from './DizustuVideo.astro';
 import { y, gorsel } from '../lib/yol';
 import UrunGorseli from './UrunGorseli.astro';
 const bolumler = [
@@ -17,10 +18,7 @@ const bolumler = [
     </div>
     <div>
       <h3>Otomatik sağlık raporu onaylamayı izleyin</h3>
-      <video controls preload="none" playsinline poster={gorsel('sgk-vizite-programi-1280x669-1.png')} aria-label="SGK Vizite Programı tanıtım videosu">
-        <source src={y('/video/segika-sgk-otomatik-saglik-raporu-onaylama.webm')} type="video/webm" />
-        <a href={y('/video/segika-sgk-otomatik-saglik-raporu-onaylama.webm')}>Tanıtım videosunu indirin</a>
-      </video>
+      <DizustuVideo kompakt kaynak={y('/video/segika-sgk-otomatik-saglik-raporu-onaylama.webm')} kapak={gorsel('sgk-vizite-programi-1280x669-1.png')} ad="SGK Vizite Programı tanıtım videosu" />
     </div>
   </div>
   <div class="kap vizite-bolumler">
@@ -37,10 +35,8 @@ const bolumler = [
 <style>
   .vizite-giris { display: grid; gap: var(--b-6); align-items: start; }
   .vizite-giris > * { min-width: 0; }
-  .vizite-giris video { display: block; width: 100%; aspect-ratio: 1280 / 669; border-radius: var(--r-control); background: var(--renk-gece); }
   .vizite-bolumler { display: grid; gap: var(--b-4); margin-top: var(--b-6); }
   .vizite-kart { min-width: 0; display: flex; flex-direction: column; align-items: start; gap: var(--b-4); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
-  .vizite-kart img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; border-radius: var(--r-control); }
   .vizite-kart h3, .vizite-kart p { margin: 0; }
   .vizite-kart a { margin-top: auto; }
   @media (min-width: 48rem) { .vizite-giris { grid-template-columns: 1fr 1fr; } }

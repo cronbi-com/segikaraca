@@ -1,0 +1,55 @@
+---
+import DizustuCerceve from './DizustuCerceve.astro';
+import Ikon from './Ikon.astro';
+
+interface Props {
+  kaynak: string;
+  kapak: string;
+  ad: string;
+  oynatmaEtiketi?: string;
+  kompakt?: boolean;
+}
+const { kaynak, kapak, ad, oynatmaEtiketi = `${ad} oynat`, kompakt = false } = Astro.props;
+---
+<DizustuCerceve kompakt={kompakt}>
+  <div class="oynatici" data-dizustu-video>
+    <video controls playsinline preload="none" poster={kapak} aria-label={ad}>
+      <source src={kaynak} type="video/webm" />
+      <a href={kaynak}>Videoyu açın</a>
+    </video>
+    <button type="button" class="oynat" aria-label={oynatmaEtiketi} hidden>
+      <span><Ikon ad="oynat" boyut={24} /></span>
+    </button>
+  </div>
+</DizustuCerceve>
+
+<script>
+  for (const oynatici of document.querySelectorAll('[data-dizustu-video]')) {
+    const video = oynatici.querySelector('video');
+    const oynat = oynatici.querySelector('button');
+    if (!video || !oynat) continue;
+
+    oynat.hidden = false;
+    video.controls = false;
+    oynat.addEventListener('click', async () => {
+      video.controls = true;
+      try {
+        await video.play();
+      } catch {
+        // Tarayıcının yerleşik kontrolleri yeniden denemeye izin verir.
+      }
+      if (document.activeElement === oynat) video.focus();
+      oynat.hidden = true;
+    }, { once: true });
+  }
+</script>
+
+<style>
+  .oynatici { position: relative; }
+  .oynatici video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: contain; border-radius: var(--r-control) var(--r-control) 0 0; background: var(--renk-gece); }
+  .oynatici video:not([controls]) { object-fit: cover; }
+  .oynat:not([hidden]) { display: grid; place-items: center; position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: transparent; cursor: pointer; }
+  .oynat span { display: grid; place-items: center; width: 3.5rem; height: 3rem; border-radius: var(--r-control); background: var(--renk-gece); color: var(--renk-yuzey); }
+  .oynat:hover span, .oynat:focus-visible span { background: var(--renk-yesil-koyu); }
+  .oynat:focus-visible { box-shadow: inset 0 -3px var(--renk-nane); }
+</style>
