@@ -43,7 +43,7 @@ const kartVerisi = JSON.stringify(kartlar).replace(/</g, '\\u003c');
           <ul class="lf__bag-listesi">
             <li><a href={y(tumYol)}>Bütün kategoriler</a></li>
             {kategoriler.map((k) => (
-              <li><a href={y(k.yol)} aria-current={k.kod === seciliKategori ? 'page' : undefined}><span>{k.ad}</span><span class="lf__sayi">{k.sayi}</span></a></li>
+              <li><a href={y(k.yol)} aria-current={k.kod === seciliKategori ? 'page' : undefined}><span class="lf__kutu-ad">{k.ad}</span><span class="lf__sayi">{k.sayi}</span></a></li>
             ))}
           </ul>
         ) : (
@@ -138,11 +138,11 @@ const kartVerisi = JSON.stringify(kartlar).replace(/</g, '\\u003c');
 
 <style>
   .lf { display: grid; gap: var(--b-5); align-items: start; }
-  @media (min-width: 64rem) { .lf { grid-template-columns: 18rem minmax(0, 1fr); gap: var(--b-6); } }
+  @media (min-width: 64rem) { .lf { grid-template-columns: 22rem minmax(0, 1fr); gap: var(--b-6); } }
 
   .lf__panel { background: var(--renk-yuzey); border-radius: var(--r-panel); box-shadow: var(--golge-1); interpolate-size: allow-keywords; }
   @media (min-width: 64rem) { .lf__panel { position: sticky; top: 5.5rem; max-height: calc(100dvh - 7rem); overflow: auto; } }
-  .lf__panel-baslik { display: flex; align-items: center; gap: var(--b-3); min-height: var(--dokunma); padding: var(--b-4) var(--b-5); cursor: pointer; list-style: none; font-weight: 600; font-size: var(--boy-orta); }
+  .lf__panel-baslik { display: flex; align-items: center; gap: var(--b-3); min-height: var(--dokunma); padding: var(--b-4); cursor: pointer; list-style: none; font-weight: 600; font-size: var(--boy-orta); }
   .lf__panel-baslik::-webkit-details-marker { display: none; }
   .lf__secim-sayisi { display: inline-grid; place-items: center; min-width: 1.75rem; height: 1.75rem; padding-inline: var(--b-2); border-radius: var(--r-tam); background: var(--renk-gece); color: var(--renk-gece-yazi); font-size: var(--boy-kucuk); }
   .lf__secim-sayisi[hidden] { display: none; }
@@ -152,23 +152,32 @@ const kartVerisi = JSON.stringify(kartlar).replace(/</g, '\\u003c');
   .lf__panel[open]::details-content { block-size: auto; }
   .lf__panel--aninda::details-content { transition: none; }
 
-  .lf__form { display: grid; gap: var(--b-5); padding: 0 var(--b-5) var(--b-5); }
+  .lf__form { display: grid; gap: var(--b-4); padding: 0 var(--b-4) var(--b-4); }
   .lf__grup { margin: 0; padding: 0; border: 0; min-width: 0; display: grid; gap: var(--b-2); }
   .lf__grup-baslik { padding: 0; font-weight: 600; font-size: var(--boy-kucuk); color: var(--renk-soluk); letter-spacing: 0.02em; }
   .lf__ara { width: 100%; min-height: 3rem; padding: var(--b-3) var(--b-4); border: 1px solid var(--renk-cizgi); border-radius: var(--r-control); background: var(--renk-zemin); color: var(--renk-murekkep); font: inherit; font-size: var(--boy-govde); }
   .lf__ara:hover { border-color: var(--renk-turkuaz); }
 
   .lf__secenekler { display: grid; gap: var(--b-1); }
-  .lf__kutu { display: flex; align-items: center; gap: var(--b-3); min-height: 2.75rem; padding: var(--b-1) var(--b-2); border-radius: var(--r-control); cursor: pointer; transition: background-color var(--sure-kisa) var(--egri); }
+  .lf__kutu, .lf__bag-listesi a {
+    display: grid;
+    align-items: center;
+    gap: var(--b-2);
+    min-height: var(--dokunma);
+    padding: var(--b-1) var(--b-2);
+    border-radius: var(--r-control);
+    line-height: 1.35;
+    transition: background-color var(--sure-kisa) var(--egri);
+  }
+  .lf__kutu { grid-template-columns: auto minmax(0, 1fr) max-content; cursor: pointer; }
   .lf__kutu:hover { background: var(--renk-yuzey-2); }
   :global(html[data-klavye]) .lf__kutu:has(input:focus-visible) { box-shadow: 0 var(--odak-kalinlik) 0 0 var(--renk-odak); border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
-  .lf__kutu input { flex: none; width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--renk-yesil-koyu); }
-  .lf__kutu-ad { flex: 1; min-width: 0; }
-  .lf__sayi { flex: none; min-width: 2rem; text-align: right; font-size: var(--boy-kucuk); color: var(--renk-soluk); font-variant-numeric: tabular-nums; }
+  .lf__kutu input { width: 1.125rem; height: 1.125rem; margin: 0; accent-color: var(--renk-yesil-koyu); }
+  .lf__kutu-ad { overflow-wrap: anywhere; }
+  .lf__sayi { min-width: 2ch; text-align: right; font-size: var(--boy-kucuk); color: var(--renk-soluk); font-variant-numeric: tabular-nums; }
 
   .lf__bag-listesi { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b-1); }
-  .lf__bag-listesi a { display: flex; align-items: center; gap: var(--b-3); min-height: 2.75rem; padding: var(--b-2) var(--b-3); border-radius: var(--r-control); color: var(--renk-murekkep); text-decoration: none; transition: background-color var(--sure-kisa) var(--egri); }
-  .lf__bag-listesi a span:first-child { flex: 1; }
+  .lf__bag-listesi a { grid-template-columns: minmax(0, 1fr) max-content; color: var(--renk-murekkep); text-decoration: none; }
   .lf__bag-listesi a:hover { background: var(--renk-yuzey-2); }
   .lf__bag-listesi a[aria-current='page'] { background: var(--renk-gece); color: var(--renk-gece-yazi); font-weight: 600; }
   .lf__bag-listesi a[aria-current='page'] .lf__sayi { color: var(--renk-gece-soluk); }

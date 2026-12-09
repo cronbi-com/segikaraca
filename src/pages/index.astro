@@ -25,7 +25,7 @@ import { rehber } from '../data/icerik';
 import { y } from '../lib/yol';
 
 const vizite = urunler.find((u) => u.kod === 'vizite')!;
-const bolumler = canliIcerik['/'].bolumler.filter(({ tur }) => tur !== 'afisler' && tur !== 'urunler' && tur !== 'hacim');
+const bolumler = canliIcerik['/'].bolumler.filter(({ tur }) => tur !== 'afisler' && tur !== 'urunler');
 ---
 <Taban baslik="Segika | SGK teşvik ve otomasyon yazılımı" aciklama="Segika SGK teşvik hesabını yapar. Sağlık raporu, kimlik ve İŞKUR bildirimlerini kendiliğinden yürütür.">
   <style is:inline slot="baslik-stilleri" set:html={fiyatStili}></style>
@@ -55,13 +55,15 @@ const bolumler = canliIcerik['/'].bolumler.filter(({ tur }) => tur !== 'afisler'
     </div>
   </section>
 
-  <div class="bolum bolum--sik ana-tanitim" id="ana-sayfa-icerigi">
-    <div class="kap">
-      <section class="ana-olcek" id="islem-hacmi" aria-labelledby="olcek-baslik">
+  <div id="ana-sayfa-icerigi">
+    <section class="bolum bolum--sik ana-olcek" id="islem-hacmi" aria-labelledby="olcek-baslik">
+      <div class="kap">
         <h2 id="olcek-baslik" class="gizli">Segika’nın ölçeği</h2>
         <OlcekBandi kaynakGoster={false} />
-      </section>
-      <section class="ana-en-cok" id="deger-baslik" data-en-cok aria-labelledby="en-cok-baslik">
+      </div>
+    </section>
+    <section class="bolum ana-en-cok" id="deger-baslik" aria-labelledby="en-cok-baslik">
+      <div class="kap" data-en-cok>
         <div class="bolum-baslik">
           <p class="ust-etiket">En çok kullanılanlar</p>
           <h2 id="en-cok-baslik">Müşterilerimiz en çok bu üç işi <span class="gecis-yazi">Segika’ya</span> bırakıyor.</h2>
@@ -73,13 +75,15 @@ const bolumler = canliIcerik['/'].bolumler.filter(({ tur }) => tur !== 'afisler'
           { baslik: 'Kimlik bildirimi', metin: 'İşe giren ve çıkan çalışan her gece Emniyete ya da Jandarmaya bildirilir. Otel ve fabrikalarda çok zaman kazandırır.', sekil: 'cicek' },
         ]} />
         <p class="en-cok__not">Segika iş kazasını sizin yerinize onaylamaz. SGK buna izin vermez. Segika yeni kaydı görünce yetkiliye e-posta gönderir. <a href={y('/program-ozellikleri/sgk-is-kazasi-takibi/')}>İş kazası takibini okuyun</a>.</p>
-      </section>
-      <AnaSayfaTanitim />
-      <CanliGovde bolumler={bolumler} />
+      </div>
+    </section>
+    <AnaSayfaTanitim />
+    <div class="bolum ana-danismanlik">
+      <div class="kap"><CanliGovde bolumler={bolumler} /></div>
     </div>
   </div>
 
-  <section class="bolum bolum--beyaz" id="urunler" aria-labelledby="urun-baslik">
+  <section class="bolum bolum--beyaz ana-ton--orta" id="urunler" aria-labelledby="urun-baslik">
     <div class="kap">
       <div class="bolum-baslik">
         <p class="ust-etiket">Tek panel, yedi ürün</p>
@@ -90,7 +94,7 @@ const bolumler = canliIcerik['/'].bolumler.filter(({ tur }) => tur !== 'afisler'
     </div>
   </section>
 
-  <section class="bolum bolum--beyaz" aria-labelledby="matris-baslik">
+  <section class="bolum bolum--beyaz ana-ton--serin" aria-labelledby="matris-baslik">
     <div class="kap belir">
       <div class="bolum-baslik">
         <p class="ust-etiket">Karşılaştırma</p>
@@ -101,7 +105,7 @@ const bolumler = canliIcerik['/'].bolumler.filter(({ tur }) => tur !== 'afisler'
     </div>
   </section>
 
-  <section class="bolum" aria-labelledby="sektor-baslik">
+  <section class="bolum ana-ton--sicak" aria-labelledby="sektor-baslik">
     <div class="kap">
       <div class="bolum-baslik">
         <p class="ust-etiket">Sektörler</p>
@@ -123,7 +127,7 @@ const bolumler = canliIcerik['/'].bolumler.filter(({ tur }) => tur !== 'afisler'
     <LogoSeridi />
   </section>
 
-  <section class="bolum bolum--beyaz" aria-labelledby="fiyat-baslik">
+  <section class="bolum bolum--beyaz ana-ton--acik" aria-labelledby="fiyat-baslik">
     <div class="kap">
       <div class="bolum-baslik">
         <p class="ust-etiket">Fiyatlar</p>
@@ -151,7 +155,7 @@ const bolumler = canliIcerik['/'].bolumler.filter(({ tur }) => tur !== 'afisler'
     </div>
   </section>
 
-  <section class="bolum" aria-labelledby="sss-baslik">
+  <section class="bolum ana-ton--orta" aria-labelledby="sss-baslik">
     <div class="kap sss-duzen">
       <div class="bolum-baslik">
         <p class="ust-etiket">Sık sorulan sorular</p>
@@ -163,20 +167,24 @@ const bolumler = canliIcerik['/'].bolumler.filter(({ tur }) => tur !== 'afisler'
     </div>
   </section>
 
-  <section class="bolum bolum--sik">
+  <section class="bolum bolum--sik ana-ton--acik">
     <div class="kap"><CtaBandi /></div>
   </section>
 </Taban>
 
 <style>
-  .kh { position: relative; overflow: hidden; padding-block: var(--b-6); background: radial-gradient(120% 80% at 85% 10%, var(--renk-nane) 0%, transparent 60%), var(--renk-zemin); }
+  .kh { position: relative; overflow: hidden; padding-block: var(--b-6) var(--b-8); background: radial-gradient(120% 80% at 85% 10%, var(--renk-nane) 0%, transparent 60%), var(--renk-zemin); }
   .kh__cizim { position: absolute; color: var(--renk-turkuaz); opacity: 0.35; pointer-events: none; }
   .kh__cizim--1 { right: -60px; bottom: -40px; }
   .kh__cizim--2 { left: -30px; top: 30%; color: var(--renk-yesil); opacity: 0.25; }
   .kh__ic { position: relative; display: grid; gap: var(--b-7); align-items: center; }
-  .ana-tanitim { padding-block-start: var(--b-5); }
-  .ana-olcek { scroll-margin-top: 6rem; }
-  .ana-olcek, .ana-en-cok { margin-bottom: var(--b-7); }
+  .ana-olcek { scroll-margin-top: 6rem; background: var(--ton-serin); }
+  .ana-en-cok { background: var(--ton-sicak); }
+  .ana-danismanlik { background: var(--ton-serin); }
+  .ana-ton--acik { --bolum-zemini: var(--ton-acik); }
+  .ana-ton--serin { --bolum-zemini: var(--ton-serin); }
+  .ana-ton--sicak { --bolum-zemini: var(--ton-sicak); }
+  .ana-ton--orta { --bolum-zemini: var(--ton-orta); }
   .en-cok__not { margin-top: var(--b-5); max-width: 46rem; color: var(--renk-soluk); }
   .kh h1 { font-size: clamp(2.6rem, 1.4rem + 6vw, 6rem); line-height: 0.98; margin-bottom: var(--b-5); }
   .kh__giris { font-size: var(--boy-buyuk); color: var(--renk-soluk); max-width: 34rem; }
@@ -193,8 +201,7 @@ const bolumler = canliIcerik['/'].bolumler.filter(({ tur }) => tur !== 'afisler'
   }
   @keyframes kh-yuz { from { transform: translateY(0); } to { transform: translateY(-8px); } }
   @media (min-width: 64rem) {
-    .kh { padding-block: var(--b-8) var(--b-7); }
-    .ana-tanitim { padding-block-start: var(--b-6); }
+    .kh { padding-block: var(--b-8) var(--b-9); }
     .kh__ic { grid-template-columns: 1.1fr 1fr; }
     .kh__rozet { left: -2.5rem; }
   }

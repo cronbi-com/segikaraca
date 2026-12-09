@@ -57,7 +57,7 @@ const politika = kullanimKosullari || yol === '/kurallar/gizlilik-politikasi/';
 
 const canliAnaMetin = canli?.bolumler.filter(({ tur }) => !tur).map(({ html }) => html).join('\n');
 const canliDigerBolumler = canli?.bolumler.filter(({ tur }) => tur).map((bolum) => ({
-  ...bolum, id: bolum.tur === 'hacim' ? 'islem-hacmi' : bolum.tur === 'destek' ? 'danismanlik-hizmetleri' : 'diger-hizmetler',
+  ...bolum, id: 'diger-hizmetler',
 })) ?? [];
 const html = canliAnaMetin ? canliYollar(canliAnaMetin) : icBaglantilar(k.html)
   .replace(/<table>/g, '<div class="tablo-kap"><table>')

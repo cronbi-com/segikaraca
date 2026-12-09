@@ -4,11 +4,55 @@ import SayfaBasi from '../components/SayfaBasi.astro';
 import CanliGovde from '../components/CanliGovde.astro';
 import CtaBandi from '../components/CtaBandi.astro';
 import { canliIcerik } from '../lib/canli-icerik';
+import { y } from '../lib/yol';
 
 const kaynak = canliIcerik['/hakkimizda/'];
+const genelBakis = kaynak.bolumler.filter(({ tur }) => !tur);
+const hizmetler = kaynak.bolumler.filter(({ tur }) => tur === 'hizmetler');
+const fotograf = y('/wp-content/uploads/2025/08/sgk-tesvik-hakkimizda-misyon-694.jpg');
 ---
 <Taban baslik="Hakkımızda" aciklama="Segika insan kaynakları ve bordro işlerini otomatikleştirir. Türkiye genelinde firmalar ve muhasebe ofisleri Segika’yı kullanır.">
   <SayfaBasi baslik={kaynak.baslik} etiket={kaynak.etiket} giris={kaynak.giris} />
-  <section class="bolum bolum--sik"><div class="kap"><CanliGovde bolumler={kaynak.bolumler} /></div></section>
+  <section class="bolum bolum--sik">
+    <div class="kap hakkimizda-govde">
+      <CanliGovde bolumler={genelBakis} />
+      <figure class="hakkimizda-fotograf">
+        <div class="hakkimizda-detay hakkimizda-detay--sol" aria-hidden="true">
+          <img src={fotograf} alt="" width="694" height="694" loading="lazy" decoding="async" />
+        </div>
+        <img class="hakkimizda-portre" src={fotograf} alt="Dizüstü bilgisayarının başında gülümseyen bir kadın" width="694" height="694" loading="lazy" decoding="async" />
+        <div class="hakkimizda-detay hakkimizda-detay--sag" aria-hidden="true">
+          <img src={fotograf} alt="" width="694" height="694" loading="lazy" decoding="async" />
+        </div>
+      </figure>
+      <CanliGovde bolumler={hizmetler} />
+    </div>
+  </section>
   <section class="bolum bolum--sik"><div class="kap"><CtaBandi /></div></section>
 </Taban>
+
+<style>
+  .hakkimizda-govde { display: grid; gap: var(--b-7); }
+  .hakkimizda-fotograf { width: 100%; max-width: 62rem; margin: 0 auto; }
+  .hakkimizda-portre { display: block; width: 100%; height: auto; border-radius: var(--r-panel); }
+  .hakkimizda-detay { display: none; }
+  @media (min-width: 40rem) {
+    .hakkimizda-fotograf {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr) minmax(0, 1fr);
+      gap: var(--b-4);
+    }
+    .hakkimizda-detay {
+      display: block;
+      position: relative;
+      aspect-ratio: 1;
+      overflow: hidden;
+      border-radius: var(--r-panel);
+    }
+    .hakkimizda-detay img { position: absolute; width: 250%; max-width: none; height: auto; }
+    .hakkimizda-detay--sol { align-self: center; }
+    .hakkimizda-detay--sol img { left: 0; bottom: 0; }
+    .hakkimizda-detay--sag { align-self: start; }
+    .hakkimizda-detay--sag img { right: 0; bottom: -28%; }
+  }
+</style>

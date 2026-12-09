@@ -74,10 +74,10 @@ html[data-klavye] a:focus-visible:not([class]) { text-decoration: underline; tex
 .bolum--gece { background: var(--renk-gece); color: var(--renk-gece-yazi); }
 /* Bölüm tonları sırayla döner: açık, serin, sıcak, orta. Koyu bölüm (--gece) elle verilir.
    Böylece ardışık iki bölüm aynı zemini almaz. Kahraman ve sayfa başı kendi zeminini korur. */
-main > section.bolum:not(.bolum--gece):nth-child(4n + 1) { background: var(--ton-acik); }
-main > section.bolum:not(.bolum--gece):nth-child(4n + 2) { background: var(--ton-serin); }
-main > section.bolum:not(.bolum--gece):nth-child(4n + 3) { background: var(--ton-sicak); }
-main > section.bolum:not(.bolum--gece):nth-child(4n + 4) { background: var(--ton-orta); }
+main > section.bolum:not(.bolum--gece):nth-child(4n + 1) { background: var(--bolum-zemini, var(--ton-acik)); }
+main > section.bolum:not(.bolum--gece):nth-child(4n + 2) { background: var(--bolum-zemini, var(--ton-serin)); }
+main > section.bolum:not(.bolum--gece):nth-child(4n + 3) { background: var(--bolum-zemini, var(--ton-sicak)); }
+main > section.bolum:not(.bolum--gece):nth-child(4n + 4) { background: var(--bolum-zemini, var(--ton-orta)); }
 .bolum--gece a { color: var(--renk-nane); }
 .bolum--nane { background: var(--renk-nane); }
 .bolum--beyaz { background: var(--renk-yuzey); }

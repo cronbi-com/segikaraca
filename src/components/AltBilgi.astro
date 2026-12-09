@@ -64,7 +64,9 @@ const degerler = [
         </a></li>
       ))}
     </ul>
-    <p class="kaynak">Firma ve sicil sayıları Segika’nın kendi beyanıdır. Kaynak: Segika tanıtım broşürü, Temmuz 2025 verileri.</p>
+    {Astro.url.pathname !== y('/') && (
+      <p class="kaynak">Firma ve sicil sayıları Segika’nın kendi beyanıdır. Kaynak: Segika tanıtım broşürü, Temmuz 2025 verileri.</p>
+    )}
   </section>
 
   <!-- İletişim: ayrı bölüm. Karolar değer karolarıyla aynı dili kullanır. -->

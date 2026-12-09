@@ -11,6 +11,7 @@ import CtaBandi from '../../components/CtaBandi.astro';
 import { y } from '../../lib/yol';
 
 const kaynak = canliIcerik['/program-ozellikleri/fiyatlandirma/'];
+const ekBolumler = kaynak.bolumler.filter(({ tur }) => tur !== 'paketler');
 
 const sorular = [
   { s: 'Fiyat neye göre değişir?', c: 'Fiyat paketinize ve çalışan sayınıza göre değişir. Kaydırıcıyla çalışan sayınızı seçin. Üç paketin fiyatı birlikte görünür.' },
@@ -40,14 +41,8 @@ const sorular = [
       <Karsilastirma />
     </div>
   </section>
-  <section class="bolum bolum--sik" aria-labelledby="kaynak-fiyat-baslik">
-    <div class="kap">
-      <div class="bolum-baslik">
-        <h2 id="kaynak-fiyat-baslik">Paket içerikleri</h2>
-        <p>Örnek aylık fiyatlar 25 çalışan içindir. <a href="#fiyat-hesabi">Çalışan sayınıza göre fiyatı hesaplayın.</a></p>
-      </div>
-      <CanliGovde bolumler={kaynak.bolumler} id="canli-paket-metni" />
-    </div>
+  <section class="bolum bolum--sik" aria-label="Danışmanlık">
+    <div class="kap"><CanliGovde bolumler={ekBolumler} /></div>
   </section>
   <section class="bolum" aria-labelledby="sss-baslik"><div class="kap sss-dar"><h2 id="sss-baslik">Fiyat hakkında sorular</h2><Sss sorular={sorular} ad="fiyat-sss" /></div></section>
   <section class="bolum bolum--sik"><div class="kap"><CtaBandi /></div></section>

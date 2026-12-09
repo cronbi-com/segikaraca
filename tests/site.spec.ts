@@ -89,6 +89,10 @@ test('karşılaştırma tablosu fiyat kartlarının altında durur', async ({ pa
   const kartlar = await page.locator('.fh__kartlar').boundingBox();
   const tablo = await page.locator('.kt').boundingBox();
   expect(tablo!.y).toBeGreaterThan(kartlar!.y + kartlar!.height);
+  await expect(page.getByRole('heading', { name: 'Paket içerikleri', exact: true })).toHaveCount(0);
+  await expect(page.getByText('Örnek aylık fiyatlar 25 çalışan içindir.', { exact: false })).toHaveCount(0);
+  await expect(page.getByRole('heading', { name: 'Segika’nın aylık işlem hacmi', exact: true })).toHaveCount(0);
+  await expect(page.getByRole('heading', { name: '360 Derece Kapsayıcı Danışmanlık Hizmetleri', exact: true })).toHaveCount(0);
 });
 
 for (const yol of ['', 'program-ozellikleri/fiyatlandirma/']) {

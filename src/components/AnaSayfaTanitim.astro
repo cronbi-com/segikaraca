@@ -16,49 +16,60 @@ const urunler = [
   { ad: 'Danışmanlık Hizmetleri', ikon: 'insan', yol: '/danismanlik-hizmetleri/', metin: 'İş hukuku, insan kaynakları ve işe alımda uzman desteği alın.' },
 ];
 ---
-<section class="tanitim-bolumu" data-canli-bolum="urunler" aria-labelledby="moduller-baslik">
-  <div class="bolum-baslik"><h2 id="moduller-baslik">Programlar ve hizmetler</h2></div>
-  <ul class="tanitim-izgara">
-    {urunler.map(({ ad, ikon, yol, metin }) => (
-      <li class="tanitim-kart">
-        <div class="tanitim-kart-baslik">
-          <span class="tanitim-simge"><Ikon ad={ikon} boyut={20} /></span>
-          <h3>{ad}</h3>
-        </div>
-        <p>{metin}</p>
-        <a href={y(yol)} aria-label={`${ad}, inceleyin`}>İnceleyin <Ikon ad="ok" /></a>
-      </li>
-    ))}
-  </ul>
+<section class="tanitim-bolumu programlar-tanitim" data-canli-bolum="urunler" aria-labelledby="moduller-baslik">
+  <div class="kap">
+    <div class="bolum-baslik"><h2 id="moduller-baslik">Programlar ve hizmetler</h2></div>
+    <ul class="tanitim-izgara">
+      {urunler.map(({ ad, ikon, yol, metin }) => (
+        <li class="tanitim-kart">
+          <div class="tanitim-kart-baslik">
+            <span class="tanitim-simge"><Ikon ad={ikon} boyut={20} /></span>
+            <h3>{ad}</h3>
+          </div>
+          <p>{metin}</p>
+          <a href={y(yol)} aria-label={`${ad}, inceleyin`}>İnceleyin <Ikon ad="ok" /></a>
+        </li>
+      ))}
+    </ul>
+  </div>
 </section>
 
-<section class="tanitim-bolumu medya" id="tanitim-videosu" aria-labelledby="video-baslik">
-  <div class="medya-metin">
-    <p class="ust-etiket">Tanıtım videosu</p>
-    <h2 id="video-baslik">SGK otomasyonu nasıl çalışır?</h2>
-    <p>Segika bildirimleri gönderir, sağlık raporlarını onaylar ve sonuçları raporlar. İK ve bordro ekipleri rutin işlemleri tek panelden izler.</p>
+<section class="tanitim-bolumu video-tanitim" id="tanitim-videosu" aria-labelledby="video-baslik">
+  <div class="kap">
+    <div class="medya">
+      <div class="medya-metin">
+        <p class="ust-etiket">Tanıtım videosu</p>
+        <h2 id="video-baslik">SGK otomasyonu nasıl çalışır?</h2>
+        <p>Segika bildirimleri gönderir, sağlık raporlarını onaylar ve sonuçları raporlar. İK ve bordro ekipleri rutin işlemleri tek panelden izler.</p>
+      </div>
+      <DizustuVideo
+        kompakt
+        kaynak={y('/video/segika-sgk-otomasyon-programi.webm')}
+        kapak={poster.src}
+        ad="Segika SGK otomasyonu tanıtım videosu"
+        oynatmaEtiketi="Tanıtım videosunu oynat"
+      />
+    </div>
   </div>
-  <DizustuVideo
-    kompakt
-    kaynak={y('/video/segika-sgk-otomasyon-programi.webm')}
-    kapak={poster.src}
-    ad="Segika SGK otomasyonu tanıtım videosu"
-    oynatmaEtiketi="Tanıtım videosunu oynat"
-  />
 </section>
 
 <section class="tanitim-bolumu ekran-tanitim" aria-labelledby="ekran-tanitim-baslik">
-  <div class="bolum-baslik">
-    <h2 id="ekran-tanitim-baslik">Teşvik sonuçları tek ekranda</h2>
-    <p>İşyerlerine göre hesaplamaları ve sonuçları Segika panelinden takip edin.</p>
+  <div class="kap">
+    <div class="bolum-baslik">
+      <h2 id="ekran-tanitim-baslik">Teşvik sonuçları tek ekranda</h2>
+      <p>İşyerlerine göre hesaplamaları ve sonuçları Segika panelinden takip edin.</p>
+    </div>
+    <UrunGorseli dosya="sgk-tesvik-programi-1280x813-1.png"
+      alt="Segika teşvik hesaplama ekranı ve işyerlerine göre hesaplama sonuçları"
+      boyutlar="(min-width: 64rem) 37rem, calc(100vw - 64px)" />
   </div>
-  <UrunGorseli dosya="sgk-tesvik-programi-1280x813-1.png"
-    alt="Segika teşvik hesaplama ekranı ve işyerlerine göre hesaplama sonuçları"
-    boyutlar="(min-width: 64rem) 37rem, calc(100vw - 64px)" />
 </section>
 
 <style>
-  .tanitim-bolumu { margin-block-end: var(--b-7); }
+  .tanitim-bolumu { padding-block: var(--b-6); }
+  .programlar-tanitim { background: var(--ton-orta); }
+  .video-tanitim { scroll-margin-top: 6rem; background: var(--ton-acik); }
+  .ekran-tanitim { background: var(--ton-sicak); }
   .tanitim-izgara { display: grid; gap: var(--b-3); list-style: none; padding: 0; margin: 0; }
   .tanitim-kart { position: relative; min-width: 0; display: grid; grid-template-rows: auto 1fr auto; gap: var(--b-2); border-radius: var(--r-panel); padding: var(--b-4); background: var(--renk-yuzey); box-shadow: var(--golge-1); }
   .tanitim-kart:hover, .tanitim-kart:focus-within { background: var(--renk-yuzey-2); }
@@ -70,17 +81,15 @@ const urunler = [
   .tanitim-kart a:hover, .tanitim-kart a:focus-visible { text-decoration: underline; }
   .tanitim-kart a::after { content: ''; position: absolute; inset: 0; }
   .tanitim-kart a :global(.ikon) { flex-shrink: 0; }
-  .medya { scroll-margin-top: 6rem; display: grid; align-items: center; gap: var(--b-6); padding: var(--b-5); border-radius: var(--r-panel); background: var(--renk-yuzey); }
+  .medya { display: grid; align-items: center; gap: var(--b-6); }
   .medya-metin { display: grid; gap: var(--b-3); }
   .medya-metin h2 { font-size: var(--boy-baslik-2); }
   .medya-metin > * { margin: 0; }
-  .ekran-tanitim { padding-block: var(--b-6); }
   @media (min-width: 48rem) {
     .tanitim-izgara { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; }
     .medya { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
   }
   @media (min-width: 64rem) {
     .tanitim-izgara { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .medya { padding: var(--b-6); }
   }
 </style>
